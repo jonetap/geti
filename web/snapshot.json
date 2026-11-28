@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-11-28T17:31:04+00:00",
+ "generated_at": "2026-11-28T23:39:23+00:00",
  "date": "2026-11-27",
  "geti": 60.3,
  "delta_z": 0.16,
@@ -245,12 +245,117 @@
  ],
  "events": [
   {
+   "id": "e6deb014be96",
+   "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+   "component": "physical",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-11-28T22:52:21+00:00",
+   "note": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
+   "region": "OTHER"
+  },
+  {
+   "id": "2698fca90f7f",
+   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+   "component": "physical",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-28T21:47:53+00:00",
+   "note": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Satu",
+   "region": "OTHER"
+  },
+  {
+   "id": "523cfc1c4174",
+   "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+   "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-28T21:40:35+00:00",
+   "note": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Sat",
+   "region": "OTHER"
+  },
+  {
+   "id": "b9ec09c422fa",
+   "title": "Afghan school rocked by deadly blast",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-11-28T20:41:24+00:00",
+   "note": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "585506679b07",
+   "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+   "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-28T20:40:49+00:00",
+   "note": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot An explosion at a primary and middle school in the eastern Afghan",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "a87ec6fba60c",
+   "title": "Ukraine restricts reporting on impact of Russian strikes",
+   "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-11-28T18:18:41+00:00",
+   "note": "Ukraine on Saturday said it would restrict media outlets from publishing details about the impact of Russian strikes on critical infrastructure, as Moscow steps up its bombardments",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "66394da3101e",
+   "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+   "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-11-28T18:06:10+00:00",
+   "note": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
+   "region": "RUSSIA_CIS"
+  },
+  {
    "id": "8a5bb58684cf",
    "title": "日本长崎篡改“南京大屠杀”展陈表述引发不满",
    "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739447.shtml",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -265,7 +370,7 @@
    "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739414.shtml",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -280,7 +385,7 @@
    "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739368.shtml",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -290,12 +395,27 @@
    "region": "SOUTH_ASIA"
   },
   {
+   "id": "c406f2f2ac76",
+   "title": "Dozens reported killed in series of Myanmar air attacks",
+   "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-11-28T17:29:28+00:00",
+   "note": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+   "region": "OTHER"
+  },
+  {
    "id": "544c973c127a",
    "title": "Watchdog to investigate police after woman dies in Staffordshire car crash after pursuit",
    "url": "https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -310,7 +430,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "bbc"
@@ -325,7 +445,7 @@
    "url": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -340,7 +460,7 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "aljazeera"
@@ -355,7 +475,7 @@
    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -370,7 +490,7 @@
    "url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24",
@@ -386,7 +506,7 @@
    "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "bbc"
@@ -401,7 +521,7 @@
    "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376148/ukraine-reports-least-9-killed-russia-shoots-down-over-1200-drones",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -416,7 +536,7 @@
    "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "aljazeera"
@@ -431,7 +551,7 @@
    "url": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24"
@@ -446,7 +566,7 @@
    "url": "https://www.scmp.com/news/world/united-states-canada/article/3376146/16-years-after-sandy-hook-school-massacre-us-court-case-targets-assault-weapons-ban",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -461,7 +581,7 @@
    "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -469,21 +589,6 @@
    "published": "2026-11-28T12:14:49+00:00",
    "note": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières i",
    "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "8a8b32e85ccd",
-   "title": "美官员称美国空军云计算平台遭黑客入侵",
-   "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739096.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-11-27T22:44:34+00:00",
-   "note": "当地时间11月27日，央视记者获悉，一名美国官员证实，美国空军的云计算平台遭黑客入侵，此次网络安全事件可能导致敏感军事信息泄露。目前，官方尚未透露入侵发生的具体时间及其造成的实际影响。",
-   "region": "NORTH_AMERICA"
   },
   {
    "id": "0d6a722484d5",
@@ -499,180 +604,75 @@
    "published": "2026-11-28T11:07:35+00:00",
    "note": "An explosion near a school in Afghanistan’s northeastern Kunar province killed seven students and injured up ‌to 99 others on Saturday, a spokesperson for the Taliban Interior Mini",
    "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "2e1e3662eb9f",
-   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-11-28T10:34:58+00:00",
-   "note": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "1383337b8f9d",
-   "title": "Several students killed in blast beside Afghan school",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-11-28T10:05:26+00:00",
-   "note": "At least six students have been killed and 97 injured in an explosion beside a middle school in Asadabad, Afghanistan.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "7dced5e62d8d",
-   "title": "Scientists find dice, game tiles in Kublai Khan shipwreck, revealing how troops coped at sea",
-   "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376112/scientists-find-dice-game-tiles-kublai-khan-shipwreck-revealing-how-troops-coped-sea",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-28T10:00:17+00:00",
-   "note": "When Mongol leader Kublai Khan launched one of the largest naval invasions in human history in 1281, he was seeking a place to resettle a defeated Chinese army – and Japan was in h",
-   "region": "OTHER"
-  },
-  {
-   "id": "55dea93061ab",
-   "title": "Teary-eyed fiancée, brother of firefighter Ho Wai-ho receive posthumous medal",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3376125/teary-eyed-fiancee-brother-firefighter-ho-wai-ho-receive-posthumous-medal",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-28T08:54:33+00:00",
-   "note": "Tears welled up in the eyes of the fiancée of firefighter Ho Wai-ho, who was killed in the city’s deadliest blaze in decades, as she joined his brother on Saturday to accept a post",
-   "region": "OTHER"
-  },
-  {
-   "id": "dfb334fc8032",
-   "title": "Live: Ukraine downs Russian drone with laser technology as Moscow intercepts overnight assault",
-   "url": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-11-28T07:12:00+00:00",
-   "note": "Russia shot down over 1,200 drones targeting Moscow overnight, Russian authorities said Saturday. Both Russia and Ukraine have stepped up their attacks using projectiles in recent ",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "6be34d824506",
-   "title": "Abby Choi’s ex-husband deflects blame as he insists his father killed her",
-   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376114/abby-chois-ex-husband-deflects-blame-he-defends-claim-his-father-killed-her",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-28T07:00:13+00:00",
-   "note": "Slain Hong Kong socialite Abby Choi Tin-fung’s ex-husband has blamed several people in court while defending an account of the killing that the prosecution and two family members a",
-   "region": "OTHER"
-  },
-  {
-   "id": "fdba3abad1dd",
-   "title": "Eight killed in Peruvian military helicopter crash",
-   "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-11-28T04:19:16+00:00",
-   "note": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-   "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "544c973c127a",
-   "title": "Watchdog to investigate police after woman dies in Staffordshire car crash after pursuit",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-28T16:58:03+00:00",
-   "note": "Police force reported itself to IOPC after Seat Ibiza involved in collision with Vauxhall Astra in Hednesford Two police forces are being investigated after a 21-year-old woman was",
-   "region": "OTHER"
-  },
-  {
-   "id": "d6966ce4844c",
-   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-11-28T16:53:20+00:00",
-   "note": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-   "region": "OTHER"
-  },
-  {
-   "id": "35f5eb2bf7b1",
-   "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
-   "url": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-28T16:42:51+00:00",
-   "note": "US army detonated lead azide earlier this week to prevent uncontrolled explosion of toxic bomb-making material There are no indications of elevated lead levels in Iowa ’s drinking ",
-   "region": "OTHER"
-  },
-  {
-   "id": "f89a1a397a86",
-   "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-   "component": "military",
+   "id": "e6deb014be96",
+   "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+   "component": "physical",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-11-28T15:59:08+00:00",
-   "note": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
+   "published": "2026-11-28T22:52:21+00:00",
+   "note": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
    "region": "OTHER"
+  },
+  {
+   "id": "2698fca90f7f",
+   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+   "component": "physical",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-28T21:47:53+00:00",
+   "note": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Satu",
+   "region": "OTHER"
+  },
+  {
+   "id": "523cfc1c4174",
+   "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+   "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-28T21:40:35+00:00",
+   "note": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Sat",
+   "region": "OTHER"
+  },
+  {
+   "id": "b9ec09c422fa",
+   "title": "Afghan school rocked by deadly blast",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-11-28T20:41:24+00:00",
+   "note": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
+   "region": "SOUTH_ASIA"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 28392,
-  "gdelt_events": 28148,
+  "items": 26419,
+  "gdelt_events": 26175,
   "mode": "live",
   "data_through": "2026-11-27",
   "clusters": 237,
@@ -1256,14 +1256,6 @@
    },
    {
     "kind": "judicial",
-    "title": "日媒：涉嫌非法侵入住宅，一名驻日美军人员被捕",
-    "url": "https://www.chinanews.com.cn/gj/2026/11-27/10738996.shtml",
-    "country": "JP",
-    "source": "chinanews",
-    "when": "2026-11-27"
-   },
-   {
-    "kind": "judicial",
     "title": "Momentous decision looms after judges call for Netanyahu charges to be dropped",
     "url": "https://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges",
     "country": "IL",
@@ -1271,12 +1263,12 @@
     "when": "2026-11-27"
    }
   ],
-  "notable_total": 6,
+  "notable_total": 5,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 6
+   "notable": 5
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2314,8 +2306,8 @@
   }
  },
  "epidemic": {
-  "index": 49.8,
-  "z": -0.01,
+  "index": 49.0,
+  "z": -0.03,
   "components": [
    {
     "key": "who_don",
@@ -2341,10 +2333,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 2.46,
-    "carry": 1.0,
-    "z": 0.23,
-    "score": 57.3,
+    "value": 2.05,
+    "carry": 0.96,
+    "z": 0.15,
+    "score": 54.7,
     "available": true
    }
   ],
@@ -2362,12 +2354,12 @@
   }
  },
  "doom": {
-  "index": 56.6,
+  "index": 56.5,
   "z": 0.16,
   "parts": {
    "military": 0.25,
    "hazard": -0.26,
-   "epidemic": -0.0
+   "epidemic": -0.02
   },
   "resonance": 0,
   "partial": false,
@@ -2405,13 +2397,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 28148,
+   "items": 26175,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 25,
+   "items": 23,
    "error": "",
    "undated": 0
   },
@@ -2425,14 +2417,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 33,
+   "items": 34,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 12,
+   "items": 11,
    "error": "",
    "undated": 0
   },
@@ -2460,7 +2452,7 @@
   {
    "source": "un_news_zh",
    "ok": true,
-   "items": 4,
+   "items": 6,
    "error": "",
    "undated": 0
   },
@@ -2578,7 +2570,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 11604,
+   "items": 8981,
    "error": ""
   },
   {
