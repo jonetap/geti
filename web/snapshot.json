@@ -1,10 +1,10 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-11-28T23:39:23+00:00",
- "date": "2026-11-27",
- "geti": 60.3,
- "delta_z": 0.16,
- "delta_pts": -2.0,
+ "generated_at": "2026-11-29T07:23:22+00:00",
+ "date": "2026-11-28",
+ "geti": 62.3,
+ "delta_z": 0.39,
+ "delta_pts": 1.8,
  "confidence": 0.98,
  "history_days": 120,
  "driver_region": "NORTH_AMERICA",
@@ -13,81 +13,98 @@
   {
    "code": "OTHER",
    "label": "其他",
-   "score": 70.5,
-   "delta": -4.1,
+   "score": 76.9,
+   "delta": 6.4,
    "excluded": true,
    "drivers": [
     [
      "military",
-     1.11
+     1.25
     ],
     [
      "diplomacy",
-     1.04
+     1.21
     ]
    ]
   },
   {
    "code": "NORTH_AMERICA",
    "label": "北美",
-   "score": 69.1,
-   "delta": -6.1,
+   "score": 72.6,
+   "delta": 3.5,
    "excluded": false,
    "drivers": [
     [
      "military",
-     1.0
+     1.19
     ],
     [
      "economy",
-     0.97
-    ]
-   ]
-  },
-  {
-   "code": "OCEANIA",
-   "label": "大洋洲",
-   "score": 65.4,
-   "delta": 2.8,
-   "excluded": false,
-   "drivers": [
-    [
-     "diplomacy",
-     0.98
-    ],
-    [
-     "economy",
-     0.84
-    ]
-   ]
-  },
-  {
-   "code": "MIDDLE_EAST",
-   "label": "中东",
-   "score": 62.3,
-   "delta": 4.3,
-   "excluded": false,
-   "drivers": [
-    [
-     "military",
-     1.09
-    ],
-    [
-     "diplomacy",
-     0.85
+     1.18
     ]
    ]
   },
   {
    "code": "SOUTH_ASIA",
    "label": "南亚",
-   "score": 60.1,
-   "delta": -2.5,
+   "score": 69.3,
+   "delta": 9.2,
+   "excluded": false,
+   "drivers": [
+    [
+     "military",
+     1.16
+    ],
+    [
+     "diplomacy",
+     1.16
+    ]
+   ]
+  },
+  {
+   "code": "MIDDLE_EAST",
+   "label": "中东",
+   "score": 65.2,
+   "delta": 2.9,
+   "excluded": false,
+   "drivers": [
+    [
+     "military",
+     1.14
+    ],
+    [
+     "diplomacy",
+     1.02
+    ]
+   ]
+  },
+  {
+   "code": "EUROPE",
+   "label": "欧洲",
+   "score": 59.1,
+   "delta": 2.9,
+   "excluded": false,
+   "drivers": [
+    [
+     "physical",
+     -0.93
+    ],
+    [
+     "military",
+     0.86
+    ]
+   ]
+  },
+  {
+   "code": "EAST_ASIA",
+   "label": "东亚",
+   "score": 58.3,
+   "delta": 1.4,
    "excluded": false,
    "drivers": [
     [
      "diplomacy",
-     0.77
+     0.67
     ],
     [
      "military",
@@ -96,87 +113,70 @@
    ]
   },
   {
-   "code": "EAST_ASIA",
-   "label": "东亚",
-   "score": 56.8,
-   "delta": -2.5,
+   "code": "AFRICA",
+   "label": "非洲",
+   "score": 58.2,
+   "delta": 6.8,
    "excluded": false,
    "drivers": [
     [
      "diplomacy",
-     0.69
+     1.01
     ],
-    [
-     "military",
-     0.6
-    ]
-   ]
-  },
-  {
-   "code": "EUROPE",
-   "label": "欧洲",
-   "score": 56.2,
-   "delta": -8.4,
-   "excluded": false,
-   "drivers": [
     [
      "physical",
-     -1.01
-    ],
-    [
-     "economy",
-     0.78
+     -0.83
     ]
    ]
   },
   {
    "code": "RUSSIA_CIS",
    "label": "俄与独联体",
-   "score": 53.1,
-   "delta": -2.2,
+   "score": 57.1,
+   "delta": 4.0,
    "excluded": false,
    "drivers": [
     [
-     "physical",
-     -0.79
+     "military",
+     0.85
     ],
     [
-     "diplomacy",
-     0.6
+     "physical",
+     -0.83
     ]
    ]
   },
   {
-   "code": "AFRICA",
-   "label": "非洲",
-   "score": 51.4,
-   "delta": -8.5,
+   "code": "OCEANIA",
+   "label": "大洋洲",
+   "score": 56.5,
+   "delta": -8.9,
    "excluded": false,
    "drivers": [
     [
-     "physical",
-     -1.16
+     "diplomacy",
+     0.54
     ],
     [
-     "diplomacy",
-     0.93
+     "military",
+     0.52
     ]
    ]
   },
   {
    "code": "LATAM",
    "label": "拉美",
-   "score": 49.0,
-   "delta": -0.7,
+   "score": 53.0,
+   "delta": 4.0,
    "excluded": false,
    "drivers": [
     [
-     "internal",
-     -0.55
+     "diplomacy",
+     0.43
     ],
     [
-     "diplomacy",
-     0.52
+     "internal",
+     -0.29
     ]
    ]
   }
@@ -188,9 +188,9 @@
    "weight": 0.26,
    "effective_weight": 0.333,
    "available": true,
-   "z": 1.0,
-   "score": 77.8,
-   "contrib": 0.404
+   "z": 1.19,
+   "score": 81.6,
+   "contrib": 0.396
   },
   {
    "key": "physical",
@@ -208,9 +208,9 @@
    "weight": 0.18,
    "effective_weight": 0.231,
    "available": true,
-   "z": 0.96,
-   "score": 77.0,
-   "contrib": 0.27
+   "z": 1.09,
+   "score": 79.5,
+   "contrib": 0.25
   },
   {
    "key": "economy",
@@ -218,9 +218,9 @@
    "weight": 0.15,
    "effective_weight": 0.192,
    "available": true,
-   "z": 0.97,
-   "score": 77.2,
-   "contrib": 0.227
+   "z": 1.18,
+   "score": 81.5,
+   "contrib": 0.228
   },
   {
    "key": "internal",
@@ -228,9 +228,9 @@
    "weight": 0.11,
    "effective_weight": 0.141,
    "available": true,
-   "z": 0.55,
-   "score": 66.6,
-   "contrib": 0.094
+   "z": 0.88,
+   "score": 75.0,
+   "contrib": 0.124
   },
   {
    "key": "narrative",
@@ -238,76 +238,16 @@
    "weight": 0.08,
    "effective_weight": 0.103,
    "available": true,
-   "z": 0.04,
-   "score": 51.1,
-   "contrib": 0.004
+   "z": -0.02,
+   "score": 49.5,
+   "contrib": -0.002
   }
  ],
  "events": [
   {
-   "id": "e6deb014be96",
-   "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-   "component": "physical",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-11-28T22:52:21+00:00",
-   "note": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
-   "region": "OTHER"
-  },
-  {
-   "id": "2698fca90f7f",
-   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-   "component": "physical",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-28T21:47:53+00:00",
-   "note": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Satu",
-   "region": "OTHER"
-  },
-  {
-   "id": "523cfc1c4174",
-   "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-   "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-28T21:40:35+00:00",
-   "note": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Sat",
-   "region": "OTHER"
-  },
-  {
-   "id": "b9ec09c422fa",
-   "title": "Afghan school rocked by deadly blast",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-11-28T20:41:24+00:00",
-   "note": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "585506679b07",
-   "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-   "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+   "id": "17d67e0492e0",
+   "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+   "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -315,39 +255,9 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-11-28T20:40:49+00:00",
-   "note": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot An explosion at a primary and middle school in the eastern Afghan",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "a87ec6fba60c",
-   "title": "Ukraine restricts reporting on impact of Russian strikes",
-   "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-11-28T18:18:41+00:00",
-   "note": "Ukraine on Saturday said it would restrict media outlets from publishing details about the impact of Russian strikes on critical infrastructure, as Moscow steps up its bombardments",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "66394da3101e",
-   "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-   "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-11-28T18:06:10+00:00",
-   "note": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
-   "region": "RUSSIA_CIS"
+   "published": "2026-11-29T04:00:04+00:00",
+   "note": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the ",
+   "region": "OTHER"
   },
   {
    "id": "8a5bb58684cf",
@@ -395,19 +305,124 @@
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "c406f2f2ac76",
-   "title": "Dozens reported killed in series of Myanmar air attacks",
-   "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-   "component": "military",
+   "id": "3dae19d6ceb5",
+   "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+   "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-11-28T17:29:28+00:00",
-   "note": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+   "published": "2026-11-28T23:57:47+00:00",
+   "note": "Iraq's unofficial border crossings are part of a broader campaign to combat oil smuggling.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "3fd8bad9d8f8",
+   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+   "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-11-28T23:14:55+00:00",
+   "note": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
    "region": "OTHER"
+  },
+  {
+   "id": "e6deb014be96",
+   "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+   "component": "physical",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-11-28T22:52:21+00:00",
+   "note": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
+   "region": "OTHER"
+  },
+  {
+   "id": "2698fca90f7f",
+   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+   "component": "physical",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-28T21:47:53+00:00",
+   "note": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Satu",
+   "region": "OTHER"
+  },
+  {
+   "id": "523cfc1c4174",
+   "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+   "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-28T21:40:35+00:00",
+   "note": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Sat",
+   "region": "OTHER"
+  },
+  {
+   "id": "b9ec09c422fa",
+   "title": "Afghan school rocked by deadly blast",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-11-28T20:41:24+00:00",
+   "note": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "585506679b07",
+   "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+   "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-28T20:40:49+00:00",
+   "note": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot An explosion at a primary and middle school in the eastern Afghan",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "a87ec6fba60c",
+   "title": "Ukraine restricts reporting on impact of Russian strikes",
+   "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-11-28T18:18:41+00:00",
+   "note": "Ukraine on Saturday said it would restrict media outlets from publishing details about the impact of Russian strikes on critical infrastructure, as Moscow steps up its bombardments",
+   "region": "RUSSIA_CIS"
   },
   {
    "id": "544c973c127a",
@@ -452,21 +467,6 @@
    ],
    "published": "2026-11-28T16:42:51+00:00",
    "note": "US army detonated lead azide earlier this week to prevent uncontrolled explosion of toxic bomb-making material There are no indications of elevated lead levels in Iowa ’s drinking ",
-   "region": "OTHER"
-  },
-  {
-   "id": "f89a1a397a86",
-   "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-11-28T15:59:08+00:00",
-   "note": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
    "region": "OTHER"
   },
   {
@@ -531,21 +531,6 @@
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "52034d9ec47d",
-   "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-   "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-11-28T13:42:53+00:00",
-   "note": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
-   "region": "MIDDLE_EAST"
-  },
-  {
    "id": "1448667f2209",
    "title": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
    "url": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
@@ -604,79 +589,64 @@
    "published": "2026-11-28T11:07:35+00:00",
    "note": "An explosion near a school in Afghanistan’s northeastern Kunar province killed seven students and injured up ‌to 99 others on Saturday, a spokesperson for the Taliban Interior Mini",
    "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "2e1e3662eb9f",
+   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-11-28T10:34:58+00:00",
+   "note": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+   "region": "MIDDLE_EAST"
   }
  ],
  "breaking": [
   {
-   "id": "e6deb014be96",
-   "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-   "component": "physical",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-11-28T22:52:21+00:00",
-   "note": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
-   "region": "OTHER"
-  },
-  {
-   "id": "2698fca90f7f",
-   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-   "component": "physical",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-28T21:47:53+00:00",
-   "note": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Satu",
-   "region": "OTHER"
-  },
-  {
-   "id": "523cfc1c4174",
-   "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-   "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-28T21:40:35+00:00",
-   "note": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Sat",
-   "region": "OTHER"
-  },
-  {
-   "id": "b9ec09c422fa",
-   "title": "Afghan school rocked by deadly blast",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+   "id": "17d67e0492e0",
+   "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+   "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-29T04:00:04+00:00",
+   "note": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the ",
+   "region": "OTHER"
+  },
+  {
+   "id": "3dae19d6ceb5",
+   "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+   "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
     "aljazeera"
    ],
-   "published": "2026-11-28T20:41:24+00:00",
-   "note": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
-   "region": "SOUTH_ASIA"
+   "published": "2026-11-28T23:57:47+00:00",
+   "note": "Iraq's unofficial border crossings are part of a broader campaign to combat oil smuggling.",
+   "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 26419,
-  "gdelt_events": 26175,
+  "items": 22236,
+  "gdelt_events": 22001,
   "mode": "live",
-  "data_through": "2026-11-27",
-  "clusters": 237,
-  "origins": 237,
+  "data_through": "2026-11-28",
+  "clusters": 228,
+  "origins": 228,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -694,11 +664,11 @@
   "history_days": 90,
   "components": {
    "military": {
-    "now": 2.19,
-    "p50": 0.59,
+    "now": 2.79,
+    "p50": 0.6,
     "p90": 3.21,
-    "ratio": 3.71,
-    "z": 1.0
+    "ratio": 4.65,
+    "z": 1.19
    },
    "physical": {
     "now": 0.0,
@@ -708,40 +678,36 @@
     "z": null
    },
    "diplomacy": {
-    "now": 1.55,
-    "p50": 0.52,
+    "now": 1.77,
+    "p50": 0.53,
     "p90": 2.46,
-    "ratio": 2.98,
-    "z": 0.96
+    "ratio": 3.35,
+    "z": 1.09
    },
    "economy": {
-    "now": 1.54,
-    "p50": 0.5,
+    "now": 1.94,
+    "p50": 0.51,
     "p90": 2.31,
-    "ratio": 3.07,
-    "z": 0.97
+    "ratio": 3.83,
+    "z": 1.18
    },
    "internal": {
-    "now": 0.64,
-    "p50": 0.23,
+    "now": 0.99,
+    "p50": 0.25,
     "p90": 1.19,
-    "ratio": 2.72,
-    "z": 0.55
+    "ratio": 3.99,
+    "z": 0.88
    },
    "narrative": {
-    "now": 0.08,
+    "now": 0.06,
     "p50": 0.06,
     "p90": 0.11,
     "ratio": null,
-    "z": 0.04
+    "z": -0.02
    }
   }
  },
  "series": [
-  {
-   "date": "2026-07-31",
-   "geti": 50.0
-  },
   {
    "date": "2026-08-01",
    "geti": 50.0
@@ -796,67 +762,67 @@
   },
   {
    "date": "2026-08-14",
-   "geti": 48.5
+   "geti": 50.0
   },
   {
    "date": "2026-08-15",
-   "geti": 50.6
+   "geti": 51.6
   },
   {
    "date": "2026-08-16",
-   "geti": 50.9
+   "geti": 51.8
   },
   {
    "date": "2026-08-17",
-   "geti": 46.3
+   "geti": 47.2
   },
   {
    "date": "2026-08-18",
-   "geti": 43.6
-  },
-  {
-   "date": "2026-08-19",
-   "geti": 40.9
-  },
-  {
-   "date": "2026-08-20",
    "geti": 44.4
   },
   {
+   "date": "2026-08-19",
+   "geti": 41.5
+  },
+  {
+   "date": "2026-08-20",
+   "geti": 44.8
+  },
+  {
    "date": "2026-08-21",
-   "geti": 46.6
+   "geti": 46.9
   },
   {
    "date": "2026-08-22",
-   "geti": 45.9
+   "geti": 46.4
   },
   {
    "date": "2026-08-23",
-   "geti": 40.8
+   "geti": 41.1
   },
   {
    "date": "2026-08-24",
-   "geti": 44.1
+   "geti": 44.3
   },
   {
    "date": "2026-08-25",
-   "geti": 41.7
+   "geti": 41.9
   },
   {
    "date": "2026-08-26",
-   "geti": 37.8
+   "geti": 38.0
   },
   {
    "date": "2026-08-27",
-   "geti": 49.2
+   "geti": 49.3
   },
   {
    "date": "2026-08-28",
-   "geti": 50.9
+   "geti": 50.8
   },
   {
    "date": "2026-08-29",
-   "geti": 52.4
+   "geti": 52.3
   },
   {
    "date": "2026-08-30",
@@ -864,15 +830,15 @@
   },
   {
    "date": "2026-08-31",
-   "geti": 58.6
+   "geti": 58.7
   },
   {
    "date": "2026-09-01",
-   "geti": 53.1
+   "geti": 53.3
   },
   {
    "date": "2026-09-02",
-   "geti": 51.9
+   "geti": 52.1
   },
   {
    "date": "2026-09-03",
@@ -880,51 +846,51 @@
   },
   {
    "date": "2026-09-04",
-   "geti": 49.4
+   "geti": 49.5
   },
   {
    "date": "2026-09-05",
-   "geti": 51.5
+   "geti": 51.6
   },
   {
    "date": "2026-09-06",
-   "geti": 50.3
+   "geti": 50.4
   },
   {
    "date": "2026-09-07",
-   "geti": 44.8
+   "geti": 44.9
   },
   {
    "date": "2026-09-08",
-   "geti": 44.3
+   "geti": 44.4
   },
   {
    "date": "2026-09-09",
-   "geti": 42.7
+   "geti": 42.8
   },
   {
    "date": "2026-09-10",
-   "geti": 40.8
+   "geti": 40.9
   },
   {
    "date": "2026-09-11",
-   "geti": 39.7
+   "geti": 39.9
   },
   {
    "date": "2026-09-12",
-   "geti": 43.1
+   "geti": 43.3
   },
   {
    "date": "2026-09-13",
-   "geti": 45.3
+   "geti": 45.4
   },
   {
    "date": "2026-09-14",
-   "geti": 44.7
+   "geti": 44.9
   },
   {
    "date": "2026-09-15",
-   "geti": 45.8
+   "geti": 45.7
   },
   {
    "date": "2026-09-16",
@@ -944,7 +910,7 @@
   },
   {
    "date": "2026-09-20",
-   "geti": 53.7
+   "geti": 53.6
   },
   {
    "date": "2026-09-21",
@@ -964,159 +930,159 @@
   },
   {
    "date": "2026-09-25",
-   "geti": 44.9
+   "geti": 45.0
   },
   {
    "date": "2026-09-26",
-   "geti": 49.9
+   "geti": 50.2
   },
   {
    "date": "2026-09-27",
-   "geti": 49.5
+   "geti": 49.8
   },
   {
    "date": "2026-09-28",
-   "geti": 47.5
+   "geti": 47.8
   },
   {
    "date": "2026-09-29",
-   "geti": 44.7
+   "geti": 45.0
   },
   {
    "date": "2026-09-30",
-   "geti": 41.0
+   "geti": 41.2
   },
   {
    "date": "2026-10-01",
-   "geti": 37.4
+   "geti": 37.6
   },
   {
    "date": "2026-10-02",
-   "geti": 41.7
+   "geti": 42.0
   },
   {
    "date": "2026-10-03",
-   "geti": 43.0
+   "geti": 43.2
   },
   {
    "date": "2026-10-04",
-   "geti": 41.7
+   "geti": 42.0
   },
   {
    "date": "2026-10-05",
-   "geti": 46.0
+   "geti": 46.4
   },
   {
    "date": "2026-10-06",
-   "geti": 48.2
+   "geti": 48.6
   },
   {
    "date": "2026-10-07",
-   "geti": 47.0
+   "geti": 47.3
   },
   {
    "date": "2026-10-08",
-   "geti": 45.9
+   "geti": 46.2
   },
   {
    "date": "2026-10-09",
-   "geti": 49.1
+   "geti": 49.5
   },
   {
    "date": "2026-10-10",
-   "geti": 54.7
+   "geti": 55.1
   },
   {
    "date": "2026-10-11",
-   "geti": 59.4
+   "geti": 59.7
   },
   {
    "date": "2026-10-12",
-   "geti": 54.6
+   "geti": 54.8
   },
   {
    "date": "2026-10-13",
-   "geti": 54.1
+   "geti": 54.3
   },
   {
    "date": "2026-10-14",
-   "geti": 54.7
-  },
-  {
-   "date": "2026-10-15",
-   "geti": 58.6
-  },
-  {
-   "date": "2026-10-16",
-   "geti": 58.7
-  },
-  {
-   "date": "2026-10-17",
-   "geti": 58.1
-  },
-  {
-   "date": "2026-10-18",
-   "geti": 59.3
-  },
-  {
-   "date": "2026-10-19",
-   "geti": 60.0
-  },
-  {
-   "date": "2026-10-20",
-   "geti": 56.3
-  },
-  {
-   "date": "2026-10-21",
-   "geti": 52.0
-  },
-  {
-   "date": "2026-10-22",
-   "geti": 51.0
-  },
-  {
-   "date": "2026-10-23",
    "geti": 54.9
   },
   {
+   "date": "2026-10-15",
+   "geti": 58.7
+  },
+  {
+   "date": "2026-10-16",
+   "geti": 58.9
+  },
+  {
+   "date": "2026-10-17",
+   "geti": 58.4
+  },
+  {
+   "date": "2026-10-18",
+   "geti": 59.6
+  },
+  {
+   "date": "2026-10-19",
+   "geti": 60.4
+  },
+  {
+   "date": "2026-10-20",
+   "geti": 56.5
+  },
+  {
+   "date": "2026-10-21",
+   "geti": 52.2
+  },
+  {
+   "date": "2026-10-22",
+   "geti": 51.3
+  },
+  {
+   "date": "2026-10-23",
+   "geti": 55.2
+  },
+  {
    "date": "2026-10-24",
-   "geti": 58.1
+   "geti": 58.4
   },
   {
    "date": "2026-10-25",
-   "geti": 63.7
+   "geti": 64.0
   },
   {
    "date": "2026-10-26",
-   "geti": 46.7
+   "geti": 46.9
   },
   {
    "date": "2026-10-27",
-   "geti": 49.6
+   "geti": 49.8
   },
   {
    "date": "2026-10-28",
-   "geti": 49.6
+   "geti": 49.8
   },
   {
    "date": "2026-10-29",
-   "geti": 54.6
+   "geti": 54.8
   },
   {
    "date": "2026-10-30",
-   "geti": 40.9
+   "geti": 41.0
   },
   {
    "date": "2026-10-31",
-   "geti": 50.6
+   "geti": 50.7
   },
   {
    "date": "2026-11-01",
-   "geti": 38.3
+   "geti": 38.4
   },
   {
    "date": "2026-11-02",
-   "geti": 38.1
+   "geti": 38.2
   },
   {
    "date": "2026-11-03",
@@ -1128,7 +1094,7 @@
   },
   {
    "date": "2026-11-05",
-   "geti": 65.5
+   "geti": 65.6
   },
   {
    "date": "2026-11-06",
@@ -1136,15 +1102,15 @@
   },
   {
    "date": "2026-11-07",
-   "geti": 67.1
+   "geti": 67.2
   },
   {
    "date": "2026-11-08",
-   "geti": 69.5
+   "geti": 69.6
   },
   {
    "date": "2026-11-09",
-   "geti": 69.6
+   "geti": 69.7
   },
   {
    "date": "2026-11-10",
@@ -1160,7 +1126,7 @@
   },
   {
    "date": "2026-11-13",
-   "geti": 74.4
+   "geti": 74.3
   },
   {
    "date": "2026-11-14",
@@ -1180,11 +1146,11 @@
   },
   {
    "date": "2026-11-18",
-   "geti": 75.3
+   "geti": 75.4
   },
   {
    "date": "2026-11-19",
-   "geti": 75.6
+   "geti": 75.7
   },
   {
    "date": "2026-11-20",
@@ -1192,7 +1158,7 @@
   },
   {
    "date": "2026-11-21",
-   "geti": 75.2
+   "geti": 75.3
   },
   {
    "date": "2026-11-22",
@@ -1200,7 +1166,7 @@
   },
   {
    "date": "2026-11-23",
-   "geti": 67.3
+   "geti": 67.4
   },
   {
    "date": "2026-11-24",
@@ -1208,28 +1174,24 @@
   },
   {
    "date": "2026-11-25",
-   "geti": 61.8
+   "geti": 61.9
   },
   {
    "date": "2026-11-26",
-   "geti": 62.3
+   "geti": 62.4
   },
   {
    "date": "2026-11-27",
-   "geti": 60.3
+   "geti": 60.5
+  },
+  {
+   "date": "2026-11-28",
+   "geti": 62.3
   }
  ],
  "policy": {
   "items": [],
   "notable": [
-   {
-    "kind": "judicial",
-    "title": "Police make 33 arrests as part of child sexual abuse inquiry in Southampton",
-    "url": "https://www.theguardian.com/uk-news/2026/nov/28/child-sexual-abuse-investigation-southampton",
-    "country": "",
-    "source": "guardian",
-    "when": "2026-11-28"
-   },
    {
     "kind": "judicial",
     "title": "Taiwan elections: KMT loses Yilan county in setback ahead of 2028 general election",
@@ -1248,14 +1210,6 @@
    },
    {
     "kind": "judicial",
-    "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
-    "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-    "country": "KE",
-    "source": "bbc",
-    "when": "2026-11-27"
-   },
-   {
-    "kind": "judicial",
     "title": "Momentous decision looms after judges call for Netanyahu charges to be dropped",
     "url": "https://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges",
     "country": "IL",
@@ -1263,12 +1217,12 @@
     "when": "2026-11-27"
    }
   ],
-  "notable_total": 5,
+  "notable_total": 3,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 5
+   "notable": 3
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -1330,31 +1284,31 @@
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 107,
+    "items": 106,
     "error": ""
    },
    {
     "source": "fred:DCOILWTICO",
     "ok": true,
-    "items": 103,
+    "items": 102,
     "error": ""
    },
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 107,
+    "items": 106,
     "error": ""
    },
    {
     "source": "fred:DTWEXBGS",
     "ok": true,
-    "items": 99,
+    "items": 98,
     "error": ""
    },
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 102,
+    "items": 101,
     "error": ""
    }
   ],
@@ -2160,27 +2114,27 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 39.3,
-  "z": -0.35,
+  "index": 40.9,
+  "z": -0.29,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 8.15,
-    "carry": 9.07,
-    "z": -0.05,
-    "score": 48.6,
+    "value": 10.07,
+    "carry": 9.17,
+    "z": -0.0,
+    "score": 50.0,
     "available": true
    },
    {
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 7.0,
-    "carry": 12.23,
-    "z": -0.52,
-    "score": 34.4,
+    "value": 20.0,
+    "carry": 13.01,
+    "z": -0.29,
+    "score": 41.1,
     "available": true
    },
    {
@@ -2188,9 +2142,9 @@
     "label": "灾害事件",
     "weight": 0.2,
     "value": 0.0,
-    "carry": 1.6,
-    "z": -1.02,
-    "score": 21.9,
+    "carry": 1.44,
+    "z": -1.22,
+    "score": 17.9,
     "available": true
    },
    {
@@ -2199,115 +2153,139 @@
     "weight": 0.16,
     "value": 0.0,
     "carry": 0.03,
-    "z": 0.07,
-    "score": 52.1,
+    "z": 0.06,
+    "score": 51.9,
     "available": true
    },
    {
     "key": "space_weather",
     "label": "地磁扰动",
     "weight": 0.1,
-    "value": 2.33,
-    "carry": 2.53,
-    "z": -0.37,
-    "score": 38.6,
+    "value": 4.67,
+    "carry": 2.74,
+    "z": -0.03,
+    "score": 49.1,
     "available": true
    }
   ],
-  "history_days": 25,
+  "history_days": 26,
   "components_ok": 5,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 14,
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "ongoing": true
   },
   "evidence": {
    "quake": [
     {
-     "t": "107 km SSE of Auki, Solomon Islands",
+     "t": "62 km NNW of Yelizovo, Russia",
+     "v": 6.7,
+     "ts": "2026-11-28T13:15+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p"
+    },
+    {
+     "t": "189 km N of Hicks Bay, New Zealand",
+     "v": 5.5,
+     "ts": "2026-11-28T17:10+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w"
+    },
+    {
+     "t": "171 km NW of Tobelo, Indonesia",
+     "v": 5.2,
+     "ts": "2026-11-28T21:03+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue72"
+    },
+    {
+     "t": "169 km N of Hicks Bay, New Zealand",
+     "v": 5.2,
+     "ts": "2026-11-28T17:38+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue52"
+    },
+    {
+     "t": "93 km W of San Antonio de los Cobres, Argentina",
+     "v": 5.2,
+     "ts": "2026-11-28T02:25+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h"
+    },
+    {
+     "t": "191 km NW of Tobelo, Indonesia",
      "v": 5.1,
-     "ts": "2026-11-27T00:07+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udt9"
+     "ts": "2026-11-28T21:14+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue77"
     },
     {
-     "t": "Off the coast of Aisen, Chile",
+     "t": "53 km SSW of Watson Lake, Canada",
+     "v": 5.1,
+     "ts": "2026-11-28T20:13+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue6n"
+    },
+    {
+     "t": "73 km NNW of Phôngsali, Laos",
+     "v": 5.1,
+     "ts": "2026-11-28T01:17+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b"
+    },
+    {
+     "t": "174 km NW of Tobelo, Indonesia",
      "v": 5.0,
-     "ts": "2026-11-27T04:44+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udua"
+     "ts": "2026-11-28T21:12+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue76"
     },
     {
-     "t": "89 km SSE of Sola, Vanuatu",
+     "t": "5 km SW of Manhattan Beach, CA",
      "v": 5.0,
-     "ts": "2026-11-27T02:13+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udtu"
-    },
-    {
-     "t": "183 km SSE of Vilyuchinsk, Russia",
-     "v": 4.8,
-     "ts": "2026-11-27T11:02+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udw4"
-    },
-    {
-     "t": "155 km WNW of Tobelo, Indonesia",
-     "v": 4.6,
-     "ts": "2026-11-27T04:17+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udu6"
-    },
-    {
-     "t": "Izu Islands, Japan region",
-     "v": 4.5,
-     "ts": "2026-11-27T21:47+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue0a"
-    },
-    {
-     "t": "131 km WNW of Neiafu, Tonga",
-     "v": 4.5,
-     "ts": "2026-11-27T12:48+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000udwh"
+     "ts": "2026-11-28T17:30+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"
     }
    ],
    "eonet": [],
    "gdacs": [
     {
-     "t": "Green flood alert in Bolivia",
+     "t": "Green earthquake (Magnitude 5.5M, Depth:10km) in Off E. Coast Of N. Island, N.Z.",
      "v": "green",
-     "ts": "2026-11-27 08:17",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104303"
+     "ts": "2026-11-28 17:29",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579796"
     },
     {
-     "t": "Green forest fire notification in Papua New Guinea",
+     "t": "Green earthquake (Magnitude 6.7M, Depth:188.422km) in Russia 28/11/2026 13:15 UT",
      "v": "green",
-     "ts": "2026-11-27 04:20",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034104"
+     "ts": "2026-11-28 13:26",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579763"
     },
     {
-     "t": "Green forest fire notification in South Sudan, Sudan",
+     "t": "Green forest fire notification in Niger, Burkina Faso",
      "v": "green",
-     "ts": "2026-11-27 17:10",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1033996"
+     "ts": "2026-11-28 04:01",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034116"
     },
     {
-     "t": "Green forest fire notification in South Sudan, Sudan",
+     "t": "Green forest fire notification in Togo, Benin, Burkina Faso",
      "v": "green",
-     "ts": "2026-11-27 17:10",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034102"
+     "ts": "2026-11-28 20:01",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034133"
+    },
+    {
+     "t": "Green flood alert in Slovenia",
+     "v": "green",
+     "ts": "2026-11-28 09:35",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104304"
     }
    ],
    "kp": [
     {
-     "t": "Kp 2.33 峰值（当日 8 个时段）",
-     "v": 2.33,
-     "ts": "2026-11-27",
+     "t": "Kp 4.67 峰值（当日 8 个时段）",
+     "v": 4.67,
+     "ts": "2026-11-28",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
     }
    ]
   }
  },
  "epidemic": {
-  "index": 49.0,
-  "z": -0.03,
+  "index": 49.7,
+  "z": -0.01,
   "components": [
    {
     "key": "who_don",
@@ -2316,7 +2294,7 @@
     "value": 0.0,
     "carry": 0.01,
     "z": -0.06,
-    "score": 48.1,
+    "score": 48.2,
     "available": true
    },
    {
@@ -2324,29 +2302,29 @@
     "label": "政策信号",
     "weight": 0.3,
     "value": 0.0,
-    "carry": 0.46,
-    "z": -0.18,
-    "score": 44.5,
+    "carry": 0.41,
+    "z": -0.26,
+    "score": 42.1,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 2.05,
-    "carry": 0.96,
-    "z": 0.15,
-    "score": 54.7,
+    "value": 1.7,
+    "carry": 1.03,
+    "z": 0.3,
+    "score": 59.2,
     "available": true
    }
   ],
-  "history_days": 25,
+  "history_days": 26,
   "components_ok": 3,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 12,
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-11-28",
    "ongoing": true
   },
   "evidence": {
@@ -2354,12 +2332,12 @@
   }
  },
  "doom": {
-  "index": 56.5,
-  "z": 0.16,
+  "index": 58.4,
+  "z": 0.2,
   "parts": {
-   "military": 0.25,
-   "hazard": -0.26,
-   "epidemic": -0.02
+   "military": 0.3,
+   "hazard": -0.22,
+   "epidemic": -0.01
   },
   "resonance": 0,
   "partial": false,
@@ -2370,40 +2348,22 @@
   ]
  },
  "manual": {
-  "items": [
-   {
-    "number": 1,
-    "title": "线索：工伤认定新闻（测试）",
-    "note": "工伤认定问题",
-    "url": "https://github.com/jonetap/geti/issues/1",
-    "author": "jonetap",
-    "created": "2026-11-04T12:36:06Z",
-    "links": [
-     "https://link.zhihu.com/?target=https%3A//mp.weixin.qq.com/s/SuilUDmQOA1-LzmKwmgg7g"
-    ],
-    "images": [
-     "intel/9d8835a9a14b1106.png"
-    ],
-    "kind": "link",
-    "seen": false
-   }
-  ],
-  "unseen": 1,
-  "note": "人工提交 1 条，其中 1 条抓取器没有收录——这类条目也可能是我们的盲区。本层不计分。",
-  "mode": "shadow"
+  "items": [],
+  "note": "读取人工线索失败：HTTPError: HTTP Error 403: rate limit exceeded（不影响指数）",
+  "mode": "failed"
  },
  "adapters": [
   {
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 26175,
+   "items": 22001,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 23,
+   "items": 19,
    "error": "",
    "undated": 0
   },
@@ -2417,7 +2377,7 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 34,
+   "items": 32,
    "error": "",
    "undated": 0
   },
@@ -2473,38 +2433,38 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 11,
+   "items": 8,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 107,
+   "items": 106,
    "error": ""
   },
   {
    "source": "fred:DCOILWTICO",
    "ok": true,
-   "items": 103,
+   "items": 102,
    "error": ""
   },
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 107,
+   "items": 106,
    "error": ""
   },
   {
    "source": "fred:DTWEXBGS",
    "ok": true,
-   "items": 99,
+   "items": 98,
    "error": ""
   },
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 102,
+   "items": 101,
    "error": ""
   },
   {
@@ -2540,7 +2500,7 @@
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 7,
+   "items": 20,
    "error": ""
   },
   {
@@ -2552,7 +2512,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 4,
+   "items": 5,
    "error": ""
   },
   {
@@ -2570,13 +2530,14 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 8981,
+   "items": 5773,
    "error": ""
   },
   {
    "source": "manual:intel",
-   "ok": true,
-   "items": 1
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   }
  ]
 }
