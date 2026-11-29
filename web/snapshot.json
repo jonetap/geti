@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-11-29T07:23:22+00:00",
+ "generated_at": "2026-11-29T17:48:06+00:00",
  "date": "2026-11-28",
  "geti": 62.3,
  "delta_z": 0.39,
@@ -245,9 +245,24 @@
  ],
  "events": [
   {
-   "id": "17d67e0492e0",
-   "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-   "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+   "id": "c1c15ff37666",
+   "title": "Israel says it will seek first death penalty against a Palestinian since amended law",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3376207/israel-says-it-will-seek-first-death-penalty-against-palestinian-amended-law",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-29T17:06:39+00:00",
+   "note": "The Israeli military prosecution informed the family of an Israeli killed by a Palestinian in September that it was seeking the death penalty for the alleged shooter, the military ",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "acc39716f905",
+   "title": "Man charged with murder of 16-year-old girl in Newham, east London",
+   "url": "https://www.theguardian.com/uk-news/2026/nov/29/man-charged-newham-murder-16-year-old-girl",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -255,69 +270,129 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-11-29T04:00:04+00:00",
-   "note": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the ",
+   "published": "2026-11-29T16:50:17+00:00",
+   "note": "Milon Matubber, 48, will appear at Ealing magistrates court on Monday accused of killing Wania Islam A 48-year-old man has been charged with the murder of a 16-year-old girl at an ",
    "region": "OTHER"
   },
   {
-   "id": "8a5bb58684cf",
-   "title": "日本长崎篡改“南京大屠杀”展陈表述引发不满",
-   "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739447.shtml",
+   "id": "c9eb2f03daf0",
+   "title": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
+   "url": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.38,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "france24"
    ],
-   "published": "2026-11-28T13:57:05+00:00",
-   "note": "据日本方面消息，日本长崎市27日召开长崎原子弹爆炸资料馆运营审议会，公布了展陈解说文本方案，其中，竟然将有关南京大屠杀的解说文案改为所谓“杀害大量平民和俘虏的南京事件”。",
+   "published": "2026-11-29T16:46:57+00:00",
+   "note": "Israel’s far-right caretaker National Security Minister Ben Gvir on Sunday called a prosecutor’s decision to seek the first death penalty for a Palestinian who killed an Israeli so",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "8a19c387f468",
+   "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
+   "url": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-11-29T15:10:56+00:00",
+   "note": "At least four people have been killed on both sides of the Russia-Ukraine border over the weekend, authorities said on Sunday, as Moscow continues to hammer Ukraine with missiles a",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "95ea8bd29a47",
+   "title": "From stealth jets to warship tours: what to watch at the Zhuhai air show",
+   "url": "https://www.scmp.com/news/china/military/article/3376197/stealth-jets-warship-tours-what-watch-zhuhai-air-show",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-29T15:00:12+00:00",
+   "note": "China’s military is expanding the Zhuhai air show into a full-spectrum defence exhibition, with the People’s Liberation Army Ground Force announcing plans to display its latest com",
    "region": "EAST_ASIA"
   },
   {
-   "id": "b2d77b8b20e3",
-   "title": "阿富汗东部一学校附近发生爆炸致10死110伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739414.shtml",
+   "id": "5a468398e266",
+   "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+   "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.38,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "aljazeera"
    ],
-   "published": "2026-11-28T13:02:38+00:00",
-   "note": "中新社北京11月28日电 喀布尔消息：当地时间28日，阿富汗东部库纳尔省一所中学附近发生爆炸，造成至少10人死亡、110余人受伤。",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "3b696cfac5fe",
-   "title": "阿富汗一中学附近爆炸致10死110伤 疑涉及人为疏忽",
-   "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739368.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-11-28T11:57:21+00:00",
-   "note": "中新网11月28日电 据英国广播公司(BBC)最新报道，阿富汗内政部表示，东部库纳尔省一所中学附近28日发生爆炸，已造成至少10人死亡、110人受伤。",
+   "published": "2026-11-29T12:16:59+00:00",
+   "note": "Supporters of ousted Prime Minister Sheikh Hasina clash with members of the governing BNP party.",
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "3dae19d6ceb5",
-   "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
-   "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+   "id": "ba3ec6fd318b",
+   "title": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability",
+   "url": "https://www.france24.com/en/two-staff-killed-in-israeli-attacks-in-gaza-msf-demands-accountability",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-11-29T11:54:58+00:00",
+   "note": "Isabelle Defourny, President of MSF France, is live from Paris.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "b2747871a3f2",
+   "title": "50 dead following Myanmar weekend air strikes on wedding venue, market",
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376190/50-dead-following-myanmar-weekend-air-strikes-wedding-venue-market",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-29T11:38:09+00:00",
+   "note": "The death toll from military air strikes in Myanmar over the weekend rose to about 50, witnesses said on Sunday, a day after bombs hit a wedding venue and market in the war-ravaged",
+   "region": "OTHER"
+  },
+  {
+   "id": "ed0ad8db6df2",
+   "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+   "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-29T10:00:06+00:00",
+   "note": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "17d67e0492e0",
+   "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+   "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "guardian"
    ],
-   "published": "2026-11-28T23:57:47+00:00",
-   "note": "Iraq's unofficial border crossings are part of a broader campaign to combat oil smuggling.",
-   "region": "MIDDLE_EAST"
+   "published": "2026-11-29T04:00:04+00:00",
+   "note": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the ",
+   "region": "OTHER"
   },
   {
    "id": "3fd8bad9d8f8",
@@ -332,21 +407,6 @@
    ],
    "published": "2026-11-28T23:14:55+00:00",
    "note": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-   "region": "OTHER"
-  },
-  {
-   "id": "e6deb014be96",
-   "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-   "component": "physical",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-11-28T22:52:21+00:00",
-   "note": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
    "region": "OTHER"
   },
   {
@@ -380,21 +440,6 @@
    "region": "OTHER"
   },
   {
-   "id": "b9ec09c422fa",
-   "title": "Afghan school rocked by deadly blast",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-11-28T20:41:24+00:00",
-   "note": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
-   "region": "SOUTH_ASIA"
-  },
-  {
    "id": "585506679b07",
    "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
    "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
@@ -410,34 +455,49 @@
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "a87ec6fba60c",
-   "title": "Ukraine restricts reporting on impact of Russian strikes",
-   "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-11-28T18:18:41+00:00",
-   "note": "Ukraine on Saturday said it would restrict media outlets from publishing details about the impact of Russian strikes on critical infrastructure, as Moscow steps up its bombardments",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "544c973c127a",
-   "title": "Watchdog to investigate police after woman dies in Staffordshire car crash after pursuit",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit",
+   "id": "8a5bb58684cf",
+   "title": "日本长崎篡改“南京大屠杀”展陈表述引发不满",
+   "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739447.shtml",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.19,
    "origins": 1,
    "sources": [
-    "guardian"
+    "chinanews"
    ],
-   "published": "2026-11-28T16:58:03+00:00",
-   "note": "Police force reported itself to IOPC after Seat Ibiza involved in collision with Vauxhall Astra in Hednesford Two police forces are being investigated after a 21-year-old woman was",
-   "region": "OTHER"
+   "published": "2026-11-28T13:57:05+00:00",
+   "note": "据日本方面消息，日本长崎市27日召开长崎原子弹爆炸资料馆运营审议会，公布了展陈解说文本方案，其中，竟然将有关南京大屠杀的解说文案改为所谓“杀害大量平民和俘虏的南京事件”。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "b2d77b8b20e3",
+   "title": "阿富汗东部一学校附近发生爆炸致10死110伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739414.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.19,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-11-28T13:02:38+00:00",
+   "note": "中新社北京11月28日电 喀布尔消息：当地时间28日，阿富汗东部库纳尔省一所中学附近发生爆炸，造成至少10人死亡、110余人受伤。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "3b696cfac5fe",
+   "title": "阿富汗一中学附近爆炸致10死110伤 疑涉及人为疏忽",
+   "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739368.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.19,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-11-28T11:57:21+00:00",
+   "note": "中新网11月28日电 据英国广播公司(BBC)最新报道，阿富汗内政部表示，东部库纳尔省一所中学附近28日发生爆炸，已造成至少10人死亡、110人受伤。",
+   "region": "SOUTH_ASIA"
   },
   {
    "id": "d6966ce4844c",
@@ -445,7 +505,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "bbc"
@@ -455,58 +515,12 @@
    "region": "OTHER"
   },
   {
-   "id": "35f5eb2bf7b1",
-   "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
-   "url": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-28T16:42:51+00:00",
-   "note": "US army detonated lead azide earlier this week to prevent uncontrolled explosion of toxic bomb-making material There are no indications of elevated lead levels in Iowa ’s drinking ",
-   "region": "OTHER"
-  },
-  {
-   "id": "ba523119e32b",
-   "title": "Myanmar air strike on wedding venue kills 20, including children: witnesses",
-   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-28T15:25:22+00:00",
-   "note": "Around 20 people were killed when a Myanmar military air strike hit a wedding venue in a conflict area on Saturday, witnesses said, the second mass casualty incident in the country",
-   "region": "OTHER"
-  },
-  {
-   "id": "23fcdc70832c",
-   "title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
-   "url": "https://www.france24.com/en/gaza-strike-kills-two-doctors-without-borders-staff-israel-links-to-hamas",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24",
-    "france24"
-   ],
-   "published": "2026-11-28T14:31:26+00:00",
-   "note": "Doctors Without Borders (MSF) voiced outrage on Saturday after an Israeli strike killed two staff members at a clinic in Gaza, while the Israeli military said the pair were Hamas \"",
-   "region": "MIDDLE_EAST"
-  },
-  {
    "id": "afe0c3604425",
    "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
    "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "bbc"
@@ -516,57 +530,12 @@
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "f7f830ef51d6",
-   "title": "Ukraine reports at least 9 killed, Russia shoots down over 1200 drones",
-   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376148/ukraine-reports-least-9-killed-russia-shoots-down-over-1200-drones",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-28T14:09:55+00:00",
-   "note": "At least nine civilians across Ukraine were reported killed on Saturday, while Russia said it had downed a near-record number of Ukrainian drones during the night. Seven people wer",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "1448667f2209",
-   "title": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
-   "url": "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-11-28T13:32:17+00:00",
-   "note": "An Israeli strike killed two doctors who were working members of Doctors Without Borders in Gaza City on Friday night, drawing widespread condemnation, including from the UN's Worl",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "6dc5874ea148",
-   "title": "16 years after Sandy Hook school massacre, US court case targets assault weapons ban",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376146/16-years-after-sandy-hook-school-massacre-us-court-case-targets-assault-weapons-ban",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-28T13:12:38+00:00",
-   "note": "In a country of frequent ⁠mass shootings, the December 14, 2012, massacre at Sandy Hook Elementary School in Newtown, Connecticut, has stood out. A ⁠lone gunman fired 154 rounds in",
-   "region": "OTHER"
-  },
-  {
    "id": "bb77b5dc8e0b",
    "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
    "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
    "component": "military",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "guardian"
@@ -576,27 +545,12 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "0d6a722484d5",
-   "title": "Afghanistan school explosion kills 7 pupils, over 90 injured",
-   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376136/afghanistan-school-explosion-kills-7-pupils-over-90-injured",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-28T11:07:35+00:00",
-   "note": "An explosion near a school in Afghanistan’s northeastern Kunar province killed seven students and injured up ‌to 99 others on Saturday, a spokesperson for the Taliban Interior Mini",
-   "region": "SOUTH_ASIA"
-  },
-  {
    "id": "2e1e3662eb9f",
    "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
    "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "bbc"
@@ -604,13 +558,73 @@
    "published": "2026-11-28T10:34:58+00:00",
    "note": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
    "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "e92c10b3bc61",
+   "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
+   "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739782.shtml",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews_cn"
+   ],
+   "published": "2026-11-29T15:52:04+00:00",
+   "note": "中新网北京11月29日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月29日23时42分，神舟二十三号载人飞船与空间站组合体成功分离。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "c820e3619601",
+   "title": "Israeli settlers assault Spanish journalist as troops stand by",
+   "url": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-11-29T15:58:52+00:00",
+   "note": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "251ad6cbf7bb",
+   "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+   "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-11-29T10:27:14+00:00",
+   "note": "Pakistan deployed troops to allied Saudi Arabia on Saturday, the country's military said in a statement Sunday, as Yemen's Houthis threatened to strike Red Sea ports in response to",
+   "region": "MIDDLE_EAST"
   }
  ],
  "breaking": [
   {
-   "id": "17d67e0492e0",
-   "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-   "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+   "id": "c1c15ff37666",
+   "title": "Israel says it will seek first death penalty against a Palestinian since amended law",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3376207/israel-says-it-will-seek-first-death-penalty-against-palestinian-amended-law",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-29T17:06:39+00:00",
+   "note": "The Israeli military prosecution informed the family of an Israeli killed by a Palestinian in September that it was seeking the death penalty for the alleged shooter, the military ",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "acc39716f905",
+   "title": "Man charged with murder of 16-year-old girl in Newham, east London",
+   "url": "https://www.theguardian.com/uk-news/2026/nov/29/man-charged-newham-murder-16-year-old-girl",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -618,35 +632,50 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-11-29T04:00:04+00:00",
-   "note": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the ",
+   "published": "2026-11-29T16:50:17+00:00",
+   "note": "Milon Matubber, 48, will appear at Ealing magistrates court on Monday accused of killing Wania Islam A 48-year-old man has been charged with the murder of a 16-year-old girl at an ",
    "region": "OTHER"
   },
   {
-   "id": "3dae19d6ceb5",
-   "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
-   "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+   "id": "c9eb2f03daf0",
+   "title": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
+   "url": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-11-29T16:46:57+00:00",
+   "note": "Israel’s far-right caretaker National Security Minister Ben Gvir on Sunday called a prosecutor’s decision to seek the first death penalty for a Palestinian who killed an Israeli so",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "c820e3619601",
+   "title": "Israeli settlers assault Spanish journalist as troops stand by",
+   "url": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-11-28T23:57:47+00:00",
-   "note": "Iraq's unofficial border crossings are part of a broader campaign to combat oil smuggling.",
+   "published": "2026-11-29T15:58:52+00:00",
+   "note": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
    "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 22236,
-  "gdelt_events": 22001,
+  "items": 21982,
+  "gdelt_events": 21750,
   "mode": "live",
   "data_through": "2026-11-28",
-  "clusters": 228,
-  "origins": 228,
+  "clusters": 224,
+  "origins": 227,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1194,35 +1223,27 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "Taiwan elections: KMT loses Yilan county in setback ahead of 2028 general election",
-    "url": "https://www.scmp.com/news/china/politics/article/3376122/taiwan-elections-kmt-loses-yilan-county-setback-ahead-2028-general-election",
-    "country": "TW",
-    "source": "scmp",
-    "when": "2026-11-28"
-   },
-   {
-    "kind": "judicial",
-    "title": "墨西哥抗议美国在墨开通举报热线",
-    "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739125.shtml",
-    "country": "US",
+    "title": "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁",
+    "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739779.shtml",
+    "country": "FR",
     "source": "chinanews",
-    "when": "2026-11-28"
+    "when": "2026-11-29"
    },
    {
     "kind": "judicial",
-    "title": "Momentous decision looms after judges call for Netanyahu charges to be dropped",
-    "url": "https://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges",
-    "country": "IL",
-    "source": "guardian",
-    "when": "2026-11-27"
+    "title": "再陷丑闻 日媒曝高市早苗涉嫌违规收受政治献金",
+    "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739687.shtml",
+    "country": "JP",
+    "source": "chinanews",
+    "when": "2026-11-29"
    }
   ],
-  "notable_total": 3,
+  "notable_total": 2,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 3
+   "notable": 2
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2249,7 +2270,7 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579796"
     },
     {
-     "t": "Green earthquake (Magnitude 6.7M, Depth:188.422km) in Russia 28/11/2026 13:15 UT",
+     "t": "Green earthquake (Magnitude 6.7M, Depth:191km) in Russia 28/11/2026 13:15 UTC, 2",
      "v": "green",
      "ts": "2026-11-28 13:26",
      "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579763"
@@ -2271,6 +2292,18 @@
      "v": "green",
      "ts": "2026-11-28 09:35",
      "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104304"
+    },
+    {
+     "t": "Green forest fire notification in Cameroon",
+     "v": "green",
+     "ts": "2026-11-28 20:12",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034138"
+    },
+    {
+     "t": "Green forest fire notification in Cameroon",
+     "v": "green",
+     "ts": "2026-11-28 20:12",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034136"
     }
    ],
    "kp": [
@@ -2284,8 +2317,8 @@
   }
  },
  "epidemic": {
-  "index": 49.7,
-  "z": -0.01,
+  "index": 47.3,
+  "z": -0.09,
   "components": [
    {
     "key": "who_don",
@@ -2311,10 +2344,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 1.7,
-    "carry": 1.03,
-    "z": 0.3,
-    "score": 59.2,
+    "value": 0.43,
+    "carry": 0.9,
+    "z": 0.04,
+    "score": 51.4,
     "available": true
    }
   ],
@@ -2332,12 +2365,12 @@
   }
  },
  "doom": {
-  "index": 58.4,
+  "index": 58.2,
   "z": 0.2,
   "parts": {
    "military": 0.3,
    "hazard": -0.22,
-   "epidemic": -0.01
+   "epidemic": -0.06
   },
   "resonance": 0,
   "partial": false,
@@ -2348,22 +2381,40 @@
   ]
  },
  "manual": {
-  "items": [],
-  "note": "读取人工线索失败：HTTPError: HTTP Error 403: rate limit exceeded（不影响指数）",
-  "mode": "failed"
+  "items": [
+   {
+    "number": 1,
+    "title": "线索：工伤认定新闻（测试）",
+    "note": "工伤认定问题",
+    "url": "https://github.com/jonetap/geti/issues/1",
+    "author": "jonetap",
+    "created": "2026-11-04T12:36:06Z",
+    "links": [
+     "https://link.zhihu.com/?target=https%3A//mp.weixin.qq.com/s/SuilUDmQOA1-LzmKwmgg7g"
+    ],
+    "images": [
+     "intel/9d8835a9a14b1106.png"
+    ],
+    "kind": "link",
+    "seen": false
+   }
+  ],
+  "unseen": 1,
+  "note": "人工提交 1 条，其中 1 条抓取器没有收录——这类条目也可能是我们的盲区。本层不计分。",
+  "mode": "shadow"
  },
  "adapters": [
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 144,
-   "items": 22001,
+   "files": 143,
+   "items": 21750,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 19,
+   "items": 24,
    "error": "",
    "undated": 0
   },
@@ -2377,14 +2428,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 32,
+   "items": 31,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 11,
+   "items": 8,
    "error": "",
    "undated": 0
   },
@@ -2412,7 +2463,7 @@
   {
    "source": "un_news_zh",
    "ok": true,
-   "items": 6,
+   "items": 1,
    "error": "",
    "undated": 0
   },
@@ -2433,7 +2484,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "error": "",
    "undated": 0
   },
@@ -2512,7 +2563,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 5,
+   "items": 7,
    "error": ""
   },
   {
@@ -2530,14 +2581,13 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 5773,
+   "items": 12164,
    "error": ""
   },
   {
    "source": "manual:intel",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+   "ok": true,
+   "items": 1
   }
  ]
 }
