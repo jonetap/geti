@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-11-30T08:16:45+00:00",
+ "generated_at": "2026-11-30T22:30:21+00:00",
  "date": "2026-11-29",
  "geti": 65.3,
  "delta_z": 0.53,
@@ -245,12 +245,132 @@
  ],
  "events": [
   {
+   "id": "d024cbfac79b",
+   "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+   "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-30T22:19:40+00:00",
+   "note": "Trump approved execution last month, more than 15 years after Nidal Hasan was sentenced to death for killing 13 people A federal judge in Kansas has ordered a halt in the pending e",
+   "region": "OTHER"
+  },
+  {
+   "id": "0b3e7df395c3",
+   "title": "Ebola deaths in DR Congo top 6,000",
+   "url": "https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-11-30T21:25:48+00:00",
+   "note": "In tonight's edition, Ebola has killed more than 6,000 people in the DRC since the country's worst-ever outbreak was declared just over six months ago. Also, it’s been a deadly wee",
+   "region": "AFRICA"
+  },
+  {
+   "id": "abaaa4c3cc2d",
+   "title": "Sarkozy 'not remorseful' after sentence upheld, UTA 772 victims' association president says",
+   "url": "https://www.france24.com/en/sarkozy-not-remorseful-after-sentence-upheld-uta-772-victims-association-president-says",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-11-30T19:46:30+00:00",
+   "note": "A French appeals court on Monday upheld former president Nicolas Sarkozy's conviction and five-year prison sentence for criminal conspiracy over seeking illegal financing from late",
+   "region": "OTHER"
+  },
+  {
+   "id": "dddfb7dea86a",
+   "title": "Last pedestrians cross as Estonia prepares to close border with Russia",
+   "url": "https://www.france24.com/en/video/20261130-last-pedestrians-cross-as-estonia-prepares-to-close-border-with-russia",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-11-30T15:44:01+00:00",
+   "note": "Estonia was on Monday allowing the last people to cross into Russia before it closes its border over an alleged Moscow-orchestrated sabotage attempt. The NATO and EU member is a st",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "c7421d22dab7",
+   "title": "Israel says it will seek death penalty against Palestinian for first time",
+   "url": "https://www.france24.com/en/video/20261130-israel-says-it-will-seek-death-penalty-against-palestinian-for-first-time",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-11-30T15:39:03+00:00",
+   "note": "The Israeli military prosecution informed the family of an Israeli killed by a Palestinian in September that it was seeking the death penalty for the alleged shooter, the military ",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "92857c4d5bf1",
+   "title": "Japan woman killed by train, Chinese student arrested for pushing her",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3376333/japan-woman-killed-train-chinese-student-arrested-pushing-her",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-30T14:23:28+00:00",
+   "note": "A woman died on Monday after being struck by an incoming train at a station in Tokyo, with a Chinese male university student in his 20s arrested on suspicion of having pushed her o",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "ed5aa93b9aff",
+   "title": "Russian tourist killed in South Africa hippo attack",
+   "url": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-11-30T12:09:09+00:00",
+   "note": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "00bf80bd4707",
+   "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+   "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-30T12:03:53+00:00",
+   "note": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague Rodrigo Duterte has become the first Asian leader to go on trial at the ",
+   "region": "OTHER"
+  },
+  {
    "id": "db3957ab1b05",
    "title": "China looks set to unveil J-10CSE twin-seat export fighter at Zhuhai air show",
    "url": "https://www.scmp.com/news/china/military/article/3376268/china-looks-set-unveil-j-10cse-twin-seat-export-fighter-zhuhai-air-show",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -260,27 +380,12 @@
    "region": "EAST_ASIA"
   },
   {
-   "id": "b709484ea8de",
-   "title": "Pakistan police hunt gunmen after 11 miners killed in Balochistan amid rising militancy",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3376259/pakistan-police-hunt-gunmen-after-11-miners-killed-balochistan-amid-rising-militancy",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-30T06:16:01+00:00",
-   "note": "Gunmen in Pakistan’s southwest abducted and killed 11 coal miners on Sunday, a police official said, during a wave of militancy in the area on the country’s frontier with Afghanist",
-   "region": "SOUTH_ASIA"
-  },
-  {
    "id": "48e766a52c48",
    "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
    "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -290,229 +395,124 @@
    "region": "AFRICA"
   },
   {
-   "id": "3cf67872d866",
-   "title": "Hong Kong taxi driver who stopped to help motorcyclist killed by second onrushing cab",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3376244/hong-kong-taxi-driver-who-stopped-help-motorcyclist-killed-second-oncoming-cab",
-   "component": "narrative",
+   "id": "35c24caf1812",
+   "title": "以色列空袭加沙诊所致两名无国界医生组织工作人员死亡 联合国予以谴责",
+   "url": "https://news.un.org/feed/view/zh/story/2026/11/1143278",
+   "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.22,
    "origins": 1,
    "sources": [
-    "scmp"
+    "un_news_zh"
    ],
-   "published": "2026-11-30T04:41:11+00:00",
-   "note": "A Hong Kong taxi driver who stopped to help an injured motorcyclist in Wong Tai Sin on Monday morning was killed after being struck by a second oncoming cab. The fatal accident occ",
-   "region": "OTHER"
+   "published": "2026-11-29T12:00:00+00:00",
+   "note": "联合国秘书长古特雷斯发表声明，对以色列11月27日晚间使用无人机袭击加沙城一处“无国界医生”组织诊所、导致该组织两名工作人员遇难表示震惊和悲痛，并向这一联合国重要合作伙伴及其工作人员表示声援。",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "d6db5be00da1",
-   "title": "After a brutal killing, East Timor confronts its gender violence crisis",
-   "url": "https://www.scmp.com/week-asia/people/article/3376217/after-brutal-killing-east-timor-confronts-its-gender-violence-crisis",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-30T04:00:16+00:00",
-   "note": "A proposed bill in East Timor to combat violence against women following the stabbing death of an 18-year-old university student, allegedly by her boyfriend, could be undermined by",
-   "region": "OTHER"
-  },
-  {
-   "id": "91d429c84c34",
-   "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
-   "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
-   "component": "narrative",
-   "severity": 5,
+   "id": "a4b93119eca1",
+   "title": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
+   "url": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
+   "component": "military",
+   "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "france24"
    ],
-   "published": "2026-11-30T03:51:47+00:00",
-   "note": "Ebola has killed 6,025 people in the Democratic Republic of Congo since its worst outbreak began just over six months ago, according to official figures reviewed by AFP on Sunday. ",
-   "region": "AFRICA"
+   "published": "2026-11-30T21:39:44+00:00",
+   "note": "German Chancellor Friedrich Merz on Monday urged Kyiv not to widen the conflict geographically following recent Ukrainian strikes on Russian vessels in the Baltic Sea and off the c",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "bc0ecdbb401c",
-   "title": "Israel to seek death penalty for Palestinian in first case under new law",
-   "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+   "id": "f2abf23049cd",
+   "title": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
+   "url": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-11-30T20:59:57+00:00",
+   "note": "Senior officials from the Board of Peace briefed US President Donald Trump in Washington on Monday on the latest developments in Gaza, following Israel’s decision to allow the firs",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "3977a79d0ed3",
+   "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+   "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
    "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
+   "severity": 4,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-11-30T02:04:11+00:00",
-   "note": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
-   "region": "MIDDLE_EAST"
+   "published": "2026-11-30T19:50:30+00:00",
+   "note": "European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia.",
+   "region": "EUROPE"
   },
   {
-   "id": "39c910a022d1",
-   "title": "What lies behind the recent slew of data hacks in Hong Kong, and how to combat them?",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3376205/hackers-have-ai-does-hong-kongs-privacy-law-have-teeth",
+   "id": "b68a82d76c09",
+   "title": "Board of Peace officials are briefing Trump and UN on Gaza developments",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376349/board-peace-officials-are-briefing-trump-and-un-gaza-developments",
    "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-30T00:30:12+00:00",
-   "note": "For Hong Kong residents, November proved an alarming month for personal data breaches, marked by a wave of cybersecurity incidents involving both government and private sector orga",
-   "region": "OTHER"
-  },
-  {
-   "id": "c1c15ff37666",
-   "title": "Israel to seek first death penalty against a Palestinian under amended law",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3376207/israel-says-it-will-seek-first-death-penalty-against-palestinian-amended-law",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-29T17:06:39+00:00",
-   "note": "The Israeli military prosecution informed the family of an Israeli killed by a Palestinian in September that it was seeking the death penalty for the alleged shooter, the military ",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "95ea8bd29a47",
-   "title": "From stealth jets to warship tours: what to watch at the Zhuhai air show",
-   "url": "https://www.scmp.com/news/china/military/article/3376197/stealth-jets-warship-tours-what-watch-zhuhai-air-show",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-29T15:00:12+00:00",
-   "note": "China’s military is expanding the Zhuhai air show into a full-spectrum defence exhibition, with the People’s Liberation Army Ground Force announcing plans to display its latest com",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "17d67e0492e0",
-   "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
-   "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-29T04:00:04+00:00",
-   "note": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the ",
-   "region": "OTHER"
-  },
-  {
-   "id": "3fd8bad9d8f8",
-   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-   "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-11-28T23:14:55+00:00",
-   "note": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-   "region": "OTHER"
-  },
-  {
-   "id": "2698fca90f7f",
-   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-   "component": "physical",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-28T21:47:53+00:00",
-   "note": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Satu",
-   "region": "OTHER"
-  },
-  {
-   "id": "523cfc1c4174",
-   "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-   "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-28T21:40:35+00:00",
-   "note": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Sat",
-   "region": "OTHER"
-  },
-  {
-   "id": "585506679b07",
-   "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-   "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-28T20:40:49+00:00",
-   "note": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot An explosion at a primary and middle school in the eastern Afghan",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "d6966ce4844c",
-   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-11-28T16:53:20+00:00",
-   "note": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-   "region": "OTHER"
-  },
-  {
-   "id": "bb77b5dc8e0b",
-   "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
-   "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-28T12:14:49+00:00",
-   "note": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas Israeli forces have bombed a clinic run by Médecins Sans Frontières i",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "f99ca840829f",
-   "title": "外交部：所谓中国卫星同恐怖袭击相关的说法纯属捕风捉影",
-   "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740107.shtml",
-   "component": "diplomacy",
    "severity": 4,
-   "confidence": 0.64,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "chinanews_cn"
+    "scmp"
    ],
-   "published": "2026-11-30T07:31:54+00:00",
-   "note": "中新网北京11月30日电 (记者 黄钰钦 谢雁冰)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
-   "region": "EAST_ASIA"
+   "published": "2026-11-30T19:33:56+00:00",
+   "note": "Senior officials with the body overseeing the US-brokered ceasefire in Gaza were briefing the United Nations and US President Donald Trump separately on Monday about the latest dev",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "d29e384df3f3",
+   "title": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
+   "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
+   "component": "physical",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-11-30T19:27:23+00:00",
+   "note": "Authorities warn residents to take precautions as heavy rain brings potentially dangerous flash flooding to region.",
+   "region": "OTHER"
+  },
+  {
+   "id": "41e607e56d9a",
+   "title": "Bolivia deploys army nationwide amid strike over diesel price hike",
+   "url": "https://www.aljazeera.com/news/2026/11/30/bolivia-deploys-army-nationwide-amid-strike-over-diesel-price-hike?traffic_source=rss",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-11-30T18:30:37+00:00",
+   "note": "Bolivia's ⁠transport unions announce that the strike will be indefinite and ⁠nationwide.",
+   "region": "OTHER"
+  },
+  {
+   "id": "507df5ecbcf6",
+   "title": "Board of Peace officials due to brief Trump on Gaza stabilization force",
+   "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-11-30T18:13:33+00:00",
+   "note": "Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force.",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "37e31590fd4f",
@@ -520,7 +520,7 @@
    "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740060.shtml",
    "component": "narrative",
    "severity": 4,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -535,7 +535,7 @@
    "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739945.shtml",
    "component": "narrative",
    "severity": 4,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -543,51 +543,6 @@
    "published": "2026-11-30T02:53:31+00:00",
    "note": "中新网11月30日电 据韩联社报道，韩国世宗市一所中学当地时间30日上午发生持刀袭击事件，一名校外人员闯入学校行政办公室并持凶器袭击校内人员，造成3人受伤。",
    "region": "EAST_ASIA"
-  },
-  {
-   "id": "3a677f7de657",
-   "title": "Taiwan local elections, Chinese engineers defy Hormuz blockade: 5 weekend reads you missed",
-   "url": "https://www.scmp.com/news/world/article/3376239/taiwan-local-elections-chinese-engineers-defy-hormuz-blockade-5-weekend-reads-you-missed",
-   "component": "internal",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-30T04:45:09+00:00",
-   "note": "We have put together stories from our coverage last weekend to help you stay informed about news across Asia and beyond. If you would like to see more of our reporting, please cons",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "a9c37a5600cd",
-   "title": "Indonesians demand justice after teen dies in alleged bullying attack",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
-   "component": "internal",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-11-30T03:56:57+00:00",
-   "note": "Protests have erupted in Indonesia after a 17-year-old student died following an alleged assault by four teenage girls.",
-   "region": "OTHER"
-  },
-  {
-   "id": "b848c1c2bc21",
-   "title": "Israel approves international stabilisation force to enter Gaza",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-30T03:52:01+00:00",
-   "note": "Israel’s caretaker government on Sunday approved ⁠the initial deployment of a multinational force to Gaza, but under a narrower ⁠mandate than the one set out in a United Nations Se",
-   "region": "MIDDLE_EAST"
   },
   {
    "id": "c4d0cdbd733c",
@@ -603,79 +558,124 @@
    "published": "2026-11-30T00:29:19+00:00",
    "note": "沙特屡遭胡塞武装袭击，巴基斯坦出兵增援，土耳其尚未派遣部队，“伊斯兰版北约”机制迎来实战检验｜国际早察",
    "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "26fc9f4a50cf",
+   "title": "Ex-teacher accused of UK sex abuse sentenced in South Africa",
+   "url": "https://www.scmp.com/news/world/africa/article/3376339/ex-teacher-accused-uk-sex-abuse-sentenced-south-africa",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-30T15:38:11+00:00",
+   "note": "A South African court on Monday handed a retired teacher, wanted in Britain over dozens of allegations of sexual abuse, a five-year suspended sentence for indecently assaulting a p",
+   "region": "EUROPE"
+  },
+  {
+   "id": "bf4d2ce7ba3e",
+   "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+   "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-11-30T14:28:39+00:00",
+   "note": "Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "538aec3e22c1",
+   "title": "Why North Korea expelled Switzerland's diplomats",
+   "url": "https://www.dw.com/en/why-north-korea-expelled-switzerland-s-diplomats/a-80097522?maca=en-rss-en-world-4025-rdf",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-11-30T13:39:00+00:00",
+   "note": "Switzerland reopened its mission in Pyongyang only last month. So why did North Korea suddenly order its diplomats out? The answer lies in sanctions, Ukrainian children and ties wi",
+   "region": "EAST_ASIA"
   }
  ],
  "breaking": [
   {
-   "id": "f99ca840829f",
-   "title": "外交部：所谓中国卫星同恐怖袭击相关的说法纯属捕风捉影",
-   "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740107.shtml",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews_cn"
-   ],
-   "published": "2026-11-30T07:31:54+00:00",
-   "note": "中新网北京11月30日电 (记者 黄钰钦 谢雁冰)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "db3957ab1b05",
-   "title": "China looks set to unveil J-10CSE twin-seat export fighter at Zhuhai air show",
-   "url": "https://www.scmp.com/news/china/military/article/3376268/china-looks-set-unveil-j-10cse-twin-seat-export-fighter-zhuhai-air-show",
-   "component": "narrative",
+   "id": "d024cbfac79b",
+   "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+   "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "scmp"
+    "guardian"
    ],
-   "published": "2026-11-30T07:02:11+00:00",
-   "note": "China appears to be expanding its combat aircraft export offering with a new twin-seat version of its advanced J-10 fighter, as Beijing seeks to build on the jet’s growing internat",
-   "region": "EAST_ASIA"
+   "published": "2026-11-30T22:19:40+00:00",
+   "note": "Trump approved execution last month, more than 15 years after Nidal Hasan was sentenced to death for killing 13 people A federal judge in Kansas has ordered a halt in the pending e",
+   "region": "OTHER"
   },
   {
-   "id": "37e31590fd4f",
-   "title": "韩国一中学发生持刀伤人事件 1人心脏骤停",
-   "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740060.shtml",
-   "component": "narrative",
+   "id": "a4b93119eca1",
+   "title": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
+   "url": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
+   "component": "military",
    "severity": 4,
-   "confidence": 0.64,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "france24"
    ],
-   "published": "2026-11-30T06:26:10+00:00",
-   "note": "中新网首尔11月30日电 (金旭 陈艺玲)当地时间30日上午，韩国世宗市一所中学发生持刀伤人事件，造成包括袭击者在内的3人受伤，其中1名受伤学校行政人员处于心脏骤停状态。",
-   "region": "EAST_ASIA"
+   "published": "2026-11-30T21:39:44+00:00",
+   "note": "German Chancellor Friedrich Merz on Monday urged Kyiv not to widen the conflict geographically following recent Ukrainian strikes on Russian vessels in the Baltic Sea and off the c",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "b709484ea8de",
-   "title": "Pakistan police hunt gunmen after 11 miners killed in Balochistan amid rising militancy",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3376259/pakistan-police-hunt-gunmen-after-11-miners-killed-balochistan-amid-rising-militancy",
-   "component": "narrative",
+   "id": "0b3e7df395c3",
+   "title": "Ebola deaths in DR Congo top 6,000",
+   "url": "https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "scmp"
+    "france24"
    ],
-   "published": "2026-11-30T06:16:01+00:00",
-   "note": "Gunmen in Pakistan’s southwest abducted and killed 11 coal miners on Sunday, a police official said, during a wave of militancy in the area on the country’s frontier with Afghanist",
-   "region": "SOUTH_ASIA"
+   "published": "2026-11-30T21:25:48+00:00",
+   "note": "In tonight's edition, Ebola has killed more than 6,000 people in the DRC since the country's worst-ever outbreak was declared just over six months ago. Also, it’s been a deadly wee",
+   "region": "AFRICA"
+  },
+  {
+   "id": "f2abf23049cd",
+   "title": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
+   "url": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-11-30T20:59:57+00:00",
+   "note": "Senior officials from the Board of Peace briefed US President Donald Trump in Washington on Monday on the latest developments in Gaza, following Israel’s decision to allow the firs",
+   "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
-  "sources_ok": 21,
-  "sources_failed": 1,
-  "items": 21767,
-  "gdelt_events": 21530,
+  "sources_ok": 20,
+  "sources_failed": 2,
+  "items": 30419,
+  "gdelt_events": 30175,
   "mode": "live",
   "data_through": "2026-11-29",
-  "clusters": 227,
-  "origins": 229,
+  "clusters": 238,
+  "origins": 241,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1223,76 +1223,124 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "中国农业发展银行北京市分行副行长马瑜接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740084.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
-    "when": "2026-11-30"
-   },
-   {
-    "kind": "judicial",
-    "title": "利比亚查获约10.5万粒精神类药物",
-    "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739916.shtml",
-    "country": "CN",
-    "source": "chinanews",
-    "when": "2026-11-30"
-   },
-   {
-    "kind": "judicial",
-    "title": "韩国已故“满分学霸”涉嫌AI作弊 警方扣押手机展开调查",
-    "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739898.shtml",
-    "country": "KR",
-    "source": "chinanews",
-    "when": "2026-11-30"
-   },
-   {
-    "kind": "judicial",
-    "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
-    "url": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
-    "country": "",
+    "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+    "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+    "country": "FR",
     "source": "guardian",
     "when": "2026-11-30"
    },
    {
     "kind": "judicial",
-    "title": "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁",
-    "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739779.shtml",
-    "country": "FR",
-    "source": "chinanews",
-    "when": "2026-11-29"
+    "title": "Critics slam UK media over interviews with ex-BBC anchor convicted of child abuse images",
+    "url": "https://www.scmp.com/news/world/europe/article/3376353/critics-slam-uk-media-over-interviews-ex-bbc-anchor-convicted-child-abuse-images",
+    "country": "GB",
+    "source": "scmp",
+    "when": "2026-11-30"
    },
    {
     "kind": "judicial",
-    "title": "再陷丑闻 日媒曝高市早苗涉嫌违规收受政治献金",
-    "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739687.shtml",
-    "country": "JP",
-    "source": "chinanews",
-    "when": "2026-11-29"
+    "title": "French mother of five gets 16 years for role as Islamic State propagandist",
+    "url": "https://www.france24.com/en/french-mother-of-five-gets-16-years-for-role-as-islamic-state-propagandist",
+    "country": "FR",
+    "source": "france24",
+    "when": "2026-11-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "Sarkozy 'not remorseful' after sentence upheld, UTA 772 victims' association president says",
+    "url": "https://www.france24.com/en/sarkozy-not-remorseful-after-sentence-upheld-uta-772-victims-association-president-says",
+    "country": "FR",
+    "source": "france24",
+    "when": "2026-11-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "French IS group propagandist Emilie König handed 16-year prison sentence",
+    "url": "https://www.france24.com/en/france/20261130-french-prosecutors-seek-17-year-prison-sentence-for-is-group-propagandist-emilie-k%C3%B6nig",
+    "country": "FR",
+    "source": "france24",
+    "when": "2026-11-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss",
+    "country": "",
+    "source": "aljazeera",
+    "when": "2026-11-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "Paris appeals court sentences Sarkozy to five years in jail",
+    "url": "https://www.france24.com/en/video/20261130-paris-appeals-court-sentences-sarkozy-to-five-years-in-jail",
+    "country": "",
+    "source": "france24",
+    "when": "2026-11-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+    "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+    "country": "",
+    "source": "bbc",
+    "when": "2026-11-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "Ex-teacher accused of UK sex abuse sentenced in South Africa",
+    "url": "https://www.scmp.com/news/world/africa/article/3376339/ex-teacher-accused-uk-sex-abuse-sentenced-south-africa",
+    "country": "GB",
+    "source": "scmp",
+    "when": "2026-11-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "Sarkozy Libya trial: Foreign election financing ‘undermines’ voter sovereignty, democratic integrity",
+    "url": "https://www.france24.com/en/sarkozy-libya-trial-foreign-election-financing-undermines-voter-sovereignty-democratic-integrity",
+    "country": "",
+    "source": "france24",
+    "when": "2026-11-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "Will exiled Sheikh Hasina return to Bangladesh in December?",
+    "url": "https://www.dw.com/en/will-exiled-sheikh-hasina-return-to-bangladesh-in-december/a-80098599?maca=en-rss-en-world-4025-rdf",
+    "country": "BD",
+    "source": "dw",
+    "when": "2026-11-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "四川省自贡市财政局党组书记、局长邵军接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740246.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-11-30"
    }
   ],
-  "notable_total": 6,
+  "notable_total": 18,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 6
+   "notable": 18
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
  "market": {
-  "index": 79.8,
-  "z": 0.823,
+  "index": 74.8,
+  "z": 0.652,
   "rows": [
    {
     "id": "vix",
     "label": "VIX 波动率",
-    "last": 26.8,
-    "chg5": -5.77,
-    "z": 1.809,
+    "last": 23.81,
+    "chg5": -33.66,
+    "z": 1.498,
     "ok": true,
-    "asof": "2026-11-26"
+    "asof": "2026-11-27"
    },
    {
     "id": "oil",
@@ -1306,38 +1354,37 @@
    {
     "id": "hy",
     "label": "高收益债利差",
-    "last": 3.77,
-    "chg5": 7.1,
-    "z": 1.094,
+    "last": 3.68,
+    "chg5": -2.13,
+    "z": 0.893,
     "ok": true,
-    "asof": "2026-11-26"
+    "asof": "2026-11-27"
    },
    {
     "id": "usd",
     "label": "广义美元",
-    "last": 123.598,
-    "chg5": 0.77,
-    "z": -0.101,
-    "ok": true,
-    "asof": "2026-11-20"
+    "last": null,
+    "chg5": null,
+    "z": 0.0,
+    "ok": false
    },
    {
     "id": "ust",
     "label": "美十年期",
-    "last": 4.85,
-    "chg5": -4.34,
-    "z": 0.057,
+    "last": 4.94,
+    "chg5": -1.98,
+    "z": -0.008,
     "ok": true,
-    "asof": "2026-11-25"
+    "asof": "2026-11-27"
    }
   ],
-  "asof": "2026-11-26",
+  "asof": "2026-11-27",
   "source": "FRED (fredgraph.csv, 无需 key)",
   "health": [
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 105,
+    "items": 106,
     "error": ""
    },
    {
@@ -1349,19 +1396,19 @@
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 105,
+    "items": 106,
     "error": ""
    },
    {
     "source": "fred:DTWEXBGS",
-    "ok": true,
-    "items": 97,
-    "error": ""
+    "ok": false,
+    "items": 0,
+    "error": "HTTPError: HTTP Error 404: Not Found"
    },
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 100,
+    "items": 101,
     "error": ""
    }
   ],
@@ -2167,8 +2214,8 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 40.3,
-  "z": -0.32,
+  "index": 40.4,
+  "z": -0.31,
   "components": [
    {
     "key": "quake_energy",
@@ -2184,10 +2231,10 @@
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 13.0,
-    "carry": 13.01,
-    "z": -0.28,
-    "score": 41.4,
+    "value": 14.0,
+    "carry": 13.11,
+    "z": -0.25,
+    "score": 42.3,
     "available": true
    },
    {
@@ -2287,10 +2334,10 @@
      "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueci"
     },
     {
-     "t": "59 km NE of Lae, Papua New Guinea",
+     "t": "south of the Kermadec Islands",
      "v": 4.6,
-     "ts": "2026-11-29T08:38+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueaf"
+     "ts": "2026-11-29T17:12+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued3"
     }
    ],
    "eonet": [],
@@ -2332,10 +2379,28 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034135"
     },
     {
+     "t": "Green forest fire notification in Cameroon",
+     "v": "green",
+     "ts": "2026-11-29 16:18",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034155"
+    },
+    {
      "t": "Green forest fire notification in Central African Republic, Chad",
      "v": "green",
      "ts": "2026-11-29 16:07",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034147"
+    },
+    {
+     "t": "Green forest fire notification in Cameroon",
+     "v": "green",
+     "ts": "2026-11-29 16:18",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034136"
+    },
+    {
+     "t": "Green forest fire notification in Cameroon",
+     "v": "green",
+     "ts": "2026-11-29 16:18",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034138"
     }
    ],
    "kp": [
@@ -2349,8 +2414,8 @@
   }
  },
  "epidemic": {
-  "index": 45.7,
-  "z": -0.14,
+  "index": 46.4,
+  "z": -0.11,
   "components": [
    {
     "key": "who_don",
@@ -2376,10 +2441,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.42,
-    "carry": 0.85,
-    "z": -0.05,
-    "score": 48.3,
+    "value": 0.82,
+    "carry": 0.89,
+    "z": 0.03,
+    "score": 50.8,
     "available": true
    }
   ],
@@ -2397,12 +2462,12 @@
   }
  },
  "doom": {
-  "index": 60.4,
+  "index": 60.5,
   "z": 0.25,
   "parts": {
    "military": 0.38,
-   "hazard": -0.24,
-   "epidemic": -0.1
+   "hazard": -0.23,
+   "epidemic": -0.09
   },
   "resonance": 0,
   "partial": false,
@@ -2440,13 +2505,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 21530,
+   "items": 30175,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 23,
+   "items": 31,
    "error": "",
    "undated": 0
   },
@@ -2460,14 +2525,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 35,
+   "items": 30,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 7,
+   "items": 10,
    "error": "",
    "undated": 0
   },
@@ -2516,14 +2581,14 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 12,
+   "items": 13,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 105,
+   "items": 106,
    "error": ""
   },
   {
@@ -2535,19 +2600,19 @@
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 105,
+   "items": 106,
    "error": ""
   },
   {
    "source": "fred:DTWEXBGS",
-   "ok": true,
-   "items": 97,
-   "error": ""
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 100,
+   "items": 101,
    "error": ""
   },
   {
@@ -2583,7 +2648,7 @@
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 13,
+   "items": 14,
    "error": ""
   },
   {
@@ -2595,7 +2660,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 7,
+   "items": 10,
    "error": ""
   },
   {
@@ -2613,7 +2678,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6156,
+   "items": 10496,
    "error": ""
   },
   {
