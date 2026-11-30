@@ -1,182 +1,182 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-11-29T17:48:06+00:00",
- "date": "2026-11-28",
- "geti": 62.3,
- "delta_z": 0.39,
- "delta_pts": 1.8,
+ "generated_at": "2026-11-30T00:10:32+00:00",
+ "date": "2026-11-29",
+ "geti": 65.3,
+ "delta_z": 0.53,
+ "delta_pts": 2.9,
  "confidence": 0.98,
  "history_days": 120,
- "driver_region": "NORTH_AMERICA",
- "driver_label": "北美",
+ "driver_region": "SOUTH_ASIA",
+ "driver_label": "南亚",
  "regions": [
+  {
+   "code": "SOUTH_ASIA",
+   "label": "南亚",
+   "score": 76.0,
+   "delta": 6.6,
+   "excluded": false,
+   "drivers": [
+    [
+     "military",
+     1.27
+    ],
+    [
+     "diplomacy",
+     1.24
+    ]
+   ]
+  },
   {
    "code": "OTHER",
    "label": "其他",
-   "score": 76.9,
-   "delta": 6.4,
+   "score": 73.3,
+   "delta": -3.6,
    "excluded": true,
    "drivers": [
     [
      "military",
-     1.25
+     1.4
     ],
     [
      "diplomacy",
-     1.21
-    ]
-   ]
-  },
-  {
-   "code": "NORTH_AMERICA",
-   "label": "北美",
-   "score": 72.6,
-   "delta": 3.5,
-   "excluded": false,
-   "drivers": [
-    [
-     "military",
-     1.19
-    ],
-    [
-     "economy",
-     1.18
-    ]
-   ]
-  },
-  {
-   "code": "SOUTH_ASIA",
-   "label": "南亚",
-   "score": 69.3,
-   "delta": 9.2,
-   "excluded": false,
-   "drivers": [
-    [
-     "military",
-     1.16
-    ],
-    [
-     "diplomacy",
-     1.16
+     1.2
     ]
    ]
   },
   {
    "code": "MIDDLE_EAST",
    "label": "中东",
-   "score": 65.2,
-   "delta": 2.9,
+   "score": 70.6,
+   "delta": 5.4,
    "excluded": false,
    "drivers": [
     [
      "military",
-     1.14
+     1.18
     ],
     [
      "diplomacy",
-     1.02
+     1.08
     ]
    ]
   },
   {
-   "code": "EUROPE",
-   "label": "欧洲",
-   "score": 59.1,
-   "delta": 2.9,
+   "code": "NORTH_AMERICA",
+   "label": "北美",
+   "score": 70.1,
+   "delta": -2.5,
    "excluded": false,
    "drivers": [
-    [
-     "physical",
-     -0.93
-    ],
     [
      "military",
-     0.86
-    ]
-   ]
-  },
-  {
-   "code": "EAST_ASIA",
-   "label": "东亚",
-   "score": 58.3,
-   "delta": 1.4,
-   "excluded": false,
-   "drivers": [
+     1.1
+    ],
     [
      "diplomacy",
-     0.67
-    ],
-    [
-     "military",
-     0.63
+     0.94
     ]
    ]
   },
   {
    "code": "AFRICA",
    "label": "非洲",
-   "score": 58.2,
-   "delta": 6.8,
+   "score": 68.9,
+   "delta": 10.7,
    "excluded": false,
    "drivers": [
     [
      "diplomacy",
-     1.01
+     1.14
+    ],
+    [
+     "military",
+     0.98
+    ]
+   ]
+  },
+  {
+   "code": "EAST_ASIA",
+   "label": "东亚",
+   "score": 65.4,
+   "delta": 7.2,
+   "excluded": false,
+   "drivers": [
+    [
+     "diplomacy",
+     0.83
     ],
     [
      "physical",
-     -0.83
+     0.73
+    ]
+   ]
+  },
+  {
+   "code": "EUROPE",
+   "label": "欧洲",
+   "score": 65.1,
+   "delta": 6.0,
+   "excluded": false,
+   "drivers": [
+    [
+     "military",
+     0.81
+    ],
+    [
+     "diplomacy",
+     0.77
     ]
    ]
   },
   {
    "code": "RUSSIA_CIS",
    "label": "俄与独联体",
-   "score": 57.1,
-   "delta": 4.0,
+   "score": 63.5,
+   "delta": 6.4,
    "excluded": false,
    "drivers": [
     [
      "military",
-     0.85
+     0.96
     ],
     [
      "physical",
-     -0.83
+     0.65
     ]
    ]
   },
   {
    "code": "OCEANIA",
    "label": "大洋洲",
-   "score": 56.5,
-   "delta": -8.9,
+   "score": 58.9,
+   "delta": 2.4,
    "excluded": false,
    "drivers": [
     [
-     "diplomacy",
-     0.54
+     "military",
+     0.73
     ],
     [
-     "military",
-     0.52
+     "diplomacy",
+     0.56
     ]
    ]
   },
   {
    "code": "LATAM",
    "label": "拉美",
-   "score": 53.0,
-   "delta": 4.0,
+   "score": 48.5,
+   "delta": -4.5,
    "excluded": false,
    "drivers": [
     [
-     "diplomacy",
-     0.43
+     "internal",
+     -0.5
     ],
     [
-     "internal",
-     -0.29
+     "diplomacy",
+     0.26
     ]
    ]
   }
@@ -186,71 +186,86 @@
    "key": "military",
    "label": "军事升级",
    "weight": 0.26,
-   "effective_weight": 0.333,
+   "effective_weight": 0.283,
    "available": true,
-   "z": 1.19,
-   "score": 81.6,
-   "contrib": 0.396
+   "z": 1.27,
+   "score": 83.0,
+   "contrib": 0.357
   },
   {
    "key": "physical",
    "label": "物理征兆",
    "weight": 0.22,
-   "effective_weight": 0.0,
-   "available": false,
-   "z": null,
-   "score": null,
-   "contrib": 0.0
+   "effective_weight": 0.239,
+   "available": true,
+   "z": 1.14,
+   "score": 80.5,
+   "contrib": 0.271
   },
   {
    "key": "diplomacy",
    "label": "外交",
    "weight": 0.18,
-   "effective_weight": 0.231,
+   "effective_weight": 0.196,
    "available": true,
-   "z": 1.09,
-   "score": 79.5,
-   "contrib": 0.25
+   "z": 1.24,
+   "score": 82.5,
+   "contrib": 0.242
   },
   {
    "key": "economy",
    "label": "经济",
    "weight": 0.15,
-   "effective_weight": 0.192,
+   "effective_weight": 0.163,
    "available": true,
-   "z": 1.18,
-   "score": 81.5,
-   "contrib": 0.228
+   "z": 0.6,
+   "score": 67.9,
+   "contrib": 0.098
   },
   {
    "key": "internal",
    "label": "内部动荡",
    "weight": 0.11,
-   "effective_weight": 0.141,
+   "effective_weight": 0.12,
    "available": true,
-   "z": 0.88,
-   "score": 75.0,
-   "contrib": 0.124
+   "z": 0.27,
+   "score": 58.3,
+   "contrib": 0.032
   },
   {
    "key": "narrative",
    "label": "信息/叙事",
    "weight": 0.08,
-   "effective_weight": 0.103,
-   "available": true,
-   "z": -0.02,
-   "score": 49.5,
-   "contrib": -0.002
+   "effective_weight": 0.0,
+   "available": false,
+   "z": null,
+   "score": null,
+   "contrib": 0.0
   }
  ],
  "events": [
+  {
+   "id": "553d5b603e4b",
+   "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+   "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-11-29T20:17:47+00:00",
+   "note": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+   "region": "SOUTH_ASIA"
+  },
   {
    "id": "c1c15ff37666",
    "title": "Israel says it will seek first death penalty against a Palestinian since amended law",
    "url": "https://www.scmp.com/news/world/middle-east/article/3376207/israel-says-it-will-seek-first-death-penalty-against-palestinian-amended-law",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -260,27 +275,12 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "acc39716f905",
-   "title": "Man charged with murder of 16-year-old girl in Newham, east London",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/29/man-charged-newham-murder-16-year-old-girl",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-29T16:50:17+00:00",
-   "note": "Milon Matubber, 48, will appear at Ealing magistrates court on Monday accused of killing Wania Islam A 48-year-old man has been charged with the murder of a 16-year-old girl at an ",
-   "region": "OTHER"
-  },
-  {
    "id": "c9eb2f03daf0",
    "title": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
    "url": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24"
@@ -295,7 +295,7 @@
    "url": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24"
@@ -310,7 +310,7 @@
    "url": "https://www.scmp.com/news/china/military/article/3376197/stealth-jets-warship-tours-what-watch-zhuhai-air-show",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -318,36 +318,6 @@
    "published": "2026-11-29T15:00:12+00:00",
    "note": "China’s military is expanding the Zhuhai air show into a full-spectrum defence exhibition, with the People’s Liberation Army Ground Force announcing plans to display its latest com",
    "region": "EAST_ASIA"
-  },
-  {
-   "id": "5a468398e266",
-   "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
-   "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-11-29T12:16:59+00:00",
-   "note": "Supporters of ousted Prime Minister Sheikh Hasina clash with members of the governing BNP party.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "ba3ec6fd318b",
-   "title": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability",
-   "url": "https://www.france24.com/en/two-staff-killed-in-israeli-attacks-in-gaza-msf-demands-accountability",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-11-29T11:54:58+00:00",
-   "note": "Isabelle Defourny, President of MSF France, is live from Paris.",
-   "region": "MIDDLE_EAST"
   },
   {
    "id": "b2747871a3f2",
@@ -365,21 +335,6 @@
    "region": "OTHER"
   },
   {
-   "id": "ed0ad8db6df2",
-   "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
-   "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-29T10:00:06+00:00",
-   "note": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia",
-   "region": "RUSSIA_CIS"
-  },
-  {
    "id": "17d67e0492e0",
    "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
    "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
@@ -393,66 +348,6 @@
    "published": "2026-11-29T04:00:04+00:00",
    "note": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the ",
    "region": "OTHER"
-  },
-  {
-   "id": "3fd8bad9d8f8",
-   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-   "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-11-28T23:14:55+00:00",
-   "note": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-   "region": "OTHER"
-  },
-  {
-   "id": "2698fca90f7f",
-   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-   "component": "physical",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-28T21:47:53+00:00",
-   "note": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Satu",
-   "region": "OTHER"
-  },
-  {
-   "id": "523cfc1c4174",
-   "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-   "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-28T21:40:35+00:00",
-   "note": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Sat",
-   "region": "OTHER"
-  },
-  {
-   "id": "585506679b07",
-   "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
-   "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-28T20:40:49+00:00",
-   "note": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot An explosion at a primary and middle school in the eastern Afghan",
-   "region": "SOUTH_ASIA"
   },
   {
    "id": "8a5bb58684cf",
@@ -497,6 +392,66 @@
    ],
    "published": "2026-11-28T11:57:21+00:00",
    "note": "中新网11月28日电 据英国广播公司(BBC)最新报道，阿富汗内政部表示，东部库纳尔省一所中学附近28日发生爆炸，已造成至少10人死亡、110人受伤。",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "3fd8bad9d8f8",
+   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+   "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.17,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-11-28T23:14:55+00:00",
+   "note": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+   "region": "OTHER"
+  },
+  {
+   "id": "2698fca90f7f",
+   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+   "component": "physical",
+   "severity": 5,
+   "confidence": 0.17,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-28T21:47:53+00:00",
+   "note": "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Satu",
+   "region": "OTHER"
+  },
+  {
+   "id": "523cfc1c4174",
+   "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+   "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.17,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-28T21:40:35+00:00",
+   "note": "Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war At least 30 people were killed in Myanmar military airstrikes on Sat",
+   "region": "OTHER"
+  },
+  {
+   "id": "585506679b07",
+   "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+   "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.17,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-28T20:40:49+00:00",
+   "note": "Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot An explosion at a primary and middle school in the eastern Afghan",
    "region": "SOUTH_ASIA"
   },
   {
@@ -560,12 +515,57 @@
    "region": "MIDDLE_EAST"
   },
   {
+   "id": "ebe12e126c76",
+   "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+   "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-11-29T21:15:54+00:00",
+   "note": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinationa",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "536203c26638",
+   "title": "Houthis say they struck Jeddah port, Saudi gas and military targets",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-29T21:08:43+00:00",
+   "note": "The Houthis on Sunday said they struck the port in Saudi Arabia’s Red Sea city of Jeddah as well as gas and military targets across the kingdom in retaliation for strikes in Yemen.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "3260ec5775a0",
+   "title": "SpaceX rejects Washington Post report Iran used Elon Musk’s Starlink to attack US",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-29T18:18:19+00:00",
+   "note": "SpaceX on Sunday rejected ⁠reporting that Iran used Starlink ⁠satellite internet services in attacks on US forces after the United States and Israel launched strikes against Iran, ",
+   "region": "MIDDLE_EAST"
+  },
+  {
    "id": "e92c10b3bc61",
    "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
    "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739782.shtml",
    "component": "narrative",
    "severity": 4,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews_cn"
@@ -575,107 +575,107 @@
    "region": "EAST_ASIA"
   },
   {
-   "id": "c820e3619601",
-   "title": "Israeli settlers assault Spanish journalist as troops stand by",
-   "url": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-11-29T15:58:52+00:00",
-   "note": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "251ad6cbf7bb",
-   "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
-   "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
+   "id": "da8319fdc485",
+   "title": "Philippines urge caution as Russia sways foreigners into army",
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376183/philippines-urge-caution-russia-sways-foreigners-army",
    "component": "military",
    "severity": 4,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "france24"
+    "scmp"
    ],
-   "published": "2026-11-29T10:27:14+00:00",
-   "note": "Pakistan deployed troops to allied Saudi Arabia on Saturday, the country's military said in a statement Sunday, as Yemen's Houthis threatened to strike Red Sea ports in response to",
-   "region": "MIDDLE_EAST"
-  }
- ],
- "breaking": [
+   "published": "2026-11-29T09:24:52+00:00",
+   "note": "The Philippine government said on Sunday it is searching for about 30 of its citizens that one senator alleged were “tricked” into joining the Russian military. Senator Raffy Tulfo",
+   "region": "EUROPE"
+  },
   {
-   "id": "c1c15ff37666",
-   "title": "Israel says it will seek first death penalty against a Palestinian since amended law",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3376207/israel-says-it-will-seek-first-death-penalty-against-palestinian-amended-law",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
+   "id": "8ef209d5953d",
+   "title": "2 dead in Bangladesh unrest after Hasina announces she will end exile",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3376204/2-dead-bangladesh-unrest-after-hasina-announces-she-will-end-exile",
+   "component": "narrative",
+   "severity": 3,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-11-29T17:06:39+00:00",
-   "note": "The Israeli military prosecution informed the family of an Israeli killed by a Palestinian in September that it was seeking the death penalty for the alleged shooter, the military ",
-   "region": "MIDDLE_EAST"
-  },
+   "published": "2026-11-29T15:06:03+00:00",
+   "note": "Bangladeshi ruling party supporters have clashed with the supporters of a deposed former prime minister, leaving two people dead and scores injured, as the country’s political tens",
+   "region": "SOUTH_ASIA"
+  }
+ ],
+ "breaking": [
   {
-   "id": "acc39716f905",
-   "title": "Man charged with murder of 16-year-old girl in Newham, east London",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/29/man-charged-newham-murder-16-year-old-girl",
+   "id": "ebe12e126c76",
+   "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
+   "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
    "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-29T16:50:17+00:00",
-   "note": "Milon Matubber, 48, will appear at Ealing magistrates court on Monday accused of killing Wania Islam A 48-year-old man has been charged with the murder of a 16-year-old girl at an ",
-   "region": "OTHER"
-  },
-  {
-   "id": "c9eb2f03daf0",
-   "title": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
-   "url": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
-   "component": "narrative",
-   "severity": 5,
+   "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "france24"
    ],
-   "published": "2026-11-29T16:46:57+00:00",
-   "note": "Israel’s far-right caretaker National Security Minister Ben Gvir on Sunday called a prosecutor’s decision to seek the first death penalty for a Palestinian who killed an Israeli so",
+   "published": "2026-11-29T21:15:54+00:00",
+   "note": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinationa",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "c820e3619601",
-   "title": "Israeli settlers assault Spanish journalist as troops stand by",
-   "url": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
+   "id": "536203c26638",
+   "title": "Houthis say they struck Jeddah port, Saudi gas and military targets",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
    "component": "military",
    "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-29T21:08:43+00:00",
+   "note": "The Houthis on Sunday said they struck the port in Saudi Arabia’s Red Sea city of Jeddah as well as gas and military targets across the kingdom in retaliation for strikes in Yemen.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "553d5b603e4b",
+   "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+   "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
     "aljazeera"
    ],
-   "published": "2026-11-29T15:58:52+00:00",
-   "note": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
+   "published": "2026-11-29T20:17:47+00:00",
+   "note": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "3260ec5775a0",
+   "title": "SpaceX rejects Washington Post report Iran used Elon Musk’s Starlink to attack US",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-29T18:18:19+00:00",
+   "note": "SpaceX on Sunday rejected ⁠reporting that Iran used Starlink ⁠satellite internet services in attacks on US forces after the United States and Israel launched strikes against Iran, ",
    "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 21982,
-  "gdelt_events": 21750,
+  "items": 22159,
+  "gdelt_events": 21925,
   "mode": "live",
-  "data_through": "2026-11-28",
-  "clusters": 224,
-  "origins": 227,
+  "data_through": "2026-11-29",
+  "clusters": 229,
+  "origins": 232,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -689,58 +689,54 @@
   "note": "覆盖不足时请看置信度，不要看指数"
  },
  "diagnostics": {
-  "region": "NORTH_AMERICA",
+  "region": "SOUTH_ASIA",
   "history_days": 90,
   "components": {
    "military": {
-    "now": 2.79,
-    "p50": 0.6,
-    "p90": 3.21,
-    "ratio": 4.65,
-    "z": 1.19
+    "now": 1.42,
+    "p50": 0.17,
+    "p90": 1.03,
+    "ratio": 8.14,
+    "z": 1.27
    },
    "physical": {
-    "now": 0.0,
-    "p50": null,
-    "p90": null,
-    "ratio": null,
-    "z": null
+    "now": -2.04,
+    "p50": -4.69,
+    "p90": -2.6,
+    "ratio": 0.43,
+    "z": 1.14
    },
    "diplomacy": {
-    "now": 1.77,
-    "p50": 0.53,
-    "p90": 2.46,
-    "ratio": 3.35,
-    "z": 1.09
+    "now": 1.22,
+    "p50": 0.1,
+    "p90": 0.86,
+    "ratio": 12.13,
+    "z": 1.24
    },
    "economy": {
-    "now": 1.94,
-    "p50": 0.51,
-    "p90": 2.31,
-    "ratio": 3.83,
-    "z": 1.18
+    "now": 0.69,
+    "p50": 0.25,
+    "p90": 2.62,
+    "ratio": 2.82,
+    "z": 0.6
    },
    "internal": {
-    "now": 0.99,
-    "p50": 0.25,
-    "p90": 1.19,
-    "ratio": 3.99,
-    "z": 0.88
+    "now": 0.53,
+    "p50": 0.27,
+    "p90": 2.58,
+    "ratio": 1.97,
+    "z": 0.27
    },
    "narrative": {
     "now": 0.06,
-    "p50": 0.06,
+    "p50": 0.05,
     "p90": 0.11,
     "ratio": null,
-    "z": -0.02
+    "z": null
    }
   }
  },
  "series": [
-  {
-   "date": "2026-08-01",
-   "geti": 50.0
-  },
   {
    "date": "2026-08-02",
    "geti": 50.0
@@ -795,331 +791,331 @@
   },
   {
    "date": "2026-08-15",
-   "geti": 51.6
+   "geti": 50.0
   },
   {
    "date": "2026-08-16",
-   "geti": 51.8
+   "geti": 50.7
   },
   {
    "date": "2026-08-17",
-   "geti": 47.2
+   "geti": 46.8
   },
   {
    "date": "2026-08-18",
-   "geti": 44.4
+   "geti": 44.3
   },
   {
    "date": "2026-08-19",
-   "geti": 41.5
+   "geti": 41.3
   },
   {
    "date": "2026-08-20",
-   "geti": 44.8
+   "geti": 44.6
   },
   {
    "date": "2026-08-21",
-   "geti": 46.9
-  },
-  {
-   "date": "2026-08-22",
-   "geti": 46.4
-  },
-  {
-   "date": "2026-08-23",
-   "geti": 41.1
-  },
-  {
-   "date": "2026-08-24",
-   "geti": 44.3
-  },
-  {
-   "date": "2026-08-25",
-   "geti": 41.9
-  },
-  {
-   "date": "2026-08-26",
-   "geti": 38.0
-  },
-  {
-   "date": "2026-08-27",
-   "geti": 49.3
-  },
-  {
-   "date": "2026-08-28",
-   "geti": 50.8
-  },
-  {
-   "date": "2026-08-29",
-   "geti": 52.3
-  },
-  {
-   "date": "2026-08-30",
-   "geti": 57.6
-  },
-  {
-   "date": "2026-08-31",
-   "geti": 58.7
-  },
-  {
-   "date": "2026-09-01",
-   "geti": 53.3
-  },
-  {
-   "date": "2026-09-02",
-   "geti": 52.1
-  },
-  {
-   "date": "2026-09-03",
-   "geti": 49.7
-  },
-  {
-   "date": "2026-09-04",
-   "geti": 49.5
-  },
-  {
-   "date": "2026-09-05",
-   "geti": 51.6
-  },
-  {
-   "date": "2026-09-06",
-   "geti": 50.4
-  },
-  {
-   "date": "2026-09-07",
-   "geti": 44.9
-  },
-  {
-   "date": "2026-09-08",
-   "geti": 44.4
-  },
-  {
-   "date": "2026-09-09",
-   "geti": 42.8
-  },
-  {
-   "date": "2026-09-10",
-   "geti": 40.9
-  },
-  {
-   "date": "2026-09-11",
-   "geti": 39.9
-  },
-  {
-   "date": "2026-09-12",
-   "geti": 43.3
-  },
-  {
-   "date": "2026-09-13",
-   "geti": 45.4
-  },
-  {
-   "date": "2026-09-14",
-   "geti": 44.9
-  },
-  {
-   "date": "2026-09-15",
-   "geti": 45.7
-  },
-  {
-   "date": "2026-09-16",
-   "geti": 46.9
-  },
-  {
-   "date": "2026-09-17",
    "geti": 47.1
   },
   {
-   "date": "2026-09-18",
-   "geti": 44.3
+   "date": "2026-08-22",
+   "geti": 46.7
   },
   {
-   "date": "2026-09-19",
-   "geti": 48.0
+   "date": "2026-08-23",
+   "geti": 41.4
   },
   {
-   "date": "2026-09-20",
-   "geti": 53.6
+   "date": "2026-08-24",
+   "geti": 44.8
   },
   {
-   "date": "2026-09-21",
+   "date": "2026-08-25",
+   "geti": 42.4
+  },
+  {
+   "date": "2026-08-26",
+   "geti": 38.5
+  },
+  {
+   "date": "2026-08-27",
+   "geti": 49.9
+  },
+  {
+   "date": "2026-08-28",
+   "geti": 51.4
+  },
+  {
+   "date": "2026-08-29",
+   "geti": 53.0
+  },
+  {
+   "date": "2026-08-30",
+   "geti": 58.2
+  },
+  {
+   "date": "2026-08-31",
+   "geti": 59.3
+  },
+  {
+   "date": "2026-09-01",
+   "geti": 53.9
+  },
+  {
+   "date": "2026-09-02",
+   "geti": 52.7
+  },
+  {
+   "date": "2026-09-03",
    "geti": 50.2
   },
   {
-   "date": "2026-09-22",
-   "geti": 48.5
+   "date": "2026-09-04",
+   "geti": 49.9
   },
   {
-   "date": "2026-09-23",
+   "date": "2026-09-05",
+   "geti": 51.9
+  },
+  {
+   "date": "2026-09-06",
    "geti": 50.7
   },
   {
-   "date": "2026-09-24",
+   "date": "2026-09-07",
+   "geti": 45.3
+  },
+  {
+   "date": "2026-09-08",
+   "geti": 45.0
+  },
+  {
+   "date": "2026-09-09",
+   "geti": 43.5
+  },
+  {
+   "date": "2026-09-10",
+   "geti": 41.5
+  },
+  {
+   "date": "2026-09-11",
+   "geti": 40.5
+  },
+  {
+   "date": "2026-09-12",
+   "geti": 43.7
+  },
+  {
+   "date": "2026-09-13",
+   "geti": 45.8
+  },
+  {
+   "date": "2026-09-14",
+   "geti": 45.3
+  },
+  {
+   "date": "2026-09-15",
+   "geti": 46.0
+  },
+  {
+   "date": "2026-09-16",
+   "geti": 47.1
+  },
+  {
+   "date": "2026-09-17",
    "geti": 47.4
   },
   {
+   "date": "2026-09-18",
+   "geti": 44.6
+  },
+  {
+   "date": "2026-09-19",
+   "geti": 48.4
+  },
+  {
+   "date": "2026-09-20",
+   "geti": 54.0
+  },
+  {
+   "date": "2026-09-21",
+   "geti": 50.6
+  },
+  {
+   "date": "2026-09-22",
+   "geti": 48.9
+  },
+  {
+   "date": "2026-09-23",
+   "geti": 51.2
+  },
+  {
+   "date": "2026-09-24",
+   "geti": 47.9
+  },
+  {
    "date": "2026-09-25",
-   "geti": 45.0
+   "geti": 45.6
   },
   {
    "date": "2026-09-26",
-   "geti": 50.2
+   "geti": 50.8
   },
   {
    "date": "2026-09-27",
-   "geti": 49.8
+   "geti": 50.4
   },
   {
    "date": "2026-09-28",
-   "geti": 47.8
+   "geti": 48.5
   },
   {
    "date": "2026-09-29",
-   "geti": 45.0
+   "geti": 45.6
   },
   {
    "date": "2026-09-30",
-   "geti": 41.2
+   "geti": 41.7
   },
   {
    "date": "2026-10-01",
-   "geti": 37.6
+   "geti": 38.1
   },
   {
    "date": "2026-10-02",
-   "geti": 42.0
+   "geti": 42.6
   },
   {
    "date": "2026-10-03",
-   "geti": 43.2
+   "geti": 43.8
   },
   {
    "date": "2026-10-04",
-   "geti": 42.0
+   "geti": 42.5
   },
   {
    "date": "2026-10-05",
-   "geti": 46.4
-  },
-  {
-   "date": "2026-10-06",
-   "geti": 48.6
-  },
-  {
-   "date": "2026-10-07",
-   "geti": 47.3
-  },
-  {
-   "date": "2026-10-08",
-   "geti": 46.2
-  },
-  {
-   "date": "2026-10-09",
-   "geti": 49.5
-  },
-  {
-   "date": "2026-10-10",
-   "geti": 55.1
-  },
-  {
-   "date": "2026-10-11",
-   "geti": 59.7
-  },
-  {
-   "date": "2026-10-12",
-   "geti": 54.8
-  },
-  {
-   "date": "2026-10-13",
-   "geti": 54.3
-  },
-  {
-   "date": "2026-10-14",
-   "geti": 54.9
-  },
-  {
-   "date": "2026-10-15",
-   "geti": 58.7
-  },
-  {
-   "date": "2026-10-16",
-   "geti": 58.9
-  },
-  {
-   "date": "2026-10-17",
-   "geti": 58.4
-  },
-  {
-   "date": "2026-10-18",
-   "geti": 59.6
-  },
-  {
-   "date": "2026-10-19",
-   "geti": 60.4
-  },
-  {
-   "date": "2026-10-20",
-   "geti": 56.5
-  },
-  {
-   "date": "2026-10-21",
-   "geti": 52.2
-  },
-  {
-   "date": "2026-10-22",
-   "geti": 51.3
-  },
-  {
-   "date": "2026-10-23",
-   "geti": 55.2
-  },
-  {
-   "date": "2026-10-24",
-   "geti": 58.4
-  },
-  {
-   "date": "2026-10-25",
-   "geti": 64.0
-  },
-  {
-   "date": "2026-10-26",
    "geti": 46.9
   },
   {
+   "date": "2026-10-06",
+   "geti": 49.2
+  },
+  {
+   "date": "2026-10-07",
+   "geti": 47.8
+  },
+  {
+   "date": "2026-10-08",
+   "geti": 46.7
+  },
+  {
+   "date": "2026-10-09",
+   "geti": 50.0
+  },
+  {
+   "date": "2026-10-10",
+   "geti": 55.7
+  },
+  {
+   "date": "2026-10-11",
+   "geti": 60.2
+  },
+  {
+   "date": "2026-10-12",
+   "geti": 55.2
+  },
+  {
+   "date": "2026-10-13",
+   "geti": 54.7
+  },
+  {
+   "date": "2026-10-14",
+   "geti": 55.2
+  },
+  {
+   "date": "2026-10-15",
+   "geti": 59.0
+  },
+  {
+   "date": "2026-10-16",
+   "geti": 59.1
+  },
+  {
+   "date": "2026-10-17",
+   "geti": 58.7
+  },
+  {
+   "date": "2026-10-18",
+   "geti": 60.1
+  },
+  {
+   "date": "2026-10-19",
+   "geti": 60.9
+  },
+  {
+   "date": "2026-10-20",
+   "geti": 57.1
+  },
+  {
+   "date": "2026-10-21",
+   "geti": 52.7
+  },
+  {
+   "date": "2026-10-22",
+   "geti": 51.6
+  },
+  {
+   "date": "2026-10-23",
+   "geti": 55.5
+  },
+  {
+   "date": "2026-10-24",
+   "geti": 58.7
+  },
+  {
+   "date": "2026-10-25",
+   "geti": 64.2
+  },
+  {
+   "date": "2026-10-26",
+   "geti": 47.1
+  },
+  {
    "date": "2026-10-27",
-   "geti": 49.8
+   "geti": 50.1
   },
   {
    "date": "2026-10-28",
-   "geti": 49.8
+   "geti": 50.1
   },
   {
    "date": "2026-10-29",
-   "geti": 54.8
+   "geti": 55.1
   },
   {
    "date": "2026-10-30",
-   "geti": 41.0
+   "geti": 41.3
   },
   {
    "date": "2026-10-31",
-   "geti": 50.7
+   "geti": 50.9
   },
   {
    "date": "2026-11-01",
-   "geti": 38.4
+   "geti": 38.6
   },
   {
    "date": "2026-11-02",
-   "geti": 38.2
+   "geti": 38.3
   },
   {
    "date": "2026-11-03",
-   "geti": 53.2
+   "geti": 53.3
   },
   {
    "date": "2026-11-04",
-   "geti": 62.1
+   "geti": 62.2
   },
   {
    "date": "2026-11-05",
@@ -1127,71 +1123,71 @@
   },
   {
    "date": "2026-11-06",
-   "geti": 68.9
+   "geti": 69.0
   },
   {
    "date": "2026-11-07",
-   "geti": 67.2
+   "geti": 67.4
   },
   {
    "date": "2026-11-08",
-   "geti": 69.6
+   "geti": 69.8
   },
   {
    "date": "2026-11-09",
-   "geti": 69.7
+   "geti": 69.9
   },
   {
    "date": "2026-11-10",
-   "geti": 72.1
+   "geti": 72.4
   },
   {
    "date": "2026-11-11",
-   "geti": 73.9
+   "geti": 74.1
   },
   {
    "date": "2026-11-12",
-   "geti": 74.4
-  },
-  {
-   "date": "2026-11-13",
-   "geti": 74.3
-  },
-  {
-   "date": "2026-11-14",
    "geti": 74.6
   },
   {
+   "date": "2026-11-13",
+   "geti": 74.6
+  },
+  {
+   "date": "2026-11-14",
+   "geti": 74.9
+  },
+  {
    "date": "2026-11-15",
-   "geti": 74.2
+   "geti": 74.4
   },
   {
    "date": "2026-11-16",
-   "geti": 73.2
+   "geti": 73.5
   },
   {
    "date": "2026-11-17",
-   "geti": 75.2
-  },
-  {
-   "date": "2026-11-18",
    "geti": 75.4
   },
   {
+   "date": "2026-11-18",
+   "geti": 75.6
+  },
+  {
    "date": "2026-11-19",
-   "geti": 75.7
+   "geti": 75.8
   },
   {
    "date": "2026-11-20",
-   "geti": 75.7
+   "geti": 75.8
   },
   {
    "date": "2026-11-21",
-   "geti": 75.3
+   "geti": 75.4
   },
   {
    "date": "2026-11-22",
-   "geti": 72.0
+   "geti": 72.1
   },
   {
    "date": "2026-11-23",
@@ -1199,7 +1195,7 @@
   },
   {
    "date": "2026-11-24",
-   "geti": 65.1
+   "geti": 65.2
   },
   {
    "date": "2026-11-25",
@@ -1216,6 +1212,10 @@
   {
    "date": "2026-11-28",
    "geti": 62.3
+  },
+  {
+   "date": "2026-11-29",
+   "geti": 65.3
   }
  ],
  "policy": {
@@ -1305,31 +1305,31 @@
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 106,
+    "items": 105,
     "error": ""
    },
    {
     "source": "fred:DCOILWTICO",
     "ok": true,
-    "items": 102,
+    "items": 101,
     "error": ""
    },
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 106,
+    "items": 105,
     "error": ""
    },
    {
     "source": "fred:DTWEXBGS",
     "ok": true,
-    "items": 98,
+    "items": 97,
     "error": ""
    },
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 101,
+    "items": 100,
     "error": ""
    }
   ],
@@ -2135,27 +2135,27 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 40.9,
-  "z": -0.29,
+  "index": 40.2,
+  "z": -0.32,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 10.07,
-    "carry": 9.17,
-    "z": -0.0,
-    "score": 50.0,
+    "value": 8.68,
+    "carry": 9.12,
+    "z": -0.02,
+    "score": 49.3,
     "available": true
    },
    {
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 20.0,
+    "value": 13.0,
     "carry": 13.01,
-    "z": -0.29,
-    "score": 41.1,
+    "z": -0.28,
+    "score": 41.4,
     "available": true
    },
    {
@@ -2163,9 +2163,9 @@
     "label": "灾害事件",
     "weight": 0.2,
     "value": 0.0,
-    "carry": 1.44,
-    "z": -1.22,
-    "score": 17.9,
+    "carry": 1.3,
+    "z": -1.38,
+    "score": 15.1,
     "available": true
    },
    {
@@ -2175,150 +2175,174 @@
     "value": 0.0,
     "carry": 0.03,
     "z": 0.06,
-    "score": 51.9,
+    "score": 51.7,
     "available": true
    },
    {
     "key": "space_weather",
     "label": "地磁扰动",
     "weight": 0.1,
-    "value": 4.67,
-    "carry": 2.74,
-    "z": -0.03,
-    "score": 49.1,
+    "value": 3.67,
+    "carry": 2.84,
+    "z": 0.14,
+    "score": 54.2,
     "available": true
    }
   ],
-  "history_days": 26,
+  "history_days": 27,
   "components_ok": 5,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 14,
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "ongoing": true
   },
   "evidence": {
    "quake": [
     {
-     "t": "62 km NNW of Yelizovo, Russia",
-     "v": 6.7,
-     "ts": "2026-11-28T13:15+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p"
+     "t": "170 km NW of Tobelo, Indonesia",
+     "v": 5.4,
+     "ts": "2026-11-29T01:30+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8i"
     },
     {
-     "t": "189 km N of Hicks Bay, New Zealand",
-     "v": 5.5,
-     "ts": "2026-11-28T17:10+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w"
+     "t": "central Mid-Atlantic Ridge",
+     "v": 5.3,
+     "ts": "2026-11-29T07:34+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uea9"
     },
     {
-     "t": "171 km NW of Tobelo, Indonesia",
+     "t": "173 km NW of Sola, Vanuatu",
      "v": 5.2,
-     "ts": "2026-11-28T21:03+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue72"
+     "ts": "2026-11-29T20:29+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw"
     },
     {
-     "t": "169 km N of Hicks Bay, New Zealand",
-     "v": 5.2,
-     "ts": "2026-11-28T17:38+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue52"
-    },
-    {
-     "t": "93 km W of San Antonio de los Cobres, Argentina",
-     "v": 5.2,
-     "ts": "2026-11-28T02:25+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h"
-    },
-    {
-     "t": "191 km NW of Tobelo, Indonesia",
+     "t": "78 km SSW of Lakatoro, Vanuatu",
      "v": 5.1,
-     "ts": "2026-11-28T21:14+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue77"
+     "ts": "2026-11-29T04:14+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue96"
     },
     {
-     "t": "53 km SSW of Watson Lake, Canada",
+     "t": "182 km N of Hicks Bay, New Zealand",
      "v": 5.1,
-     "ts": "2026-11-28T20:13+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue6n"
+     "ts": "2026-11-29T02:27+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8s"
     },
     {
-     "t": "73 km NNW of Phôngsali, Laos",
-     "v": 5.1,
-     "ts": "2026-11-28T01:17+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b"
-    },
-    {
-     "t": "174 km NW of Tobelo, Indonesia",
+     "t": "36 km WNW of Naha, Japan",
      "v": 5.0,
-     "ts": "2026-11-28T21:12+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue76"
+     "ts": "2026-11-29T04:17+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue97"
     },
     {
-     "t": "5 km SW of Manhattan Beach, CA",
-     "v": 5.0,
-     "ts": "2026-11-28T17:30+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"
+     "t": "105 km ENE of Georgetown, Saint Helena",
+     "v": 4.9,
+     "ts": "2026-11-29T21:48+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued7"
+    },
+    {
+     "t": "182 km NW of Tobelo, Indonesia",
+     "v": 4.9,
+     "ts": "2026-11-29T04:54+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue9f"
+    },
+    {
+     "t": "5 km SSW of Bayano, Panama",
+     "v": 4.6,
+     "ts": "2026-11-29T19:32+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueci"
+    },
+    {
+     "t": "59 km NE of Lae, Papua New Guinea",
+     "v": 4.6,
+     "ts": "2026-11-29T08:38+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueaf"
     }
    ],
    "eonet": [],
    "gdacs": [
     {
-     "t": "Green earthquake (Magnitude 5.5M, Depth:10km) in Off E. Coast Of N. Island, N.Z.",
+     "t": "Green flood alert in Argentina",
      "v": "green",
-     "ts": "2026-11-28 17:29",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579796"
+     "ts": "2026-11-29 09:07",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104305"
     },
     {
-     "t": "Green earthquake (Magnitude 6.7M, Depth:191km) in Russia 28/11/2026 13:15 UTC, 2",
+     "t": "Green forest fire notification in Central African Republic, Chad",
      "v": "green",
-     "ts": "2026-11-28 13:26",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579763"
+     "ts": "2026-11-29 16:07",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034153"
     },
     {
-     "t": "Green forest fire notification in Niger, Burkina Faso",
+     "t": "Green forest fire notification in Central African Republic, Chad",
      "v": "green",
-     "ts": "2026-11-28 04:01",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034116"
+     "ts": "2026-11-29 16:07",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034144"
     },
     {
-     "t": "Green forest fire notification in Togo, Benin, Burkina Faso",
+     "t": "Green forest fire notification in Ethiopia, South Sudan",
      "v": "green",
-     "ts": "2026-11-28 20:01",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034133"
+     "ts": "2026-11-29 04:03",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034130"
     },
     {
-     "t": "Green flood alert in Slovenia",
+     "t": "Green forest fire notification in Ethiopia, South Sudan",
      "v": "green",
-     "ts": "2026-11-28 09:35",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104304"
+     "ts": "2026-11-29 04:03",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034134"
     },
     {
      "t": "Green forest fire notification in Cameroon",
      "v": "green",
-     "ts": "2026-11-28 20:12",
+     "ts": "2026-11-29 16:18",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034155"
+    },
+    {
+     "t": "Green forest fire notification in Ethiopia, South Sudan",
+     "v": "green",
+     "ts": "2026-11-29 04:03",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034135"
+    },
+    {
+     "t": "Green forest fire notification in Central African Republic, Chad",
+     "v": "green",
+     "ts": "2026-11-29 16:07",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034147"
+    },
+    {
+     "t": "Green forest fire notification in Cameroon",
+     "v": "green",
+     "ts": "2026-11-29 16:18",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034136"
+    },
+    {
+     "t": "Green forest fire notification in Cameroon",
+     "v": "green",
+     "ts": "2026-11-29 16:18",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034138"
     },
     {
-     "t": "Green forest fire notification in Cameroon",
+     "t": "Green forest fire notification in Nigeria",
      "v": "green",
-     "ts": "2026-11-28 20:12",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034136"
+     "ts": "2026-11-29 20:38",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034137"
     }
    ],
    "kp": [
     {
-     "t": "Kp 4.67 峰值（当日 8 个时段）",
-     "v": 4.67,
-     "ts": "2026-11-28",
+     "t": "Kp 3.67 峰值（当日 8 个时段）",
+     "v": 3.67,
+     "ts": "2026-11-29",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
     }
    ]
   }
  },
  "epidemic": {
-  "index": 47.3,
-  "z": -0.09,
+  "index": 44.9,
+  "z": -0.16,
   "components": [
    {
     "key": "who_don",
@@ -2327,7 +2351,7 @@
     "value": 0.0,
     "carry": 0.01,
     "z": -0.06,
-    "score": 48.2,
+    "score": 48.3,
     "available": true
    },
    {
@@ -2335,28 +2359,28 @@
     "label": "政策信号",
     "weight": 0.3,
     "value": 0.0,
-    "carry": 0.41,
-    "z": -0.26,
-    "score": 42.1,
+    "carry": 0.37,
+    "z": -0.33,
+    "score": 39.7,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.43,
-    "carry": 0.9,
-    "z": 0.04,
-    "score": 51.4,
+    "value": 0.0,
+    "carry": 0.81,
+    "z": -0.14,
+    "score": 45.7,
     "available": true
    }
   ],
-  "history_days": 26,
+  "history_days": 27,
   "components_ok": 3,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 12,
+   "active_days": 11,
    "last_seen": "2026-11-28",
    "ongoing": true
   },
@@ -2365,12 +2389,12 @@
   }
  },
  "doom": {
-  "index": 58.2,
-  "z": 0.2,
+  "index": 60.3,
+  "z": 0.25,
   "parts": {
-   "military": 0.3,
-   "hazard": -0.22,
-   "epidemic": -0.06
+   "military": 0.38,
+   "hazard": -0.24,
+   "epidemic": -0.12
   },
   "resonance": 0,
   "partial": false,
@@ -2407,14 +2431,14 @@
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 143,
-   "items": 21750,
+   "files": 144,
+   "items": 21925,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 24,
+   "items": 26,
    "error": "",
    "undated": 0
   },
@@ -2428,7 +2452,7 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 31,
+   "items": 32,
    "error": "",
    "undated": 0
   },
@@ -2484,38 +2508,38 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 9,
+   "items": 8,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 106,
+   "items": 105,
    "error": ""
   },
   {
    "source": "fred:DCOILWTICO",
    "ok": true,
-   "items": 102,
+   "items": 101,
    "error": ""
   },
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 106,
+   "items": 105,
    "error": ""
   },
   {
    "source": "fred:DTWEXBGS",
    "ok": true,
-   "items": 98,
+   "items": 97,
    "error": ""
   },
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 101,
+   "items": 100,
    "error": ""
   },
   {
@@ -2551,7 +2575,7 @@
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 20,
+   "items": 13,
    "error": ""
   },
   {
@@ -2563,7 +2587,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 7,
+   "items": 11,
    "error": ""
   },
   {
@@ -2581,7 +2605,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 12164,
+   "items": 8944,
    "error": ""
   },
   {
