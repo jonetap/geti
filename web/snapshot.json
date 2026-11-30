@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-11-30T00:10:32+00:00",
+ "generated_at": "2026-11-30T08:16:45+00:00",
  "date": "2026-11-29",
  "geti": 65.3,
  "delta_z": 0.53,
@@ -245,23 +245,128 @@
  ],
  "events": [
   {
-   "id": "553d5b603e4b",
-   "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
-   "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+   "id": "db3957ab1b05",
+   "title": "China looks set to unveil J-10CSE twin-seat export fighter at Zhuhai air show",
+   "url": "https://www.scmp.com/news/china/military/article/3376268/china-looks-set-unveil-j-10cse-twin-seat-export-fighter-zhuhai-air-show",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "scmp"
    ],
-   "published": "2026-11-29T20:17:47+00:00",
-   "note": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+   "published": "2026-11-30T07:02:11+00:00",
+   "note": "China appears to be expanding its combat aircraft export offering with a new twin-seat version of its advanced J-10 fighter, as Beijing seeks to build on the jet’s growing internat",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "b709484ea8de",
+   "title": "Pakistan police hunt gunmen after 11 miners killed in Balochistan amid rising militancy",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3376259/pakistan-police-hunt-gunmen-after-11-miners-killed-balochistan-amid-rising-militancy",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-30T06:16:01+00:00",
+   "note": "Gunmen in Pakistan’s southwest abducted and killed 11 coal miners on Sunday, a police official said, during a wave of militancy in the area on the country’s frontier with Afghanist",
    "region": "SOUTH_ASIA"
   },
   {
+   "id": "48e766a52c48",
+   "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+   "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-11-30T05:00:30+00:00",
+   "note": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US a",
+   "region": "AFRICA"
+  },
+  {
+   "id": "3cf67872d866",
+   "title": "Hong Kong taxi driver who stopped to help motorcyclist killed by second onrushing cab",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3376244/hong-kong-taxi-driver-who-stopped-help-motorcyclist-killed-second-oncoming-cab",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-30T04:41:11+00:00",
+   "note": "A Hong Kong taxi driver who stopped to help an injured motorcyclist in Wong Tai Sin on Monday morning was killed after being struck by a second oncoming cab. The fatal accident occ",
+   "region": "OTHER"
+  },
+  {
+   "id": "d6db5be00da1",
+   "title": "After a brutal killing, East Timor confronts its gender violence crisis",
+   "url": "https://www.scmp.com/week-asia/people/article/3376217/after-brutal-killing-east-timor-confronts-its-gender-violence-crisis",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-30T04:00:16+00:00",
+   "note": "A proposed bill in East Timor to combat violence against women following the stabbing death of an 18-year-old university student, allegedly by her boyfriend, could be undermined by",
+   "region": "OTHER"
+  },
+  {
+   "id": "91d429c84c34",
+   "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
+   "url": "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-11-30T03:51:47+00:00",
+   "note": "Ebola has killed 6,025 people in the Democratic Republic of Congo since its worst outbreak began just over six months ago, according to official figures reviewed by AFP on Sunday. ",
+   "region": "AFRICA"
+  },
+  {
+   "id": "bc0ecdbb401c",
+   "title": "Israel to seek death penalty for Palestinian in first case under new law",
+   "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-11-30T02:04:11+00:00",
+   "note": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "39c910a022d1",
+   "title": "What lies behind the recent slew of data hacks in Hong Kong, and how to combat them?",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3376205/hackers-have-ai-does-hong-kongs-privacy-law-have-teeth",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-30T00:30:12+00:00",
+   "note": "For Hong Kong residents, November proved an alarming month for personal data breaches, marked by a wave of cybersecurity incidents involving both government and private sector orga",
+   "region": "OTHER"
+  },
+  {
    "id": "c1c15ff37666",
-   "title": "Israel says it will seek first death penalty against a Palestinian since amended law",
+   "title": "Israel to seek first death penalty against a Palestinian under amended law",
    "url": "https://www.scmp.com/news/world/middle-east/article/3376207/israel-says-it-will-seek-first-death-penalty-against-palestinian-amended-law",
    "component": "military",
    "severity": 5,
@@ -273,36 +378,6 @@
    "published": "2026-11-29T17:06:39+00:00",
    "note": "The Israeli military prosecution informed the family of an Israeli killed by a Palestinian in September that it was seeking the death penalty for the alleged shooter, the military ",
    "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "c9eb2f03daf0",
-   "title": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
-   "url": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-11-29T16:46:57+00:00",
-   "note": "Israel’s far-right caretaker National Security Minister Ben Gvir on Sunday called a prosecutor’s decision to seek the first death penalty for a Palestinian who killed an Israeli so",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "8a19c387f468",
-   "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
-   "url": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-11-29T15:10:56+00:00",
-   "note": "At least four people have been killed on both sides of the Russia-Ukraine border over the weekend, authorities said on Sunday, as Moscow continues to hammer Ukraine with missiles a",
-   "region": "RUSSIA_CIS"
   },
   {
    "id": "95ea8bd29a47",
@@ -320,27 +395,12 @@
    "region": "EAST_ASIA"
   },
   {
-   "id": "b2747871a3f2",
-   "title": "50 dead following Myanmar weekend air strikes on wedding venue, market",
-   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376190/50-dead-following-myanmar-weekend-air-strikes-wedding-venue-market",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-29T11:38:09+00:00",
-   "note": "The death toll from military air strikes in Myanmar over the weekend rose to about 50, witnesses said on Sunday, a day after bombs hit a wedding venue and market in the war-ravaged",
-   "region": "OTHER"
-  },
-  {
    "id": "17d67e0492e0",
    "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
    "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "guardian"
@@ -348,51 +408,6 @@
    "published": "2026-11-29T04:00:04+00:00",
    "note": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the ",
    "region": "OTHER"
-  },
-  {
-   "id": "8a5bb58684cf",
-   "title": "日本长崎篡改“南京大屠杀”展陈表述引发不满",
-   "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739447.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.19,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-11-28T13:57:05+00:00",
-   "note": "据日本方面消息，日本长崎市27日召开长崎原子弹爆炸资料馆运营审议会，公布了展陈解说文本方案，其中，竟然将有关南京大屠杀的解说文案改为所谓“杀害大量平民和俘虏的南京事件”。",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "b2d77b8b20e3",
-   "title": "阿富汗东部一学校附近发生爆炸致10死110伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739414.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.19,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-11-28T13:02:38+00:00",
-   "note": "中新社北京11月28日电 喀布尔消息：当地时间28日，阿富汗东部库纳尔省一所中学附近发生爆炸，造成至少10人死亡、110余人受伤。",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "3b696cfac5fe",
-   "title": "阿富汗一中学附近爆炸致10死110伤 疑涉及人为疏忽",
-   "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739368.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.19,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-11-28T11:57:21+00:00",
-   "note": "中新网11月28日电 据英国广播公司(BBC)最新报道，阿富汗内政部表示，东部库纳尔省一所中学附近28日发生爆炸，已造成至少10人死亡、110人受伤。",
-   "region": "SOUTH_ASIA"
   },
   {
    "id": "3fd8bad9d8f8",
@@ -470,21 +485,6 @@
    "region": "OTHER"
   },
   {
-   "id": "afe0c3604425",
-   "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-11-28T14:10:01+00:00",
-   "note": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-   "region": "SOUTH_ASIA"
-  },
-  {
    "id": "bb77b5dc8e0b",
    "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
    "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
@@ -500,182 +500,182 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "2e1e3662eb9f",
-   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-11-28T10:34:58+00:00",
-   "note": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "ebe12e126c76",
-   "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
-   "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
-   "component": "narrative",
+   "id": "f99ca840829f",
+   "title": "外交部：所谓中国卫星同恐怖袭击相关的说法纯属捕风捉影",
+   "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740107.shtml",
+   "component": "diplomacy",
    "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-11-29T21:15:54+00:00",
-   "note": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinationa",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "536203c26638",
-   "title": "Houthis say they struck Jeddah port, Saudi gas and military targets",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-29T21:08:43+00:00",
-   "note": "The Houthis on Sunday said they struck the port in Saudi Arabia’s Red Sea city of Jeddah as well as gas and military targets across the kingdom in retaliation for strikes in Yemen.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "3260ec5775a0",
-   "title": "SpaceX rejects Washington Post report Iran used Elon Musk’s Starlink to attack US",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-29T18:18:19+00:00",
-   "note": "SpaceX on Sunday rejected ⁠reporting that Iran used Starlink ⁠satellite internet services in attacks on US forces after the United States and Israel launched strikes against Iran, ",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "e92c10b3bc61",
-   "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
-   "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739782.shtml",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.38,
+   "confidence": 0.64,
    "origins": 1,
    "sources": [
     "chinanews_cn"
    ],
-   "published": "2026-11-29T15:52:04+00:00",
-   "note": "中新网北京11月29日电 (记者 马帅莎)据中国载人航天工程办公室消息，北京时间11月29日23时42分，神舟二十三号载人飞船与空间站组合体成功分离。",
+   "published": "2026-11-30T07:31:54+00:00",
+   "note": "中新网北京11月30日电 (记者 黄钰钦 谢雁冰)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
    "region": "EAST_ASIA"
   },
   {
-   "id": "da8319fdc485",
-   "title": "Philippines urge caution as Russia sways foreigners into army",
-   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376183/philippines-urge-caution-russia-sways-foreigners-army",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-29T09:24:52+00:00",
-   "note": "The Philippine government said on Sunday it is searching for about 30 of its citizens that one senator alleged were “tricked” into joining the Russian military. Senator Raffy Tulfo",
-   "region": "EUROPE"
-  },
-  {
-   "id": "8ef209d5953d",
-   "title": "2 dead in Bangladesh unrest after Hasina announces she will end exile",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3376204/2-dead-bangladesh-unrest-after-hasina-announces-she-will-end-exile",
-   "component": "narrative",
-   "severity": 3,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-11-29T15:06:03+00:00",
-   "note": "Bangladeshi ruling party supporters have clashed with the supporters of a deposed former prime minister, leaving two people dead and scores injured, as the country’s political tens",
-   "region": "SOUTH_ASIA"
-  }
- ],
- "breaking": [
-  {
-   "id": "ebe12e126c76",
-   "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
-   "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
+   "id": "37e31590fd4f",
+   "title": "韩国一中学发生持刀伤人事件 1人心脏骤停",
+   "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740060.shtml",
    "component": "narrative",
    "severity": 4,
-   "confidence": 0.56,
+   "confidence": 0.64,
    "origins": 1,
    "sources": [
-    "france24"
+    "chinanews"
    ],
-   "published": "2026-11-29T21:15:54+00:00",
-   "note": "Israel’s caretaker government on Sunday announced it had given the go-ahead to a pilot deployment of the International Stabilization Force (ISF) in the Gaza Strip. The multinationa",
-   "region": "MIDDLE_EAST"
+   "published": "2026-11-30T06:26:10+00:00",
+   "note": "中新网首尔11月30日电 (金旭 陈艺玲)当地时间30日上午，韩国世宗市一所中学发生持刀伤人事件，造成包括袭击者在内的3人受伤，其中1名受伤学校行政人员处于心脏骤停状态。",
+   "region": "EAST_ASIA"
   },
   {
-   "id": "536203c26638",
-   "title": "Houthis say they struck Jeddah port, Saudi gas and military targets",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
-   "component": "military",
+   "id": "2d9738d37339",
+   "title": "韩国一中学发生持刀袭击事件：校外人员闯入办公室行凶致3人受伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739945.shtml",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-11-30T02:53:31+00:00",
+   "note": "中新网11月30日电 据韩联社报道，韩国世宗市一所中学当地时间30日上午发生持刀袭击事件，一名校外人员闯入学校行政办公室并持凶器袭击校内人员，造成3人受伤。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "3a677f7de657",
+   "title": "Taiwan local elections, Chinese engineers defy Hormuz blockade: 5 weekend reads you missed",
+   "url": "https://www.scmp.com/news/world/article/3376239/taiwan-local-elections-chinese-engineers-defy-hormuz-blockade-5-weekend-reads-you-missed",
+   "component": "internal",
    "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-11-29T21:08:43+00:00",
-   "note": "The Houthis on Sunday said they struck the port in Saudi Arabia’s Red Sea city of Jeddah as well as gas and military targets across the kingdom in retaliation for strikes in Yemen.",
-   "region": "MIDDLE_EAST"
+   "published": "2026-11-30T04:45:09+00:00",
+   "note": "We have put together stories from our coverage last weekend to help you stay informed about news across Asia and beyond. If you would like to see more of our reporting, please cons",
+   "region": "EAST_ASIA"
   },
   {
-   "id": "553d5b603e4b",
-   "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
-   "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
+   "id": "a9c37a5600cd",
+   "title": "Indonesians demand justice after teen dies in alleged bullying attack",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
+   "component": "internal",
+   "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-11-29T20:17:47+00:00",
-   "note": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
-   "region": "SOUTH_ASIA"
+   "published": "2026-11-30T03:56:57+00:00",
+   "note": "Protests have erupted in Indonesia after a 17-year-old student died following an alleged assault by four teenage girls.",
+   "region": "OTHER"
   },
   {
-   "id": "3260ec5775a0",
-   "title": "SpaceX rejects Washington Post report Iran used Elon Musk’s Starlink to attack US",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
-   "component": "military",
+   "id": "b848c1c2bc21",
+   "title": "Israel approves international stabilisation force to enter Gaza",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza",
+   "component": "narrative",
    "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-11-29T18:18:19+00:00",
-   "note": "SpaceX on Sunday rejected ⁠reporting that Iran used Starlink ⁠satellite internet services in attacks on US forces after the United States and Israel launched strikes against Iran, ",
+   "published": "2026-11-30T03:52:01+00:00",
+   "note": "Israel’s caretaker government on Sunday approved ⁠the initial deployment of a multinational force to Gaza, but under a narrower ⁠mandate than the one set out in a United Nations Se",
    "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "c4d0cdbd733c",
+   "title": "巴基斯坦出兵增援沙特 “伊斯兰版北约”机制迎来实战检验",
+   "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739820.shtml",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-11-30T00:29:19+00:00",
+   "note": "沙特屡遭胡塞武装袭击，巴基斯坦出兵增援，土耳其尚未派遣部队，“伊斯兰版北约”机制迎来实战检验｜国际早察",
+   "region": "MIDDLE_EAST"
+  }
+ ],
+ "breaking": [
+  {
+   "id": "f99ca840829f",
+   "title": "外交部：所谓中国卫星同恐怖袭击相关的说法纯属捕风捉影",
+   "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740107.shtml",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews_cn"
+   ],
+   "published": "2026-11-30T07:31:54+00:00",
+   "note": "中新网北京11月30日电 (记者 黄钰钦 谢雁冰)中国外交部发言人郭嘉昆11月30日主持例行记者会。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "db3957ab1b05",
+   "title": "China looks set to unveil J-10CSE twin-seat export fighter at Zhuhai air show",
+   "url": "https://www.scmp.com/news/china/military/article/3376268/china-looks-set-unveil-j-10cse-twin-seat-export-fighter-zhuhai-air-show",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-30T07:02:11+00:00",
+   "note": "China appears to be expanding its combat aircraft export offering with a new twin-seat version of its advanced J-10 fighter, as Beijing seeks to build on the jet’s growing internat",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "37e31590fd4f",
+   "title": "韩国一中学发生持刀伤人事件 1人心脏骤停",
+   "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740060.shtml",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-11-30T06:26:10+00:00",
+   "note": "中新网首尔11月30日电 (金旭 陈艺玲)当地时间30日上午，韩国世宗市一所中学发生持刀伤人事件，造成包括袭击者在内的3人受伤，其中1名受伤学校行政人员处于心脏骤停状态。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "b709484ea8de",
+   "title": "Pakistan police hunt gunmen after 11 miners killed in Balochistan amid rising militancy",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3376259/pakistan-police-hunt-gunmen-after-11-miners-killed-balochistan-amid-rising-militancy",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-11-30T06:16:01+00:00",
+   "note": "Gunmen in Pakistan’s southwest abducted and killed 11 coal miners on Sunday, a police official said, during a wave of militancy in the area on the country’s frontier with Afghanist",
+   "region": "SOUTH_ASIA"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 22159,
-  "gdelt_events": 21925,
+  "items": 21767,
+  "gdelt_events": 21530,
   "mode": "live",
   "data_through": "2026-11-29",
-  "clusters": 229,
-  "origins": 232,
+  "clusters": 227,
+  "origins": 229,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1223,6 +1223,38 @@
   "notable": [
    {
     "kind": "judicial",
+    "title": "中国农业发展银行北京市分行副行长马瑜接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740084.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-11-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "利比亚查获约10.5万粒精神类药物",
+    "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739916.shtml",
+    "country": "CN",
+    "source": "chinanews",
+    "when": "2026-11-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "韩国已故“满分学霸”涉嫌AI作弊 警方扣押手机展开调查",
+    "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739898.shtml",
+    "country": "KR",
+    "source": "chinanews",
+    "when": "2026-11-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+    "url": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+    "country": "",
+    "source": "guardian",
+    "when": "2026-11-30"
+   },
+   {
+    "kind": "judicial",
     "title": "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁",
     "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739779.shtml",
     "country": "FR",
@@ -1238,12 +1270,12 @@
     "when": "2026-11-29"
    }
   ],
-  "notable_total": 2,
+  "notable_total": 6,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 2
+   "notable": 6
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2135,14 +2167,14 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 40.2,
+  "index": 40.3,
   "z": -0.32,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 8.68,
+    "value": 8.69,
     "carry": 9.12,
     "z": -0.02,
     "score": 49.3,
@@ -2231,16 +2263,16 @@
      "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue8s"
     },
     {
+     "t": "104 km ENE of Georgetown, Saint Helena",
+     "v": 5.0,
+     "ts": "2026-11-29T21:48+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued7"
+    },
+    {
      "t": "36 km WNW of Naha, Japan",
      "v": 5.0,
      "ts": "2026-11-29T04:17+00:00",
      "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue97"
-    },
-    {
-     "t": "105 km ENE of Georgetown, Saint Helena",
-     "v": 4.9,
-     "ts": "2026-11-29T21:48+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued7"
     },
     {
      "t": "182 km NW of Tobelo, Indonesia",
@@ -2273,12 +2305,6 @@
      "t": "Green forest fire notification in Central African Republic, Chad",
      "v": "green",
      "ts": "2026-11-29 16:07",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034153"
-    },
-    {
-     "t": "Green forest fire notification in Central African Republic, Chad",
-     "v": "green",
-     "ts": "2026-11-29 16:07",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034144"
     },
     {
@@ -2288,16 +2314,16 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034130"
     },
     {
+     "t": "Green forest fire notification in Central African Republic, Chad",
+     "v": "green",
+     "ts": "2026-11-29 16:07",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034153"
+    },
+    {
      "t": "Green forest fire notification in Ethiopia, South Sudan",
      "v": "green",
      "ts": "2026-11-29 04:03",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034134"
-    },
-    {
-     "t": "Green forest fire notification in Cameroon",
-     "v": "green",
-     "ts": "2026-11-29 16:18",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034155"
     },
     {
      "t": "Green forest fire notification in Ethiopia, South Sudan",
@@ -2310,24 +2336,6 @@
      "v": "green",
      "ts": "2026-11-29 16:07",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034147"
-    },
-    {
-     "t": "Green forest fire notification in Cameroon",
-     "v": "green",
-     "ts": "2026-11-29 16:18",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034136"
-    },
-    {
-     "t": "Green forest fire notification in Cameroon",
-     "v": "green",
-     "ts": "2026-11-29 16:18",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034138"
-    },
-    {
-     "t": "Green forest fire notification in Nigeria",
-     "v": "green",
-     "ts": "2026-11-29 20:38",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034137"
     }
    ],
    "kp": [
@@ -2341,8 +2349,8 @@
   }
  },
  "epidemic": {
-  "index": 44.9,
-  "z": -0.16,
+  "index": 45.7,
+  "z": -0.14,
   "components": [
    {
     "key": "who_don",
@@ -2368,10 +2376,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.0,
-    "carry": 0.81,
-    "z": -0.14,
-    "score": 45.7,
+    "value": 0.42,
+    "carry": 0.85,
+    "z": -0.05,
+    "score": 48.3,
     "available": true
    }
   ],
@@ -2380,8 +2388,8 @@
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 11,
-   "last_seen": "2026-11-28",
+   "active_days": 12,
+   "last_seen": "2026-11-29",
    "ongoing": true
   },
   "evidence": {
@@ -2389,12 +2397,12 @@
   }
  },
  "doom": {
-  "index": 60.3,
+  "index": 60.4,
   "z": 0.25,
   "parts": {
    "military": 0.38,
    "hazard": -0.24,
-   "epidemic": -0.12
+   "epidemic": -0.1
   },
   "resonance": 0,
   "partial": false,
@@ -2432,13 +2440,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 21925,
+   "items": 21530,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 26,
+   "items": 23,
    "error": "",
    "undated": 0
   },
@@ -2452,14 +2460,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 32,
+   "items": 35,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "error": "",
    "undated": 0
   },
@@ -2508,7 +2516,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 8,
+   "items": 12,
    "error": "",
    "undated": 0
   },
@@ -2587,7 +2595,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 11,
+   "items": 7,
    "error": ""
   },
   {
@@ -2605,7 +2613,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 8944,
+   "items": 6156,
    "error": ""
   },
   {

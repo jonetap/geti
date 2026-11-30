@@ -25,7 +25,7 @@
 {"r":"epidemic","c":"coverage","d":"2026-11-26","v":0.4}
 {"r":"epidemic","c":"coverage","d":"2026-11-27","v":2.05}
 {"r":"epidemic","c":"coverage","d":"2026-11-28","v":0.43}
-{"r":"epidemic","c":"coverage","d":"2026-11-29","v":0.0}
+{"r":"epidemic","c":"coverage","d":"2026-11-29","v":0.42}
 {"r":"epidemic","c":"policy","d":"2026-11-02","v":0.0}
 {"r":"epidemic","c":"policy","d":"2026-11-03","v":0.0}
 {"r":"epidemic","c":"policy","d":"2026-11-04","v":0.0}
@@ -165,7 +165,7 @@
 {"r":"hazard","c":"quake_energy","d":"2026-11-26","v":8.883}
 {"r":"hazard","c":"quake_energy","d":"2026-11-27","v":8.155}
 {"r":"hazard","c":"quake_energy","d":"2026-11-28","v":10.075}
-{"r":"hazard","c":"quake_energy","d":"2026-11-29","v":8.678}
+{"r":"hazard","c":"quake_energy","d":"2026-11-29","v":8.686}
 {"r":"hazard","c":"quake_max","d":"2026-11-02","v":5.3}
 {"r":"hazard","c":"quake_max","d":"2026-11-03","v":5.4}
 {"r":"hazard","c":"quake_max","d":"2026-11-04","v":5.0}
