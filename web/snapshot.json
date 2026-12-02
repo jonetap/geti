@@ -1,182 +1,182 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-01T16:02:12+00:00",
- "date": "2026-11-30",
- "geti": 60.7,
- "delta_z": 0.05,
- "delta_pts": -4.7,
+ "generated_at": "2026-12-02T15:06:55+00:00",
+ "date": "2026-12-01",
+ "geti": 65.7,
+ "delta_z": 0.66,
+ "delta_pts": 5.0,
  "confidence": 0.98,
  "history_days": 120,
  "driver_region": "SOUTH_ASIA",
  "driver_label": "南亚",
  "regions": [
   {
+   "code": "SOUTH_ASIA",
+   "label": "南亚",
+   "score": 76.9,
+   "delta": 8.9,
+   "excluded": false,
+   "drivers": [
+    [
+     "military",
+     1.28
+    ],
+    [
+     "diplomacy",
+     1.27
+    ]
+   ]
+  },
+  {
    "code": "OTHER",
    "label": "其他",
-   "score": 71.6,
-   "delta": -1.7,
+   "score": 74.7,
+   "delta": 3.1,
    "excluded": true,
    "drivers": [
     [
      "military",
-     1.14
-    ],
-    [
-     "physical",
-     0.79
-    ]
-   ]
-  },
-  {
-   "code": "SOUTH_ASIA",
-   "label": "南亚",
-   "score": 68.0,
-   "delta": -8.0,
-   "excluded": false,
-   "drivers": [
-    [
-     "physical",
-     1.09
+     1.36
     ],
     [
      "diplomacy",
-     0.89
-    ]
-   ]
-  },
-  {
-   "code": "MIDDLE_EAST",
-   "label": "中东",
-   "score": 62.4,
-   "delta": -8.1,
-   "excluded": false,
-   "drivers": [
-    [
-     "military",
-     0.94
-    ],
-    [
-     "diplomacy",
-     0.64
+     1.34
     ]
    ]
   },
   {
    "code": "NORTH_AMERICA",
    "label": "北美",
-   "score": 61.7,
-   "delta": -8.4,
+   "score": 74.2,
+   "delta": 12.5,
    "excluded": false,
    "drivers": [
     [
      "military",
-     0.87
+     1.26
     ],
     [
-     "internal",
-     0.37
+     "diplomacy",
+     1.26
+    ]
+   ]
+  },
+  {
+   "code": "MIDDLE_EAST",
+   "label": "中东",
+   "score": 73.1,
+   "delta": 10.6,
+   "excluded": false,
+   "drivers": [
+    [
+     "military",
+     1.38
+    ],
+    [
+     "diplomacy",
+     1.19
     ]
    ]
   },
   {
    "code": "EAST_ASIA",
    "label": "东亚",
-   "score": 57.4,
-   "delta": -8.1,
+   "score": 72.5,
+   "delta": 15.1,
    "excluded": false,
    "drivers": [
     [
      "physical",
-     1.44
+     1.26
     ],
     [
-     "economy",
-     -0.32
-    ]
-   ]
-  },
-  {
-   "code": "RUSSIA_CIS",
-   "label": "俄与独联体",
-   "score": 55.5,
-   "delta": -8.1,
-   "excluded": false,
-   "drivers": [
-    [
-     "military",
-     0.72
-    ],
-    [
-     "economy",
-     -0.33
-    ]
-   ]
-  },
-  {
-   "code": "OCEANIA",
-   "label": "大洋洲",
-   "score": 55.2,
-   "delta": -3.8,
-   "excluded": false,
-   "drivers": [
-    [
-     "internal",
-     0.68
-    ],
-    [
-     "military",
-     0.18
-    ]
-   ]
-  },
-  {
-   "code": "LATAM",
-   "label": "拉美",
-   "score": 55.1,
-   "delta": 6.7,
-   "excluded": false,
-   "drivers": [
-    [
-     "military",
-     0.59
-    ],
-    [
-     "internal",
-     0.15
+     "diplomacy",
+     0.91
     ]
    ]
   },
   {
    "code": "EUROPE",
    "label": "欧洲",
-   "score": 52.4,
-   "delta": -12.7,
+   "score": 67.3,
+   "delta": 14.9,
    "excluded": false,
    "drivers": [
     [
-     "physical",
-     -0.59
+     "military",
+     1.2
     ],
     [
      "diplomacy",
-     0.57
+     1.11
     ]
    ]
   },
   {
    "code": "AFRICA",
    "label": "非洲",
-   "score": 45.5,
-   "delta": -23.4,
+   "score": 64.4,
+   "delta": 18.9,
    "excluded": false,
    "drivers": [
     [
-     "internal",
-     0.86
+     "diplomacy",
+     1.01
     ],
     [
      "military",
-     -0.43
+     0.86
+    ]
+   ]
+  },
+  {
+   "code": "OCEANIA",
+   "label": "大洋洲",
+   "score": 63.0,
+   "delta": 7.8,
+   "excluded": false,
+   "drivers": [
+    [
+     "military",
+     0.79
+    ],
+    [
+     "diplomacy",
+     0.78
+    ]
+   ]
+  },
+  {
+   "code": "RUSSIA_CIS",
+   "label": "俄与独联体",
+   "score": 62.2,
+   "delta": 6.8,
+   "excluded": false,
+   "drivers": [
+    [
+     "military",
+     1.11
+    ],
+    [
+     "diplomacy",
+     0.84
+    ]
+   ]
+  },
+  {
+   "code": "LATAM",
+   "label": "拉美",
+   "score": 51.0,
+   "delta": -4.1,
+   "excluded": false,
+   "drivers": [
+    [
+     "diplomacy",
+     0.33
+    ],
+    [
+     "internal",
+     -0.3
     ]
    ]
   }
@@ -188,9 +188,9 @@
    "weight": 0.26,
    "effective_weight": 0.26,
    "available": true,
-   "z": 0.8,
-   "score": 73.0,
-   "contrib": 0.327
+   "z": 1.28,
+   "score": 83.2,
+   "contrib": 0.343
   },
   {
    "key": "physical",
@@ -198,9 +198,9 @@
    "weight": 0.22,
    "effective_weight": 0.22,
    "available": true,
-   "z": 1.09,
-   "score": 79.6,
-   "contrib": 0.377
+   "z": 0.99,
+   "score": 77.4,
+   "contrib": 0.223
   },
   {
    "key": "diplomacy",
@@ -208,9 +208,9 @@
    "weight": 0.18,
    "effective_weight": 0.18,
    "available": true,
-   "z": 0.89,
-   "score": 75.3,
-   "contrib": 0.253
+   "z": 1.27,
+   "score": 83.1,
+   "contrib": 0.236
   },
   {
    "key": "economy",
@@ -218,9 +218,9 @@
    "weight": 0.15,
    "effective_weight": 0.15,
    "available": true,
-   "z": -0.03,
-   "score": 49.2,
-   "contrib": -0.006
+   "z": 0.95,
+   "score": 76.5,
+   "contrib": 0.146
   },
   {
    "key": "internal",
@@ -228,9 +228,9 @@
    "weight": 0.11,
    "effective_weight": 0.11,
    "available": true,
-   "z": -0.1,
-   "score": 46.8,
-   "contrib": -0.018
+   "z": 0.42,
+   "score": 62.9,
+   "contrib": 0.048
   },
   {
    "key": "narrative",
@@ -238,91 +238,92 @@
    "weight": 0.08,
    "effective_weight": 0.08,
    "available": true,
-   "z": 0.16,
-   "score": 54.9,
-   "contrib": 0.02
+   "z": -0.05,
+   "score": 48.4,
+   "contrib": -0.004
   }
  ],
  "events": [
   {
-   "id": "21ac28e41b41",
-   "title": "俄军空袭基辅 致4人死亡32人受伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740915.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-01T13:14:29+00:00",
-   "note": "中新社北京12月1日电 基辅消息：当地时间12月1日，俄军对乌克兰首都基辅市发动导弹和无人机袭击，造成4人死亡、32人受伤，基辅市横跨第聂伯河的桥梁一度临时关闭。",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "8fe05d6d0a99",
-   "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – Europe live",
-   "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-01T15:43:27+00:00",
-   "note": "Russia has launched a wave of deadly missile attacks on Ukrainian cities UK ambassador’s Kyiv residence damaged amid Russian strikes Rutte claims that Russia is “not doing well” in",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "3dbb3f7c8133",
-   "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
-   "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
+   "id": "1750a9861859",
+   "title": "At least 100 dead as migrant boat attempts crossing to Europe from Senegal",
+   "url": "https://www.france24.com/en/africa/20261202-at-least-100-dead-as-migrant-boat-attempts-crossing-to-europe-from-senegal",
    "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-01T13:41:44+00:00",
-   "note": "Senegalese boat en route to Spain capsizes near Mauritania.",
-   "region": "OTHER"
-  },
-  {
-   "id": "a1f35b86c439",
-   "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
-   "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-01T12:40:28+00:00",
-   "note": "Another 150 soldiers reported to be injured in attack across border on soil of Yemen’s main sponsor An overnight Houthi missile attack across the Saudi border has reportedly killed",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "e4d050aaa3ae",
-   "title": "Deadly attacks kill dozens of soldiers in Niger",
-   "url": "https://www.france24.com/en/video/20261201-deadly-attacks-kill-dozens-of-soldiers-in-niger",
-   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "france24"
    ],
-   "published": "2026-12-01T12:09:14+00:00",
-   "note": "Niger's military has seen dozens of soldiers killed in recent days in extremist attacks across the country. Although the fight against terrorism in the country has seen some recent",
-   "region": "OTHER"
+   "published": "2026-12-02T15:04:31+00:00",
+   "note": "A boat carrying migrants from Senegal to Europe capsized off Mauritania, ​killing at least 100 people, the International Organisation for Migration (IOM) reported on Wednesday. A S",
+   "region": "EUROPE"
   },
   {
-   "id": "87e078a1b8a4",
-   "title": "UN group accuses Israel of crimes against humanity in Lebanon",
-   "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+   "id": "03cc81373492",
+   "title": "PLA mounts East China Sea air patrols in response to Japanese ‘provocations’",
+   "url": "https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-02T14:28:20+00:00",
+   "note": "The Chinese military conducted aircraft combat-readiness patrols over the East China Sea, sending a message to Japan about “provocations”, the People’s Liberation Army said on Wedn",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "37b309e851c6",
+   "title": "Lebanon govt hardens stance on Hezbollah despite street protests",
+   "url": "https://www.france24.com/en/video/20261202-lebanon-govt-hardens-stance-on-hezbollah-despite-street-protests",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-02T11:40:16+00:00",
+   "note": "Lebanon's cabinet on Tuesday referred a seizure of explosives belonging to Hezbollah to an exceptional judicial body, as the Iran-backed group condemned a \"decision of discord\" and",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "8e6a3d516a5e",
+   "title": "Lebanon: Hezbollah supporters take to streets over arms court referral",
+   "url": "https://www.france24.com/en/video/20261202-lebanon-hezbollah-supporters-take-to-streets-over-arms-court-referral",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24",
+    "france24"
+   ],
+   "published": "2026-12-02T11:06:23+00:00",
+   "note": "Lebanon’s cabinet on Tuesday referred the seizure of Hezbollah explosives to a special judicial body, prompting protests by the Iran-backed group’s supporters who blocked roads aro",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "036f7eb6f319",
+   "title": "Germany rejects call for Nato to shoot down Russian missiles over Ukraine",
+   "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-02T10:40:46+00:00",
+   "note": "Rejection of Polish idea comes as alliances meet in Brussels amid rapidly escalating air war between Moscow and Kyiv Europe live – latest updates Germany has rejected ⁠calls ​for N",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "4ca3bd1d8049",
+   "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
+   "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -330,29 +331,104 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-01T11:33:37+00:00",
-   "note": "Human rights body cites forcible transfer and intentional killing of civilians, as it also accuses Hezbollah of war crimes The UN human rights body has said that it has “reasonable",
+   "published": "2026-12-02T10:00:58+00:00",
+   "note": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians Gaza documentary NAZA to stream on the Guardian for free on 7",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "7f7358859bb8",
-   "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-   "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+   "id": "ab3d0d2fb618",
+   "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
+   "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-02T10:00:29+00:00",
+   "note": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "cb098bbd8aa3",
+   "title": "At least six killed in Russian strike on Ukraine’s Kharkiv",
+   "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-02T09:08:20+00:00",
+   "note": "Russia also shot down 852 Ukrainian drones overnight, in one of Kyiv's biggest assaults in the nearly five-year war.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "712037d66426",
+   "title": "黎巴嫩内阁将涉真主党案移交司法委员会引真主党支持者抗议",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741257.shtml",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-02T04:53:16+00:00",
+   "note": "中新社北京12月2日电 贝鲁特消息：黎巴嫩内阁当地时间1日决定将一起涉及黎真主党的爆炸物运输案移交司法委员会审理，此举引发真主党支持者抗议。多家外媒称，一名黎巴嫩士兵在抗议活动中死亡。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "ea74160ccdb1",
+   "title": "6 killed in Indonesia’s Papua after arson attacks, clashes in Jayapura",
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376566/six-killed-indonesias-papua-after-arson-attacks-clashes-jayapura",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "bbc"
+    "scmp"
    ],
-   "published": "2026-12-01T09:58:55+00:00",
-   "note": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
+   "published": "2026-12-02T08:53:12+00:00",
+   "note": "Six people were killed ⁠after unidentified attackers torched ⁠dozens of buildings in Indonesia’s ⁠restive Papua region on Wednesday, police said, as tensions simmered around the an",
    "region": "OTHER"
   },
   {
-   "id": "0d23fd8e1ff2",
-   "title": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
-   "url": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
+   "id": "a81937f105b3",
+   "title": "Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv",
+   "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-02T08:19:26+00:00",
+   "note": "A massive Ukrainian attack killed at least three people in the Russian border region of Bryansk overnight when a drone hit a civilian vehicle, authorities said Wednesday. In Ukrain",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "826084c14e72",
+   "title": "A teen was beaten to death in Indonesia. Vigilante mobs followed",
+   "url": "https://www.scmp.com/week-asia/health-environment/article/3376539/teen-was-beaten-death-indonesia-vigilante-mobs-followed",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-02T06:35:42+00:00",
+   "note": "The killing of a teenage girl in Indonesia – and the mob violence that followed – has plunged the country’s police force into crisis, with the case raising questions about public t",
+   "region": "OTHER"
+  },
+  {
+   "id": "df2e0d1642be",
+   "title": "The hospital bombed in a ceasefire – podcast",
+   "url": "https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast",
    "component": "military",
    "severity": 5,
    "confidence": 0.34,
@@ -360,59 +436,29 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-01T09:00:18+00:00",
-   "note": "Education reduced to informal lessons in tents exposed to unexploded bombs, missiles, military attacks and disease, with 327 children killed during ‘ceasefire’, says B’Tselem Israe",
+   "published": "2026-12-02T03:00:18+00:00",
+   "note": "General director Ahmed al-Fara and volunteer surgeon Goher Rahbour talk about the devastating impact of an Israeli airstrike on Nasser hospital in southern Gaza It was the early ho",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "6ba338ad9740",
-   "title": "Privacy advocates raise alarm as Bunnings announces national rollout of facial recognition technology",
-   "url": "https://www.theguardian.com/technology/2026/dec/01/bunnings-shoppers-to-be-scanned-with-facial-recognition-technology-in-national-rollout",
+   "id": "b2647a5dfe7c",
+   "title": "尼日利亚中部多地发生武装袭击 至少52人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741448.shtml",
    "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
+   "severity": 4,
+   "confidence": 0.64,
    "origins": 1,
    "sources": [
-    "guardian"
+    "chinanews"
    ],
-   "published": "2026-12-01T06:31:33+00:00",
-   "note": "‘Biometric templates’ of faces will be checked against a watchlist of people linked to antisocial behaviour at Australia’s largest hardware retailer Get our breaking news email , f",
-   "region": "OCEANIA"
+   "published": "2026-12-02T10:31:10+00:00",
+   "note": "中新社北京12月2日电 阿布贾消息：当地时间11月30日至12月1日，尼日利亚中部尼日尔州多地遭武装人员袭击，造成至少52人死亡。",
+   "region": "EAST_ASIA"
   },
   {
-   "id": "00bf80bd4707",
-   "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
-   "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-30T12:03:53+00:00",
-   "note": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague Rodrigo Duterte has become the first Asian leader to go on trial at the ",
-   "region": "OTHER"
-  },
-  {
-   "id": "48e766a52c48",
-   "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
-   "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-11-30T05:00:30+00:00",
-   "note": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US a",
-   "region": "AFRICA"
-  },
-  {
-   "id": "289acbbe78ad",
-   "title": "ICC urged to prosecute Trump and Rubio for complicity in Israel’s crimes in Gaza",
-   "url": "https://www.theguardian.com/us-news/2026/dec/01/icc-trump-rubio-investigation-israel-gaza",
+   "id": "9afeca953f11",
+   "title": "Burnham accuses Badenoch of ranting, after she claims Labour’s education reforms ‘evil’ – UK politics live",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
    "component": "diplomacy",
    "severity": 4,
    "confidence": 0.56,
@@ -420,44 +466,44 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-01T14:39:05+00:00",
-   "note": "Rights group Dawn also argues that Trump administration’s sanctions against ICC was a ‘campaign to dismantle’ court A US-based rights group has called on the international criminal",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-02T14:38:22+00:00",
+   "note": "PM accuses the Conservatives of building a system ‘for some schools and some children, not all’ Ed Miliband , the foreign secretary, has announced that Britain will be the first Na",
+   "region": "OTHER"
   },
   {
-   "id": "bac63c35576d",
-   "title": "What Palestinians in Gaza say about the ‘stabilisation’ force",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/what-palestinians-in-gaza-say-about-the-stabilisation-force?traffic_source=rss",
-   "component": "military",
+   "id": "8624f08053cf",
+   "title": "‘It’s humiliating’: Common Iranians bear the brunt of US siege",
+   "url": "https://www.aljazeera.com/news/2026/12/2/common-iranians-bear-the-brunt-of-us-siege?traffic_source=rss",
+   "component": "diplomacy",
    "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-01T13:42:27+00:00",
-   "note": "Al Jazeera asked Palestinians in Gaza what they think about the proposed deployment of foreign troops.",
+   "published": "2026-12-02T13:13:54+00:00",
+   "note": "Iranian economy is projected to take more blows, while US sanctions also isolate people, ostensibly to hurt the state.",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "46396173aa11",
-   "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
-   "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine",
-   "component": "military",
+   "id": "b14b2a7a36dc",
+   "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+   "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+   "component": "diplomacy",
    "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "bbc"
    ],
-   "published": "2026-12-01T12:51:01+00:00",
-   "note": "Andy Burnham condemns Moscow’s ‘complete disregard for peace’ after residence hit by shrapnel Europe live – latest updates The UK ambassador’s residence in Kyiv has been damaged by",
-   "region": "RUSSIA_CIS"
+   "published": "2026-12-02T11:20:30+00:00",
+   "note": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
+   "region": "EUROPE"
   },
   {
-   "id": "36622b8a78bd",
-   "title": "Haiti's gangs 'living in fear' as Salvadoran troops step in",
-   "url": "https://www.france24.com/en/tv-shows/the-observers/20261201-haiti-gangs-fear-salvadoran-troops",
+   "id": "40b6aa4d9193",
+   "title": "Pentagon accuses China of testing a space-based weapon",
+   "url": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon",
    "component": "military",
    "severity": 4,
    "confidence": 0.56,
@@ -465,217 +511,172 @@
    "sources": [
     "france24"
    ],
-   "published": "2026-12-01T11:18:57+00:00",
-   "note": "Deployed to Haiti in late October at the initiative of El Salvador's President Nayib Bukele, Salvadoran troops have been welcomed in Port-au-Prince. Residents interviewed by our ed",
-   "region": "LATAM"
+   "published": "2026-12-02T10:48:10+00:00",
+   "note": "The Pentagon on Tuesday said that China had tested a space-based weapon system and argued that space was now broadly recognised as \"a warfighting domain\". The US military in Septem",
+   "region": "EAST_ASIA"
   },
   {
-   "id": "6ea78491ebdd",
-   "title": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
-   "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
-   "component": "military",
+   "id": "930adc4e6227",
+   "title": "US Supreme Court to hear cases against assault weapon bans: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know?traffic_source=rss",
+   "component": "narrative",
    "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-01T11:15:45+00:00",
-   "note": "Strikes occur after President Zelenskyy put cities on high alert, ordered closure of roads and bridges.",
-   "region": "RUSSIA_CIS"
+   "published": "2026-12-02T10:38:46+00:00",
+   "note": "Judges will decide whether bans on semiautomatic rifles violate the Second Amendment.",
+   "region": "OTHER"
   },
   {
-   "id": "db28f8058dea",
-   "title": "韩国江陵发生山火 受灾面积近30公顷",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740414.shtml",
-   "component": "narrative",
+   "id": "bd8fe571545b",
+   "title": "巴基斯坦缉毒部队遭袭致6人身亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741364.shtml",
+   "component": "military",
    "severity": 4,
    "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
    ],
-   "published": "2026-12-01T03:29:15+00:00",
-   "note": "中新社首尔12月1日电 (记者 金旭)韩国江原道江陵市一处山林当地时间12月1日凌晨发生山火，火势借强风迅速蔓延。据估算，山林受灾面积达29.39公顷，相当于约42个足球场。附近居民、大学生等500余人紧急疏散。韩国消防部门发布“国家消防动员令”全力灭火。",
+   "published": "2026-12-02T07:53:40+00:00",
+   "note": "中新网北京12月2日电 伊斯兰堡消息：巴基斯坦媒体2日报道称，日前在该国俾路支省瓦舒克(Washuk)地区的纳格(Nag)一带，一伙武装人员袭击了巴缉毒部队(ANF)的车队，造成6名禁毒执法人员殉职，其中包括两名警官。",
    "region": "EAST_ASIA"
   },
   {
-   "id": "3c5bee7e7a0f",
-   "title": "Troops to Saudi Arabia, outreach to Iran: Pakistan’s ‘calculated risks’",
-   "url": "https://www.scmp.com/week-asia/politics/article/3376399/troops-saudi-arabia-outreach-iran-pakistans-calculated-risks",
+   "id": "3a4ae96cc58b",
+   "title": "外媒：一艘俄罗斯货船在埃及附近海域疑遭袭击后沉没",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741394.shtml",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-02T07:48:52+00:00",
+   "note": "中新网12月2日电 综合外媒报道，“纳帕”号货船所属的保险公司1日表示，该船上月在埃及附近的东地中海海域，从一艘俄罗斯籍货船上救起15名船员。据报道，这艘俄罗斯籍货船遭到小型船只和无人机袭击，疑已沉没。",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "37b9fb80720a",
+   "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 4,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "scmp"
+    "bbc"
    ],
-   "published": "2026-12-01T07:19:09+00:00",
-   "note": "Pakistan’s decision to deploy troops to Saudi Arabia appears to be a calculated attempt to honour its commitments to a long-standing ally while preserving its role as a diplomatic ",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "538aec3e22c1",
-   "title": "Why North Korea expelled Switzerland's diplomats",
-   "url": "https://www.dw.com/en/why-north-korea-expelled-switzerland-s-diplomats/a-80097522?maca=en-rss-en-world-4025-rdf",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-11-30T13:39:00+00:00",
-   "note": "Switzerland reopened its mission in Pyongyang only last month. So why did North Korea suddenly order its diplomats out? The answer lies in sanctions, Ukrainian children and ties wi",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "bdd019506408",
-   "title": "泰国内阁批准延长对最不发达国家免税待遇6年",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-01/10741013.shtml",
-   "component": "economy",
-   "severity": 3,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-01T15:13:47+00:00",
-   "note": "中新社曼谷12月1日电 (王茜 李映民)泰国政府12月1日批准将面向最不发达国家的免进口关税、免配额(DFQF)计划延长6年，实施期限为2027年1月1日至2032年12月31日。",
-   "region": "OTHER"
-  },
-  {
-   "id": "8c77fded7536",
-   "title": "俄方宣布驱逐丹麦驻俄国防武官",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740970.shtml",
-   "component": "diplomacy",
-   "severity": 3,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-01T14:20:00+00:00",
-   "note": "中新社莫斯科12月1日电 俄罗斯外交部12月1日召见丹麦驻俄临时代办，就丹麦日前驱逐俄驻丹麦国防武官提出强烈抗议，并宣布驱逐丹麦驻俄国防武官作为回应。",
+   "published": "2026-12-02T00:23:36+00:00",
+   "note": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "41d714507afc",
-   "title": "US firms use Chinese AI, Jensen Huang’s return, new tariffs: 7 US-China relations reads",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3375816/us-firms-use-chinese-ai-jensen-huangs-return-new-tariffs-7-us-china-relations-reads",
-   "component": "economy",
-   "severity": 3,
-   "confidence": 0.56,
+   "id": "d156aadac843",
+   "title": "黎巴嫩：联合国人权报告指控以色列犯有战争罪和危害人类罪",
+   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143287",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.22,
    "origins": 1,
    "sources": [
-    "scmp"
+    "un_news_zh"
    ],
-   "published": "2026-12-01T14:00:14+00:00",
-   "note": "We have selected seven of the most interesting and important news stories covering US-China relations from the past few weeks. If you would like to see more of our reporting, pleas",
-   "region": "EAST_ASIA"
+   "published": "2026-12-01T12:00:00+00:00",
+   "note": "联合国人权事务高级专员办事处周二发布的一份报告指出，有合理理由相信以色列在2026年3月以来发生的黎巴嫩冲突中犯有战争罪，部分行为可能构成危害人类罪。报告同时指出，真主党针对以色列北部平民实施的定向袭击和滥杀滥伤式袭击也构成战争罪。",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "ee536c2fdd58",
-   "title": "Greta Thunberg warns fascism rising ‘everywhere’ as Swedish far right rally",
-   "url": "https://www.aljazeera.com/news/2026/12/1/greta-thunberg-warns-fascism-rising?traffic_source=rss",
-   "component": "internal",
+   "id": "f944bac5147f",
+   "title": "Albania uses Israeli drones to curb protests",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss",
+   "component": "military",
    "severity": 3,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-01T12:17:40+00:00",
-   "note": "Al Jazeera interviews renowned activist in Stockholm as far-right- and counter-protesters gather.",
-   "region": "OTHER"
-  },
-  {
-   "id": "b450ed367cf2",
-   "title": "UK summons Russian envoy after Kyiv residence damaged in deadly Ukraine attack",
-   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376439/russia-launches-drones-ukraine-zelensky-warns-ballistic-missile-threat",
-   "component": "military",
-   "severity": 3,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-01T09:50:09+00:00",
-   "note": "The UK government on Tuesday summoned the top Russian diplomat in London after a British diplomatic residence in Kyiv was damaged by drone fragments. Foreign Secretary Ed Miliband ",
-   "region": "RUSSIA_CIS"
+   "published": "2026-12-02T14:11:00+00:00",
+   "note": "Albanian police used Israeli drones to tear-gas people during massive anti-government demonstrations over the weekend.",
+   "region": "MIDDLE_EAST"
   }
  ],
  "breaking": [
   {
-   "id": "8fe05d6d0a99",
-   "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – Europe live",
-   "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-01T15:43:27+00:00",
-   "note": "Russia has launched a wave of deadly missile attacks on Ukrainian cities UK ambassador’s Kyiv residence damaged amid Russian strikes Rutte claims that Russia is “not doing well” in",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "289acbbe78ad",
-   "title": "ICC urged to prosecute Trump and Rubio for complicity in Israel’s crimes in Gaza",
-   "url": "https://www.theguardian.com/us-news/2026/dec/01/icc-trump-rubio-investigation-israel-gaza",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-01T14:39:05+00:00",
-   "note": "Rights group Dawn also argues that Trump administration’s sanctions against ICC was a ‘campaign to dismantle’ court A US-based rights group has called on the international criminal",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "bac63c35576d",
-   "title": "What Palestinians in Gaza say about the ‘stabilisation’ force",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/what-palestinians-in-gaza-say-about-the-stabilisation-force?traffic_source=rss",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-01T13:42:27+00:00",
-   "note": "Al Jazeera asked Palestinians in Gaza what they think about the proposed deployment of foreign troops.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "3dbb3f7c8133",
-   "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
-   "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss",
+   "id": "1750a9861859",
+   "title": "At least 100 dead as migrant boat attempts crossing to Europe from Senegal",
+   "url": "https://www.france24.com/en/africa/20261202-at-least-100-dead-as-migrant-boat-attempts-crossing-to-europe-from-senegal",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
+    "france24"
+   ],
+   "published": "2026-12-02T15:04:31+00:00",
+   "note": "A boat carrying migrants from Senegal to Europe capsized off Mauritania, ​killing at least 100 people, the International Organisation for Migration (IOM) reported on Wednesday. A S",
+   "region": "EUROPE"
+  },
+  {
+   "id": "9afeca953f11",
+   "title": "Burnham accuses Badenoch of ranting, after she claims Labour’s education reforms ‘evil’ – UK politics live",
+   "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-02T14:38:22+00:00",
+   "note": "PM accuses the Conservatives of building a system ‘for some schools and some children, not all’ Ed Miliband , the foreign secretary, has announced that Britain will be the first Na",
+   "region": "OTHER"
+  },
+  {
+   "id": "03cc81373492",
+   "title": "PLA mounts East China Sea air patrols in response to Japanese ‘provocations’",
+   "url": "https://www.scmp.com/news/china/military/article/3376620/pla-mounts-east-china-sea-air-patrols-response-japanese-provocations",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-02T14:28:20+00:00",
+   "note": "The Chinese military conducted aircraft combat-readiness patrols over the East China Sea, sending a message to Japan about “provocations”, the People’s Liberation Army said on Wedn",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "8624f08053cf",
+   "title": "‘It’s humiliating’: Common Iranians bear the brunt of US siege",
+   "url": "https://www.aljazeera.com/news/2026/12/2/common-iranians-bear-the-brunt-of-us-siege?traffic_source=rss",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-01T13:41:44+00:00",
-   "note": "Senegalese boat en route to Spain capsizes near Mauritania.",
-   "region": "OTHER"
+   "published": "2026-12-02T13:13:54+00:00",
+   "note": "Iranian economy is projected to take more blows, while US sanctions also isolate people, ostensibly to hurt the state.",
+   "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
-  "sources_ok": 20,
-  "sources_failed": 2,
-  "items": 39245,
-  "gdelt_events": 39002,
+  "sources_ok": 21,
+  "sources_failed": 1,
+  "items": 39870,
+  "gdelt_events": 39617,
   "mode": "live",
-  "data_through": "2026-11-30",
-  "clusters": 238,
-  "origins": 240,
+  "data_through": "2026-12-01",
+  "clusters": 246,
+  "origins": 248,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -693,54 +694,50 @@
   "history_days": 90,
   "components": {
    "military": {
-    "now": 0.79,
+    "now": 1.45,
     "p50": 0.18,
     "p90": 1.17,
-    "ratio": 4.45,
-    "z": 0.8
+    "ratio": 8.21,
+    "z": 1.28
    },
    "physical": {
-    "now": -2.13,
-    "p50": -4.68,
-    "p90": -2.51,
-    "ratio": 0.45,
-    "z": 1.09
+    "now": -2.18,
+    "p50": -4.41,
+    "p90": -2.35,
+    "ratio": 0.49,
+    "z": 0.99
    },
    "diplomacy": {
-    "now": 0.76,
+    "now": 1.28,
     "p50": 0.1,
     "p90": 0.9,
-    "ratio": 7.6,
-    "z": 0.89
+    "ratio": 12.47,
+    "z": 1.27
    },
    "economy": {
-    "now": 0.23,
-    "p50": 0.25,
-    "p90": 2.57,
-    "ratio": 0.94,
-    "z": -0.03
+    "now": 1.05,
+    "p50": 0.23,
+    "p90": 2.36,
+    "ratio": 4.47,
+    "z": 0.95
    },
    "internal": {
-    "now": 0.18,
+    "now": 0.7,
     "p50": 0.27,
     "p90": 2.58,
-    "ratio": 0.68,
-    "z": -0.1
+    "ratio": 2.6,
+    "z": 0.42
    },
    "narrative": {
-    "now": 0.14,
-    "p50": 0.05,
+    "now": 0.03,
+    "p50": 0.06,
     "p90": 0.11,
     "ratio": null,
-    "z": 0.16
+    "z": -0.05
    }
   }
  },
  "series": [
-  {
-   "date": "2026-08-03",
-   "geti": 50.0
-  },
   {
    "date": "2026-08-04",
    "geti": 50.0
@@ -795,67 +792,67 @@
   },
   {
    "date": "2026-08-17",
-   "geti": 45.4
+   "geti": 50.0
   },
   {
    "date": "2026-08-18",
-   "geti": 43.2
+   "geti": 46.4
   },
   {
    "date": "2026-08-19",
-   "geti": 41.0
+   "geti": 42.7
   },
   {
    "date": "2026-08-20",
-   "geti": 44.9
+   "geti": 45.9
   },
   {
    "date": "2026-08-21",
-   "geti": 47.9
+   "geti": 48.2
   },
   {
    "date": "2026-08-22",
-   "geti": 47.3
+   "geti": 47.7
   },
   {
    "date": "2026-08-23",
-   "geti": 42.2
+   "geti": 42.1
   },
   {
    "date": "2026-08-24",
-   "geti": 46.3
+   "geti": 46.0
   },
   {
    "date": "2026-08-25",
-   "geti": 43.9
+   "geti": 43.3
   },
   {
    "date": "2026-08-26",
-   "geti": 40.2
+   "geti": 39.8
   },
   {
    "date": "2026-08-27",
-   "geti": 51.9
+   "geti": 51.8
   },
   {
    "date": "2026-08-28",
-   "geti": 53.7
+   "geti": 53.4
   },
   {
    "date": "2026-08-29",
-   "geti": 55.0
+   "geti": 54.5
   },
   {
    "date": "2026-08-30",
-   "geti": 59.7
+   "geti": 59.4
   },
   {
    "date": "2026-08-31",
-   "geti": 60.4
+   "geti": 60.2
   },
   {
    "date": "2026-09-01",
-   "geti": 54.8
+   "geti": 54.7
   },
   {
    "date": "2026-09-02",
@@ -871,19 +868,19 @@
   },
   {
    "date": "2026-09-05",
-   "geti": 52.3
+   "geti": 52.4
   },
   {
    "date": "2026-09-06",
-   "geti": 51.2
+   "geti": 51.3
   },
   {
    "date": "2026-09-07",
-   "geti": 45.7
+   "geti": 45.8
   },
   {
    "date": "2026-09-08",
-   "geti": 45.4
+   "geti": 45.6
   },
   {
    "date": "2026-09-09",
@@ -895,51 +892,51 @@
   },
   {
    "date": "2026-09-11",
-   "geti": 41.1
+   "geti": 41.2
   },
   {
    "date": "2026-09-12",
-   "geti": 44.7
+   "geti": 44.5
   },
   {
    "date": "2026-09-13",
-   "geti": 46.7
+   "geti": 46.5
   },
   {
    "date": "2026-09-14",
-   "geti": 46.0
+   "geti": 45.9
   },
   {
    "date": "2026-09-15",
-   "geti": 46.7
+   "geti": 46.4
   },
   {
    "date": "2026-09-16",
-   "geti": 47.7
+   "geti": 47.3
   },
   {
    "date": "2026-09-17",
-   "geti": 48.2
+   "geti": 47.8
   },
   {
    "date": "2026-09-18",
-   "geti": 45.5
+   "geti": 45.1
   },
   {
    "date": "2026-09-19",
-   "geti": 49.1
+   "geti": 49.0
   },
   {
    "date": "2026-09-20",
-   "geti": 54.9
+   "geti": 54.8
   },
   {
    "date": "2026-09-21",
-   "geti": 51.5
+   "geti": 51.3
   },
   {
    "date": "2026-09-22",
-   "geti": 49.9
+   "geti": 49.7
   },
   {
    "date": "2026-09-23",
@@ -947,103 +944,103 @@
   },
   {
    "date": "2026-09-24",
-   "geti": 48.8
+   "geti": 48.7
   },
   {
    "date": "2026-09-25",
-   "geti": 46.4
+   "geti": 46.5
   },
   {
    "date": "2026-09-26",
-   "geti": 51.7
+   "geti": 51.8
   },
   {
    "date": "2026-09-27",
-   "geti": 51.3
+   "geti": 51.5
   },
   {
    "date": "2026-09-28",
-   "geti": 49.2
+   "geti": 49.3
   },
   {
    "date": "2026-09-29",
-   "geti": 46.2
+   "geti": 46.4
   },
   {
    "date": "2026-09-30",
-   "geti": 42.4
+   "geti": 42.5
   },
   {
    "date": "2026-10-01",
-   "geti": 38.7
+   "geti": 38.9
   },
   {
    "date": "2026-10-02",
-   "geti": 43.0
+   "geti": 43.3
   },
   {
    "date": "2026-10-03",
-   "geti": 44.2
+   "geti": 44.5
   },
   {
    "date": "2026-10-04",
-   "geti": 42.9
+   "geti": 43.2
   },
   {
    "date": "2026-10-05",
-   "geti": 47.2
+   "geti": 47.6
   },
   {
    "date": "2026-10-06",
-   "geti": 49.4
+   "geti": 49.8
   },
   {
    "date": "2026-10-07",
-   "geti": 48.1
+   "geti": 48.5
   },
   {
    "date": "2026-10-08",
-   "geti": 47.0
+   "geti": 47.4
   },
   {
    "date": "2026-10-09",
-   "geti": 50.2
+   "geti": 50.6
   },
   {
    "date": "2026-10-10",
-   "geti": 55.9
+   "geti": 56.3
   },
   {
    "date": "2026-10-11",
-   "geti": 60.5
+   "geti": 60.9
   },
   {
    "date": "2026-10-12",
-   "geti": 55.6
+   "geti": 56.0
   },
   {
    "date": "2026-10-13",
-   "geti": 55.2
+   "geti": 55.5
   },
   {
    "date": "2026-10-14",
-   "geti": 55.7
+   "geti": 56.0
   },
   {
    "date": "2026-10-15",
-   "geti": 59.5
+   "geti": 59.8
   },
   {
    "date": "2026-10-16",
-   "geti": 59.6
+   "geti": 59.8
   },
   {
    "date": "2026-10-17",
-   "geti": 59.1
+   "geti": 59.2
   },
   {
    "date": "2026-10-18",
-   "geti": 60.4
+   "geti": 60.5
   },
   {
    "date": "2026-10-19",
@@ -1055,39 +1052,39 @@
   },
   {
    "date": "2026-10-21",
-   "geti": 53.3
+   "geti": 53.1
   },
   {
    "date": "2026-10-22",
-   "geti": 52.3
+   "geti": 52.2
   },
   {
    "date": "2026-10-23",
-   "geti": 56.1
+   "geti": 56.0
   },
   {
    "date": "2026-10-24",
-   "geti": 59.2
+   "geti": 59.1
   },
   {
    "date": "2026-10-25",
-   "geti": 64.7
+   "geti": 64.5
   },
   {
    "date": "2026-10-26",
-   "geti": 47.4
+   "geti": 47.3
   },
   {
    "date": "2026-10-27",
-   "geti": 50.4
+   "geti": 50.3
   },
   {
    "date": "2026-10-28",
-   "geti": 50.4
+   "geti": 50.3
   },
   {
    "date": "2026-10-29",
-   "geti": 55.4
+   "geti": 55.3
   },
   {
    "date": "2026-10-30",
@@ -1095,11 +1092,11 @@
   },
   {
    "date": "2026-10-31",
-   "geti": 51.1
+   "geti": 51.0
   },
   {
    "date": "2026-11-01",
-   "geti": 38.7
+   "geti": 38.6
   },
   {
    "date": "2026-11-02",
@@ -1127,7 +1124,7 @@
   },
   {
    "date": "2026-11-08",
-   "geti": 69.9
+   "geti": 69.8
   },
   {
    "date": "2026-11-09",
@@ -1151,7 +1148,7 @@
   },
   {
    "date": "2026-11-14",
-   "geti": 75.0
+   "geti": 74.9
   },
   {
    "date": "2026-11-15",
@@ -1159,39 +1156,39 @@
   },
   {
    "date": "2026-11-16",
-   "geti": 73.6
+   "geti": 73.7
   },
   {
    "date": "2026-11-17",
-   "geti": 75.6
+   "geti": 75.7
   },
   {
    "date": "2026-11-18",
-   "geti": 75.8
+   "geti": 75.9
   },
   {
    "date": "2026-11-19",
-   "geti": 75.9
+   "geti": 76.1
   },
   {
    "date": "2026-11-20",
-   "geti": 75.9
+   "geti": 76.1
   },
   {
    "date": "2026-11-21",
-   "geti": 75.4
+   "geti": 75.5
   },
   {
    "date": "2026-11-22",
-   "geti": 72.1
+   "geti": 72.2
   },
   {
    "date": "2026-11-23",
-   "geti": 67.4
+   "geti": 67.5
   },
   {
    "date": "2026-11-24",
-   "geti": 65.2
+   "geti": 65.3
   },
   {
    "date": "2026-11-25",
@@ -1203,7 +1200,7 @@
   },
   {
    "date": "2026-11-27",
-   "geti": 60.6
+   "geti": 60.7
   },
   {
    "date": "2026-11-28",
@@ -1211,159 +1208,116 @@
   },
   {
    "date": "2026-11-29",
-   "geti": 65.4
+   "geti": 65.5
   },
   {
    "date": "2026-11-30",
    "geti": 60.7
+  },
+  {
+   "date": "2026-12-01",
+   "geti": 65.7
   }
  ],
  "policy": {
-  "items": [
-   {
-    "type": "control",
-    "country": "",
-    "source": "chinanews_cn",
-    "score": 0.55,
-    "signed": 0.55,
-    "title": "2027全国征兵，今起报名！",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-01/10741022.shtml",
-    "origins": 1,
-    "when": "2026-12-01"
-   },
-   {
-    "type": "redistributive",
-    "country": "",
-    "source": "guardian",
-    "score": 0.2,
-    "signed": -0.2,
-    "title": "‘A gas tax is something I really support’: cracks appear in federal Labor as MPs call for ‘bold’ action from Albanese",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/02/a-gas-tax-is-something-i-really-support-cracks-appear-in-federal-labor-as-mps-call-for-bold-action-from-albanese",
-    "origins": 1,
-    "when": "2026-12-01"
-   }
-  ],
+  "items": [],
   "notable": [
    {
     "kind": "judicial",
-    "title": "Feijóo omits mention of Vox as he vows to govern for all Spaniards",
-    "url": "https://www.theguardian.com/world/2026/dec/01/feijoo-speech-spain-election-peoples-party-vox",
-    "country": "ES",
-    "source": "guardian",
-    "when": "2026-12-01"
+    "title": "南非警方调查殡葬行业欺诈案 涉及120余具遗体",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741713.shtml",
+    "country": "ZA",
+    "source": "chinanews",
+    "when": "2026-12-02"
    },
    {
     "kind": "judicial",
-    "title": "Channel 4 board member resigns over Huw Edwards documentary",
-    "url": "https://www.theguardian.com/media/2026/dec/01/channel-4-news-boss-considered-harm-victims-huw-edwards-documentary",
+    "title": "Hong Kong gets tougher on animal abuse, but can it prevent neglect before it happens?",
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3376614/hong-kong-gets-tougher-animal-abuse-can-it-prevent-neglect-it-happens",
+    "country": "HK",
+    "source": "scmp",
+    "when": "2026-12-02"
+   },
+   {
+    "kind": "judicial",
+    "title": "十四届全国人大社会建设委员会副主任委员沈晓明被查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741636.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-02"
+   },
+   {
+    "kind": "judicial",
+    "title": "Singaporean couple dealt jail time for hosting 600 illegal mahjong games",
+    "url": "https://www.scmp.com/week-asia/people/article/3376610/singaporean-couple-dealt-jail-time-hosting-600-illegal-mahjong-games",
+    "country": "SG",
+    "source": "scmp",
+    "when": "2026-12-02"
+   },
+   {
+    "kind": "judicial",
+    "title": "四川省雅安市雨城区政协党组书记、主席张燕主动投案 接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741579.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-02"
+   },
+   {
+    "kind": "judicial",
+    "title": "内蒙古自治区政府原主席王莉霞一审被判无期徒刑",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741570.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-02"
+   },
+   {
+    "kind": "judicial",
+    "title": "Malaysia’s king orders Anthony Loke to resume transport minister duties",
+    "url": "https://www.scmp.com/week-asia/politics/article/3376575/malaysias-king-orders-anthony-loke-resume-transport-minister-duties",
+    "country": "MY",
+    "source": "scmp",
+    "when": "2026-12-02"
+   },
+   {
+    "kind": "judicial",
+    "title": "‘Sleeps with the fishes’: Big Build official deleted text messages with former CFMEU organiser, inquiry hears",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/02/victoria-big-build-official-deleted-text-messages-former-cfmeu-organiser-royal-commission-hears-ntwnfb",
+    "country": "",
+    "source": "guardian",
+    "when": "2026-12-02"
+   },
+   {
+    "kind": "judicial",
+    "title": "Activists convicted in UK over custard attack on Crown Jewels display",
+    "url": "https://www.scmp.com/news/world/europe/article/3376540/activists-convicted-uk-over-custard-attack-crown-jewels-display",
     "country": "GB",
-    "source": "guardian",
-    "when": "2026-12-01"
-   },
-   {
-    "kind": "judicial",
-    "title": "The important, yet untold, story of Chinese students abroad",
-    "url": "https://www.scmp.com/opinion/china-opinion/article/3376320/important-yet-untold-story-chinese-students-abroad",
-    "country": "",
     "source": "scmp",
-    "when": "2026-12-01"
-   },
-   {
-    "kind": "judicial",
-    "title": "四川省凉山州委原副书记、州长罗凉清被开除党籍",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740866.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-01"
-   },
-   {
-    "kind": "judicial",
-    "title": "四川省交通运输厅原副厅长鲜雄被开除党籍",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740865.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-01"
-   },
-   {
-    "kind": "judicial",
-    "title": "French mother sentenced to 16 years for role as IS propagandist",
-    "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
-    "country": "SY",
-    "source": "bbc",
-    "when": "2026-12-01"
-   },
-   {
-    "kind": "judicial",
-    "title": "四川省政府原副省长、省公安厅原厅长叶寒冰一审被判死缓",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740815.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
-    "when": "2026-12-01"
-   },
-   {
-    "kind": "judicial",
-    "title": "Hong Kong argues national security law allows seizure of Jimmy Lai’s HK$123m assets",
-    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376427/hong-kong-argues-national-security-law-allows-seizure-jimmy-lais-hk123m-assets",
-    "country": "HK",
-    "source": "scmp",
-    "when": "2026-12-01"
-   },
-   {
-    "kind": "judicial",
-    "title": "Chinese woman’s death in New Zealand ends with religious sect leader’s parents spared jail",
-    "url": "https://www.scmp.com/week-asia/people/article/3376420/chinese-womans-death-new-zealand-ends-cult-leaders-parents-spared-jail",
-    "country": "",
-    "source": "scmp",
-    "when": "2026-12-01"
-   },
-   {
-    "kind": "judicial",
-    "title": "Judge urges Abby Choi murder jury to look past defendants’ lies and criminal records",
-    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376416/judge-urges-abby-choi-murder-jury-look-past-lies-and-criminal-records",
-    "country": "HK",
-    "source": "scmp",
-    "when": "2026-12-01"
-   },
-   {
-    "kind": "judicial",
-    "title": "Power, temptation and why China will press on with the fight against corruption",
-    "url": "https://www.scmp.com/news/china/politics/article/3376403/power-temptation-and-why-china-will-press-fight-against-corruption",
-    "country": "CN",
-    "source": "scmp",
-    "when": "2026-12-01"
-   },
-   {
-    "kind": "judicial",
-    "title": "Anti-corruption drive: China takes another swing at golf, closing dozens of courses",
-    "url": "https://www.scmp.com/news/china/politics/article/3376387/anti-corruption-drive-china-takes-another-swing-golf-closing-dozens-courses",
-    "country": "CN",
-    "source": "scmp",
-    "when": "2026-12-01"
+    "when": "2026-12-02"
    }
   ],
-  "notable_total": 13,
+  "notable_total": 9,
   "counts": {
    "extractive": 0,
-   "control": 1,
-   "redistributive": 1,
-   "notable": 13
+   "control": 0,
+   "redistributive": 0,
+   "notable": 9
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
  "market": {
-  "index": 71.8,
-  "z": 0.56,
+  "index": 63.4,
+  "z": 0.329,
   "rows": [
    {
     "id": "vix",
     "label": "VIX 波动率",
-    "last": 21.96,
-    "chg5": -17.51,
-    "z": 1.221,
+    "last": 19.26,
+    "chg5": -26.93,
+    "z": 0.691,
     "ok": true,
-    "asof": "2026-11-30"
+    "asof": "2026-12-01"
    },
    {
     "id": "oil",
@@ -1377,11 +1331,11 @@
    {
     "id": "hy",
     "label": "高收益债利差",
-    "last": 3.68,
-    "chg5": -2.13,
-    "z": 0.893,
+    "last": 3.6,
+    "chg5": -0.83,
+    "z": 0.731,
     "ok": true,
-    "asof": "2026-11-27"
+    "asof": "2026-11-30"
    },
    {
     "id": "usd",
@@ -1395,20 +1349,20 @@
    {
     "id": "ust",
     "label": "美十年期",
-    "last": 4.94,
-    "chg5": -1.98,
-    "z": -0.008,
+    "last": 4.93,
+    "chg5": 0.2,
+    "z": 0.004,
     "ok": true,
-    "asof": "2026-11-27"
+    "asof": "2026-11-30"
    }
   ],
-  "asof": "2026-11-30",
+  "asof": "2026-12-01",
   "source": "FRED (fredgraph.csv, 无需 key)",
   "health": [
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 106,
+    "items": 107,
     "error": ""
    },
    {
@@ -1420,7 +1374,7 @@
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 105,
+    "items": 106,
     "error": ""
    },
    {
@@ -1432,60 +1386,60 @@
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 101,
+    "items": 102,
     "error": ""
    }
   ],
   "mode": "live"
  },
  "food": {
-  "index": 76.4,
-  "z": 0.706,
+  "index": 73.2,
+  "z": 0.604,
   "rows": [
    {
     "id": "wheat",
     "label": "小麦",
-    "last": 246.85,
-    "mom": 3.78,
-    "z": 1.18,
+    "last": 217.49,
+    "mom": -11.89,
+    "z": 0.66,
     "ok": true,
-    "asof": "2026-09"
+    "asof": "2026-10"
    },
    {
     "id": "corn",
     "label": "玉米",
-    "last": 236.92,
-    "mom": 7.05,
-    "z": 0.61,
+    "last": 216.92,
+    "mom": -8.44,
+    "z": 0.2,
     "ok": true,
-    "asof": "2026-09"
+    "asof": "2026-10"
    },
    {
     "id": "rice",
     "label": "大米",
-    "last": 466.45,
-    "mom": 5.91,
-    "z": 0.64,
+    "last": 467.0,
+    "mom": 0.12,
+    "z": 0.65,
     "ok": true,
-    "asof": "2026-09"
+    "asof": "2026-10"
    },
    {
     "id": "sugar",
     "label": "糖",
-    "last": 17.94,
-    "mom": 6.6,
-    "z": 0.4,
+    "last": 20.22,
+    "mom": 12.81,
+    "z": 0.91,
     "ok": true,
-    "asof": "2026-09"
+    "asof": "2026-10"
    },
    {
     "id": "food",
     "label": "食品价格指数",
-    "last": 137.11,
-    "mom": 0.83,
-    "z": 0.18,
+    "last": 138.71,
+    "mom": -1.52,
+    "z": 0.23,
     "ok": true,
-    "asof": "2026-09"
+    "asof": "2026-10"
    }
   ],
   "series": {
@@ -1629,6 +1583,10 @@
     [
      "2026-09",
      246.852
+    ],
+    [
+     "2026-10",
+     217.491
     ]
    ],
    "corn": [
@@ -1771,6 +1729,10 @@
     [
      "2026-09",
      236.916
+    ],
+    [
+     "2026-10",
+     216.923
     ]
    ],
    "rice": [
@@ -1913,6 +1875,10 @@
     [
      "2026-09",
      466.455
+    ],
+    [
+     "2026-10",
+     467.0
     ]
    ],
    "sugar": [
@@ -2054,7 +2020,11 @@
     ],
     [
      "2026-09",
-     17.937
+     17.923
+    ],
+    [
+     "2026-10",
+     20.219
     ]
    ],
    "food": [
@@ -2180,85 +2150,89 @@
     ],
     [
      "2026-05",
-     136.141
+     136.154
     ],
     [
      "2026-06",
-     130.358
+     130.308
     ],
     [
      "2026-07",
-     133.741
+     132.7
     ],
     [
      "2026-08",
-     135.979
+     136.019
     ],
     [
      "2026-09",
-     137.108
+     140.848
+    ],
+    [
+     "2026-10",
+     138.708
     ]
    ]
   },
-  "asof": "2026-09-01",
-  "lag_months": 3,
+  "asof": "2026-10-01",
+  "lag_months": 2,
   "source": "FRED / IMF 商品价格（月度）",
   "health": [
    {
     "source": "fred:PWHEAMTUSDM",
     "ok": true,
-    "items": 35,
+    "items": 36,
     "error": ""
    },
    {
     "source": "fred:PMAIZMTUSDM",
     "ok": true,
-    "items": 35,
+    "items": 36,
     "error": ""
    },
    {
     "source": "fred:PRICENPQUSDM",
     "ok": true,
-    "items": 35,
+    "items": 36,
     "error": ""
    },
    {
     "source": "fred:PSUGAISAUSDM",
     "ok": true,
-    "items": 35,
+    "items": 36,
     "error": ""
    },
    {
     "source": "fred:PFOODINDEXM",
     "ok": true,
-    "items": 35,
+    "items": 36,
     "error": ""
    }
   ],
   "mode": "live"
  },
  "hazard": {
-  "index": 44.2,
-  "z": -0.19,
+  "index": 41.0,
+  "z": -0.29,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 11.16,
-    "carry": 9.33,
-    "z": 0.07,
-    "score": 52.1,
+    "value": 8.11,
+    "carry": 9.17,
+    "z": 0.0,
+    "score": 50.0,
     "available": true
    },
    {
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 37.0,
-    "carry": 15.5,
-    "z": 0.45,
-    "score": 63.8,
+    "value": 9.0,
+    "carry": 14.82,
+    "z": 0.24,
+    "score": 57.4,
     "available": true
    },
    {
@@ -2266,9 +2240,9 @@
     "label": "灾害事件",
     "weight": 0.2,
     "value": 0.0,
-    "carry": 1.17,
-    "z": -1.51,
-    "score": 13.2,
+    "carry": 1.04,
+    "z": -1.61,
+    "score": 11.7,
     "available": true
    },
    {
@@ -2277,166 +2251,136 @@
     "weight": 0.16,
     "value": 0.0,
     "carry": 0.02,
-    "z": 0.02,
-    "score": 50.7,
+    "z": -0.0,
+    "score": 49.9,
     "available": true
    },
    {
     "key": "space_weather",
     "label": "地磁扰动",
     "weight": 0.1,
-    "value": 2.0,
-    "carry": 2.75,
-    "z": -0.02,
-    "score": 49.4,
+    "value": 1.67,
+    "carry": 2.64,
+    "z": -0.16,
+    "score": 45.0,
     "available": true
    }
   ],
-  "history_days": 28,
+  "history_days": 29,
   "components_ok": 5,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 14,
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "ongoing": true
   },
   "evidence": {
    "quake": [
     {
-     "t": "295 km ESE of Attu Station, Alaska",
-     "v": 7.4,
-     "ts": "2026-11-30T03:07+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
+     "t": "south of the Fiji Islands",
+     "v": 5.0,
+     "ts": "2026-12-01T09:26+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesn"
     },
     {
-     "t": "4 km ESE of Nueva Palestina, Mexico",
-     "v": 6.8,
-     "ts": "2026-11-30T13:36+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"
+     "t": "45 km ESE of Īlām, Iran",
+     "v": 4.9,
+     "ts": "2026-12-01T09:56+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesx"
     },
     {
-     "t": "287 km ESE of Attu Station, Alaska",
-     "v": 6.0,
-     "ts": "2026-11-30T03:12+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee7"
+     "t": "Rat Islands, Aleutian Islands, Alaska",
+     "v": 4.8,
+     "ts": "2026-12-01T15:59+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu4"
     },
     {
-     "t": "287 km ESE of Attu Station, Alaska",
-     "v": 5.6,
-     "ts": "2026-11-30T03:35+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee"
+     "t": "179 km WSW of Gorontalo, Indonesia",
+     "v": 4.8,
+     "ts": "2026-12-01T12:11+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetj"
     },
     {
-     "t": "287 km ESE of Attu Station, Alaska",
-     "v": 5.4,
-     "ts": "2026-11-30T06:52+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueg6"
+     "t": "21 km NNW of Maliana, Timor Leste",
+     "v": 4.8,
+     "ts": "2026-12-01T07:20+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues2"
     },
     {
-     "t": "284 km ESE of Attu Station, Alaska",
-     "v": 5.4,
-     "ts": "2026-11-30T03:18+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueea"
+     "t": "13 km ESE of Bagadó, Colombia",
+     "v": 4.6,
+     "ts": "2026-12-01T15:27+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu0"
     },
     {
-     "t": "northern Mid-Atlantic Ridge",
-     "v": 5.3,
-     "ts": "2026-11-30T10:33+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehk"
+     "t": "58 km NE of Camiña, Chile",
+     "v": 4.6,
+     "ts": "2026-12-01T01:31+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uepy"
     },
     {
-     "t": "281 km ESE of Attu Station, Alaska",
-     "v": 5.3,
-     "ts": "2026-11-30T05:21+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uefc"
+     "t": "73 km S of Shikotan, Russia",
+     "v": 4.5,
+     "ts": "2026-12-01T12:52+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetq"
     },
     {
-     "t": "269 km ESE of Attu Station, Alaska",
-     "v": 5.2,
-     "ts": "2026-11-30T20:24+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueli"
-    },
-    {
-     "t": "261 km ESE of Attu Station, Alaska",
-     "v": 5.2,
-     "ts": "2026-11-30T12:53+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehy"
+     "t": "27 km NW of Albardón, Argentina",
+     "v": 4.5,
+     "ts": "2026-12-01T08:03+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues7"
     }
    ],
    "eonet": [],
    "gdacs": [
     {
-     "t": "Green earthquake (Magnitude 6.8M, Depth:138.61km) in Mexico 30/11/2026 13:36 UTC",
+     "t": "Green flood alert in Lebanon",
      "v": "green",
-     "ts": "2026-11-30 13:46",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580128"
+     "ts": "2026-12-01 08:44",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104308"
     },
     {
-     "t": "Green earthquake (Magnitude 5.6M, Depth:10km) in Rat Islands, Aleutian Islands 3",
+     "t": "Green flood alert in Australia",
      "v": "green",
-     "ts": "2026-11-30 03:44",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580032"
+     "ts": "2026-12-01 08:44",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104309"
     },
     {
-     "t": "Green earthquake (Magnitude 6M, Depth:10km) in Rat Islands, Aleutian Islands 30/",
+     "t": "Green forest fire notification in Mali",
      "v": "green",
-     "ts": "2026-11-30 03:41",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580031"
+     "ts": "2026-12-01 04:10",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034126"
     },
     {
-     "t": "Green earthquake (Magnitude 7.4M, Depth:10km) in United States 30/11/2026 03:07 ",
+     "t": "Green forest fire notification in Mali",
      "v": "green",
-     "ts": "2026-11-30 03:18",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580027"
-    },
-    {
-     "t": "Green flood alert in Vietnam",
-     "v": "green",
-     "ts": "2026-11-30 06:58",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104306"
-    },
-    {
-     "t": "Green flood alert in Libya",
-     "v": "green",
-     "ts": "2026-11-30 07:13",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104307"
-    },
-    {
-     "t": "Green forest fire notification in Cameroon, Nigeria",
-     "v": "green",
-     "ts": "2026-11-30 20:09",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034169"
-    },
-    {
-     "t": "Green forest fire notification in Nigeria",
-     "v": "green",
-     "ts": "2026-11-30 20:27",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034137"
+     "ts": "2026-12-01 04:10",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034152"
     }
    ],
    "kp": [
     {
-     "t": "Kp 2.0 峰值（当日 8 个时段）",
-     "v": 2.0,
-     "ts": "2026-11-30",
+     "t": "Kp 1.67 峰值（当日 6 个时段）",
+     "v": 1.67,
+     "ts": "2026-12-01",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
     }
    ]
   }
  },
  "epidemic": {
-  "index": 44.2,
-  "z": -0.18,
+  "index": 46.8,
+  "z": -0.1,
   "components": [
    {
     "key": "who_don",
     "label": "官方通报",
     "weight": 0.4,
     "value": 0.0,
-    "carry": 0.01,
-    "z": -0.05,
-    "score": 48.4,
+    "carry": 0.0,
+    "z": -0.06,
+    "score": 48.1,
     "available": true
    },
    {
@@ -2444,29 +2388,29 @@
     "label": "政策信号",
     "weight": 0.3,
     "value": 0.0,
-    "carry": 0.34,
-    "z": -0.38,
-    "score": 38.3,
+    "carry": 0.3,
+    "z": -0.41,
+    "score": 37.3,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.0,
-    "carry": 0.8,
-    "z": -0.17,
-    "score": 44.9,
+    "value": 2.37,
+    "carry": 0.96,
+    "z": 0.15,
+    "score": 54.8,
     "available": true
    }
   ],
-  "history_days": 28,
+  "history_days": 29,
   "components_ok": 3,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 12,
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-01",
    "ongoing": true
   },
   "evidence": {
@@ -2474,12 +2418,12 @@
   }
  },
  "doom": {
-  "index": 57.1,
-  "z": 0.17,
+  "index": 60.9,
+  "z": 0.27,
   "parts": {
-   "military": 0.26,
-   "hazard": -0.14,
-   "epidemic": -0.14
+   "military": 0.39,
+   "hazard": -0.22,
+   "epidemic": -0.08
   },
   "resonance": 0,
   "partial": false,
@@ -2516,14 +2460,14 @@
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 144,
-   "items": 39002,
+   "files": 142,
+   "items": 39617,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 23,
+   "items": 29,
    "error": "",
    "undated": 0
   },
@@ -2537,14 +2481,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 36,
+   "items": 37,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 11,
+   "items": 13,
    "error": "",
    "undated": 0
   },
@@ -2571,9 +2515,9 @@
   },
   {
    "source": "un_news_zh",
-   "ok": false,
-   "items": 0,
-   "error": "解析到 30 条，全部超过 48 小时",
+   "ok": true,
+   "items": 3,
+   "error": "",
    "undated": 0
   },
   {
@@ -2593,14 +2537,14 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 14,
+   "items": 12,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 106,
+   "items": 107,
    "error": ""
   },
   {
@@ -2612,7 +2556,7 @@
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 105,
+   "items": 106,
    "error": ""
   },
   {
@@ -2624,43 +2568,43 @@
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 101,
+   "items": 102,
    "error": ""
   },
   {
    "source": "fred:PWHEAMTUSDM",
    "ok": true,
-   "items": 35,
+   "items": 36,
    "error": ""
   },
   {
    "source": "fred:PMAIZMTUSDM",
    "ok": true,
-   "items": 35,
+   "items": 36,
    "error": ""
   },
   {
    "source": "fred:PRICENPQUSDM",
    "ok": true,
-   "items": 35,
+   "items": 36,
    "error": ""
   },
   {
    "source": "fred:PSUGAISAUSDM",
    "ok": true,
-   "items": 35,
+   "items": 36,
    "error": ""
   },
   {
    "source": "fred:PFOODINDEXM",
    "ok": true,
-   "items": 35,
+   "items": 36,
    "error": ""
   },
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 37,
+   "items": 9,
    "error": ""
   },
   {
@@ -2672,13 +2616,13 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 8,
+   "items": 4,
    "error": ""
   },
   {
    "source": "noaa:swpc",
    "ok": true,
-   "items": 8,
+   "items": 6,
    "error": ""
   },
   {
@@ -2690,7 +2634,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 11447,
+   "items": 11361,
    "error": ""
   },
   {
