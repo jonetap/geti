@@ -28,6 +28,7 @@
 {"r":"epidemic","c":"coverage","d":"2026-11-29","v":0.82}
 {"r":"epidemic","c":"coverage","d":"2026-11-30","v":0.0}
 {"r":"epidemic","c":"coverage","d":"2026-12-01","v":2.37}
+{"r":"epidemic","c":"coverage","d":"2026-12-02","v":0.39}
 {"r":"epidemic","c":"policy","d":"2026-11-02","v":0.0}
 {"r":"epidemic","c":"policy","d":"2026-11-03","v":0.0}
 {"r":"epidemic","c":"policy","d":"2026-11-04","v":0.0}
@@ -58,6 +59,7 @@
 {"r":"epidemic","c":"policy","d":"2026-11-29","v":0.0}
 {"r":"epidemic","c":"policy","d":"2026-11-30","v":0.0}
 {"r":"epidemic","c":"policy","d":"2026-12-01","v":0.0}
+{"r":"epidemic","c":"policy","d":"2026-12-02","v":0.0}
 {"r":"epidemic","c":"who_don","d":"2026-11-02","v":1.0}
 {"r":"epidemic","c":"who_don","d":"2026-11-03","v":0.0}
 {"r":"epidemic","c":"who_don","d":"2026-11-04","v":0.0}
@@ -88,6 +90,7 @@
 {"r":"epidemic","c":"who_don","d":"2026-11-29","v":0.0}
 {"r":"epidemic","c":"who_don","d":"2026-11-30","v":0.0}
 {"r":"epidemic","c":"who_don","d":"2026-12-01","v":0.0}
+{"r":"epidemic","c":"who_don","d":"2026-12-02","v":0.0}
 {"r":"hazard","c":"gdacs_alert","d":"2026-11-02","v":0.0}
 {"r":"hazard","c":"gdacs_alert","d":"2026-11-03","v":0.0}
 {"r":"hazard","c":"gdacs_alert","d":"2026-11-04","v":0.0}
@@ -118,6 +121,7 @@
 {"r":"hazard","c":"gdacs_alert","d":"2026-11-29","v":0.0}
 {"r":"hazard","c":"gdacs_alert","d":"2026-11-30","v":0.0}
 {"r":"hazard","c":"gdacs_alert","d":"2026-12-01","v":0.0}
+{"r":"hazard","c":"gdacs_alert","d":"2026-12-02","v":0.0}
 {"r":"hazard","c":"quake_count","d":"2026-11-02","v":20.0}
 {"r":"hazard","c":"quake_count","d":"2026-11-03","v":12.0}
 {"r":"hazard","c":"quake_count","d":"2026-11-04","v":5.0}
@@ -148,6 +152,7 @@
 {"r":"hazard","c":"quake_count","d":"2026-11-29","v":14.0}
 {"r":"hazard","c":"quake_count","d":"2026-11-30","v":37.0}
 {"r":"hazard","c":"quake_count","d":"2026-12-01","v":9.0}
+{"r":"hazard","c":"quake_count","d":"2026-12-02","v":25.0}
 {"r":"hazard","c":"quake_energy","d":"2026-11-02","v":15.0}
 {"r":"hazard","c":"quake_energy","d":"2026-11-03","v":8.639}
 {"r":"hazard","c":"quake_energy","d":"2026-11-04","v":7.769}
@@ -178,6 +183,7 @@
 {"r":"hazard","c":"quake_energy","d":"2026-11-29","v":8.694}
 {"r":"hazard","c":"quake_energy","d":"2026-11-30","v":11.159}
 {"r":"hazard","c":"quake_energy","d":"2026-12-01","v":8.11}
+{"r":"hazard","c":"quake_energy","d":"2026-12-02","v":8.915}
 {"r":"hazard","c":"quake_max","d":"2026-11-02","v":5.3}
 {"r":"hazard","c":"quake_max","d":"2026-11-03","v":5.4}
 {"r":"hazard","c":"quake_max","d":"2026-11-04","v":5.0}
@@ -208,6 +214,7 @@
 {"r":"hazard","c":"quake_max","d":"2026-11-29","v":5.4}
 {"r":"hazard","c":"quake_max","d":"2026-11-30","v":7.4}
 {"r":"hazard","c":"quake_max","d":"2026-12-01","v":5.0}
+{"r":"hazard","c":"quake_max","d":"2026-12-02","v":5.4}
 {"r":"hazard","c":"space_weather","d":"2026-11-02","v":3.0}
 {"r":"hazard","c":"space_weather","d":"2026-11-03","v":2.0}
 {"r":"hazard","c":"space_weather","d":"2026-11-04","v":3.33}
@@ -238,6 +245,7 @@
 {"r":"hazard","c":"space_weather","d":"2026-11-29","v":3.67}
 {"r":"hazard","c":"space_weather","d":"2026-11-30","v":2.0}
 {"r":"hazard","c":"space_weather","d":"2026-12-01","v":1.67}
+{"r":"hazard","c":"space_weather","d":"2026-12-02","v":2.0}
 {"r":"hazard","c":"storm_events","d":"2026-11-02","v":2.0}
 {"r":"hazard","c":"storm_events","d":"2026-11-03","v":2.0}
 {"r":"hazard","c":"storm_events","d":"2026-11-04","v":1.0}
@@ -268,3 +276,4 @@
 {"r":"hazard","c":"storm_events","d":"2026-11-29","v":0.0}
 {"r":"hazard","c":"storm_events","d":"2026-11-30","v":0.0}
 {"r":"hazard","c":"storm_events","d":"2026-12-01","v":0.0}
+{"r":"hazard","c":"storm_events","d":"2026-12-02","v":0.0}
