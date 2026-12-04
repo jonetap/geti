@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-04T09:39:50+00:00",
+ "generated_at": "2026-12-04T20:48:08+00:00",
  "date": "2026-12-03",
  "geti": 68.6,
  "delta_z": 0.46,
@@ -245,12 +245,177 @@
  ],
  "events": [
   {
+   "id": "6dae18dca9ca",
+   "title": "US Supreme Court refuses to halt execution of Ford Hood shooter Nidal Hasan",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-04T19:37:46+00:00",
+   "note": "The US Supreme Court refused on Friday to halt the firing squad execution of former Army major Nidal Hasan for killing 13 people at Fort Hood in Texas in 2009. The military is sche",
+   "region": "OTHER"
+  },
+  {
+   "id": "0b3c7af211fa",
+   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+   "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-04T19:02:19+00:00",
+   "note": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+   "region": "OTHER"
+  },
+  {
+   "id": "0569504bfc1c",
+   "title": "Five killed in explosion at Russian nuclear centre, officials say",
+   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-04T18:19:52+00:00",
+   "note": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "7c236303a399",
+   "title": "Oil firms warned they could be liable for damages Syria owes Marie Colvin family",
+   "url": "https://www.theguardian.com/media/2026/dec/04/marie-colvin-syria-damages-chevron-conocophillips",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-04T17:47:23+00:00",
+   "note": "Chevron and ConocoPhillips among companies receiving letters about $302.5m award for journalist killed in 2012 Relatives of the US journalist Marie Colvin , killed in 2012 in Syria",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "f1a10a6a9408",
+   "title": "France: Tribute to the victims of the racist attack in the Yvelines",
+   "url": "https://www.france24.com/en/video/20261204-france-tribute-to-the-victims-of-the-racist-attack-in-the-yvelines",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-04T16:31:46+00:00",
+   "note": "Valérie Bossio, the mother of a black Frenchman killed in a racist shooting in Paris's suburbs, on Friday urged an end to what she called the country's \"two-tier nationality\". \"Bei",
+   "region": "EUROPE"
+  },
+  {
+   "id": "438165171d6e",
+   "title": "Black man killed in racially motivated attack near Paris honored at national tribute",
+   "url": "https://www.france24.com/en/video/20261204-black-man-killed-in-racially-motivated-attack-near-paris-honored-at-national-tribute",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-04T16:28:06+00:00",
+   "note": "The mother of Pengo Bossio Wangi paid homage to her son Friday at a national tribute in the shadow of the gold-domed Invalides monument in Paris with France’s prime minister at her",
+   "region": "OTHER"
+  },
+  {
+   "id": "9fcd8e2dab30",
+   "title": "Five killed in fire at Russian nuclear research centre",
+   "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-04T16:07:39+00:00",
+   "note": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in Russia’s c",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "244612287583",
+   "title": "How deadly riots in Indonesia's Papua region unfolded",
+   "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-04T16:00:32+00:00",
+   "note": "Police say at least 62 people were killed and more than 50 of them were civilians.",
+   "region": "OTHER"
+  },
+  {
+   "id": "cc823826ad8a",
+   "title": "French local official 'worried' a racist terror attack could happen in his city",
+   "url": "https://www.france24.com/en/french-local-official-worried-a-racist-terror-attack-could-happen-in-his-city",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-04T15:00:49+00:00",
+   "note": "A march in tribute to Pengo Bossio Wangi, who was killed in a racist terror attack on October 23 in Trappes, took place in Paris on Friday. Led by family members and supporters, th",
+   "region": "OTHER"
+  },
+  {
+   "id": "238b8a2f0096",
+   "title": "Backlash grows in the US over Amazon delivery drones",
+   "url": "https://www.france24.com/en/tv-shows/the-observers/20261204-backlash-grows-us-amazon-delivery-drones",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-04T14:56:14+00:00",
+   "note": "Amazon has been making drone deliveries in the US since 2025 and aims to significantly expand the service by the end of 2026. Other companies are following suit, with more than a m",
+   "region": "OTHER"
+  },
+  {
+   "id": "a9fb7353d213",
+   "title": "韩国前总统尹锡悦涉“无人机事件”一案二审改判23年",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742910.shtml",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-04T11:12:16+00:00",
+   "note": "中新社首尔12月4日电(记者 金旭)当地时间4日，韩国前总统尹锡悦因涉嫌“制造平壤上空无人机入侵事件”二审被判处有期徒刑23年，较一审减刑7年。",
+   "region": "EAST_ASIA"
+  },
+  {
    "id": "cd666fe0fd11",
    "title": "涉朝鲜无人机事件，韩国前总统尹锡悦二审被判有期徒刑23年",
    "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742814.shtml",
    "component": "military",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -260,49 +425,79 @@
    "region": "EAST_ASIA"
   },
   {
-   "id": "b666a733cc88",
-   "title": "Five staff killed in ‘incident’ at Russian nuclear research centre",
-   "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
-   "component": "military",
+   "id": "17c25832d423",
+   "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+   "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+   "component": "internal",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "guardian"
    ],
-   "published": "2026-12-04T08:54:56+00:00",
-   "note": "Emergency services say radiation levels are within normal range after incident.",
+   "published": "2026-12-04T14:46:45+00:00",
+   "note": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’",
+   "region": "OTHER"
+  },
+  {
+   "id": "cf97597b4a41",
+   "title": "What we know about deadly accident at Russian nuclear centre",
+   "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-04T14:19:25+00:00",
+   "note": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "e9f1a58f3a37",
-   "title": "Fort Hood shooter Nidal Hasan files last-ditch appeal as US Army prepares for firing squad execution",
-   "url": "https://www.france24.com/en/americas/20261204-fort-hood-shooter-nidal-hasan-files-last-ditch-appeal-as-us-army-prepares-for-firing-squad-execution",
+   "id": "7c2838f06c92",
+   "title": "Why a former US Air Force chief is reassessing America’s edge over China’s sixth-gen jets",
+   "url": "https://www.scmp.com/news/china/military/article/3376866/why-former-us-air-force-chief-reassessing-americas-edge-over-chinas-sixth-gen-jets",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "france24"
+    "scmp"
    ],
-   "published": "2026-12-04T08:31:29+00:00",
-   "note": "The US Army is preparing to carry out its first execution by firing squad in more than half a century on Saturday, as Nidal Hasan, the man who killed 13 people in a shooting spree ",
-   "region": "OTHER"
+   "published": "2026-12-04T14:00:12+00:00",
+   "note": "Nearly two years after China stunned the world with two next-generation combat aircraft, the US Air Force chief at the time has offered a more guarded assessment of America’s techn",
+   "region": "EAST_ASIA"
   },
   {
-   "id": "91a0e8c97403",
-   "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-   "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+   "id": "7f57ed5968e4",
+   "title": "Why more Sri Lankans choose Germany for vocational training",
+   "url": "https://www.dw.com/en/why-more-sri-lankans-choose-germany-for-vocational-training/a-80141340?maca=en-rss-en-world-4025-rdf",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "dw"
    ],
-   "published": "2026-12-04T08:20:17+00:00",
-   "note": "Prosecutors say the model was embroiled in a financial dispute with the trio before they killed and dismembered her.",
-   "region": "OTHER"
+   "published": "2026-12-04T13:14:00+00:00",
+   "note": "Germany's shortage of skilled workers is creating new opportunities for young Sri Lankans through vocational training programs that combine education with paid work.",
+   "region": "EUROPE"
+  },
+  {
+   "id": "98e10951ac0f",
+   "title": "5 dead after fire at Russian nuclear arms research centre",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376893/5-dead-after-fire-russian-nuclear-research-centre",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-04T10:02:02+00:00",
+   "note": "Five staff at a Russian nuclear-weapons research centre were killed after a powder charge at a manufacturing facility for conventional ammunition spontaneously detonated and starte",
+   "region": "RUSSIA_CIS"
   },
   {
    "id": "22bace5c899f",
@@ -310,89 +505,14 @@
    "url": "https://www.scmp.com/news/china/military/article/3376834/chinas-revised-military-glossary-gives-troops-language-prepare-new-era-warfare",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
    ],
    "published": "2026-12-04T08:00:12+00:00",
-   "note": "The People’s Liberation Army (PLA) has made major changes to its terminology as the military doubles down on efforts to strengthen combat readiness in modern warfare, which is incr",
+   "note": "The People’s Liberation Army has made major changes to its terminology as the Chinese military doubles down on efforts to strengthen combat readiness in modern warfare, which is in",
    "region": "EAST_ASIA"
-  },
-  {
-   "id": "9b8133a709d3",
-   "title": "Indonesian police report at least 62 people killed in Papua unrest",
-   "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-04T07:57:49+00:00",
-   "note": "Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.",
-   "region": "OTHER"
-  },
-  {
-   "id": "17c25832d423",
-   "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
-   "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-04T07:38:20+00:00",
-   "note": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Clashes linked to the independence ambitions of Indonesia’s easternm",
-   "region": "OTHER"
-  },
-  {
-   "id": "f32f8aad5207",
-   "title": "In Gaza, quail farming becomes a lifeline for families trying to survive",
-   "url": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-04T06:14:51+00:00",
-   "note": "Gaza quail breeders are rebuilding their flocks to feed their families and make a living as Israeli bombing continues.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "4072ae13428f",
-   "title": "美国驻菲律宾大使馆因“可疑包裹”短暂闭馆后恢复正常",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742413.shtml",
-   "component": "diplomacy",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-03T23:07:50+00:00",
-   "note": "中新社马尼拉12月4日电 (记者 周璟)美国驻菲律宾大使馆3日称，因一件“可疑包裹”触发安全警报，使馆紧急闭馆并暂停领事服务。菲律宾警方随后派出排爆小组检查，确认包裹内未发现爆炸物或危险物质。约一小时后，使馆宣布恢复正常运作。",
-   "region": "NORTH_AMERICA"
-  },
-  {
-   "id": "1dd5af2bcfcb",
-   "title": "More than 260 animals die at ranch in southern California amid flood waters",
-   "url": "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-04T00:52:57+00:00",
-   "note": "Grand Topham Ranch in Camarillo, which housed pigs, horses, geese and chickens, got 5in of rain in one day More than 260 animals died at a ranch in southern California this week wh",
-   "region": "OTHER"
   },
   {
    "id": "eb6b4868af10",
@@ -400,7 +520,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "bbc"
@@ -410,57 +530,12 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "34c9685d757c",
-   "title": "Vatican report finds 'explosion' of cases where nuns and friars are abused by superiors",
-   "url": "https://www.france24.com/en/europe/20261203-vatican-report-finds-explosion-of-cases-where-nuns-and-friars-are-abused-by-superiors",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-03T17:45:29+00:00",
-   "note": "Large numbers of nuns and friars in Catholic religious orders have been sexually and spiritually abused by their superiors, a Vatican watchdog said Thursday. It cited about 24,000 ",
-   "region": "OTHER"
-  },
-  {
-   "id": "b21a93e01e35",
-   "title": "Our reporters look back the war in Gaza – FRANCE 24's 20th anniversary",
-   "url": "https://www.france24.com/en/video/20261203-covering-%E2%80%93-our-reporters-look-back-the-war-in-gaza-%E2%80%93-france-24-s-20th-anniversary",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-03T16:21:07+00:00",
-   "note": "\"People's lives can flip really, really quickly.\" On October 7, 2023, Hamas's attack on Israel killed hundreds and triggered a devastating war in the Gaza Strip. For international ",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "0ac8e37ea073",
-   "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes",
-   "url": "https://www.france24.com/en/video/20261203-4-killed-as-kyiv-mall-takes-direct-russian-hit-in-third-straight-day-of-strikes",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-03T16:17:33+00:00",
-   "note": "A third straight day of daytime Russian aerial attacks on Ukraine killed four people in a direct hit on a Kyiv shopping mall on Thursday, authorities said, after strikes the previo",
-   "region": "RUSSIA_CIS"
-  },
-  {
    "id": "2bc8d3dbc8f1",
    "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
    "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
    "component": "internal",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "guardian"
@@ -475,7 +550,7 @@
    "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "guardian"
@@ -490,7 +565,7 @@
    "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "guardian"
@@ -500,182 +575,107 @@
    "region": "OTHER"
   },
   {
-   "id": "c72060e4cd94",
-   "title": "苏丹西南部遭无人机袭击致8人死亡",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742619.shtml",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-04T05:55:58+00:00",
-   "note": "中新社北京12月4日电 喀土穆消息：据当地媒体3日报道，苏丹西南部南达尔富尔州首府尼亚拉当天遭无人机袭击，造成8名平民死亡，国际关怀组织办事处受损。",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "345b64830c04",
-   "title": "Hong Kong activist Joshua Wong appeals against 10-year collusion sentence",
-   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376845/hong-kong-activist-joshua-wong-appeals-against-10-year-collusion-sentence",
+   "id": "712974fae636",
+   "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+   "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
    "component": "diplomacy",
    "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-04T20:05:19+00:00",
+   "note": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "87e31acd6eb6",
+   "title": "Immigrant detainees in Wisconsin on hunger strike to protest against harsh conditions",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-04T19:07:17+00:00",
+   "note": "Detainees at six US locations are now protesting against unsanitary conditions, poor food and prolonged detention Immigrants detained in a Wisconsin facility have been on hunger st",
+   "region": "OTHER"
+  }
+ ],
+ "breaking": [
+  {
+   "id": "712974fae636",
+   "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+   "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-04T20:05:19+00:00",
+   "note": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "6dae18dca9ca",
+   "title": "US Supreme Court refuses to halt execution of Ford Hood shooter Nidal Hasan",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan",
+   "component": "military",
+   "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-04T07:34:56+00:00",
-   "note": "Jailed Hong Kong activist Joshua Wong Chi-fung has appealed his 10-year sentence for colluding with foreign forces, over calls for sanctions against mainland China and the city in ",
+   "published": "2026-12-04T19:37:46+00:00",
+   "note": "The US Supreme Court refused on Friday to halt the firing squad execution of former Army major Nidal Hasan for killing 13 people at Fort Hood in Texas in 2009. The military is sche",
    "region": "OTHER"
   },
   {
-   "id": "022d979565be",
-   "title": "Moscow warns of reciprocal action unless US frees Russian reporter",
-   "url": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-04T03:27:17+00:00",
-   "note": "Journalist Mikhail Akinchenko, who works for sanctioned TV network Channel One, has been taken into custody by ICE.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "d38f9f31adb5",
-   "title": "Houthi rebels strike central Riyadh for first time in years-long war",
-   "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war",
+   "id": "87e31acd6eb6",
+   "title": "Immigrant detainees in Wisconsin on hunger strike to protest against harsh conditions",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin",
    "component": "military",
    "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-03T22:39:23+00:00",
-   "note": "Saudi Arabia said Thursday that Houthi rebels targeted Riyadh with a missile, with falling debris striking an office tower in the city centre and injuring four people. The incident",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "7d12490782c6",
-   "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-   "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-03T22:21:29+00:00",
-   "note": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "060b37325cd0",
-   "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
-   "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.34,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-03T20:06:58+00:00",
-   "note": "Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ The US military has announced possible plans to deploy 500 intern",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "ecc3f4b9261c",
-   "title": "Salvadoran soldiers in Haiti: A PR coup for President Bukele or real progress on the ground?",
-   "url": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-03T18:46:17+00:00",
-   "note": "Salvadoran troops that deployed to Haiti in late October have helped Haitian forces regain ground in the capital, Port-au-Prince, that was lost to gangs for years. Residents have l",
-   "region": "LATAM"
-  }
- ],
- "breaking": [
-  {
-   "id": "b666a733cc88",
-   "title": "Five staff killed in ‘incident’ at Russian nuclear research centre",
-   "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-04T08:54:56+00:00",
-   "note": "Emergency services say radiation levels are within normal range after incident.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "e9f1a58f3a37",
-   "title": "Fort Hood shooter Nidal Hasan files last-ditch appeal as US Army prepares for firing squad execution",
-   "url": "https://www.france24.com/en/americas/20261204-fort-hood-shooter-nidal-hasan-files-last-ditch-appeal-as-us-army-prepares-for-firing-squad-execution",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-04T08:31:29+00:00",
-   "note": "The US Army is preparing to carry out its first execution by firing squad in more than half a century on Saturday, as Nidal Hasan, the man who killed 13 people in a shooting spree ",
+   "published": "2026-12-04T19:07:17+00:00",
+   "note": "Detainees at six US locations are now protesting against unsanitary conditions, poor food and prolonged detention Immigrants detained in a Wisconsin facility have been on hunger st",
    "region": "OTHER"
   },
   {
-   "id": "cd666fe0fd11",
-   "title": "涉朝鲜无人机事件，韩国前总统尹锡悦二审被判有期徒刑23年",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742814.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-04T08:20:48+00:00",
-   "note": "中新网12月4日电 据韩联社报道，韩国首尔高等法院4日就韩国前总统尹锡悦涉嫌“制造平壤上空无人机入侵事件”一案作出二审判决，判处尹锡悦有期徒刑23年。",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "91a0e8c97403",
-   "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-   "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+   "id": "0b3c7af211fa",
+   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+   "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "bbc"
    ],
-   "published": "2026-12-04T08:20:17+00:00",
-   "note": "Prosecutors say the model was embroiled in a financial dispute with the trio before they killed and dismembered her.",
+   "published": "2026-12-04T19:02:19+00:00",
+   "note": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
    "region": "OTHER"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 41210,
-  "gdelt_events": 40940,
+  "items": 41408,
+  "gdelt_events": 41139,
   "mode": "live",
   "data_through": "2026-12-03",
-  "clusters": 268,
-  "origins": 269,
+  "clusters": 267,
+  "origins": 268,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1223,91 +1223,107 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "涉朝鲜无人机事件，韩国前总统尹锡悦二审被判有期徒刑23年",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742814.shtml",
+    "title": "Ex-Trump adviser John Bolton sentenced to six months in prison over classified diaries",
+    "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries",
+    "country": "",
+    "source": "france24",
+    "when": "2026-12-04"
+   },
+   {
+    "kind": "judicial",
+    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+    "country": "",
+    "source": "bbc",
+    "when": "2026-12-04"
+   },
+   {
+    "kind": "judicial",
+    "title": "John Bolton sentenced to six months in prison for mishandling classified information",
+    "url": "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence",
+    "country": "",
+    "source": "guardian",
+    "when": "2026-12-04"
+   },
+   {
+    "kind": "judicial",
+    "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3376937/trump-adviser-turned-critic-john-bolton-gets-6-months-prison",
+    "country": "",
+    "source": "scmp",
+    "when": "2026-12-04"
+   },
+   {
+    "kind": "judicial",
+    "title": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
+    "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+    "country": "",
+    "source": "aljazeera",
+    "when": "2026-12-04"
+   },
+   {
+    "kind": "judicial",
+    "title": "一名驻日美军因涉嫌酒驾被捕",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743068.shtml",
+    "country": "JP",
+    "source": "chinanews",
+    "when": "2026-12-04"
+   },
+   {
+    "kind": "judicial",
+    "title": "黃仁勳在美國聽證會上說了什麼？",
+    "url": "https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss",
+    "country": "",
+    "source": "bbc_zh",
+    "when": "2026-12-04"
+   },
+   {
+    "kind": "judicial",
+    "title": "菲律宾副总统莎拉·杜特尔特首次出席弹劾审判",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742947.shtml",
+    "country": "PH",
+    "source": "chinanews",
+    "when": "2026-12-04"
+   },
+   {
+    "kind": "judicial",
+    "title": "韩国前总统尹锡悦涉“无人机事件”一案二审改判23年",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742910.shtml",
     "country": "KR",
     "source": "chinanews",
     "when": "2026-12-04"
    },
    {
     "kind": "judicial",
-    "title": "海南港航控股有限公司原总经理司迺超接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742787.shtml",
+    "title": "拱北海关原一级巡视员彭伟鹏被开除党籍",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742903.shtml",
     "country": "CN",
     "source": "chinanews_cn",
     "when": "2026-12-04"
    },
    {
     "kind": "judicial",
-    "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
-    "country": "",
-    "source": "guardian",
-    "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
-    "title": "Hong Kong activist Joshua Wong appeals against 10-year collusion sentence",
-    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376845/hong-kong-activist-joshua-wong-appeals-against-10-year-collusion-sentence",
+    "title": "中国邮政内蒙古自治区分公司原副总经理兰利厚被开除党籍",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742901.shtml",
     "country": "CN",
-    "source": "scmp",
-    "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
-    "title": "江苏省盐城市人大常委会党组副书记杨雪峰被查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742711.shtml",
-    "country": "",
     "source": "chinanews_cn",
     "when": "2026-12-04"
    },
    {
     "kind": "judicial",
-    "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
-    "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-    "country": "HK",
-    "source": "bbc",
-    "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
-    "title": "Guilty of ‘butchery’: ex-husband, 2 former in-laws convicted of murdering Abby Choi",
-    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376803/ex-husband-two-former-laws-found-guilty-abby-chois-murder",
+    "title": "Tears and cheers after marathon trial that brought Abby Choi’s killers to justice",
+    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376900/tears-and-cheers-after-marathon-trial-brought-abby-chois-killers-justice",
     "country": "HK",
     "source": "scmp",
     "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
-    "title": "Sara Duterte testifies on unexplained wealth in ‘politicised’ impeachment trial",
-    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376798/philippines-sara-duterte-testifies-impeachment-trial-fight-political-future",
-    "country": "PH",
-    "source": "scmp",
-    "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
-    "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-    "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
-    "country": "NG",
-    "source": "guardian",
-    "when": "2026-12-03"
-   },
-   {
-    "kind": "judicial",
-    "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-    "url": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
-    "country": "",
-    "source": "bbc",
-    "when": "2026-12-03"
    }
   ],
-  "notable_total": 10,
+  "notable_total": 16,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 10
+   "notable": 16
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -1315,16 +1331,16 @@
  },
  "market": {
   "index": 60.4,
-  "z": 0.252,
+  "z": 0.254,
   "rows": [
    {
     "id": "vix",
     "label": "VIX 波动率",
-    "last": 18.38,
-    "chg5": -35.03,
-    "z": 0.491,
+    "last": 18.46,
+    "chg5": -31.12,
+    "z": 0.51,
     "ok": true,
-    "asof": "2026-12-02"
+    "asof": "2026-12-03"
    },
    {
     "id": "oil",
@@ -1340,9 +1356,9 @@
     "label": "高收益债利差",
     "last": 3.48,
     "chg5": -7.69,
-    "z": 0.503,
+    "z": 0.489,
     "ok": true,
-    "asof": "2026-12-02"
+    "asof": "2026-12-03"
    },
    {
     "id": "usd",
@@ -1363,13 +1379,13 @@
     "asof": "2026-12-02"
    }
   ],
-  "asof": "2026-12-02",
+  "asof": "2026-12-03",
   "source": "FRED (fredgraph.csv, 无需 key)",
   "health": [
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 107,
+    "items": 108,
     "error": ""
    },
    {
@@ -1381,7 +1397,7 @@
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 107,
+    "items": 108,
     "error": ""
    },
    {
@@ -2219,8 +2235,8 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 40.6,
-  "z": -0.3,
+  "index": 41.7,
+  "z": -0.27,
   "components": [
    {
     "key": "quake_energy",
@@ -2236,20 +2252,20 @@
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 12.0,
-    "carry": 15.53,
-    "z": 0.41,
-    "score": 62.5,
+    "value": 13.0,
+    "carry": 15.63,
+    "z": 0.44,
+    "score": 63.3,
     "available": true
    },
    {
     "key": "storm_events",
     "label": "灾害事件",
     "weight": 0.2,
-    "value": 0.0,
-    "carry": 0.84,
-    "z": -1.76,
-    "score": 9.9,
+    "value": 2.0,
+    "carry": 1.04,
+    "z": -1.61,
+    "score": 11.8,
     "available": true
    },
    {
@@ -2345,7 +2361,20 @@
      "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa4"
     }
    ],
-   "eonet": [],
+   "eonet": [
+    {
+     "t": "Tropical Cyclone Xavier",
+     "v": "severe storms",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868"
+    },
+    {
+     "t": "Tropical Cyclone Bertrand",
+     "v": "severe storms",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869"
+    }
+   ],
    "gdacs": [
     {
      "t": "Green notification for tropical cyclone XAVIER-26. Population affected by Catego",
@@ -2366,16 +2395,16 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580692"
     },
     {
+     "t": "Green forest fire notification in Ghana",
+     "v": "green",
+     "ts": "2026-12-03 17:01",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034239"
+    },
+    {
      "t": "Green forest fire notification in Burkina Faso",
      "v": "green",
      "ts": "2026-12-03 00:00",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034194"
-    },
-    {
-     "t": "Green forest fire notification in Ghana",
-     "v": "green",
-     "ts": "2026-12-03 17:01",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034220"
     },
     {
      "t": "Green forest fire notification in Ghana",
@@ -2413,8 +2442,8 @@
   }
  },
  "epidemic": {
-  "index": 44.1,
-  "z": -0.19,
+  "index": 45.9,
+  "z": -0.13,
   "components": [
    {
     "key": "who_don",
@@ -2430,10 +2459,10 @@
     "key": "policy",
     "label": "政策信号",
     "weight": 0.3,
-    "value": 0.0,
-    "carry": 0.25,
-    "z": -0.47,
-    "score": 35.7,
+    "value": 1.0,
+    "carry": 0.35,
+    "z": -0.28,
+    "score": 41.4,
     "available": true
    },
    {
@@ -2457,16 +2486,23 @@
    "ongoing": true
   },
   "evidence": {
-   "who": []
+   "who": [
+    {
+     "t": "Estonia's border closure with Russia leaves families divided as others dig in",
+     "v": "政策",
+     "ts": "",
+     "u": ""
+    }
+   ]
   }
  },
  "doom": {
-  "index": 63.0,
-  "z": 0.32,
+  "index": 63.3,
+  "z": 0.33,
   "parts": {
    "military": 0.47,
-   "hazard": -0.23,
-   "epidemic": -0.14
+   "hazard": -0.2,
+   "epidemic": -0.1
   },
   "resonance": 0,
   "partial": false,
@@ -2503,14 +2539,14 @@
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 142,
-   "items": 40940,
+   "files": 144,
+   "items": 41139,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 38,
+   "items": 36,
    "error": "",
    "undated": 0
   },
@@ -2524,7 +2560,7 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 41,
+   "items": 40,
    "error": "",
    "undated": 0
   },
@@ -2559,7 +2595,7 @@
   {
    "source": "un_news_zh",
    "ok": true,
-   "items": 5,
+   "items": 7,
    "error": "",
    "undated": 0
   },
@@ -2587,7 +2623,7 @@
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 107,
+   "items": 108,
    "error": ""
   },
   {
@@ -2599,7 +2635,7 @@
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 107,
+   "items": 108,
    "error": ""
   },
   {
@@ -2647,13 +2683,13 @@
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 12,
+   "items": 13,
    "error": ""
   },
   {
    "source": "nasa:eonet",
    "ok": true,
-   "items": 0,
+   "items": 2,
    "error": ""
   },
   {
@@ -2677,7 +2713,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6366,
+   "items": 11494,
    "error": ""
   },
   {
