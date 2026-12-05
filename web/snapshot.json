@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-05T02:54:16+00:00",
+ "generated_at": "2026-12-05T11:53:55+00:00",
  "date": "2026-12-04",
  "geti": 68.5,
  "delta_z": 0.46,
@@ -245,12 +245,133 @@
  ],
  "events": [
   {
+   "id": "eb395dba44b5",
+   "title": "At least 62 killed in riots over Papua independence movement in Indonesia",
+   "url": "https://www.france24.com/en/at-least-62-killed-in-riots-over-papua-independence-movement-in-indonesia",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.74,
+   "origins": 2,
+   "sources": [
+    "france24",
+    "guardian"
+   ],
+   "published": "2026-12-05T10:07:17+00:00",
+   "note": "Deadly clashes broke out this week in Indonesia, linked to an independence movement in the country's Papua region. Police said Friday that at least 62 people were killed over two d",
+   "region": "OTHER"
+  },
+  {
+   "id": "46a64004a6ee",
+   "title": "外媒：伊朗击落一架美军F-16战机",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743312.shtml",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-05T08:07:36+00:00",
+   "note": "中新网12月5日电 据伊朗媒体5日援引消息人士说法称，伊朗军方击落一架美军F-16战机。",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "d758994d1df2",
+   "title": "伊朗称击落美军F-16战机",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743282.shtml",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-05T06:32:01+00:00",
+   "note": "据伊朗方面5日消息，伊朗军方称击落一架美军F-16战机。",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "dd94f04444cd",
+   "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-05T11:46:11+00:00",
+   "note": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "7afd6560a53f",
+   "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+   "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-05T11:24:02+00:00",
+   "note": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunne",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "904710f64a82",
+   "title": "US to execute Fort Hood shooter by military firing squad",
+   "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-05T11:00:25+00:00",
+   "note": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, to be put to death after bid for stay rejected by courts Army marksmen are making final preparations for the fir",
+   "region": "OTHER"
+  },
+  {
+   "id": "f66fdd657638",
+   "title": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
+   "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-05T10:00:24+00:00",
+   "note": "City ‘is called the capital of resilience in Ukraine’, says its mayor, though about 160,000 residents have lost their homes In the east of Kharkiv, 20 miles from the Russian border",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "dc27024ccad9",
+   "title": "At least four people killed in Russian missile attacks on Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-05T05:28:55+00:00",
+   "note": "President Volodymyr Zelenskyy raises alarm over 'ballistic terror' amid lack of Patriot missiles to defend Ukraine.",
+   "region": "RUSSIA_CIS"
+  },
+  {
    "id": "c342c36b0959",
    "title": "US Supreme Court will not stop Fort Hood attacker's execution",
    "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "bbc"
@@ -261,26 +382,41 @@
   },
   {
    "id": "8bb54990c383",
-   "title": "22 dead, 4 injured after truck catches fire inside tunnel in China’s Fujian province",
+   "title": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
    "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
    ],
    "published": "2026-12-05T01:44:43+00:00",
-   "note": "Twenty-two people were killed after a truck caught fire inside a tunnel in China’s southeastern Fujian province late on Friday, trapping 26 people behind the blaze, state broadcast",
+   "note": "Twenty-six people were killed after a truck caught fire inside a tunnel in China’s southeastern Fujian province, according to state broadcaster CCTV. Most of those trapped and kill",
    "region": "EAST_ASIA"
   },
   {
+   "id": "c69711c34134",
+   "title": "8 dead in Pakistan, 14 injured as militants seize hostages at mining camp",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3376945/militants-take-hostages-pakistan-mining-camp-raid-including-foreigners",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-05T01:07:57+00:00",
+   "note": "Four civilians, a member of Pakistan’s security forces and three militants were killed after gunmen attacked a camp at a copper and gold mining project in the southwestern Pakistan",
+   "region": "SOUTH_ASIA"
+  },
+  {
    "id": "9d08cbfd7e26",
-   "title": "US committed to engaging Hong Kong in fighting transnational crime, agency says",
+   "title": "US Marshals vow to work with Hong Kong on crime, citing city’s duty as finance hub",
    "url": "https://www.scmp.com/news/hong-kong/politics/article/3376931/us-committed-engaging-hong-kong-fighting-transnational-crime-agency-says",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -291,17 +427,17 @@
   },
   {
    "id": "c22b589e5313",
-   "title": "US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
+   "title": "US fighter jet crashes over Strait of Hormuz, drone boat helps pilot",
    "url": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
    ],
    "published": "2026-12-05T00:46:02+00:00",
-   "note": "President Donald Trump said on Friday that an F-16 fighter jet crashed in the Middle East but the pilot is “fine” and in “great shape”. The president, however, said it is unclear e",
+   "note": "President Donald Trump said on Friday that a F-16 fighter jet crashed in the Middle East but the pilot was “fine” and in “great shape”. The president said it was unclear exactly wh",
    "region": "MIDDLE_EAST"
   },
   {
@@ -310,7 +446,7 @@
    "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "dw"
@@ -325,7 +461,7 @@
    "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "dw"
@@ -333,36 +469,6 @@
    "published": "2026-12-04T23:59:00+00:00",
    "note": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl n",
    "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "e6b76a0627b6",
-   "title": "Colombia arrests three linked to bombing attacks on media outlets",
-   "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-04T21:12:19+00:00",
-   "note": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
-   "region": "LATAM"
-  },
-  {
-   "id": "a9fb7353d213",
-   "title": "韩国前总统尹锡悦涉“无人机事件”一案二审改判23年",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742910.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-04T11:12:16+00:00",
-   "note": "中新社首尔12月4日电(记者 金旭)当地时间4日，韩国前总统尹锡悦因涉嫌“制造平壤上空无人机入侵事件”二审被判处有期徒刑23年，较一审减刑7年。",
-   "region": "EAST_ASIA"
   },
   {
    "id": "6dae18dca9ca",
@@ -440,21 +546,6 @@
    "region": "OTHER"
   },
   {
-   "id": "9fcd8e2dab30",
-   "title": "Five killed in fire at Russian nuclear research centre",
-   "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-04T16:07:39+00:00",
-   "note": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in Russia’s c",
-   "region": "RUSSIA_CIS"
-  },
-  {
    "id": "244612287583",
    "title": "How deadly riots in Indonesia's Papua region unfolded",
    "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
@@ -467,51 +558,6 @@
    ],
    "published": "2026-12-04T16:00:32+00:00",
    "note": "Police say at least 62 people were killed and more than 50 of them were civilians.",
-   "region": "OTHER"
-  },
-  {
-   "id": "cc823826ad8a",
-   "title": "French local official 'worried' a racist terror attack could happen in his city",
-   "url": "https://www.france24.com/en/french-local-official-worried-a-racist-terror-attack-could-happen-in-his-city",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-04T15:00:49+00:00",
-   "note": "A march in tribute to Pengo Bossio Wangi, who was killed in a racist terror attack on October 23 in Trappes, took place in Paris on Friday. Led by family members and supporters, th",
-   "region": "OTHER"
-  },
-  {
-   "id": "238b8a2f0096",
-   "title": "Backlash grows in the US over Amazon delivery drones",
-   "url": "https://www.france24.com/en/tv-shows/the-observers/20261204-backlash-grows-us-amazon-delivery-drones",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-04T14:56:14+00:00",
-   "note": "Amazon has been making drone deliveries in the US since 2025 and aims to significantly expand the service by the end of 2026. Other companies are following suit, with more than a m",
-   "region": "OTHER"
-  },
-  {
-   "id": "17c25832d423",
-   "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-   "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-04T14:46:45+00:00",
-   "note": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’",
    "region": "OTHER"
   },
   {
@@ -530,21 +576,6 @@
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "7c2838f06c92",
-   "title": "Why a former US Air Force chief is reassessing America’s edge over China’s sixth-gen jets",
-   "url": "https://www.scmp.com/news/china/military/article/3376866/why-former-us-air-force-chief-reassessing-americas-edge-over-chinas-sixth-gen-jets",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-04T14:00:12+00:00",
-   "note": "Nearly two years after China stunned the world with two next-generation combat aircraft, the US Air Force chief at the time has offered a more guarded assessment of America’s techn",
-   "region": "EAST_ASIA"
-  },
-  {
    "id": "7f57ed5968e4",
    "title": "Why more Sri Lankans choose Germany for vocational training",
    "url": "https://www.dw.com/en/why-more-sri-lankans-choose-germany-for-vocational-training/a-80141340?maca=en-rss-en-world-4025-rdf",
@@ -560,56 +591,26 @@
    "region": "EUROPE"
   },
   {
-   "id": "98e10951ac0f",
-   "title": "5 dead after fire at Russian nuclear arms research centre",
-   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376893/5-dead-after-fire-russian-nuclear-research-centre",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
+   "id": "05f7f76e7f98",
+   "title": "中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743391.shtml",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.64,
    "origins": 1,
    "sources": [
-    "scmp"
+    "chinanews_cn"
    ],
-   "published": "2026-12-04T10:02:02+00:00",
-   "note": "Five staff at a Russian nuclear-weapons research centre were killed after a powder charge at a manufacturing facility for conventional ammunition spontaneously detonated and starte",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "eb6b4868af10",
-   "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-03T19:10:57+00:00",
-   "note": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "2bc8d3dbc8f1",
-   "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-   "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-03T13:55:56+00:00",
-   "note": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence. Violence has swept across Indonesia’s Papua region, with angry mobs burning h",
-   "region": "OTHER"
+   "published": "2026-12-05T10:35:02+00:00",
+   "note": "新华社北京12月5日电 近日，中共中央组织部、教育部、财政部、人力资源社会保障部、退役军人事务部、中央军委政治工作部、中央军委国防动员部联合印发新修订的《专职人民武装干部工作规定》(以下简称《规定》)。",
+   "region": "EAST_ASIA"
   }
  ],
  "breaking": [
   {
-   "id": "c342c36b0959",
-   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "id": "dd94f04444cd",
+   "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -617,65 +618,65 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-05T02:00:24+00:00",
-   "note": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-   "region": "OTHER"
+   "published": "2026-12-05T11:46:11+00:00",
+   "note": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+   "region": "SOUTH_ASIA"
   },
   {
-   "id": "8bb54990c383",
-   "title": "22 dead, 4 injured after truck catches fire inside tunnel in China’s Fujian province",
-   "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+   "id": "7afd6560a53f",
+   "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+   "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "scmp"
+    "guardian"
    ],
-   "published": "2026-12-05T01:44:43+00:00",
-   "note": "Twenty-two people were killed after a truck caught fire inside a tunnel in China’s southeastern Fujian province late on Friday, trapping 26 people behind the blaze, state broadcast",
+   "published": "2026-12-05T11:24:02+00:00",
+   "note": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunne",
    "region": "EAST_ASIA"
   },
   {
-   "id": "9d08cbfd7e26",
-   "title": "US committed to engaging Hong Kong in fighting transnational crime, agency says",
-   "url": "https://www.scmp.com/news/hong-kong/politics/article/3376931/us-committed-engaging-hong-kong-fighting-transnational-crime-agency-says",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-05T01:00:16+00:00",
-   "note": "The United States is committed to engaging Hong Kong in combating transnational crime, the country’s federal fugitive apprehension agency has said, highlighting the city’s responsi",
-   "region": "NORTH_AMERICA"
-  },
-  {
-   "id": "c22b589e5313",
-   "title": "US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
+   "id": "904710f64a82",
+   "title": "US to execute Fort Hood shooter by military firing squad",
+   "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "scmp"
+    "guardian"
    ],
-   "published": "2026-12-05T00:46:02+00:00",
-   "note": "President Donald Trump said on Friday that an F-16 fighter jet crashed in the Middle East but the pilot is “fine” and in “great shape”. The president, however, said it is unclear e",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-05T11:00:25+00:00",
+   "note": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, to be put to death after bid for stay rejected by courts Army marksmen are making final preparations for the fir",
+   "region": "OTHER"
+  },
+  {
+   "id": "05f7f76e7f98",
+   "title": "中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743391.shtml",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews_cn"
+   ],
+   "published": "2026-12-05T10:35:02+00:00",
+   "note": "新华社北京12月5日电 近日，中共中央组织部、教育部、财政部、人力资源社会保障部、退役军人事务部、中央军委政治工作部、中央军委国防动员部联合印发新修订的《专职人民武装干部工作规定》(以下简称《规定》)。",
+   "region": "EAST_ASIA"
   }
  ],
  "coverage": {
-  "sources_ok": 20,
-  "sources_failed": 2,
-  "items": 41611,
-  "gdelt_events": 41351,
+  "sources_ok": 21,
+  "sources_failed": 1,
+  "items": 36381,
+  "gdelt_events": 36120,
   "mode": "live",
   "data_through": "2026-12-04",
-  "clusters": 256,
-  "origins": 258,
+  "clusters": 252,
+  "origins": 256,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1223,10 +1224,18 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "重庆银行股份有限公司原行长冉海陵被开除党籍",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743148.shtml",
+    "title": "US to execute Fort Hood shooter by military firing squad",
+    "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
     "country": "",
-    "source": "chinanews_cn",
+    "source": "guardian",
+    "when": "2026-12-05"
+   },
+   {
+    "kind": "judicial",
+    "title": "‘Justice finally served’: Abby Choi’s close friend hails sentences for murderers",
+    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376977/justice-finally-served-abby-chois-close-friend-hails-sentences-murderers",
+    "country": "CN",
+    "source": "scmp",
     "when": "2026-12-05"
    },
    {
@@ -1235,14 +1244,30 @@
     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
     "country": "",
     "source": "bbc",
+    "when": "2026-12-05"
+   },
+   {
+    "kind": "judicial",
+    "title": "美国前总统国家安全事务助理博尔顿获刑6个月 特朗普回应",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743209.shtml",
+    "country": "US",
+    "source": "chinanews",
+    "when": "2026-12-05"
+   },
+   {
+    "kind": "judicial",
+    "title": "Trump posthumously pardons jazz legend Billie Holiday",
+    "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+    "country": "",
+    "source": "bbc",
     "when": "2026-12-04"
    },
    {
     "kind": "judicial",
-    "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+    "title": "Ex-Trump adviser John Bolton sentenced to six months in prison over classified diaries",
+    "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries",
     "country": "",
-    "source": "aljazeera",
+    "source": "france24",
     "when": "2026-12-04"
    },
    {
@@ -1255,58 +1280,10 @@
    },
    {
     "kind": "judicial",
-    "title": "一名驻日美军因涉嫌酒驾被捕",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743068.shtml",
-    "country": "JP",
-    "source": "chinanews",
-    "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
     "title": "黃仁勳在美國聽證會上說了什麼？",
     "url": "https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss",
     "country": "",
     "source": "bbc_zh",
-    "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
-    "title": "菲律宾副总统莎拉·杜特尔特首次出席弹劾审判",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742947.shtml",
-    "country": "PH",
-    "source": "chinanews",
-    "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
-    "title": "韩国前总统尹锡悦涉“无人机事件”一案二审改判23年",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742910.shtml",
-    "country": "KR",
-    "source": "chinanews",
-    "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
-    "title": "拱北海关原一级巡视员彭伟鹏被开除党籍",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742903.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
-    "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
-    "title": "中国邮政内蒙古自治区分公司原副总经理兰利厚被开除党籍",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742901.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
-    "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
-    "title": "Tears and cheers after marathon trial that brought Abby Choi’s killers to justice",
-    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376900/tears-and-cheers-after-marathon-trial-brought-abby-chois-killers-justice",
-    "country": "HK",
-    "source": "scmp",
     "when": "2026-12-04"
    },
    {
@@ -1316,14 +1293,22 @@
     "country": "",
     "source": "guardian",
     "when": "2026-12-04"
+   },
+   {
+    "kind": "judicial",
+    "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+    "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+    "country": "NG",
+    "source": "guardian",
+    "when": "2026-12-03"
    }
   ],
-  "notable_total": 13,
+  "notable_total": 10,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 13
+   "notable": 10
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2359,7 +2344,7 @@
    ],
    "gdacs": [
     {
-     "t": "Green earthquake (Magnitude 6.4M, Depth:575.302km) in Fiji Islands Region 04/12/",
+     "t": "Green earthquake (Magnitude 6.4M, Depth:571km) in Fiji Islands Region 04/12/2026",
      "v": "green",
      "ts": "2026-12-04 22:35",
      "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581057"
@@ -2400,8 +2385,8 @@
   }
  },
  "epidemic": {
-  "index": 46.8,
-  "z": -0.1,
+  "index": 47.5,
+  "z": -0.08,
   "components": [
    {
     "key": "who_don",
@@ -2427,10 +2412,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.38,
-    "carry": 0.81,
-    "z": -0.16,
-    "score": 45.0,
+    "value": 0.77,
+    "carry": 0.85,
+    "z": -0.08,
+    "score": 47.4,
     "available": true
    }
   ],
@@ -2460,7 +2445,7 @@
   "parts": {
    "military": 0.47,
    "hazard": -0.21,
-   "epidemic": -0.08
+   "epidemic": -0.06
   },
   "resonance": 0,
   "partial": false,
@@ -2472,21 +2457,22 @@
  },
  "manual": {
   "items": [],
-  "note": "读取人工线索失败：HTTPError: HTTP Error 403: rate limit exceeded（不影响指数）",
-  "mode": "failed"
+  "unseen": 0,
+  "note": "人工提交 0 条，其中 0 条抓取器没有收录——这类条目也可能是我们的盲区。本层不计分。",
+  "mode": "shadow"
  },
  "adapters": [
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 144,
-   "items": 41351,
+   "files": 142,
+   "items": 36120,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 35,
+   "items": 28,
    "error": "",
    "undated": 0
   },
@@ -2500,7 +2486,7 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 39,
+   "items": 37,
    "error": "",
    "undated": 0
   },
@@ -2534,9 +2520,9 @@
   },
   {
    "source": "un_news_zh",
-   "ok": false,
-   "items": 0,
-   "error": "解析到 0 条（可能改版）",
+   "ok": true,
+   "items": 14,
+   "error": "",
    "undated": 0
   },
   {
@@ -2556,7 +2542,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 14,
+   "items": 10,
    "error": "",
    "undated": 0
   },
@@ -2653,14 +2639,13 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6920,
+   "items": 6680,
    "error": ""
   },
   {
    "source": "manual:intel",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+   "ok": true,
+   "items": 0
   }
  ]
 }
