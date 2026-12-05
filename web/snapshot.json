@@ -1,10 +1,10 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-04T20:48:08+00:00",
- "date": "2026-12-03",
- "geti": 68.6,
+ "generated_at": "2026-12-05T02:54:16+00:00",
+ "date": "2026-12-04",
+ "geti": 68.5,
  "delta_z": 0.46,
- "delta_pts": -0.2,
+ "delta_pts": -0.1,
  "confidence": 0.98,
  "history_days": 120,
  "driver_region": "NORTH_AMERICA",
@@ -13,16 +13,16 @@
   {
    "code": "NORTH_AMERICA",
    "label": "北美",
-   "score": 74.2,
-   "delta": 0.1,
+   "score": 73.9,
+   "delta": -0.4,
    "excluded": false,
    "drivers": [
     [
      "economy",
-     1.35
+     1.29
     ],
     [
-     "military",
+     "diplomacy",
      1.23
     ]
    ]
@@ -30,60 +30,9 @@
   {
    "code": "OTHER",
    "label": "其他",
-   "score": 73.7,
-   "delta": -0.4,
+   "score": 72.5,
+   "delta": -1.2,
    "excluded": true,
-   "drivers": [
-    [
-     "military",
-     1.27
-    ],
-    [
-     "diplomacy",
-     1.26
-    ]
-   ]
-  },
-  {
-   "code": "SOUTH_ASIA",
-   "label": "南亚",
-   "score": 70.7,
-   "delta": -5.6,
-   "excluded": false,
-   "drivers": [
-    [
-     "diplomacy",
-     1.33
-    ],
-    [
-     "military",
-     1.3
-    ]
-   ]
-  },
-  {
-   "code": "EUROPE",
-   "label": "欧洲",
-   "score": 66.1,
-   "delta": -1.3,
-   "excluded": false,
-   "drivers": [
-    [
-     "military",
-     1.18
-    ],
-    [
-     "diplomacy",
-     1.11
-    ]
-   ]
-  },
-  {
-   "code": "MIDDLE_EAST",
-   "label": "中东",
-   "score": 65.8,
-   "delta": -5.6,
-   "excluded": false,
    "drivers": [
     [
      "military",
@@ -91,49 +40,32 @@
     ],
     [
      "diplomacy",
-     1.05
+     1.17
     ]
    ]
   },
   {
-   "code": "EAST_ASIA",
-   "label": "东亚",
-   "score": 60.7,
-   "delta": -12.4,
+   "code": "EUROPE",
+   "label": "欧洲",
+   "score": 71.6,
+   "delta": 5.5,
    "excluded": false,
    "drivers": [
     [
-     "diplomacy",
-     0.88
+     "military",
+     0.96
     ],
     [
-     "military",
-     0.72
+     "diplomacy",
+     0.91
     ]
    ]
   },
   {
-   "code": "OCEANIA",
-   "label": "大洋洲",
-   "score": 59.9,
-   "delta": -2.2,
-   "excluded": false,
-   "drivers": [
-    [
-     "diplomacy",
-     0.66
-    ],
-    [
-     "military",
-     0.61
-    ]
-   ]
-  },
-  {
-   "code": "RUSSIA_CIS",
-   "label": "俄与独联体",
-   "score": 58.4,
-   "delta": -5.4,
+   "code": "SOUTH_ASIA",
+   "label": "南亚",
+   "score": 68.3,
+   "delta": -2.3,
    "excluded": false,
    "drivers": [
     [
@@ -141,42 +73,110 @@
      1.16
     ],
     [
-     "physical",
-     -1.01
+     "diplomacy",
+     1.09
     ]
    ]
   },
   {
    "code": "AFRICA",
    "label": "非洲",
-   "score": 58.1,
-   "delta": -7.8,
+   "score": 67.2,
+   "delta": 9.1,
    "excluded": false,
    "drivers": [
     [
      "diplomacy",
-     1.04
+     0.88
     ],
     [
      "physical",
-     -1.01
+     0.74
+    ]
+   ]
+  },
+  {
+   "code": "MIDDLE_EAST",
+   "label": "中东",
+   "score": 63.6,
+   "delta": -2.2,
+   "excluded": false,
+   "drivers": [
+    [
+     "military",
+     1.01
+    ],
+    [
+     "diplomacy",
+     0.7
+    ]
+   ]
+  },
+  {
+   "code": "EAST_ASIA",
+   "label": "东亚",
+   "score": 63.1,
+   "delta": 2.4,
+   "excluded": false,
+   "drivers": [
+    [
+     "diplomacy",
+     1.0
+    ],
+    [
+     "military",
+     0.65
+    ]
+   ]
+  },
+  {
+   "code": "RUSSIA_CIS",
+   "label": "俄与独联体",
+   "score": 63.0,
+   "delta": 4.5,
+   "excluded": false,
+   "drivers": [
+    [
+     "military",
+     0.87
+    ],
+    [
+     "diplomacy",
+     0.71
+    ]
+   ]
+  },
+  {
+   "code": "OCEANIA",
+   "label": "大洋洲",
+   "score": 62.2,
+   "delta": 2.3,
+   "excluded": false,
+   "drivers": [
+    [
+     "diplomacy",
+     0.77
+    ],
+    [
+     "military",
+     0.69
     ]
    ]
   },
   {
    "code": "LATAM",
    "label": "拉美",
-   "score": 52.0,
-   "delta": 2.0,
+   "score": 52.7,
+   "delta": 0.8,
    "excluded": false,
    "drivers": [
     [
      "diplomacy",
-     0.24
+     0.32
     ],
     [
-     "internal",
-     -0.14
+     "economy",
+     0.19
     ]
    ]
   }
@@ -188,9 +188,9 @@
    "weight": 0.26,
    "effective_weight": 0.333,
    "available": true,
-   "z": 1.23,
-   "score": 82.3,
-   "contrib": 0.373
+   "z": 1.15,
+   "score": 80.8,
+   "contrib": 0.357
   },
   {
    "key": "physical",
@@ -208,9 +208,9 @@
    "weight": 0.18,
    "effective_weight": 0.231,
    "available": true,
-   "z": 1.21,
-   "score": 81.9,
-   "contrib": 0.253
+   "z": 1.23,
+   "score": 82.3,
+   "contrib": 0.264
   },
   {
    "key": "economy",
@@ -218,9 +218,9 @@
    "weight": 0.15,
    "effective_weight": 0.192,
    "available": true,
-   "z": 1.35,
-   "score": 84.4,
-   "contrib": 0.236
+   "z": 1.29,
+   "score": 83.4,
+   "contrib": 0.231
   },
   {
    "key": "internal",
@@ -228,9 +228,9 @@
    "weight": 0.11,
    "effective_weight": 0.141,
    "available": true,
-   "z": 1.03,
-   "score": 78.3,
-   "contrib": 0.132
+   "z": 1.09,
+   "score": 79.7,
+   "contrib": 0.143
   },
   {
    "key": "narrative",
@@ -238,16 +238,61 @@
    "weight": 0.08,
    "effective_weight": 0.103,
    "available": true,
-   "z": -0.06,
-   "score": 48.0,
-   "contrib": -0.006
+   "z": -0.05,
+   "score": 48.6,
+   "contrib": -0.004
   }
  ],
  "events": [
   {
-   "id": "6dae18dca9ca",
-   "title": "US Supreme Court refuses to halt execution of Ford Hood shooter Nidal Hasan",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan",
+   "id": "c342c36b0959",
+   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-05T02:00:24+00:00",
+   "note": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+   "region": "OTHER"
+  },
+  {
+   "id": "8bb54990c383",
+   "title": "22 dead, 4 injured after truck catches fire inside tunnel in China’s Fujian province",
+   "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-05T01:44:43+00:00",
+   "note": "Twenty-two people were killed after a truck caught fire inside a tunnel in China’s southeastern Fujian province late on Friday, trapping 26 people behind the blaze, state broadcast",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "9d08cbfd7e26",
+   "title": "US committed to engaging Hong Kong in fighting transnational crime, agency says",
+   "url": "https://www.scmp.com/news/hong-kong/politics/article/3376931/us-committed-engaging-hong-kong-fighting-transnational-crime-agency-says",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-05T01:00:16+00:00",
+   "note": "The United States is committed to engaging Hong Kong in combating transnational crime, the country’s federal fugitive apprehension agency has said, highlighting the city’s responsi",
+   "region": "NORTH_AMERICA"
+  },
+  {
+   "id": "c22b589e5313",
+   "title": "US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -255,144 +300,54 @@
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-04T19:37:46+00:00",
-   "note": "The US Supreme Court refused on Friday to halt the firing squad execution of former Army major Nidal Hasan for killing 13 people at Fort Hood in Texas in 2009. The military is sche",
-   "region": "OTHER"
-  },
-  {
-   "id": "0b3c7af211fa",
-   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-   "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-04T19:02:19+00:00",
-   "note": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-   "region": "OTHER"
-  },
-  {
-   "id": "0569504bfc1c",
-   "title": "Five killed in explosion at Russian nuclear centre, officials say",
-   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-04T18:19:52+00:00",
-   "note": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "7c236303a399",
-   "title": "Oil firms warned they could be liable for damages Syria owes Marie Colvin family",
-   "url": "https://www.theguardian.com/media/2026/dec/04/marie-colvin-syria-damages-chevron-conocophillips",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-04T17:47:23+00:00",
-   "note": "Chevron and ConocoPhillips among companies receiving letters about $302.5m award for journalist killed in 2012 Relatives of the US journalist Marie Colvin , killed in 2012 in Syria",
+   "published": "2026-12-05T00:46:02+00:00",
+   "note": "President Donald Trump said on Friday that an F-16 fighter jet crashed in the Middle East but the pilot is “fine” and in “great shape”. The president, however, said it is unclear e",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "f1a10a6a9408",
-   "title": "France: Tribute to the victims of the racist attack in the Yvelines",
-   "url": "https://www.france24.com/en/video/20261204-france-tribute-to-the-victims-of-the-racist-attack-in-the-yvelines",
+   "id": "cb268dab47dc",
+   "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+   "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "france24"
+    "dw"
    ],
-   "published": "2026-12-04T16:31:46+00:00",
-   "note": "Valérie Bossio, the mother of a black Frenchman killed in a racist shooting in Paris's suburbs, on Friday urged an end to what she called the country's \"two-tier nationality\". \"Bei",
-   "region": "EUROPE"
+   "published": "2026-12-05T00:33:00+00:00",
+   "note": "It remains unclear whether the plane was shot down or experienced mechanical problems as the war with Iran technically stretches into its 10th month.",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "438165171d6e",
-   "title": "Black man killed in racially motivated attack near Paris honored at national tribute",
-   "url": "https://www.france24.com/en/video/20261204-black-man-killed-in-racially-motivated-attack-near-paris-honored-at-national-tribute",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-04T16:28:06+00:00",
-   "note": "The mother of Pengo Bossio Wangi paid homage to her son Friday at a national tribute in the shadow of the gold-domed Invalides monument in Paris with France’s prime minister at her",
-   "region": "OTHER"
-  },
-  {
-   "id": "9fcd8e2dab30",
-   "title": "Five killed in fire at Russian nuclear research centre",
-   "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+   "id": "102a84a4641f",
+   "title": "Russia: What really happened at the nuclear research center blast?",
+   "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "dw"
    ],
-   "published": "2026-12-04T16:07:39+00:00",
-   "note": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in Russia’s c",
+   "published": "2026-12-04T23:59:00+00:00",
+   "note": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl n",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "244612287583",
-   "title": "How deadly riots in Indonesia's Papua region unfolded",
-   "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-04T16:00:32+00:00",
-   "note": "Police say at least 62 people were killed and more than 50 of them were civilians.",
-   "region": "OTHER"
-  },
-  {
-   "id": "cc823826ad8a",
-   "title": "French local official 'worried' a racist terror attack could happen in his city",
-   "url": "https://www.france24.com/en/french-local-official-worried-a-racist-terror-attack-could-happen-in-his-city",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-04T15:00:49+00:00",
-   "note": "A march in tribute to Pengo Bossio Wangi, who was killed in a racist terror attack on October 23 in Trappes, took place in Paris on Friday. Led by family members and supporters, th",
-   "region": "OTHER"
-  },
-  {
-   "id": "238b8a2f0096",
-   "title": "Backlash grows in the US over Amazon delivery drones",
-   "url": "https://www.france24.com/en/tv-shows/the-observers/20261204-backlash-grows-us-amazon-delivery-drones",
+   "id": "e6b76a0627b6",
+   "title": "Colombia arrests three linked to bombing attacks on media outlets",
+   "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "france24"
+    "aljazeera"
    ],
-   "published": "2026-12-04T14:56:14+00:00",
-   "note": "Amazon has been making drone deliveries in the US since 2025 and aims to significantly expand the service by the end of 2026. Other companies are following suit, with more than a m",
-   "region": "OTHER"
+   "published": "2026-12-04T21:12:19+00:00",
+   "note": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
+   "region": "LATAM"
   },
   {
    "id": "a9fb7353d213",
@@ -410,19 +365,139 @@
    "region": "EAST_ASIA"
   },
   {
-   "id": "cd666fe0fd11",
-   "title": "涉朝鲜无人机事件，韩国前总统尹锡悦二审被判有期徒刑23年",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742814.shtml",
+   "id": "6dae18dca9ca",
+   "title": "US Supreme Court refuses to halt execution of Fort Hood shooter Nidal Hasan",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan",
    "component": "military",
    "severity": 5,
-   "confidence": 0.38,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "scmp"
    ],
-   "published": "2026-12-04T08:20:48+00:00",
-   "note": "中新网12月4日电 据韩联社报道，韩国首尔高等法院4日就韩国前总统尹锡悦涉嫌“制造平壤上空无人机入侵事件”一案作出二审判决，判处尹锡悦有期徒刑23年。",
-   "region": "EAST_ASIA"
+   "published": "2026-12-04T19:37:46+00:00",
+   "note": "The US Supreme Court refused on Friday to halt the firing squad execution of former Army major Nidal Hasan for killing 13 people at Fort Hood in Texas in 2009. The military is sche",
+   "region": "OTHER"
+  },
+  {
+   "id": "0b3c7af211fa",
+   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+   "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-04T19:02:19+00:00",
+   "note": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+   "region": "OTHER"
+  },
+  {
+   "id": "0569504bfc1c",
+   "title": "Five killed in explosion at Russian nuclear centre, officials say",
+   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-04T18:19:52+00:00",
+   "note": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "f1a10a6a9408",
+   "title": "France: Tribute to the victims of the racist attack in the Yvelines",
+   "url": "https://www.france24.com/en/video/20261204-france-tribute-to-the-victims-of-the-racist-attack-in-the-yvelines",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-04T16:31:46+00:00",
+   "note": "Valérie Bossio, the mother of a black Frenchman killed in a racist shooting in Paris's suburbs, on Friday urged an end to what she called the country's \"two-tier nationality\". \"Bei",
+   "region": "EUROPE"
+  },
+  {
+   "id": "438165171d6e",
+   "title": "Black man killed in racially motivated attack near Paris honored at national tribute",
+   "url": "https://www.france24.com/en/video/20261204-black-man-killed-in-racially-motivated-attack-near-paris-honored-at-national-tribute",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-04T16:28:06+00:00",
+   "note": "The mother of Pengo Bossio Wangi paid homage to her son Friday at a national tribute in the shadow of the gold-domed Invalides monument in Paris with France’s prime minister at her",
+   "region": "OTHER"
+  },
+  {
+   "id": "9fcd8e2dab30",
+   "title": "Five killed in fire at Russian nuclear research centre",
+   "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-04T16:07:39+00:00",
+   "note": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public Five ⁠people have died ⁠in a fire at a nuclear research centre in Russia’s c",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "244612287583",
+   "title": "How deadly riots in Indonesia's Papua region unfolded",
+   "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-04T16:00:32+00:00",
+   "note": "Police say at least 62 people were killed and more than 50 of them were civilians.",
+   "region": "OTHER"
+  },
+  {
+   "id": "cc823826ad8a",
+   "title": "French local official 'worried' a racist terror attack could happen in his city",
+   "url": "https://www.france24.com/en/french-local-official-worried-a-racist-terror-attack-could-happen-in-his-city",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-04T15:00:49+00:00",
+   "note": "A march in tribute to Pengo Bossio Wangi, who was killed in a racist terror attack on October 23 in Trappes, took place in Paris on Friday. Led by family members and supporters, th",
+   "region": "OTHER"
+  },
+  {
+   "id": "238b8a2f0096",
+   "title": "Backlash grows in the US over Amazon delivery drones",
+   "url": "https://www.france24.com/en/tv-shows/the-observers/20261204-backlash-grows-us-amazon-delivery-drones",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-04T14:56:14+00:00",
+   "note": "Amazon has been making drone deliveries in the US since 2025 and aims to significantly expand the service by the end of 2026. Other companies are following suit, with more than a m",
+   "region": "OTHER"
   },
   {
    "id": "17c25832d423",
@@ -500,21 +575,6 @@
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "22bace5c899f",
-   "title": "China’s revised military glossary gives troops language to prepare for new-era warfare",
-   "url": "https://www.scmp.com/news/china/military/article/3376834/chinas-revised-military-glossary-gives-troops-language-prepare-new-era-warfare",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-04T08:00:12+00:00",
-   "note": "The People’s Liberation Army has made major changes to its terminology as the Chinese military doubles down on efforts to strengthen combat readiness in modern warfare, which is in",
-   "region": "EAST_ASIA"
-  },
-  {
    "id": "eb6b4868af10",
    "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
    "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
@@ -543,118 +603,13 @@
    "published": "2026-12-03T13:55:56+00:00",
    "note": "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence. Violence has swept across Indonesia’s Papua region, with angry mobs burning h",
    "region": "OTHER"
-  },
-  {
-   "id": "ab3d0d2fb618",
-   "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-   "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-03T11:02:37+00:00",
-   "note": "Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences NAZA: how and where to watch",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "f5c3bf7cd237",
-   "title": "Thousands missing since Nepal flood disaster declared dead",
-   "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-03T10:29:57+00:00",
-   "note": "Announcement by Nepali authorities brings death toll from August catastrophe to more than 5,000 Nepal has declared dead thousands of people who went missing during the catastrophic",
-   "region": "OTHER"
-  },
-  {
-   "id": "712974fae636",
-   "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-   "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-04T20:05:19+00:00",
-   "note": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "87e31acd6eb6",
-   "title": "Immigrant detainees in Wisconsin on hunger strike to protest against harsh conditions",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-04T19:07:17+00:00",
-   "note": "Detainees at six US locations are now protesting against unsanitary conditions, poor food and prolonged detention Immigrants detained in a Wisconsin facility have been on hunger st",
-   "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "712974fae636",
-   "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-   "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-04T20:05:19+00:00",
-   "note": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "6dae18dca9ca",
-   "title": "US Supreme Court refuses to halt execution of Ford Hood shooter Nidal Hasan",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-04T19:37:46+00:00",
-   "note": "The US Supreme Court refused on Friday to halt the firing squad execution of former Army major Nidal Hasan for killing 13 people at Fort Hood in Texas in 2009. The military is sche",
-   "region": "OTHER"
-  },
-  {
-   "id": "87e31acd6eb6",
-   "title": "Immigrant detainees in Wisconsin on hunger strike to protest against harsh conditions",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-04T19:07:17+00:00",
-   "note": "Detainees at six US locations are now protesting against unsanitary conditions, poor food and prolonged detention Immigrants detained in a Wisconsin facility have been on hunger st",
-   "region": "OTHER"
-  },
-  {
-   "id": "0b3c7af211fa",
-   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-   "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+   "id": "c342c36b0959",
+   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -662,20 +617,65 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-04T19:02:19+00:00",
-   "note": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+   "published": "2026-12-05T02:00:24+00:00",
+   "note": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
    "region": "OTHER"
+  },
+  {
+   "id": "8bb54990c383",
+   "title": "22 dead, 4 injured after truck catches fire inside tunnel in China’s Fujian province",
+   "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-05T01:44:43+00:00",
+   "note": "Twenty-two people were killed after a truck caught fire inside a tunnel in China’s southeastern Fujian province late on Friday, trapping 26 people behind the blaze, state broadcast",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "9d08cbfd7e26",
+   "title": "US committed to engaging Hong Kong in fighting transnational crime, agency says",
+   "url": "https://www.scmp.com/news/hong-kong/politics/article/3376931/us-committed-engaging-hong-kong-fighting-transnational-crime-agency-says",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-05T01:00:16+00:00",
+   "note": "The United States is committed to engaging Hong Kong in combating transnational crime, the country’s federal fugitive apprehension agency has said, highlighting the city’s responsi",
+   "region": "NORTH_AMERICA"
+  },
+  {
+   "id": "c22b589e5313",
+   "title": "US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-05T00:46:02+00:00",
+   "note": "President Donald Trump said on Friday that an F-16 fighter jet crashed in the Middle East but the pilot is “fine” and in “great shape”. The president, however, said it is unclear e",
+   "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
-  "sources_ok": 21,
-  "sources_failed": 1,
-  "items": 41408,
-  "gdelt_events": 41139,
+  "sources_ok": 20,
+  "sources_failed": 2,
+  "items": 41611,
+  "gdelt_events": 41351,
   "mode": "live",
-  "data_through": "2026-12-03",
-  "clusters": 267,
-  "origins": 268,
+  "data_through": "2026-12-04",
+  "clusters": 256,
+  "origins": 258,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -693,11 +693,11 @@
   "history_days": 90,
   "components": {
    "military": {
-    "now": 3.35,
-    "p50": 0.65,
-    "p90": 3.21,
-    "ratio": 5.18,
-    "z": 1.23
+    "now": 3.22,
+    "p50": 0.66,
+    "p90": 3.22,
+    "ratio": 4.85,
+    "z": 1.15
    },
    "physical": {
     "now": 0.0,
@@ -707,40 +707,36 @@
     "z": null
    },
    "diplomacy": {
-    "now": 2.3,
+    "now": 2.45,
     "p50": 0.54,
     "p90": 2.46,
-    "ratio": 4.26,
-    "z": 1.21
+    "ratio": 4.52,
+    "z": 1.23
    },
    "economy": {
-    "now": 2.49,
+    "now": 2.45,
     "p50": 0.57,
-    "p90": 2.31,
-    "ratio": 4.37,
-    "z": 1.35
+    "p90": 2.33,
+    "ratio": 4.3,
+    "z": 1.29
    },
    "internal": {
-    "now": 1.19,
-    "p50": 0.25,
-    "p90": 1.18,
-    "ratio": 4.68,
-    "z": 1.03
+    "now": 1.29,
+    "p50": 0.26,
+    "p90": 1.19,
+    "ratio": 5.03,
+    "z": 1.09
    },
    "narrative": {
-    "now": 0.03,
+    "now": 0.04,
     "p50": 0.06,
     "p90": 0.11,
     "ratio": null,
-    "z": -0.06
+    "z": -0.05
    }
   }
  },
  "series": [
-  {
-   "date": "2026-08-06",
-   "geti": 50.0
-  },
   {
    "date": "2026-08-07",
    "geti": 50.0
@@ -795,279 +791,279 @@
   },
   {
    "date": "2026-08-20",
-   "geti": 50.7
-  },
-  {
-   "date": "2026-08-21",
-   "geti": 51.5
-  },
-  {
-   "date": "2026-08-22",
-   "geti": 49.9
-  },
-  {
-   "date": "2026-08-23",
-   "geti": 43.5
-  },
-  {
-   "date": "2026-08-24",
-   "geti": 46.9
-  },
-  {
-   "date": "2026-08-25",
-   "geti": 44.0
-  },
-  {
-   "date": "2026-08-26",
-   "geti": 40.5
-  },
-  {
-   "date": "2026-08-27",
-   "geti": 52.4
-  },
-  {
-   "date": "2026-08-28",
-   "geti": 53.9
-  },
-  {
-   "date": "2026-08-29",
-   "geti": 54.9
-  },
-  {
-   "date": "2026-08-30",
-   "geti": 59.7
-  },
-  {
-   "date": "2026-08-31",
-   "geti": 60.5
-  },
-  {
-   "date": "2026-09-01",
-   "geti": 55.1
-  },
-  {
-   "date": "2026-09-02",
-   "geti": 53.6
-  },
-  {
-   "date": "2026-09-03",
-   "geti": 50.8
-  },
-  {
-   "date": "2026-09-04",
-   "geti": 50.3
-  },
-  {
-   "date": "2026-09-05",
-   "geti": 52.3
-  },
-  {
-   "date": "2026-09-06",
-   "geti": 51.7
-  },
-  {
-   "date": "2026-09-07",
-   "geti": 46.2
-  },
-  {
-   "date": "2026-09-08",
-   "geti": 46.1
-  },
-  {
-   "date": "2026-09-09",
-   "geti": 44.6
-  },
-  {
-   "date": "2026-09-10",
-   "geti": 42.5
-  },
-  {
-   "date": "2026-09-11",
-   "geti": 41.3
-  },
-  {
-   "date": "2026-09-12",
-   "geti": 44.7
-  },
-  {
-   "date": "2026-09-13",
-   "geti": 46.6
-  },
-  {
-   "date": "2026-09-14",
-   "geti": 46.1
-  },
-  {
-   "date": "2026-09-15",
-   "geti": 46.5
-  },
-  {
-   "date": "2026-09-16",
-   "geti": 47.3
-  },
-  {
-   "date": "2026-09-17",
-   "geti": 48.0
-  },
-  {
-   "date": "2026-09-18",
-   "geti": 45.4
-  },
-  {
-   "date": "2026-09-19",
-   "geti": 49.3
-  },
-  {
-   "date": "2026-09-20",
-   "geti": 55.2
-  },
-  {
-   "date": "2026-09-21",
-   "geti": 51.5
-  },
-  {
-   "date": "2026-09-22",
    "geti": 50.0
   },
   {
-   "date": "2026-09-23",
-   "geti": 52.4
+   "date": "2026-08-21",
+   "geti": 51.8
   },
   {
-   "date": "2026-09-24",
-   "geti": 48.9
+   "date": "2026-08-22",
+   "geti": 50.1
   },
   {
-   "date": "2026-09-25",
-   "geti": 46.7
+   "date": "2026-08-23",
+   "geti": 44.1
   },
   {
-   "date": "2026-09-26",
-   "geti": 52.0
-  },
-  {
-   "date": "2026-09-27",
-   "geti": 51.6
-  },
-  {
-   "date": "2026-09-28",
-   "geti": 49.6
-  },
-  {
-   "date": "2026-09-29",
-   "geti": 46.7
-  },
-  {
-   "date": "2026-09-30",
-   "geti": 42.7
-  },
-  {
-   "date": "2026-10-01",
-   "geti": 39.1
-  },
-  {
-   "date": "2026-10-02",
-   "geti": 43.7
-  },
-  {
-   "date": "2026-10-03",
-   "geti": 44.9
-  },
-  {
-   "date": "2026-10-04",
-   "geti": 43.6
-  },
-  {
-   "date": "2026-10-05",
-   "geti": 48.0
-  },
-  {
-   "date": "2026-10-06",
-   "geti": 50.3
-  },
-  {
-   "date": "2026-10-07",
-   "geti": 48.9
-  },
-  {
-   "date": "2026-10-08",
+   "date": "2026-08-24",
    "geti": 47.9
   },
   {
-   "date": "2026-10-09",
-   "geti": 51.1
+   "date": "2026-08-25",
+   "geti": 45.2
   },
   {
-   "date": "2026-10-10",
-   "geti": 56.8
+   "date": "2026-08-26",
+   "geti": 41.7
   },
   {
-   "date": "2026-10-11",
-   "geti": 61.4
+   "date": "2026-08-27",
+   "geti": 53.3
   },
   {
-   "date": "2026-10-12",
-   "geti": 56.3
+   "date": "2026-08-28",
+   "geti": 55.0
   },
   {
-   "date": "2026-10-13",
-   "geti": 55.9
-  },
-  {
-   "date": "2026-10-14",
-   "geti": 56.3
-  },
-  {
-   "date": "2026-10-15",
-   "geti": 60.0
-  },
-  {
-   "date": "2026-10-16",
-   "geti": 60.2
-  },
-  {
-   "date": "2026-10-17",
-   "geti": 59.6
-  },
-  {
-   "date": "2026-10-18",
-   "geti": 60.8
-  },
-  {
-   "date": "2026-10-19",
-   "geti": 61.6
-  },
-  {
-   "date": "2026-10-20",
-   "geti": 57.8
-  },
-  {
-   "date": "2026-10-21",
-   "geti": 53.4
-  },
-  {
-   "date": "2026-10-22",
-   "geti": 52.4
-  },
-  {
-   "date": "2026-10-23",
+   "date": "2026-08-29",
    "geti": 56.2
   },
   {
+   "date": "2026-08-30",
+   "geti": 60.6
+  },
+  {
+   "date": "2026-08-31",
+   "geti": 61.1
+  },
+  {
+   "date": "2026-09-01",
+   "geti": 55.7
+  },
+  {
+   "date": "2026-09-02",
+   "geti": 54.0
+  },
+  {
+   "date": "2026-09-03",
+   "geti": 51.2
+  },
+  {
+   "date": "2026-09-04",
+   "geti": 50.7
+  },
+  {
+   "date": "2026-09-05",
+   "geti": 52.6
+  },
+  {
+   "date": "2026-09-06",
+   "geti": 51.8
+  },
+  {
+   "date": "2026-09-07",
+   "geti": 46.4
+  },
+  {
+   "date": "2026-09-08",
+   "geti": 46.3
+  },
+  {
+   "date": "2026-09-09",
+   "geti": 44.8
+  },
+  {
+   "date": "2026-09-10",
+   "geti": 42.7
+  },
+  {
+   "date": "2026-09-11",
+   "geti": 41.6
+  },
+  {
+   "date": "2026-09-12",
+   "geti": 45.2
+  },
+  {
+   "date": "2026-09-13",
+   "geti": 47.0
+  },
+  {
+   "date": "2026-09-14",
+   "geti": 46.5
+  },
+  {
+   "date": "2026-09-15",
+   "geti": 46.8
+  },
+  {
+   "date": "2026-09-16",
+   "geti": 47.9
+  },
+  {
+   "date": "2026-09-17",
+   "geti": 48.6
+  },
+  {
+   "date": "2026-09-18",
+   "geti": 45.8
+  },
+  {
+   "date": "2026-09-19",
+   "geti": 49.5
+  },
+  {
+   "date": "2026-09-20",
+   "geti": 55.4
+  },
+  {
+   "date": "2026-09-21",
+   "geti": 51.8
+  },
+  {
+   "date": "2026-09-22",
+   "geti": 50.3
+  },
+  {
+   "date": "2026-09-23",
+   "geti": 52.6
+  },
+  {
+   "date": "2026-09-24",
+   "geti": 49.2
+  },
+  {
+   "date": "2026-09-25",
+   "geti": 46.8
+  },
+  {
+   "date": "2026-09-26",
+   "geti": 52.3
+  },
+  {
+   "date": "2026-09-27",
+   "geti": 51.8
+  },
+  {
+   "date": "2026-09-28",
+   "geti": 49.8
+  },
+  {
+   "date": "2026-09-29",
+   "geti": 46.9
+  },
+  {
+   "date": "2026-09-30",
+   "geti": 43.0
+  },
+  {
+   "date": "2026-10-01",
+   "geti": 39.4
+  },
+  {
+   "date": "2026-10-02",
+   "geti": 43.9
+  },
+  {
+   "date": "2026-10-03",
+   "geti": 45.2
+  },
+  {
+   "date": "2026-10-04",
+   "geti": 43.9
+  },
+  {
+   "date": "2026-10-05",
+   "geti": 48.2
+  },
+  {
+   "date": "2026-10-06",
+   "geti": 50.5
+  },
+  {
+   "date": "2026-10-07",
+   "geti": 49.2
+  },
+  {
+   "date": "2026-10-08",
+   "geti": 48.1
+  },
+  {
+   "date": "2026-10-09",
+   "geti": 51.3
+  },
+  {
+   "date": "2026-10-10",
+   "geti": 56.9
+  },
+  {
+   "date": "2026-10-11",
+   "geti": 61.6
+  },
+  {
+   "date": "2026-10-12",
+   "geti": 56.6
+  },
+  {
+   "date": "2026-10-13",
+   "geti": 56.3
+  },
+  {
+   "date": "2026-10-14",
+   "geti": 56.8
+  },
+  {
+   "date": "2026-10-15",
+   "geti": 60.4
+  },
+  {
+   "date": "2026-10-16",
+   "geti": 60.5
+  },
+  {
+   "date": "2026-10-17",
+   "geti": 60.0
+  },
+  {
+   "date": "2026-10-18",
+   "geti": 61.2
+  },
+  {
+   "date": "2026-10-19",
+   "geti": 61.8
+  },
+  {
+   "date": "2026-10-20",
+   "geti": 58.0
+  },
+  {
+   "date": "2026-10-21",
+   "geti": 53.6
+  },
+  {
+   "date": "2026-10-22",
+   "geti": 52.6
+  },
+  {
+   "date": "2026-10-23",
+   "geti": 56.4
+  },
+  {
    "date": "2026-10-24",
-   "geti": 59.3
+   "geti": 59.4
   },
   {
    "date": "2026-10-25",
-   "geti": 64.8
+   "geti": 64.9
   },
   {
    "date": "2026-10-26",
-   "geti": 47.5
+   "geti": 47.6
   },
   {
    "date": "2026-10-27",
-   "geti": 50.5
+   "geti": 50.6
   },
   {
    "date": "2026-10-28",
@@ -1079,7 +1075,7 @@
   },
   {
    "date": "2026-10-30",
-   "geti": 41.5
+   "geti": 41.6
   },
   {
    "date": "2026-10-31",
@@ -1087,7 +1083,7 @@
   },
   {
    "date": "2026-11-01",
-   "geti": 38.7
+   "geti": 38.8
   },
   {
    "date": "2026-11-02",
@@ -1095,11 +1091,11 @@
   },
   {
    "date": "2026-11-03",
-   "geti": 53.4
+   "geti": 53.5
   },
   {
    "date": "2026-11-04",
-   "geti": 62.3
+   "geti": 62.4
   },
   {
    "date": "2026-11-05",
@@ -1107,11 +1103,11 @@
   },
   {
    "date": "2026-11-06",
-   "geti": 69.1
+   "geti": 69.2
   },
   {
    "date": "2026-11-07",
-   "geti": 67.5
+   "geti": 67.6
   },
   {
    "date": "2026-11-08",
@@ -1119,7 +1115,7 @@
   },
   {
    "date": "2026-11-09",
-   "geti": 70.1
+   "geti": 70.2
   },
   {
    "date": "2026-11-10",
@@ -1127,11 +1123,11 @@
   },
   {
    "date": "2026-11-11",
-   "geti": 74.3
+   "geti": 74.4
   },
   {
    "date": "2026-11-12",
-   "geti": 74.8
+   "geti": 74.9
   },
   {
    "date": "2026-11-13",
@@ -1139,15 +1135,15 @@
   },
   {
    "date": "2026-11-14",
-   "geti": 75.1
+   "geti": 75.2
   },
   {
    "date": "2026-11-15",
-   "geti": 74.7
+   "geti": 74.8
   },
   {
    "date": "2026-11-16",
-   "geti": 73.9
+   "geti": 74.0
   },
   {
    "date": "2026-11-17",
@@ -1155,7 +1151,7 @@
   },
   {
    "date": "2026-11-18",
-   "geti": 76.1
+   "geti": 76.2
   },
   {
    "date": "2026-11-19",
@@ -1187,7 +1183,7 @@
   },
   {
    "date": "2026-11-26",
-   "geti": 62.7
+   "geti": 62.8
   },
   {
    "date": "2026-11-27",
@@ -1195,7 +1191,7 @@
   },
   {
    "date": "2026-11-28",
-   "geti": 62.6
+   "geti": 62.7
   },
   {
    "date": "2026-11-29",
@@ -1203,7 +1199,7 @@
   },
   {
    "date": "2026-11-30",
-   "geti": 60.8
+   "geti": 60.9
   },
   {
    "date": "2026-12-01",
@@ -1216,6 +1212,10 @@
   {
    "date": "2026-12-03",
    "geti": 68.6
+  },
+  {
+   "date": "2026-12-04",
+   "geti": 68.5
   }
  ],
  "policy": {
@@ -1223,11 +1223,11 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "Ex-Trump adviser John Bolton sentenced to six months in prison over classified diaries",
-    "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries",
+    "title": "重庆银行股份有限公司原行长冉海陵被开除党籍",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743148.shtml",
     "country": "",
-    "source": "france24",
-    "when": "2026-12-04"
+    "source": "chinanews_cn",
+    "when": "2026-12-05"
    },
    {
     "kind": "judicial",
@@ -1239,10 +1239,10 @@
    },
    {
     "kind": "judicial",
-    "title": "John Bolton sentenced to six months in prison for mishandling classified information",
-    "url": "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence",
+    "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
     "country": "",
-    "source": "guardian",
+    "source": "aljazeera",
     "when": "2026-12-04"
    },
    {
@@ -1251,14 +1251,6 @@
     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376937/trump-adviser-turned-critic-john-bolton-gets-6-months-prison",
     "country": "",
     "source": "scmp",
-    "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
-    "title": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
-    "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-    "country": "",
-    "source": "aljazeera",
     "when": "2026-12-04"
    },
    {
@@ -1316,14 +1308,22 @@
     "country": "HK",
     "source": "scmp",
     "when": "2026-12-04"
+   },
+   {
+    "kind": "judicial",
+    "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
+    "country": "",
+    "source": "guardian",
+    "when": "2026-12-04"
    }
   ],
-  "notable_total": 16,
+  "notable_total": 13,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 16
+   "notable": 13
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -1372,11 +1372,11 @@
    {
     "id": "ust",
     "label": "美十年期",
-    "last": 5.07,
-    "chg5": 3.26,
-    "z": -0.105,
+    "last": 5.08,
+    "chg5": 4.74,
+    "z": -0.109,
     "ok": true,
-    "asof": "2026-12-02"
+    "asof": "2026-12-03"
    }
   ],
   "asof": "2026-12-03",
@@ -1385,25 +1385,25 @@
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 108,
+    "items": 107,
     "error": ""
    },
    {
     "source": "fred:DCOILWTICO",
     "ok": true,
-    "items": 104,
+    "items": 103,
     "error": ""
    },
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 108,
+    "items": 107,
     "error": ""
    },
    {
     "source": "fred:DTWEXBGS",
     "ok": true,
-    "items": 100,
+    "items": 99,
     "error": ""
    },
    {
@@ -2235,27 +2235,27 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 41.7,
-  "z": -0.27,
+  "index": 41.4,
+  "z": -0.28,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 8.99,
-    "carry": 9.14,
-    "z": -0.01,
-    "score": 49.6,
+    "value": 9.63,
+    "carry": 9.19,
+    "z": 0.01,
+    "score": 50.3,
     "available": true
    },
    {
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 13.0,
-    "carry": 15.63,
-    "z": 0.44,
-    "score": 63.3,
+    "value": 7.0,
+    "carry": 14.81,
+    "z": 0.2,
+    "score": 56.2,
     "available": true
    },
    {
@@ -2263,9 +2263,9 @@
     "label": "灾害事件",
     "weight": 0.2,
     "value": 2.0,
-    "carry": 1.04,
-    "z": -1.61,
-    "score": 11.8,
+    "carry": 1.14,
+    "z": -1.52,
+    "score": 13.1,
     "available": true
    },
    {
@@ -2282,83 +2282,65 @@
     "key": "space_weather",
     "label": "地磁扰动",
     "weight": 0.1,
-    "value": 2.33,
-    "carry": 2.55,
-    "z": -0.28,
-    "score": 41.5,
+    "value": 3.33,
+    "carry": 2.63,
+    "z": -0.16,
+    "score": 45.1,
     "available": true
    }
   ],
-  "history_days": 31,
+  "history_days": 32,
   "components_ok": 5,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 14,
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "ongoing": true
   },
   "evidence": {
    "quake": [
     {
-     "t": "262 km WSW of Adak, Alaska",
-     "v": 5.7,
-     "ts": "2026-12-03T10:59+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaf"
+     "t": "Fiji region",
+     "v": 6.4,
+     "ts": "2026-12-04T22:15+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
     },
     {
-     "t": "southeast of Easter Island",
-     "v": 5.6,
-     "ts": "2026-12-03T02:57+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91"
-    },
-    {
-     "t": "21 km ESE of Tosya, Turkey",
+     "t": "121 km S of Unalaska, Alaska",
      "v": 5.4,
-     "ts": "2026-12-03T12:01+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap"
+     "ts": "2026-12-04T03:23+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc"
     },
     {
-     "t": "64 km NNW of Ende, Indonesia",
+     "t": "113 km WNW of Lata, Solomon Islands",
      "v": 5.3,
-     "ts": "2026-12-03T11:32+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaj"
+     "ts": "2026-12-04T12:47+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflx"
     },
     {
-     "t": "7 km WNW of Tonosí, Panama",
+     "t": "west of Macquarie Island",
+     "v": 5.1,
+     "ts": "2026-12-04T11:07+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufli"
+    },
+    {
+     "t": "Prince Edward Islands region",
      "v": 5.0,
-     "ts": "2026-12-03T17:42+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw"
+     "ts": "2026-12-04T18:30+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpy"
     },
     {
-     "t": "275 km ESE of Attu Station, Alaska",
+     "t": "South Sandwich Islands region",
      "v": 4.9,
-     "ts": "2026-12-03T21:37+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufg9"
+     "ts": "2026-12-04T09:18+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufl5"
     },
     {
-     "t": "Tonga region",
-     "v": 4.9,
-     "ts": "2026-12-03T16:03+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufbh"
-    },
-    {
-     "t": "Mariana Islands region",
-     "v": 4.9,
-     "ts": "2026-12-03T08:54+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa2"
-    },
-    {
-     "t": "48 km NNE of Eimeo, Australia",
-     "v": 4.9,
-     "ts": "2026-12-03T02:21+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf8t"
-    },
-    {
-     "t": "147 km WSW of Puerto Madero, Mexico",
+     "t": "120 km ENE of Hihifo, Tonga",
      "v": 4.8,
-     "ts": "2026-12-03T09:41+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa4"
+     "ts": "2026-12-04T02:44+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufj9"
     }
    ],
    "eonet": [
@@ -2377,73 +2359,49 @@
    ],
    "gdacs": [
     {
-     "t": "Green notification for tropical cyclone XAVIER-26. Population affected by Catego",
+     "t": "Green earthquake (Magnitude 6.4M, Depth:575.302km) in Fiji Islands Region 04/12/",
      "v": "green",
-     "ts": "2026-12-03 15:06",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001354"
+     "ts": "2026-12-04 22:35",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581057"
     },
     {
-     "t": "Green earthquake (Magnitude 5.7M, Depth:17.966km) in Rat Islands, Aleutian Islan",
+     "t": "Green notification for tropical cyclone BERTRAND-27. Population affected by Cate",
      "v": "green",
-     "ts": "2026-12-03 11:08",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580729"
+     "ts": "2026-12-04 08:05",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001353"
     },
     {
-     "t": "Green earthquake (Magnitude 5.6M, Depth:10km) in Southeast Of Easter Island 03/1",
+     "t": "Green flood alert in Mexico",
      "v": "green",
-     "ts": "2026-12-03 03:23",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580692"
+     "ts": "2026-12-04 08:17",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104313"
     },
     {
-     "t": "Green forest fire notification in Ghana",
+     "t": "Green forest fire notification in Benin, Niger",
      "v": "green",
-     "ts": "2026-12-03 17:01",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034239"
+     "ts": "2026-12-04 04:09",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034219"
     },
     {
-     "t": "Green forest fire notification in Burkina Faso",
+     "t": "Green forest fire notification in Côte d'Ivoire",
      "v": "green",
-     "ts": "2026-12-03 00:00",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034194"
-    },
-    {
-     "t": "Green forest fire notification in Ghana",
-     "v": "green",
-     "ts": "2026-12-03 17:01",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034227"
-    },
-    {
-     "t": "Green forest fire notification in Ghana",
-     "v": "green",
-     "ts": "2026-12-03 17:01",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034223"
-    },
-    {
-     "t": "Green forest fire notification in Ghana",
-     "v": "green",
-     "ts": "2026-12-03 17:01",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034192"
-    },
-    {
-     "t": "Green forest fire notification in Ghana",
-     "v": "green",
-     "ts": "2026-12-03 17:01",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034209"
+     "ts": "2026-12-04 16:13",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034221"
     }
    ],
    "kp": [
     {
-     "t": "Kp 2.33 峰值（当日 8 个时段）",
-     "v": 2.33,
-     "ts": "2026-12-03",
+     "t": "Kp 3.33 峰值（当日 8 个时段）",
+     "v": 3.33,
+     "ts": "2026-12-04",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
     }
    ]
   }
  },
  "epidemic": {
-  "index": 45.9,
-  "z": -0.13,
+  "index": 46.8,
+  "z": -0.1,
   "components": [
    {
     "key": "who_don",
@@ -2452,7 +2410,7 @@
     "value": 0.0,
     "carry": 0.0,
     "z": -0.05,
-    "score": 48.3,
+    "score": 48.4,
     "available": true
    },
    {
@@ -2460,29 +2418,29 @@
     "label": "政策信号",
     "weight": 0.3,
     "value": 1.0,
-    "carry": 0.35,
-    "z": -0.28,
-    "score": 41.4,
+    "carry": 0.42,
+    "z": -0.12,
+    "score": 46.3,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.37,
-    "carry": 0.85,
-    "z": -0.09,
-    "score": 47.2,
+    "value": 0.38,
+    "carry": 0.81,
+    "z": -0.16,
+    "score": 45.0,
     "available": true
    }
   ],
-  "history_days": 31,
+  "history_days": 32,
   "components_ok": 3,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 13,
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "ongoing": true
   },
   "evidence": {
@@ -2501,8 +2459,8 @@
   "z": 0.33,
   "parts": {
    "military": 0.47,
-   "hazard": -0.2,
-   "epidemic": -0.1
+   "hazard": -0.21,
+   "epidemic": -0.08
   },
   "resonance": 0,
   "partial": false,
@@ -2513,40 +2471,22 @@
   ]
  },
  "manual": {
-  "items": [
-   {
-    "number": 1,
-    "title": "线索：工伤认定新闻（测试）",
-    "note": "工伤认定问题",
-    "url": "https://github.com/jonetap/geti/issues/1",
-    "author": "jonetap",
-    "created": "2026-11-04T12:36:06Z",
-    "links": [
-     "https://link.zhihu.com/?target=https%3A//mp.weixin.qq.com/s/SuilUDmQOA1-LzmKwmgg7g"
-    ],
-    "images": [
-     "intel/9d8835a9a14b1106.png"
-    ],
-    "kind": "link",
-    "seen": false
-   }
-  ],
-  "unseen": 1,
-  "note": "人工提交 1 条，其中 1 条抓取器没有收录——这类条目也可能是我们的盲区。本层不计分。",
-  "mode": "shadow"
+  "items": [],
+  "note": "读取人工线索失败：HTTPError: HTTP Error 403: rate limit exceeded（不影响指数）",
+  "mode": "failed"
  },
  "adapters": [
   {
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 41139,
+   "items": 41351,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 36,
+   "items": 35,
    "error": "",
    "undated": 0
   },
@@ -2560,7 +2500,7 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 40,
+   "items": 39,
    "error": "",
    "undated": 0
   },
@@ -2594,9 +2534,9 @@
   },
   {
    "source": "un_news_zh",
-   "ok": true,
-   "items": 7,
-   "error": "",
+   "ok": false,
+   "items": 0,
+   "error": "解析到 0 条（可能改版）",
    "undated": 0
   },
   {
@@ -2623,25 +2563,25 @@
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 108,
+   "items": 107,
    "error": ""
   },
   {
    "source": "fred:DCOILWTICO",
    "ok": true,
-   "items": 104,
+   "items": 103,
    "error": ""
   },
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 108,
+   "items": 107,
    "error": ""
   },
   {
    "source": "fred:DTWEXBGS",
    "ok": true,
-   "items": 100,
+   "items": 99,
    "error": ""
   },
   {
@@ -2683,7 +2623,7 @@
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 13,
+   "items": 7,
    "error": ""
   },
   {
@@ -2695,7 +2635,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 9,
+   "items": 5,
    "error": ""
   },
   {
@@ -2713,13 +2653,14 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 11494,
+   "items": 6920,
    "error": ""
   },
   {
    "source": "manual:intel",
-   "ok": true,
-   "items": 1
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   }
  ]
 }
