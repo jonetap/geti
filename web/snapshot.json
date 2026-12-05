@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-05T11:53:55+00:00",
+ "generated_at": "2026-12-05T20:27:18+00:00",
  "date": "2026-12-04",
  "geti": 68.5,
  "delta_z": 0.46,
@@ -245,20 +245,170 @@
  ],
  "events": [
   {
-   "id": "eb395dba44b5",
-   "title": "At least 62 killed in riots over Papua independence movement in Indonesia",
-   "url": "https://www.france24.com/en/at-least-62-killed-in-riots-over-papua-independence-movement-in-indonesia",
-   "component": "internal",
+   "id": "ac99a9f8e1e5",
+   "title": "Pakistan: Three foreign nationals killed in mine attack",
+   "url": "https://www.dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
+   "component": "narrative",
    "severity": 5,
-   "confidence": 0.74,
-   "origins": 2,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-05T20:01:00+00:00",
+   "note": "Five Pakistanis, two Australians and one South African were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as s",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "6a7ee854192e",
+   "title": "US firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376993/us-firing-squad-executes-nidal-hasan-fort-hood-where-he-killed-13-people",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-05T19:53:05+00:00",
+   "note": "Former US Army major Nidal Malik Hasan was executed by firing squad on Saturday at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in an attack o",
+   "region": "OTHER"
+  },
+  {
+   "id": "5e1774c238fc",
+   "title": "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376992/luigi-mangione-says-hes-not-hero-apologises-killing-unitedhealthcare-ceo",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-05T19:40:59+00:00",
+   "note": "Luigi Mangione said he’s “not a hero” in a court filing on Saturday, as his lawyers fleshed out his path from Ivy League student to depressed, embittered spinal injury patient to k",
+   "region": "OTHER"
+  },
+  {
+   "id": "ad89dc92043d",
+   "title": "Nine killed in Baloch separatist attack on Pakistan mine",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-05T19:17:39+00:00",
+   "note": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "dd94f04444cd",
+   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-05T18:08:07+00:00",
+   "note": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "107d75d69897",
+   "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-05T17:42:49+00:00",
+   "note": "Pakistan’s government said Saturday that security forces killed all seven gunmen who attacked a copper and gold mining camp in the southwestern province of Balochistan. The attacke",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "440e708ca863",
+   "title": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
+   "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
    "sources": [
     "france24",
-    "guardian"
+    "france24"
    ],
-   "published": "2026-12-05T10:07:17+00:00",
-   "note": "Deadly clashes broke out this week in Indonesia, linked to an independence movement in the country's Papua region. Police said Friday that at least 62 people were killed over two d",
-   "region": "OTHER"
+   "published": "2026-12-05T16:25:48+00:00",
+   "note": "An F-16 fighter jet that crashed Friday near the Strait of Hormuz appears to have been the victim of friendly fire. Initially, the Iranian military had claimed to have shot down th",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "400f77f4758f",
+   "title": "At least five killed in Pakistan mine attack, dozens still held hostage",
+   "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-05T16:24:29+00:00",
+   "note": "A hostage situation is underway after an attack on a mining facility in Pakistan's southwestern Balochistan province by regional separatists. Several people were killed and around ",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "e47895c95c95",
+   "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-05T15:33:49+00:00",
+   "note": "Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "297277931c81",
+   "title": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
+   "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-05T14:34:00+00:00",
+   "note": "An F-16 fighter jet that crashed near the Strait of Hormuz on Friday appears to be the victim of friendly fire. Originally, Iran's military said it shot down the jet; it is now say",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "36d613a09b81",
+   "title": "巴基斯坦一矿区营地遇袭致多人伤亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743390.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-05T12:08:43+00:00",
+   "note": "中新社北京12月5日电 综合消息：巴基斯坦西南部俾路支省贾盖地区一处采矿项目营地当地时间4日发生恐怖袭击事件。截至5日上午，此次袭击以及之后发生的交火造成5人死亡，另有3名恐怖分子被打死，仍有人质未获救。",
+   "region": "EAST_ASIA"
   },
   {
    "id": "46a64004a6ee",
@@ -266,7 +416,7 @@
    "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743312.shtml",
    "component": "military",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -281,7 +431,7 @@
    "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743282.shtml",
    "component": "military",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -291,19 +441,19 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "dd94f04444cd",
-   "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "id": "f44c1fa2b05e",
+   "title": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
+   "url": "https://www.france24.com/en/independence-claims-cost-of-living-what-sparked-papua-s-unrest-in-indonesia",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "bbc"
+    "france24"
    ],
-   "published": "2026-12-05T11:46:11+00:00",
-   "note": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-   "region": "SOUTH_ASIA"
+   "published": "2026-12-05T13:29:29+00:00",
+   "note": "Turning to Indonesia, where deadly clashes broke out this week linked to an independence movement in the country's Papua region. Indonesian police said Friday that at least 62 peop",
+   "region": "OTHER"
   },
   {
    "id": "7afd6560a53f",
@@ -311,29 +461,44 @@
    "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-05T11:24:02+00:00",
+   "published": "2026-12-05T13:01:34+00:00",
    "note": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunne",
    "region": "EAST_ASIA"
   },
   {
-   "id": "904710f64a82",
-   "title": "US to execute Fort Hood shooter by military firing squad",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
-   "component": "military",
+   "id": "4eb244c771de",
+   "title": "Chef’s New York subway killing sparks widespread grief and anger on Chinese social media",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3376979/chefs-new-york-subway-murder-sparks-widespread-grief-and-anger-chinese-social-media",
+   "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "guardian"
+    "scmp"
    ],
-   "published": "2026-12-05T11:00:25+00:00",
-   "note": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, to be put to death after bid for stay rejected by courts Army marksmen are making final preparations for the fir",
+   "published": "2026-12-05T13:00:10+00:00",
+   "note": "The death of a 42-year-old Chinese-born chef following a subway attack in New York has sparked widespread grief and outrage online, heightening concerns about issues such as the vu",
    "region": "OTHER"
+  },
+  {
+   "id": "cfa20c672dbf",
+   "title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-05T12:11:43+00:00",
+   "note": "More than 600,000 Russian troops have been killed in Ukraine since Moscow launched its full-scale invasion nearly five years ago, the head of the UK’s foreign intelligence agency s",
+   "region": "RUSSIA_CIS"
   },
   {
    "id": "f66fdd657638",
@@ -341,7 +506,7 @@
    "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -349,36 +514,6 @@
    "published": "2026-12-05T10:00:24+00:00",
    "note": "City ‘is called the capital of resilience in Ukraine’, says its mayor, though about 160,000 residents have lost their homes In the east of Kharkiv, 20 miles from the Russian border",
    "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "dc27024ccad9",
-   "title": "At least four people killed in Russian missile attacks on Ukraine",
-   "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-05T05:28:55+00:00",
-   "note": "President Volodymyr Zelenskyy raises alarm over 'ballistic terror' amid lack of Patriot missiles to defend Ukraine.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "c342c36b0959",
-   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-05T02:00:24+00:00",
-   "note": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-   "region": "OTHER"
   },
   {
    "id": "8bb54990c383",
@@ -392,7 +527,7 @@
     "scmp"
    ],
    "published": "2026-12-05T01:44:43+00:00",
-   "note": "Twenty-six people were killed after a truck caught fire inside a tunnel in China’s southeastern Fujian province, according to state broadcaster CCTV. Most of those trapped and kill",
+   "note": "Twenty-six people were killed after a truck caught fire inside a tunnel in China’s southeastern Fujian province around midnight, state broadcaster CCTV reported on Saturday. Those ",
    "region": "EAST_ASIA"
   },
   {
@@ -407,7 +542,7 @@
     "scmp"
    ],
    "published": "2026-12-05T01:07:57+00:00",
-   "note": "Four civilians, a member of Pakistan’s security forces and three militants were killed after gunmen attacked a camp at a copper and gold mining project in the southwestern Pakistan",
+   "note": "Four civilians, a member of the security forces and three militants were killed after gunmen attacked a camp at a copper and gold mining project in the southwestern Pakistani provi",
    "region": "SOUTH_ASIA"
   },
   {
@@ -437,7 +572,7 @@
     "scmp"
    ],
    "published": "2026-12-05T00:46:02+00:00",
-   "note": "President Donald Trump said on Friday that a F-16 fighter jet crashed in the Middle East but the pilot was “fine” and in “great shape”. The president said it was unclear exactly wh",
+   "note": "President Donald Trump said on Friday that an F-16 fighter jet crashed in the Middle East but the pilot was “fine” and in “great shape”. The president said it was unclear what happ",
    "region": "MIDDLE_EAST"
   },
   {
@@ -469,214 +604,79 @@
    "published": "2026-12-04T23:59:00+00:00",
    "note": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl n",
    "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "6dae18dca9ca",
-   "title": "US Supreme Court refuses to halt execution of Fort Hood shooter Nidal Hasan",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376938/us-supreme-court-refuses-halt-execution-ford-hood-shooter-nidal-hasan",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-04T19:37:46+00:00",
-   "note": "The US Supreme Court refused on Friday to halt the firing squad execution of former Army major Nidal Hasan for killing 13 people at Fort Hood in Texas in 2009. The military is sche",
-   "region": "OTHER"
-  },
-  {
-   "id": "0b3c7af211fa",
-   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-   "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-04T19:02:19+00:00",
-   "note": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-   "region": "OTHER"
-  },
-  {
-   "id": "0569504bfc1c",
-   "title": "Five killed in explosion at Russian nuclear centre, officials say",
-   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-04T18:19:52+00:00",
-   "note": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "f1a10a6a9408",
-   "title": "France: Tribute to the victims of the racist attack in the Yvelines",
-   "url": "https://www.france24.com/en/video/20261204-france-tribute-to-the-victims-of-the-racist-attack-in-the-yvelines",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-04T16:31:46+00:00",
-   "note": "Valérie Bossio, the mother of a black Frenchman killed in a racist shooting in Paris's suburbs, on Friday urged an end to what she called the country's \"two-tier nationality\". \"Bei",
-   "region": "EUROPE"
-  },
-  {
-   "id": "438165171d6e",
-   "title": "Black man killed in racially motivated attack near Paris honored at national tribute",
-   "url": "https://www.france24.com/en/video/20261204-black-man-killed-in-racially-motivated-attack-near-paris-honored-at-national-tribute",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-04T16:28:06+00:00",
-   "note": "The mother of Pengo Bossio Wangi paid homage to her son Friday at a national tribute in the shadow of the gold-domed Invalides monument in Paris with France’s prime minister at her",
-   "region": "OTHER"
-  },
-  {
-   "id": "244612287583",
-   "title": "How deadly riots in Indonesia's Papua region unfolded",
-   "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-04T16:00:32+00:00",
-   "note": "Police say at least 62 people were killed and more than 50 of them were civilians.",
-   "region": "OTHER"
-  },
-  {
-   "id": "cf97597b4a41",
-   "title": "What we know about deadly accident at Russian nuclear centre",
-   "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-04T14:19:25+00:00",
-   "note": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "7f57ed5968e4",
-   "title": "Why more Sri Lankans choose Germany for vocational training",
-   "url": "https://www.dw.com/en/why-more-sri-lankans-choose-germany-for-vocational-training/a-80141340?maca=en-rss-en-world-4025-rdf",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-04T13:14:00+00:00",
-   "note": "Germany's shortage of skilled workers is creating new opportunities for young Sri Lankans through vocational training programs that combine education with paid work.",
-   "region": "EUROPE"
-  },
-  {
-   "id": "05f7f76e7f98",
-   "title": "中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743391.shtml",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews_cn"
-   ],
-   "published": "2026-12-05T10:35:02+00:00",
-   "note": "新华社北京12月5日电 近日，中共中央组织部、教育部、财政部、人力资源社会保障部、退役军人事务部、中央军委政治工作部、中央军委国防动员部联合印发新修订的《专职人民武装干部工作规定》(以下简称《规定》)。",
-   "region": "EAST_ASIA"
   }
  ],
  "breaking": [
   {
-   "id": "dd94f04444cd",
-   "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "id": "ac99a9f8e1e5",
+   "title": "Pakistan: Three foreign nationals killed in mine attack",
+   "url": "https://www.dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "bbc"
+    "dw"
    ],
-   "published": "2026-12-05T11:46:11+00:00",
-   "note": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+   "published": "2026-12-05T20:01:00+00:00",
+   "note": "Five Pakistanis, two Australians and one South African were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as s",
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "7afd6560a53f",
-   "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-   "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-05T11:24:02+00:00",
-   "note": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunne",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "904710f64a82",
-   "title": "US to execute Fort Hood shooter by military firing squad",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+   "id": "6a7ee854192e",
+   "title": "US firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376993/us-firing-squad-executes-nidal-hasan-fort-hood-where-he-killed-13-people",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "scmp"
    ],
-   "published": "2026-12-05T11:00:25+00:00",
-   "note": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, to be put to death after bid for stay rejected by courts Army marksmen are making final preparations for the fir",
+   "published": "2026-12-05T19:53:05+00:00",
+   "note": "Former US Army major Nidal Malik Hasan was executed by firing squad on Saturday at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in an attack o",
    "region": "OTHER"
   },
   {
-   "id": "05f7f76e7f98",
-   "title": "中共中央组织部、中央军委政治工作部等7部门联合印发新修订的《专职人民武装干部工作规定》",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743391.shtml",
+   "id": "5e1774c238fc",
+   "title": "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376992/luigi-mangione-says-hes-not-hero-apologises-killing-unitedhealthcare-ceo",
    "component": "narrative",
-   "severity": 4,
-   "confidence": 0.64,
+   "severity": 5,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "chinanews_cn"
+    "scmp"
    ],
-   "published": "2026-12-05T10:35:02+00:00",
-   "note": "新华社北京12月5日电 近日，中共中央组织部、教育部、财政部、人力资源社会保障部、退役军人事务部、中央军委政治工作部、中央军委国防动员部联合印发新修订的《专职人民武装干部工作规定》(以下简称《规定》)。",
-   "region": "EAST_ASIA"
+   "published": "2026-12-05T19:40:59+00:00",
+   "note": "Luigi Mangione said he’s “not a hero” in a court filing on Saturday, as his lawyers fleshed out his path from Ivy League student to depressed, embittered spinal injury patient to k",
+   "region": "OTHER"
+  },
+  {
+   "id": "ad89dc92043d",
+   "title": "Nine killed in Baloch separatist attack on Pakistan mine",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-05T19:17:39+00:00",
+   "note": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan.",
+   "region": "SOUTH_ASIA"
   }
  ],
  "coverage": {
-  "sources_ok": 21,
-  "sources_failed": 1,
-  "items": 36381,
-  "gdelt_events": 36120,
+  "sources_ok": 20,
+  "sources_failed": 2,
+  "items": 33552,
+  "gdelt_events": 33316,
   "mode": "live",
   "data_through": "2026-12-04",
-  "clusters": 252,
-  "origins": 256,
+  "clusters": 229,
+  "origins": 231,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1224,15 +1224,15 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "US to execute Fort Hood shooter by military firing squad",
-    "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
-    "country": "",
-    "source": "guardian",
+    "title": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence",
+    "url": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss",
+    "country": "BR",
+    "source": "aljazeera",
     "when": "2026-12-05"
    },
    {
     "kind": "judicial",
-    "title": "‘Justice finally served’: Abby Choi’s close friend hails sentences for murderers",
+    "title": "‘Justice finally served’: Abby Choi’s close friend hails murderers’ life sentences",
     "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376977/justice-finally-served-abby-chois-close-friend-hails-sentences-murderers",
     "country": "CN",
     "source": "scmp",
@@ -1256,59 +1256,19 @@
    },
    {
     "kind": "judicial",
-    "title": "Trump posthumously pardons jazz legend Billie Holiday",
-    "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-    "country": "",
-    "source": "bbc",
-    "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
-    "title": "Ex-Trump adviser John Bolton sentenced to six months in prison over classified diaries",
-    "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries",
-    "country": "",
-    "source": "france24",
-    "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
-    "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison",
-    "url": "https://www.scmp.com/news/world/united-states-canada/article/3376937/trump-adviser-turned-critic-john-bolton-gets-6-months-prison",
-    "country": "",
-    "source": "scmp",
-    "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
     "title": "黃仁勳在美國聽證會上說了什麼？",
     "url": "https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss",
     "country": "",
     "source": "bbc_zh",
     "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
-    "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
-    "country": "",
-    "source": "guardian",
-    "when": "2026-12-04"
-   },
-   {
-    "kind": "judicial",
-    "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-    "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
-    "country": "NG",
-    "source": "guardian",
-    "when": "2026-12-03"
    }
   ],
-  "notable_total": 10,
+  "notable_total": 5,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 10
+   "notable": 5
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2220,8 +2180,8 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 41.4,
-  "z": -0.28,
+  "index": 47.5,
+  "z": -0.08,
   "components": [
    {
     "key": "quake_energy",
@@ -2247,10 +2207,10 @@
     "key": "storm_events",
     "label": "灾害事件",
     "weight": 0.2,
-    "value": 2.0,
-    "carry": 1.14,
-    "z": -1.52,
-    "score": 13.1,
+    "value": 9.0,
+    "carry": 1.84,
+    "z": -0.53,
+    "score": 33.9,
     "available": true
    },
    {
@@ -2330,6 +2290,48 @@
    ],
    "eonet": [
     {
+     "t": "Iceberg A76C",
+     "v": "sea and lake ice",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359"
+    },
+    {
+     "t": "Iceberg A81",
+     "v": "sea and lake ice",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320"
+    },
+    {
+     "t": "Iceberg D33A",
+     "v": "sea and lake ice",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6423"
+    },
+    {
+     "t": "Iceberg D33B",
+     "v": "sea and lake ice",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6424"
+    },
+    {
+     "t": "Iceberg A83",
+     "v": "sea and lake ice",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6523"
+    },
+    {
+     "t": "Iceberg B22F",
+     "v": "sea and lake ice",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_10212"
+    },
+    {
+     "t": "Iceberg A84",
+     "v": "sea and lake ice",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_12618"
+    },
+    {
      "t": "Tropical Cyclone Xavier",
      "v": "severe storms",
      "ts": "",
@@ -2385,8 +2387,8 @@
   }
  },
  "epidemic": {
-  "index": 47.5,
-  "z": -0.08,
+  "index": 45.8,
+  "z": -0.14,
   "components": [
    {
     "key": "who_don",
@@ -2402,20 +2404,20 @@
     "key": "policy",
     "label": "政策信号",
     "weight": 0.3,
-    "value": 1.0,
-    "carry": 0.42,
-    "z": -0.12,
-    "score": 46.3,
+    "value": 0.0,
+    "carry": 0.32,
+    "z": -0.32,
+    "score": 40.3,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.77,
+    "value": 0.85,
     "carry": 0.85,
-    "z": -0.08,
-    "score": 47.4,
+    "z": -0.07,
+    "score": 47.9,
     "available": true
    }
   ],
@@ -2429,23 +2431,16 @@
    "ongoing": true
   },
   "evidence": {
-   "who": [
-    {
-     "t": "Estonia's border closure with Russia leaves families divided as others dig in",
-     "v": "政策",
-     "ts": "",
-     "u": ""
-    }
-   ]
+   "who": []
   }
  },
  "doom": {
-  "index": 63.3,
-  "z": 0.33,
+  "index": 64.0,
+  "z": 0.34,
   "parts": {
    "military": 0.47,
-   "hazard": -0.21,
-   "epidemic": -0.06
+   "hazard": -0.06,
+   "epidemic": -0.1
   },
   "resonance": 0,
   "partial": false,
@@ -2465,14 +2460,14 @@
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 142,
-   "items": 36120,
+   "files": 143,
+   "items": 33316,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 28,
+   "items": 22,
    "error": "",
    "undated": 0
   },
@@ -2486,7 +2481,7 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 37,
+   "items": 33,
    "error": "",
    "undated": 0
   },
@@ -2520,9 +2515,9 @@
   },
   {
    "source": "un_news_zh",
-   "ok": true,
-   "items": 14,
-   "error": "",
+   "ok": false,
+   "items": 0,
+   "error": "解析到 0 条（可能改版）",
    "undated": 0
   },
   {
@@ -2542,7 +2537,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 10,
+   "items": 9,
    "error": "",
    "undated": 0
   },
@@ -2615,7 +2610,7 @@
   {
    "source": "nasa:eonet",
    "ok": true,
-   "items": 2,
+   "items": 9,
    "error": ""
   },
   {
@@ -2639,7 +2634,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6680,
+   "items": 10091,
    "error": ""
   },
   {
