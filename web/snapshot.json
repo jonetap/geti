@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-06T02:19:31+00:00",
+ "generated_at": "2026-12-06T11:50:51+00:00",
  "date": "2026-12-05",
  "geti": 64.9,
  "delta_z": 0.19,
@@ -245,53 +245,70 @@
  ],
  "events": [
   {
-   "id": "d4de1f6d9ac6",
-   "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-   "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-06T01:04:55+00:00",
-   "note": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
-   "region": "OTHER"
-  },
-  {
    "id": "dd94f04444cd",
    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
    "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
+   "confidence": 0.6,
+   "origins": 2,
    "sources": [
-    "bbc"
+    "bbc",
+    "france24"
    ],
-   "published": "2026-12-05T23:09:51+00:00",
+   "published": "2026-12-06T03:21:21+00:00",
    "note": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "2855f38f0d8c",
-   "title": "Watch: What we know about attack on Pakistan mine",
-   "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+   "id": "4b172b5cf3fd",
+   "title": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
+   "url": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.6,
+   "origins": 2,
+   "sources": [
+    "france24",
+    "scmp"
+   ],
+   "published": "2026-12-05T21:56:42+00:00",
+   "note": "A US Army firing squad executed Nidal Hasan, a former Army psychiatrist who killed 13 people in a 2009 terrorist attack at the Fort Hood military base, on Saturday. The execution t",
+   "region": "OTHER"
+  },
+  {
+   "id": "4235c2b21e87",
+   "title": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
+   "url": "https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "bbc"
+    "france24"
    ],
-   "published": "2026-12-05T22:59:01+00:00",
-   "note": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+   "published": "2026-12-06T10:29:52+00:00",
+   "note": "Australia's Prime ⁠Minister Anthony Albanese said ​this weekend would be hard for the country's Jewish community ​ahead of a commemoration at Bondi Beach nearly one year on from th",
+   "region": "OCEANIA"
+  },
+  {
+   "id": "d23048420b55",
+   "title": "Pakistan says all attackers are dead following a mining camp attack",
+   "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-06T09:52:02+00:00",
+   "note": "An Australian and two South Africans were among eight hostages killed in an attack by militants on a copper and gold mining camp in the province of Balochistan in southwestern Paki",
    "region": "SOUTH_ASIA"
   },
   {
    "id": "86b9f183df0a",
-   "title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
+   "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
    "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
    "component": "narrative",
    "severity": 5,
@@ -300,9 +317,69 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-05T21:27:32+00:00",
-   "note": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage is a",
+   "published": "2026-12-06T09:43:22+00:00",
+   "note": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news emai",
    "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "ca031c464240",
+   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-06T09:08:08+00:00",
+   "note": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "cd30a8965299",
+   "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-06T07:27:39+00:00",
+   "note": "Police say search called off after man reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email , free app or daily ne",
+   "region": "OTHER"
+  },
+  {
+   "id": "c0736560f93e",
+   "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+   "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-06T06:17:58+00:00",
+   "note": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "f2389285af99",
+   "title": "Middle East live: Israel kills head of Hamas military wing in Gaza strike",
+   "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-06T06:15:29+00:00",
+   "note": "The Israeli army killed Nafez Sabih, the commander of Hamas's military wing, in an overnight strike in Gaza, Israel's Prime Minister Benjamin Netanyahu said Sunday. It comes as the",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "36d613a09b81",
@@ -320,34 +397,79 @@
    "region": "EAST_ASIA"
   },
   {
-   "id": "46a64004a6ee",
-   "title": "外媒：伊朗击落一架美军F-16战机",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743312.shtml",
-   "component": "military",
+   "id": "e79631763c44",
+   "title": "Jacky Liang’s subway killing: actor Daniel Kim tells Mamdani to deliver ‘change’",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3377004/jacky-liangs-subway-killing-actor-daniel-kim-tells-mamdani-deliver-change",
+   "component": "narrative",
    "severity": 5,
-   "confidence": 0.38,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "scmp"
    ],
-   "published": "2026-12-05T08:07:36+00:00",
-   "note": "中新网12月5日电 据伊朗媒体5日援引消息人士说法称，伊朗军方击落一架美军F-16战机。",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-06T05:02:48+00:00",
+   "note": "Lost and Hawaii Five-0 actor Daniel Dae Kim is calling on New York City Mayor Zohran Mamdani to stand with and protect the city’s Asian community following the death of Brooklyn ch",
+   "region": "OTHER"
   },
   {
-   "id": "d758994d1df2",
-   "title": "伊朗称击落美军F-16战机",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743282.shtml",
+   "id": "8c9f54b82344",
+   "title": "‘Patient’ Putin banking on another winter offensive to break Ukraine: CIA chief",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377000/patient-putin-banking-another-winter-offensive-break-ukraine-cia-chief",
    "component": "military",
    "severity": 5,
-   "confidence": 0.38,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "scmp"
    ],
-   "published": "2026-12-05T06:32:01+00:00",
-   "note": "据伊朗方面5日消息，伊朗军方称击落一架美军F-16战机。",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-06T03:33:32+00:00",
+   "note": "CIA Director John Ratcliffe said on Saturday that Russia is unlikely to end its war against Ukraine this winter and US President Donald Trump is exercising “strategic patience” aga",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "f99901f39df9",
+   "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
+   "url": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-06T03:26:31+00:00",
+   "note": "Blood and live goats placed as bait to lure big cat named T37, which had been captured and kept in a zoo in Tamil Nadu after reports it had killed two people India’s southernmost s",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "192bf333fe6d",
+   "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+   "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-06T02:39:16+00:00",
+   "note": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+   "region": "OTHER"
+  },
+  {
+   "id": "2855f38f0d8c",
+   "title": "Watch: What we know about attack on Pakistan mine",
+   "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-05T22:59:01+00:00",
+   "note": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+   "region": "SOUTH_ASIA"
   },
   {
    "id": "bf57a219e28a",
@@ -361,7 +483,7 @@
     "dw"
    ],
    "published": "2026-12-05T20:01:00+00:00",
-   "note": "Five Pakistanis, two Australians and one South African were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as s",
+   "note": "Five Pakistanis, an Australian and two South Africans were killed when militants seized a mining project in Balochistan province. A Pakistani soldier also died in a firefight as se",
    "region": "SOUTH_ASIA"
   },
   {
@@ -380,21 +502,6 @@
    "region": "OTHER"
   },
   {
-   "id": "ad89dc92043d",
-   "title": "Nine killed in Baloch separatist attack on Pakistan mine",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-05T19:17:39+00:00",
-   "note": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan.",
-   "region": "SOUTH_ASIA"
-  },
-  {
    "id": "107d75d69897",
    "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
    "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
@@ -406,7 +513,7 @@
     "scmp"
    ],
    "published": "2026-12-05T17:42:49+00:00",
-   "note": "Pakistan’s government said Saturday that security forces killed all seven gunmen who attacked a copper and gold mining camp in the southwestern province of Balochistan. The attacke",
+   "note": "An Australian and two South Africans were among eight hostages killed in an attack by militants on a copper and gold mining camp in the province of Balochistan in southwestern Paki",
    "region": "SOUTH_ASIA"
   },
   {
@@ -418,7 +525,6 @@
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "france24",
     "france24"
    ],
    "published": "2026-12-05T16:25:48+00:00",
@@ -439,36 +545,6 @@
    "published": "2026-12-05T16:24:29+00:00",
    "note": "A hostage situation is underway after an attack on a mining facility in Pakistan's southwestern Balochistan province by regional separatists. Several people were killed and around ",
    "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "297277931c81",
-   "title": "Trump says pilot rescued after US F-16 crashes in Strait of Hormuz",
-   "url": "https://www.france24.com/en/trump-says-pilot-rescued-after-us-f-16-crashes-in-strait-of-hormuz",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-05T14:34:00+00:00",
-   "note": "An F-16 fighter jet that crashed near the Strait of Hormuz on Friday appears to be the victim of friendly fire. Originally, Iran's military said it shot down the jet; it is now say",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "f44c1fa2b05e",
-   "title": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
-   "url": "https://www.france24.com/en/independence-claims-cost-of-living-what-sparked-papua-s-unrest-in-indonesia",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-05T13:29:29+00:00",
-   "note": "Turning to Indonesia, where deadly clashes broke out this week linked to an independence movement in the country's Papua region. Indonesian police said Friday that at least 62 peop",
-   "region": "OTHER"
   },
   {
    "id": "7afd6560a53f",
@@ -516,145 +592,55 @@
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "f66fdd657638",
-   "title": "City of broken glass: Kharkiv’s clear-up becomes daily toil amid Russian bombs",
-   "url": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience",
+   "id": "46a64004a6ee",
+   "title": "外媒：伊朗击落一架美军F-16战机",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743312.shtml",
    "component": "military",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.19,
    "origins": 1,
    "sources": [
-    "guardian"
+    "chinanews"
    ],
-   "published": "2026-12-05T10:00:24+00:00",
-   "note": "City ‘is called the capital of resilience in Ukraine’, says its mayor, though about 160,000 residents have lost their homes In the east of Kharkiv, 20 miles from the Russian border",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "8bb54990c383",
-   "title": "26 killed in smoke-filled tunnel after truck catches fire in China’s Fujian province",
-   "url": "https://www.scmp.com/news/china/politics/article/3376946/22-dead-4-injured-after-truck-catches-fire-inside-tunnel-chinas-fujian-province",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-05T01:44:43+00:00",
-   "note": "Twenty-six people were killed after a truck caught fire inside a tunnel in China’s southeastern Fujian province around midnight, state broadcaster CCTV reported on Saturday. Those ",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "cb268dab47dc",
-   "title": "US F-16 fighter jet goes down near Strait of Hormuz",
-   "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-05T00:33:00+00:00",
-   "note": "It remains unclear whether the plane was shot down or experienced mechanical problems as the war with Iran technically stretches into its 10th month.",
+   "published": "2026-12-05T08:07:36+00:00",
+   "note": "中新网12月5日电 据伊朗媒体5日援引消息人士说法称，伊朗军方击落一架美军F-16战机。",
    "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "102a84a4641f",
-   "title": "Russia: What really happened at the nuclear research center blast?",
-   "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-04T23:59:00+00:00",
-   "note": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl n",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "0b3c7af211fa",
-   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-   "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-04T19:02:19+00:00",
-   "note": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-   "region": "OTHER"
-  },
-  {
-   "id": "17c25832d423",
-   "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-   "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-04T14:46:45+00:00",
-   "note": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’",
-   "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "d4de1f6d9ac6",
-   "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-   "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+   "id": "4235c2b21e87",
+   "title": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
+   "url": "https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "france24"
    ],
-   "published": "2026-12-06T01:04:55+00:00",
-   "note": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
-   "region": "OTHER"
+   "published": "2026-12-06T10:29:52+00:00",
+   "note": "Australia's Prime ⁠Minister Anthony Albanese said ​this weekend would be hard for the country's Jewish community ​ahead of a commemoration at Bondi Beach nearly one year on from th",
+   "region": "OCEANIA"
   },
   {
-   "id": "dd94f04444cd",
-   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "id": "d23048420b55",
+   "title": "Pakistan says all attackers are dead following a mining camp attack",
+   "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "bbc"
+    "france24"
    ],
-   "published": "2026-12-05T23:09:51+00:00",
-   "note": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "2855f38f0d8c",
-   "title": "Watch: What we know about attack on Pakistan mine",
-   "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-05T22:59:01+00:00",
-   "note": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+   "published": "2026-12-06T09:52:02+00:00",
+   "note": "An Australian and two South Africans were among eight hostages killed in an attack by militants on a copper and gold mining camp in the province of Balochistan in southwestern Paki",
    "region": "SOUTH_ASIA"
   },
   {
    "id": "86b9f183df0a",
-   "title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
+   "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
    "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
    "component": "narrative",
    "severity": 5,
@@ -663,20 +649,35 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-05T21:27:32+00:00",
-   "note": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project An Australian hostage is a",
+   "published": "2026-12-06T09:43:22+00:00",
+   "note": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news emai",
    "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "ca031c464240",
+   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-06T09:08:08+00:00",
+   "note": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
-  "sources_ok": 20,
-  "sources_failed": 2,
-  "items": 31009,
-  "gdelt_events": 30772,
+  "sources_ok": 21,
+  "sources_failed": 1,
+  "items": 25841,
+  "gdelt_events": 25594,
   "mode": "live",
   "data_through": "2026-12-05",
-  "clusters": 229,
-  "origins": 233,
+  "clusters": 240,
+  "origins": 243,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1224,11 +1225,51 @@
   "notable": [
    {
     "kind": "judicial",
+    "title": "驻冲绳美军士兵涉嫌酒驾被捕",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743825.shtml",
+    "country": "US",
+    "source": "chinanews",
+    "when": "2026-12-06"
+   },
+   {
+    "kind": "judicial",
+    "title": "中国公安部原副部长孟庆丰被查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743782.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-06"
+   },
+   {
+    "kind": "judicial",
     "title": "British businessman released after 18 years’ imprisonment in Dubai",
     "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
     "country": "GB",
     "source": "guardian",
-    "when": "2026-12-05"
+    "when": "2026-12-06"
+   },
+   {
+    "kind": "judicial",
+    "title": "公安部原党委委员、副部长孟庆丰接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743726.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-06"
+   },
+   {
+    "kind": "judicial",
+    "title": "北京林业大学与中国新闻社签署战略合作协议",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743650.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-06"
+   },
+   {
+    "kind": "judicial",
+    "title": "Albanian prosecutors probe former defence minister for corruption",
+    "url": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
+    "country": "",
+    "source": "aljazeera",
+    "when": "2026-12-06"
    },
    {
     "kind": "judicial",
@@ -1245,30 +1286,14 @@
     "country": "",
     "source": "bbc",
     "when": "2026-12-05"
-   },
-   {
-    "kind": "judicial",
-    "title": "美国前总统国家安全事务助理博尔顿获刑6个月 特朗普回应",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743209.shtml",
-    "country": "US",
-    "source": "chinanews",
-    "when": "2026-12-05"
-   },
-   {
-    "kind": "judicial",
-    "title": "黃仁勳在美國聽證會上說了什麼？",
-    "url": "https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss",
-    "country": "",
-    "source": "bbc_zh",
-    "when": "2026-12-04"
    }
   ],
-  "notable_total": 5,
+  "notable_total": 8,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 5
+   "notable": 8
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2180,8 +2205,8 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 56.0,
-  "z": 0.19,
+  "index": 48.0,
+  "z": -0.06,
   "components": [
    {
     "key": "quake_energy",
@@ -2207,10 +2232,10 @@
     "key": "storm_events",
     "label": "灾害事件",
     "weight": 0.2,
-    "value": 9.0,
-    "carry": 2.53,
-    "z": 0.75,
-    "score": 71.9,
+    "value": 2.0,
+    "carry": 1.83,
+    "z": -0.53,
+    "score": 34.1,
     "available": true
    },
    {
@@ -2308,48 +2333,6 @@
    ],
    "eonet": [
     {
-     "t": "Iceberg A76C",
-     "v": "sea and lake ice",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359"
-    },
-    {
-     "t": "Iceberg A81",
-     "v": "sea and lake ice",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320"
-    },
-    {
-     "t": "Iceberg D33A",
-     "v": "sea and lake ice",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6423"
-    },
-    {
-     "t": "Iceberg D33B",
-     "v": "sea and lake ice",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6424"
-    },
-    {
-     "t": "Iceberg A83",
-     "v": "sea and lake ice",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6523"
-    },
-    {
-     "t": "Iceberg B22F",
-     "v": "sea and lake ice",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_10212"
-    },
-    {
-     "t": "Iceberg A84",
-     "v": "sea and lake ice",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_12618"
-    },
-    {
      "t": "Tropical Cyclone Xavier",
      "v": "severe storms",
      "ts": "",
@@ -2426,10 +2409,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.42,
+    "value": 0.4,
     "carry": 0.81,
     "z": -0.14,
-    "score": 45.8,
+    "score": 45.6,
     "available": true
    }
   ],
@@ -2447,11 +2430,11 @@
   }
  },
  "doom": {
-  "index": 62.0,
-  "z": 0.29,
+  "index": 61.0,
+  "z": 0.27,
   "parts": {
    "military": 0.37,
-   "hazard": 0.14,
+   "hazard": -0.05,
    "epidemic": -0.13
   },
   "resonance": 0,
@@ -2464,21 +2447,22 @@
  },
  "manual": {
   "items": [],
-  "note": "读取人工线索失败：HTTPError: HTTP Error 403: rate limit exceeded（不影响指数）",
-  "mode": "failed"
+  "unseen": 0,
+  "note": "人工提交 0 条，其中 0 条抓取器没有收录——这类条目也可能是我们的盲区。本层不计分。",
+  "mode": "shadow"
  },
  "adapters": [
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 140,
-   "items": 30772,
+   "files": 144,
+   "items": 25594,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 23,
+   "items": 25,
    "error": "",
    "undated": 0
   },
@@ -2492,7 +2476,7 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 34,
+   "items": 35,
    "error": "",
    "undated": 0
   },
@@ -2526,9 +2510,9 @@
   },
   {
    "source": "un_news_zh",
-   "ok": false,
-   "items": 0,
-   "error": "解析到 0 条（可能改版）",
+   "ok": true,
+   "items": 9,
+   "error": "",
    "undated": 0
   },
   {
@@ -2548,7 +2532,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 8,
+   "items": 6,
    "error": "",
    "undated": 0
   },
@@ -2621,7 +2605,7 @@
   {
    "source": "nasa:eonet",
    "ok": true,
-   "items": 9,
+   "items": 2,
    "error": ""
   },
   {
@@ -2645,14 +2629,13 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6219,
+   "items": 6904,
    "error": ""
   },
   {
    "source": "manual:intel",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+   "ok": true,
+   "items": 0
   }
  ]
 }
