@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-06T11:50:51+00:00",
+ "generated_at": "2026-12-06T20:28:24+00:00",
  "date": "2026-12-05",
  "geti": 64.9,
  "delta_z": 0.19,
@@ -245,36 +245,154 @@
  ],
  "events": [
   {
-   "id": "dd94f04444cd",
-   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
+   "id": "991bf2dc3cc1",
+   "title": "哈马斯证实该组织军事负责人纳菲兹·萨比赫身亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743923.shtml",
+   "component": "military",
    "severity": 5,
-   "confidence": 0.6,
-   "origins": 2,
+   "confidence": 0.64,
+   "origins": 1,
    "sources": [
-    "bbc",
-    "france24"
+    "chinanews"
    ],
-   "published": "2026-12-06T03:21:21+00:00",
-   "note": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+   "published": "2026-12-06T14:46:22+00:00",
+   "note": "中新社北京12月6日电 综合消息：巴勒斯坦伊斯兰抵抗运动(哈马斯)高级官员巴塞姆·纳伊姆当地时间6日在社交媒体证实，该组织军事负责人纳菲兹·萨比赫身亡。以色列当日早些时候称，萨比赫在以方对加沙地带北部加沙城发动的空袭中被打死。",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "0b232cef9761",
+   "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-06T19:50:15+00:00",
+   "note": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "4b172b5cf3fd",
-   "title": "US Army firing squad executes Fort Hood shooter Nidal Hasan",
-   "url": "https://www.france24.com/en/video/20261205-us-army-firing-squad-executes-fort-hood-shooter-nidal-hasan",
+   "id": "602471eade74",
+   "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+   "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-06T17:18:08+00:00",
+   "note": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+   "region": "AFRICA"
+  },
+  {
+   "id": "0a7341abf8fa",
+   "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+   "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-06T16:45:33+00:00",
+   "note": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+   "region": "OTHER"
+  },
+  {
+   "id": "f0888f217363",
+   "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+   "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
    "component": "military",
    "severity": 5,
-   "confidence": 0.6,
-   "origins": 2,
+   "confidence": 0.56,
+   "origins": 1,
    "sources": [
-    "france24",
+    "france24"
+   ],
+   "published": "2026-12-06T16:37:53+00:00",
+   "note": "Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed thre",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "6762aa515c98",
+   "title": "One killed, 28 wounded in Somalia clashes",
+   "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-06T16:31:45+00:00",
+   "note": "Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
+   "region": "AFRICA"
+  },
+  {
+   "id": "a0ed2552e87f",
+   "title": "Mugabe’s Secret Genocide | True Crime Reports",
+   "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/6/mugabes-secret-genocide-true-crime-reports?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-06T14:53:49+00:00",
+   "note": "Robert Mugabe's government denied it for years - thousands were killed in Matabeleland. What happened during Gukurahundi?",
+   "region": "OTHER"
+  },
+  {
+   "id": "074d39ac08f1",
+   "title": "Scores killed in north-central Nigeria during spate of violent attacks",
+   "url": "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-06T14:16:23+00:00",
+   "note": "The number of people killed in attacks on communities located across Nigeria's plateau has risen to at least 80, according to several NGOs present in the region, citing figures on ",
+   "region": "AFRICA"
+  },
+  {
+   "id": "ca031c464240",
+   "title": "Hamas military chief killed in overnight Gaza strike",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-06T12:17:02+00:00",
+   "note": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "62c20fe92524",
+   "title": "Hamas confirms Israeli strike killed military chief in Gaza",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3377029/hamas-confirms-israeli-strike-killed-military-chief-gaza",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
     "scmp"
    ],
-   "published": "2026-12-05T21:56:42+00:00",
-   "note": "A US Army firing squad executed Nidal Hasan, a former Army psychiatrist who killed 13 people in a 2009 terrorist attack at the Fort Hood military base, on Saturday. The execution t",
-   "region": "OTHER"
+   "published": "2026-12-06T12:14:41+00:00",
+   "note": "A senior Hamas official confirmed the death of the militant group’s military chief in an Israeli strike. Bassem Naim, a senior Hamas official, said that Nafez Sbeih was killed in t",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "4235c2b21e87",
@@ -282,7 +400,7 @@
    "url": "https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24"
@@ -297,7 +415,7 @@
    "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24"
@@ -312,7 +430,7 @@
    "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -320,81 +438,6 @@
    "published": "2026-12-06T09:43:22+00:00",
    "note": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news emai",
    "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "ca031c464240",
-   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-06T09:08:08+00:00",
-   "note": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "cd30a8965299",
-   "title": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-06T07:27:39+00:00",
-   "note": "Police say search called off after man reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email , free app or daily ne",
-   "region": "OTHER"
-  },
-  {
-   "id": "c0736560f93e",
-   "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-   "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-06T06:17:58+00:00",
-   "note": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "f2389285af99",
-   "title": "Middle East live: Israel kills head of Hamas military wing in Gaza strike",
-   "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-06T06:15:29+00:00",
-   "note": "The Israeli army killed Nafez Sabih, the commander of Hamas's military wing, in an overnight strike in Gaza, Israel's Prime Minister Benjamin Netanyahu said Sunday. It comes as the",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "36d613a09b81",
-   "title": "巴基斯坦一矿区营地遇袭致多人伤亡",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743390.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-05T12:08:43+00:00",
-   "note": "中新社北京12月5日电 综合消息：巴基斯坦西南部俾路支省贾盖地区一处采矿项目营地当地时间4日发生恐怖袭击事件。截至5日上午，此次袭击以及之后发生的交火造成5人死亡，另有3名恐怖分子被打死，仍有人质未获救。",
-   "region": "EAST_ASIA"
   },
   {
    "id": "e79631763c44",
@@ -442,6 +485,21 @@
    "region": "SOUTH_ASIA"
   },
   {
+   "id": "dd94f04444cd",
+   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-06T03:21:21+00:00",
+   "note": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+   "region": "SOUTH_ASIA"
+  },
+  {
    "id": "192bf333fe6d",
    "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
    "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
@@ -477,7 +535,7 @@
    "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "dw"
@@ -487,12 +545,27 @@
    "region": "SOUTH_ASIA"
   },
   {
+   "id": "6a7ee854192e",
+   "title": "US firing squad executes Nidal Hasan at Fort Hood, where he killed 13 people",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3376993/us-firing-squad-executes-nidal-hasan-fort-hood-where-he-killed-13-people",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.17,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-05T19:53:05+00:00",
+   "note": "Former US Army major Nidal Malik Hasan was executed by firing squad on Saturday at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in an attack o",
+   "region": "OTHER"
+  },
+  {
    "id": "5e1774c238fc",
    "title": "Luigi Mangione says he’s ‘not a hero’, apologises for killing UnitedHealthcare CEO",
    "url": "https://www.scmp.com/news/world/united-states-canada/article/3376992/luigi-mangione-says-hes-not-hero-apologises-killing-unitedhealthcare-ceo",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "scmp"
@@ -507,7 +580,7 @@
    "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "scmp"
@@ -517,42 +590,12 @@
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "440e708ca863",
-   "title": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
-   "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-05T16:25:48+00:00",
-   "note": "An F-16 fighter jet that crashed Friday near the Strait of Hormuz appears to have been the victim of friendly fire. Initially, the Iranian military had claimed to have shot down th",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "400f77f4758f",
-   "title": "At least five killed in Pakistan mine attack, dozens still held hostage",
-   "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-05T16:24:29+00:00",
-   "note": "A hostage situation is underway after an attack on a mining facility in Pakistan's southwestern Balochistan province by regional separatists. Several people were killed and around ",
-   "region": "SOUTH_ASIA"
-  },
-  {
    "id": "7afd6560a53f",
    "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
    "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "guardian"
@@ -560,124 +603,79 @@
    "published": "2026-12-05T13:01:34+00:00",
    "note": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunne",
    "region": "EAST_ASIA"
-  },
-  {
-   "id": "4eb244c771de",
-   "title": "Chef’s New York subway killing sparks widespread grief and anger on Chinese social media",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3376979/chefs-new-york-subway-murder-sparks-widespread-grief-and-anger-chinese-social-media",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-05T13:00:10+00:00",
-   "note": "The death of a 42-year-old Chinese-born chef following a subway attack in New York has sparked widespread grief and outrage online, heightening concerns about issues such as the vu",
-   "region": "OTHER"
-  },
-  {
-   "id": "cfa20c672dbf",
-   "title": "Over 600,000 Russian troops killed in Ukraine: UK spy agency boss",
-   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376982/over-600000-russian-troops-killed-ukraine-uk-spy-agency-boss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-05T12:11:43+00:00",
-   "note": "More than 600,000 Russian troops have been killed in Ukraine since Moscow launched its full-scale invasion nearly five years ago, the head of the UK’s foreign intelligence agency s",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "46a64004a6ee",
-   "title": "外媒：伊朗击落一架美军F-16战机",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743312.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.19,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-05T08:07:36+00:00",
-   "note": "中新网12月5日电 据伊朗媒体5日援引消息人士说法称，伊朗军方击落一架美军F-16战机。",
-   "region": "MIDDLE_EAST"
   }
  ],
  "breaking": [
   {
-   "id": "4235c2b21e87",
-   "title": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
-   "url": "https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-06T10:29:52+00:00",
-   "note": "Australia's Prime ⁠Minister Anthony Albanese said ​this weekend would be hard for the country's Jewish community ​ahead of a commemoration at Bondi Beach nearly one year on from th",
-   "region": "OCEANIA"
-  },
-  {
-   "id": "d23048420b55",
-   "title": "Pakistan says all attackers are dead following a mining camp attack",
-   "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-06T09:52:02+00:00",
-   "note": "An Australian and two South Africans were among eight hostages killed in an attack by militants on a copper and gold mining camp in the province of Balochistan in southwestern Paki",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "86b9f183df0a",
-   "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-06T09:43:22+00:00",
-   "note": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news emai",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "ca031c464240",
-   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "id": "0b232cef9761",
+   "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
    "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-06T19:50:15+00:00",
+   "note": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "602471eade74",
+   "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+   "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-06T09:08:08+00:00",
-   "note": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "published": "2026-12-06T17:18:08+00:00",
+   "note": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+   "region": "AFRICA"
+  },
+  {
+   "id": "0a7341abf8fa",
+   "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+   "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-06T16:45:33+00:00",
+   "note": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+   "region": "OTHER"
+  },
+  {
+   "id": "f0888f217363",
+   "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+   "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-06T16:37:53+00:00",
+   "note": "Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed thre",
    "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
-  "sources_ok": 21,
-  "sources_failed": 1,
-  "items": 25841,
-  "gdelt_events": 25594,
+  "sources_ok": 20,
+  "sources_failed": 2,
+  "items": 24131,
+  "gdelt_events": 23892,
   "mode": "live",
   "data_through": "2026-12-05",
-  "clusters": 240,
-  "origins": 243,
+  "clusters": 232,
+  "origins": 235,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1225,6 +1223,22 @@
   "notable": [
    {
     "kind": "judicial",
+    "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+    "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+    "country": "IL",
+    "source": "guardian",
+    "when": "2026-12-06"
+   },
+   {
+    "kind": "judicial",
+    "title": "Brazil court backs law that could cut ex-president Jair Bolsonaro’s 27-year sentence",
+    "url": "https://www.scmp.com/news/world/americas/article/3377041/brazil-court-backs-law-could-cut-ex-president-jair-bolsonaros-27-year-sentence",
+    "country": "BR",
+    "source": "scmp",
+    "when": "2026-12-06"
+   },
+   {
+    "kind": "judicial",
     "title": "驻冲绳美军士兵涉嫌酒驾被捕",
     "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743825.shtml",
     "country": "US",
@@ -1241,43 +1255,11 @@
    },
    {
     "kind": "judicial",
-    "title": "British businessman released after 18 years’ imprisonment in Dubai",
-    "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
-    "country": "GB",
-    "source": "guardian",
-    "when": "2026-12-06"
-   },
-   {
-    "kind": "judicial",
     "title": "公安部原党委委员、副部长孟庆丰接受审查调查",
     "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743726.shtml",
     "country": "",
     "source": "chinanews_cn",
     "when": "2026-12-06"
-   },
-   {
-    "kind": "judicial",
-    "title": "北京林业大学与中国新闻社签署战略合作协议",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743650.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
-    "when": "2026-12-06"
-   },
-   {
-    "kind": "judicial",
-    "title": "Albanian prosecutors probe former defence minister for corruption",
-    "url": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
-    "country": "",
-    "source": "aljazeera",
-    "when": "2026-12-06"
-   },
-   {
-    "kind": "judicial",
-    "title": "‘Justice finally served’: Abby Choi’s close friend hails murderers’ life sentences",
-    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376977/justice-finally-served-abby-chois-close-friend-hails-sentences-murderers",
-    "country": "CN",
-    "source": "scmp",
-    "when": "2026-12-05"
    },
    {
     "kind": "judicial",
@@ -1288,12 +1270,12 @@
     "when": "2026-12-05"
    }
   ],
-  "notable_total": 8,
+  "notable_total": 6,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 8
+   "notable": 6
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2353,10 +2335,28 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581137"
     },
     {
+     "t": "Green forest fire notification in Central African Republic, South Sudan, Sudan",
+     "v": "green",
+     "ts": "2026-12-05 12:13",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034269"
+    },
+    {
+     "t": "Green forest fire notification in Central African Republic, South Sudan, Sudan",
+     "v": "green",
+     "ts": "2026-12-05 12:13",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034279"
+    },
+    {
      "t": "Green flood alert in Iraq",
      "v": "green",
      "ts": "2026-12-05 08:25",
      "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104314"
+    },
+    {
+     "t": "Green forest fire notification in Central African Republic, South Sudan, Sudan",
+     "v": "green",
+     "ts": "2026-12-05 12:13",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034274"
     },
     {
      "t": "Green forest fire notification in Central African Republic, South Sudan, Sudan",
@@ -2409,10 +2409,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.4,
+    "value": 0.42,
     "carry": 0.81,
     "z": -0.14,
-    "score": 45.6,
+    "score": 45.8,
     "available": true
    }
   ],
@@ -2456,13 +2456,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 25594,
+   "items": 23892,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 25,
+   "items": 32,
    "error": "",
    "undated": 0
   },
@@ -2476,14 +2476,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 35,
+   "items": 33,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 13,
+   "items": 9,
    "error": "",
    "undated": 0
   },
@@ -2510,9 +2510,9 @@
   },
   {
    "source": "un_news_zh",
-   "ok": true,
-   "items": 9,
-   "error": "",
+   "ok": false,
+   "items": 0,
+   "error": "解析到 0 条（可能改版）",
    "undated": 0
   },
   {
@@ -2611,7 +2611,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 4,
+   "items": 7,
    "error": ""
   },
   {
@@ -2629,7 +2629,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6904,
+   "items": 10962,
    "error": ""
   },
   {
