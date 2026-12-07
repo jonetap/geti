@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-07T02:32:01+00:00",
+ "generated_at": "2026-12-07T13:18:41+00:00",
  "date": "2026-12-06",
  "geti": 61.2,
  "delta_z": 0.1,
@@ -245,85 +245,24 @@
  ],
  "events": [
   {
-   "id": "cdb5bb4170ee",
-   "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
-   "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+   "id": "6715b7fdc41b",
+   "title": "以军称哈马斯三名高级指挥官在空袭中丧生",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744430.shtml",
    "component": "military",
    "severity": 5,
-   "confidence": 0.82,
-   "origins": 2,
-   "sources": [
-    "guardian",
-    "scmp"
-   ],
-   "published": "2026-12-06T23:24:58+00:00",
-   "note": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling dru",
-   "region": "OTHER"
-  },
-  {
-   "id": "cb1cf6300aa8",
-   "title": "Anger grows in Nepal over sluggish flood rebuilding aid: ‘we don’t need bags of rice’",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3377048/anger-grows-nepal-over-sluggish-flood-rebuilding-aid-we-dont-need-bags-rice",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.64,
    "origins": 1,
    "sources": [
-    "scmp"
+    "chinanews"
    ],
-   "published": "2026-12-07T01:05:00+00:00",
-   "note": "One hundred days since devastating flooding killed thousands of people in Nepal, survivors were still waiting to rebuild their homes and lives as many expressed frustration with th",
-   "region": "OTHER"
-  },
-  {
-   "id": "6b84a49c3df6",
-   "title": "US military launches another boat strike in Caribbean Sea, killing two",
-   "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-07T00:40:11+00:00",
-   "note": "The death toll from Donald Trump's boat-strike campaign has risen to more than 250 since its launch in September 2025.",
-   "region": "OTHER"
-  },
-  {
-   "id": "fd090443722a",
-   "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-07T00:00:00+00:00",
-   "note": "US military says the fighter jet was shot down due to 'incorrect targeting' by another US aircraft.",
+   "published": "2026-12-07T11:19:37+00:00",
+   "note": "中新网12月7日电 据美联社、路透社报道，以色列军方发布声明称，确认以方当地时间6日在加沙城发动空袭，除打死巴勒斯坦伊斯兰抵抗运动(哈马斯)军事部门负责人纳菲兹·萨比赫外，另有三名高级指挥官在同一次空袭中丧生。",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "7df2d1e6af49",
-   "title": "US military says downed F-16 ‘incorrectly targeted’ by own side near Iran",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3377046/us-says-downed-f-16-fighter-jet-incorrectly-targeted-own-side",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-06T22:08:05+00:00",
-   "note": "The US military said on Sunday that one of its F-16 fighter jets downed near Iran two days ago was likely to have been mistakenly targeted by its own side but did not say whether i",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "4ca3bd1d8049",
-   "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
-   "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
+   "id": "02ab21a4013a",
+   "title": "London girl, 16, allegedly killed by stepfather died from neck compression, inquest told",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/07/london-girl-allegedly-killed-by-stepfather-died-from-neck-compression-inquest",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -331,59 +270,119 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-06T22:00:09+00:00",
-   "note": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians Gaza documentary NAZA to stream on the Guardian for free on 7",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-07T12:43:46+00:00",
+   "note": "Milon Matubber, 48, charged with murder of Wania Islam, who was pronounced dead at her home in Newham in November A 16-year-old girl who was allegedly killed by her stepfather in e",
+   "region": "OTHER"
   },
   {
-   "id": "dab99a1af473",
-   "title": "Twenty-five years of repression through the lens of exile",
-   "url": "https://www.france24.com/en/video/20261206-twenty-five-years-of-repression-through-the-lens-of-exile",
-   "component": "narrative",
+   "id": "da9cfa940a1e",
+   "title": "China unveils dual versions of GJ-12 stealth drone at Zhuhai air show",
+   "url": "https://www.scmp.com/news/china/military/article/3377173/china-unveils-dual-versions-gj-12-stealth-drone-zhuhai-air-show",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "france24"
+    "scmp"
    ],
-   "published": "2026-12-06T21:58:58+00:00",
-   "note": "Russia’s war in Ukraine since the full invasion in 2022 continues to be waged, as another anniversary looms. Coverage continues to be possible thanks to a network of correspondents",
-   "region": "RUSSIA_CIS"
+   "published": "2026-12-07T12:38:19+00:00",
+   "note": "China has unveiled two distinct versions of a new stealth drone expected to fly alongside manned fighter jets as “loyal wingmen” in collaborative combat, the South China Morning Po",
+   "region": "EAST_ASIA"
   },
   {
-   "id": "3356cafadaa5",
-   "title": "Five children killed as landslide buries family home in Ecuador",
-   "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
-   "component": "narrative",
+   "id": "ac7999272029",
+   "title": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-06T21:17:08+00:00",
-   "note": "Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.",
+   "published": "2026-12-07T12:33:25+00:00",
+   "note": "Pakistan points to Indian interference, but analysts say the attack exposes a deeper crisis rooted in Balochistan.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "f84124951b4d",
+   "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+   "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-07T11:11:22+00:00",
+   "note": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "ffe1aac5f7d2",
+   "title": "KMT lawmaker sparks row with plans to cut Taiwan’s defence funding",
+   "url": "https://www.scmp.com/news/china/military/article/3377113/kmt-lawmaker-sparks-row-plans-cut-taiwans-defence-funding",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-07T11:00:12+00:00",
+   "note": "Proposals from a Taiwanese opposition lawmaker to cut or freeze more than NT$50 billion (US$1.5 billion) in defence spending have sparked a row over the military’s modernisation an",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "cf6a0d2b8a9b",
+   "title": "Bomb disposal team called after suspicious package sent to Oxfordshire barracks",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-07T10:01:37+00:00",
+   "note": "Incident in Didcot comes after explosive devices were posted and a pipe bomb-type device exploded in Northern Ireland Bomb disposal experts were deployed and residents evacuated af",
    "region": "OTHER"
   },
   {
-   "id": "991bf2dc3cc1",
-   "title": "哈马斯证实该组织军事负责人纳菲兹·萨比赫身亡",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743923.shtml",
-   "component": "military",
+   "id": "31b2c8b53a74",
+   "title": "Chinese man helping trapped driver killed by phone-distracted motorist on cruise control",
+   "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377151/chinese-man-helping-trapped-driver-killed-phone-distracted-motorist-cruise-control",
+   "component": "narrative",
    "severity": 5,
-   "confidence": 0.38,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "scmp"
    ],
-   "published": "2026-12-06T14:46:22+00:00",
-   "note": "中新社北京12月6日电 综合消息：巴勒斯坦伊斯兰抵抗运动(哈马斯)高级官员巴塞姆·纳伊姆当地时间6日在社交媒体证实，该组织军事负责人纳菲兹·萨比赫身亡。以色列当日早些时候称，萨比赫在以方对加沙地带北部加沙城发动的空袭中被打死。",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-07T10:00:40+00:00",
+   "note": "The highway death of a Chinese Good Samaritan, struck by an inattentive driver using driver-assistance mode while helping another motorist, has sparked heated debate over smart-dri",
+   "region": "OTHER"
   },
   {
-   "id": "0b232cef9761",
-   "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
+   "id": "0a7341abf8fa",
+   "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+   "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-07T09:27:38+00:00",
+   "note": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+   "region": "OTHER"
+  },
+  {
+   "id": "d5a7b7d556aa",
+   "title": "US admits F-16 shot down by ‘friendly fire’",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
    "component": "military",
    "severity": 5,
    "confidence": 0.34,
@@ -391,9 +390,39 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-06T19:50:15+00:00",
-   "note": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
-   "region": "SOUTH_ASIA"
+   "published": "2026-12-07T06:14:58+00:00",
+   "note": "The US military has confirmed that an American aircraft accidentally shot down a US F-16.",
+   "region": "OTHER"
+  },
+  {
+   "id": "ca73546a7a0a",
+   "title": "Chinese chef killed in US subway, Abby Choi friend hails ruling: 5 weekend reads you missed",
+   "url": "https://www.scmp.com/news/world/article/3377058/chinese-chef-killed-us-subway-abby-choi-friend-hails-ruling-5-weekend-reads-you-missed",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-07T04:15:06+00:00",
+   "note": "We have put together stories from our coverage last weekend to help you stay informed about news across Asia and beyond. If you would like to see more of our reporting, please cons",
+   "region": "OTHER"
+  },
+  {
+   "id": "4ca3bd1d8049",
+   "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
+   "url": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-06T22:00:09+00:00",
+   "note": "Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians Gaza documentary NAZA to stream on the Guardian for free on 7",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "602471eade74",
@@ -411,110 +440,19 @@
    "region": "AFRICA"
   },
   {
-   "id": "0a7341abf8fa",
-   "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-   "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+   "id": "86b9f183df0a",
+   "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
-    "bbc"
+    "guardian"
    ],
-   "published": "2026-12-06T16:45:33+00:00",
-   "note": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-   "region": "OTHER"
-  },
-  {
-   "id": "f0888f217363",
-   "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
-   "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-06T16:37:53+00:00",
-   "note": "Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed thre",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "074d39ac08f1",
-   "title": "Scores killed in north-central Nigeria during spate of violent attacks",
-   "url": "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-06T14:16:23+00:00",
-   "note": "The number of people killed in attacks on communities located across Nigeria's plateau has risen to at least 80, according to several NGOs present in the region, citing figures on ",
-   "region": "AFRICA"
-  },
-  {
-   "id": "ca031c464240",
-   "title": "Hamas military chief killed in overnight Gaza strike",
-   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc",
-    "bbc"
-   ],
-   "published": "2026-12-06T12:17:02+00:00",
-   "note": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "62c20fe92524",
-   "title": "Hamas confirms Israeli strike killed military chief in Gaza",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3377029/hamas-confirms-israeli-strike-killed-military-chief-gaza",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-06T12:14:41+00:00",
-   "note": "A senior Hamas official confirmed the death of the militant group’s military chief in an Israeli strike. Bassem Naim, a senior Hamas official, said that Nafez Sbeih was killed in t",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "4235c2b21e87",
-   "title": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
-   "url": "https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-06T10:29:52+00:00",
-   "note": "Australia's Prime ⁠Minister Anthony Albanese said ​this weekend would be hard for the country's Jewish community ​ahead of a commemoration at Bondi Beach nearly one year on from th",
-   "region": "OCEANIA"
-  },
-  {
-   "id": "e79631763c44",
-   "title": "Jacky Liang’s subway killing: actor Daniel Kim tells Mamdani to deliver ‘change’",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3377004/jacky-liangs-subway-killing-actor-daniel-kim-tells-mamdani-deliver-change",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-06T05:02:48+00:00",
-   "note": "Lost and Hawaii Five-0 actor Daniel Dae Kim is calling on New York City Mayor Zohran Mamdani to stand with and protect the city’s Asian community following the death of Brooklyn ch",
-   "region": "OTHER"
+   "published": "2026-12-06T09:43:22+00:00",
+   "note": "Pakistan’s foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news em",
+   "region": "SOUTH_ASIA"
   },
   {
    "id": "f99901f39df9",
@@ -522,7 +460,7 @@
    "url": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
    "component": "military",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "guardian"
@@ -537,7 +475,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "bbc"
@@ -552,7 +490,7 @@
    "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "bbc"
@@ -560,21 +498,6 @@
    "published": "2026-12-06T02:39:16+00:00",
    "note": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
    "region": "OTHER"
-  },
-  {
-   "id": "2855f38f0d8c",
-   "title": "Watch: What we know about attack on Pakistan mine",
-   "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-05T22:59:01+00:00",
-   "note": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
-   "region": "SOUTH_ASIA"
   },
   {
    "id": "bf57a219e28a",
@@ -592,41 +515,146 @@
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "7afd6560a53f",
-   "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-   "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
+   "id": "37201f7fb411",
+   "title": "Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-05T13:01:34+00:00",
-   "note": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunne",
+   "published": "2026-12-07T12:51:17+00:00",
+   "note": "Israel Katz accused Gadi Eisenkot of rushing announcement to prevent possible Israeli-US attack on Iran Bank chief calls on new government to protect Israel’s key trade relationshi",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "1342985c75b6",
+   "title": "Civilians join NATO for Estonia exercises amid Russian threat",
+   "url": "https://www.france24.com/en/video/20261207-civilians-join-nato-for-estonia-exercises-amid-russian-threat",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-07T11:41:45+00:00",
+   "note": "Pikne is Estonian for lightning and the name of the annual NATO military exercises the Baltic State leads, whose third edition is currently underway. A thousand soldiers are deploy",
+   "region": "EUROPE"
+  },
+  {
+   "id": "88abebfbc7c9",
+   "title": "Israeli air strike in Gaza kills at least two Palestinians",
+   "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-07T10:02:39+00:00",
+   "note": "Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing 'ceasefire' agreement.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "a686c75ea134",
+   "title": "Beijing urges US to ‘severely’ punish killers of Chinese chef Jacky Liang",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3377144/beijing-urges-us-severely-punish-killers-chinese-chef-jacky-liang",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-07T09:38:51+00:00",
+   "note": "China’s foreign ministry has called on the US to adopt concrete and effective measures to prevent “discriminatory acts of violence” and punish those responsible for the death of Ch",
    "region": "EAST_ASIA"
+  },
+  {
+   "id": "ab6365b177b9",
+   "title": "沙特利雅得地标性建筑遭也门胡塞武装无人机袭击",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744177.shtml",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-07T06:02:34+00:00",
+   "note": "中新社北京12月7日电 综合消息：沙特阿拉伯首都利雅得地标性建筑费萨利亚塔当地时间6日遭也门胡塞武装无人机袭击，造成一定财产损失，未造成人员伤亡。",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "26ad535dde8e",
+   "title": "泽连斯基访英争取支持 俄乌双方继续互袭境内目标",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744126.shtml",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-07T05:37:24+00:00",
+   "note": "中新社北京12月7日电 综合消息：乌克兰总统泽连斯基6日访问英国，继续争取欧洲的军事支持。同时，俄乌双方继续袭击对方境内目标，乌武装部队总司令德拉帕特6日称，乌方已全面评估纵深打击行动，并制定了一份削弱俄军事和经济潜力的目标清单。",
+   "region": "EUROPE"
   }
  ],
  "breaking": [
   {
-   "id": "cb1cf6300aa8",
-   "title": "Anger grows in Nepal over sluggish flood rebuilding aid: ‘we don’t need bags of rice’",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3377048/anger-grows-nepal-over-sluggish-flood-rebuilding-aid-we-dont-need-bags-rice",
+   "id": "37201f7fb411",
+   "title": "Eisenkot would be open to attack on Iran, party says, accusing Israeli defence minister of lying – live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-07T12:51:17+00:00",
+   "note": "Israel Katz accused Gadi Eisenkot of rushing announcement to prevent possible Israeli-US attack on Iran Bank chief calls on new government to protect Israel’s key trade relationshi",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "02ab21a4013a",
+   "title": "London girl, 16, allegedly killed by stepfather died from neck compression, inquest told",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/07/london-girl-allegedly-killed-by-stepfather-died-from-neck-compression-inquest",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "scmp"
+    "guardian"
    ],
-   "published": "2026-12-07T01:05:00+00:00",
-   "note": "One hundred days since devastating flooding killed thousands of people in Nepal, survivors were still waiting to rebuild their homes and lives as many expressed frustration with th",
+   "published": "2026-12-07T12:43:46+00:00",
+   "note": "Milon Matubber, 48, charged with murder of Wania Islam, who was pronounced dead at her home in Newham in November A 16-year-old girl who was allegedly killed by her stepfather in e",
    "region": "OTHER"
   },
   {
-   "id": "6b84a49c3df6",
-   "title": "US military launches another boat strike in Caribbean Sea, killing two",
-   "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+   "id": "da9cfa940a1e",
+   "title": "China unveils dual versions of GJ-12 stealth drone at Zhuhai air show",
+   "url": "https://www.scmp.com/news/china/military/article/3377173/china-unveils-dual-versions-gj-12-stealth-drone-zhuhai-air-show",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-07T12:38:19+00:00",
+   "note": "China has unveiled two distinct versions of a new stealth drone expected to fly alongside manned fighter jets as “loyal wingmen” in collaborative combat, the South China Morning Po",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "ac7999272029",
+   "title": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -634,51 +662,20 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-07T00:40:11+00:00",
-   "note": "The death toll from Donald Trump's boat-strike campaign has risen to more than 250 since its launch in September 2025.",
-   "region": "OTHER"
-  },
-  {
-   "id": "fd090443722a",
-   "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-07T00:00:00+00:00",
-   "note": "US military says the fighter jet was shot down due to 'incorrect targeting' by another US aircraft.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "cdb5bb4170ee",
-   "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
-   "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.82,
-   "origins": 2,
-   "sources": [
-    "guardian",
-    "scmp"
-   ],
-   "published": "2026-12-06T23:24:58+00:00",
-   "note": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling dru",
-   "region": "OTHER"
+   "published": "2026-12-07T12:33:25+00:00",
+   "note": "Pakistan points to Indian interference, but analysts say the attack exposes a deeper crisis rooted in Balochistan.",
+   "region": "SOUTH_ASIA"
   }
  ],
  "coverage": {
-  "sources_ok": 21,
-  "sources_failed": 1,
-  "items": 23741,
-  "gdelt_events": 23497,
+  "sources_ok": 20,
+  "sources_failed": 2,
+  "items": 26594,
+  "gdelt_events": 26355,
   "mode": "live",
   "data_through": "2026-12-06",
-  "clusters": 234,
-  "origins": 238,
+  "clusters": 232,
+  "origins": 235,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1222,73 +1219,139 @@
   }
  ],
  "policy": {
-  "items": [],
+  "items": [
+   {
+    "type": "extractive",
+    "country": "IR",
+    "source": "scmp",
+    "score": 0.3,
+    "signed": 0.3,
+    "title": "Why Thailand is slamming the door on cheap EV imports as pickup sales stall",
+    "url": "https://www.scmp.com/week-asia/economics/article/3377143/why-thailand-slamming-door-cheap-ev-imports-pickup-sales-stall",
+    "origins": 1,
+    "when": "2026-12-07"
+   },
+   {
+    "type": "extractive",
+    "country": "AU",
+    "source": "guardian",
+    "score": 0.3,
+    "signed": 0.3,
+    "title": "Deep cuts to home battery program could affect 430,000 Australian households, modelling shows",
+    "url": "https://www.theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget",
+    "origins": 1,
+    "when": "2026-12-07"
+   }
+  ],
   "notable": [
    {
     "kind": "judicial",
-    "title": "检察机关依法对张世平涉嫌受贿、利用影响力受贿案提起公诉",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744018.shtml",
+    "title": "安徽省人大常委会原党组成员、秘书长杜延安被“双开”",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744487.shtml",
     "country": "",
     "source": "chinanews_cn",
     "when": "2026-12-07"
    },
    {
     "kind": "judicial",
-    "title": "Ex-public security official Meng Qingfeng, who led Operation Fox Hunt, under investigation",
-    "url": "https://www.scmp.com/news/china/politics/article/3377050/ex-public-security-official-meng-qingfeng-who-led-operation-fox-hunt-under-investigation",
-    "country": "CN",
-    "source": "scmp",
-    "when": "2026-12-07"
-   },
-   {
-    "kind": "judicial",
-    "title": "Thousands take to Mexico's streets to protest electoral rules",
-    "url": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
-    "country": "MX",
+    "title": "23-hour trading kicks off on five US stock exchanges, including tech-heavy Nasdaq",
+    "url": "https://www.france24.com/en/tv-shows/business/20261207-23-hour-trading-kicks-off-on-five-us-stock-exchanges-including-tech-heavy-nasdaq",
+    "country": "",
     "source": "france24",
-    "when": "2026-12-06"
+    "when": "2026-12-07"
    },
    {
     "kind": "judicial",
-    "title": "Brazil court backs law that could cut ex-president Jair Bolsonaro’s 27-year sentence",
-    "url": "https://www.scmp.com/news/world/americas/article/3377041/brazil-court-backs-law-could-cut-ex-president-jair-bolsonaros-27-year-sentence",
-    "country": "BR",
-    "source": "scmp",
-    "when": "2026-12-06"
-   },
-   {
-    "kind": "judicial",
-    "title": "驻冲绳美军士兵涉嫌酒驾被捕",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743825.shtml",
-    "country": "US",
-    "source": "chinanews",
-    "when": "2026-12-06"
-   },
-   {
-    "kind": "judicial",
-    "title": "中国公安部原副部长孟庆丰被查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743782.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
-    "when": "2026-12-06"
-   },
-   {
-    "kind": "judicial",
-    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-    "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+    "title": "Man slaps French billionaire Vincent Bollore as he enters court for trial",
+    "url": "https://www.scmp.com/news/world/europe/article/3377175/man-slaps-french-billionaire-vincent-bollore-he-enters-court-trial",
     "country": "",
+    "source": "scmp",
+    "when": "2026-12-07"
+   },
+   {
+    "kind": "judicial",
+    "title": "Germany jails man for murder in ‘white tiger’ online sadism case",
+    "url": "https://www.scmp.com/news/world/europe/article/3377168/germany-jails-man-murder-white-tiger-online-sadism-case",
+    "country": "DE",
+    "source": "scmp",
+    "when": "2026-12-07"
+   },
+   {
+    "kind": "judicial",
+    "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
+    "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
+    "country": "DE",
     "source": "bbc",
-    "when": "2026-12-05"
+    "when": "2026-12-07"
+   },
+   {
+    "kind": "judicial",
+    "title": "French billionaire media tycoon Bolloré stands trial on corruption charges",
+    "url": "https://www.france24.com/en/video/20261207-french-billionaire-media-tycoon-bollor%C3%A9-stands-trial-on-corruption-charges",
+    "country": "",
+    "source": "france24",
+    "when": "2026-12-07"
+   },
+   {
+    "kind": "judicial",
+    "title": "辽宁省人民检察院沈阳铁路运输分院原检察长郑辉被开除党籍",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744397.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-07"
+   },
+   {
+    "kind": "judicial",
+    "title": "辽宁省委社会工作部原副部长蔡鸿源被“双开”",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744396.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-07"
+   },
+   {
+    "kind": "judicial",
+    "title": "What ‘unwritten rules’ are eroding China’s government and corrupting the party?",
+    "url": "https://www.scmp.com/news/china/politics/article/3377105/what-unwritten-rules-are-eroding-chinas-government-and-corrupting-party",
+    "country": "CN",
+    "source": "scmp",
+    "when": "2026-12-07"
+   },
+   {
+    "kind": "judicial",
+    "title": "兰州理工大学党委书记赵立香接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744349.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-07"
+   },
+   {
+    "kind": "judicial",
+    "title": "French media tycoon Bolloré slapped as he enters court for Togo bribery trial",
+    "url": "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections",
+    "country": "FR",
+    "source": "france24",
+    "when": "2026-12-07"
+   },
+   {
+    "kind": "judicial",
+    "title": "Thai PM faces no-confidence debate over corruption and the economy",
+    "url": "https://www.scmp.com/week-asia/politics/article/3377109/thai-pm-faces-no-confidence-debate-over-corruption-and-economy",
+    "country": "",
+    "source": "scmp",
+    "when": "2026-12-07"
    }
   ],
-  "notable_total": 7,
+  "notable_total": 14,
   "counts": {
-   "extractive": 0,
+   "extractive": 2,
    "control": 0,
    "redistributive": 0,
-   "notable": 7
+   "notable": 14
   },
-  "pressure": {},
+  "pressure": {
+   "IR": 0.3,
+   "AU": 0.3
+  },
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
@@ -2198,8 +2261,8 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 48.7,
-  "z": -0.04,
+  "index": 47.6,
+  "z": -0.08,
   "components": [
    {
     "key": "quake_energy",
@@ -2225,10 +2288,10 @@
     "key": "storm_events",
     "label": "灾害事件",
     "weight": 0.2,
-    "value": 2.0,
-    "carry": 1.86,
-    "z": -0.42,
-    "score": 37.3,
+    "value": 1.0,
+    "carry": 1.76,
+    "z": -0.6,
+    "score": 32.1,
     "available": true
    },
    {
@@ -2326,12 +2389,6 @@
    ],
    "eonet": [
     {
-     "t": "Tropical Cyclone Xavier",
-     "v": "severe storms",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26868"
-    },
-    {
      "t": "Tropical Cyclone Bertrand",
      "v": "severe storms",
      "ts": "",
@@ -2381,8 +2438,8 @@
   }
  },
  "epidemic": {
-  "index": 46.4,
-  "z": -0.12,
+  "index": 45.7,
+  "z": -0.14,
   "components": [
    {
     "key": "who_don",
@@ -2408,10 +2465,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 1.64,
-    "carry": 0.9,
-    "z": 0.03,
-    "score": 51.1,
+    "value": 1.26,
+    "carry": 0.86,
+    "z": -0.04,
+    "score": 48.7,
     "available": true
    }
   ],
@@ -2429,12 +2486,12 @@
   }
  },
  "doom": {
-  "index": 58.3,
-  "z": 0.2,
+  "index": 58.0,
+  "z": 0.19,
   "parts": {
    "military": 0.27,
-   "hazard": -0.03,
-   "epidemic": -0.09
+   "hazard": -0.06,
+   "epidemic": -0.1
   },
   "resonance": 0,
   "partial": false,
@@ -2455,13 +2512,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 23497,
+   "items": 26355,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 36,
+   "items": 31,
    "error": "",
    "undated": 0
   },
@@ -2475,7 +2532,7 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 33,
+   "items": 32,
    "error": "",
    "undated": 0
   },
@@ -2509,9 +2566,9 @@
   },
   {
    "source": "un_news_zh",
-   "ok": true,
-   "items": 2,
-   "error": "",
+   "ok": false,
+   "items": 0,
+   "error": "解析到 0 条（可能改版）",
    "undated": 0
   },
   {
@@ -2531,7 +2588,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 7,
+   "items": 10,
    "error": "",
    "undated": 0
   },
@@ -2604,7 +2661,7 @@
   {
    "source": "nasa:eonet",
    "ok": true,
-   "items": 2,
+   "items": 1,
    "error": ""
   },
   {
@@ -2628,7 +2685,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 7220,
+   "items": 8957,
    "error": ""
   },
   {
