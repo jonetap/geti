@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-08T04:22:10+00:00",
+ "generated_at": "2026-12-08T18:19:53+00:00",
  "date": "2026-12-07",
  "geti": 59.2,
  "delta_z": 0.13,
@@ -245,9 +245,9 @@
  ],
  "events": [
   {
-   "id": "daa9ced5d635",
-   "title": "Anti-Islam onslaught by bacon-wearing Sky News guest breached TV code, Australian media regulator finds",
-   "url": "https://www.theguardian.com/media/2026/dec/08/islam-rant-by-bacon-wearing-sky-news-guest-ryan-williams-breached-tv-code-acma-ntwnfb",
+   "id": "5cf5d4c27b26",
+   "title": "Lawyer says there’s no evidence New York chef’s subway killing was a hate crime",
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -255,44 +255,59 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-08T03:29:31+00:00",
-   "note": "Acma finds September 2025 episode of Freya Fires Up included offensive statements about Muslims by Scottish guest Ryan Williams Get our breaking news email , free app or daily news",
-   "region": "OCEANIA"
-  },
-  {
-   "id": "b7b7a17be187",
-   "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-   "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-08T02:59:17+00:00",
-   "note": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Sa",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "76e42138c4bc",
-   "title": "Dezi Freeman suspected of trying to create child abuse material before killing two police officers during raid, coroner hears",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/08/dezi-freeman-coronial-inquest-suspected-child-abuse-ntwnfb",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-08T02:25:18+00:00",
-   "note": "Victoria police suspected sovereign citizen sexually abused child when 10 officers sent to execute search warrant in Porepunkah in 2025 Get our breaking news email , free app or da",
+   "published": "2026-12-08T17:32:27+00:00",
+   "note": "‘I don’t think we could ever truly know what was in the minds’ of teens charged in fatal beating, says lawyer for family of Jacky Jie Cai Liang A lawyer for the family of Jacky Jie",
    "region": "OTHER"
   },
   {
-   "id": "c9ee79d23b7a",
-   "title": "Reports of up to 100 killed in southern Somalia",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+   "id": "4159239816b6",
+   "title": "Two years after Assad's fall: Inside Syria's political transition",
+   "url": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-08T16:43:11+00:00",
+   "note": "On December 8, 2024, insurgents entered Damascus after a lightning offensive launched from northwestern Syria. The advance was led by Ahmad al-Sharaa, then a rebel commander known ",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "307c9578798f",
+   "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+   "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-08T16:42:33+00:00",
+   "note": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+   "region": "AFRICA"
+  },
+  {
+   "id": "7606f283ae6e",
+   "title": "Zelensky urges pressure on Russia after Trump threatens funding cut",
+   "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-08T16:29:42+00:00",
+   "note": "Ukrainian President Volodymyr Zelensky on Tuesday pushed back against US President Donald Trump’s threat to cut aid to Kyiv if the US Congress fails to prevent a government shutdow",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "a9deace87380",
+   "title": "Gunmen kill dozens in coordinated attacks in Nigeria",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -300,99 +315,99 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-08T02:14:29+00:00",
-   "note": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
+   "published": "2026-12-08T15:09:06+00:00",
+   "note": "Gunmen have killed at least 80 people as they swept through villages in Nigeria’s Plateau state.",
    "region": "AFRICA"
   },
   {
-   "id": "e284a94689d3",
-   "title": "New bill requires US military and civilian aircraft to be equipped with traffic detection technology",
-   "url": "https://www.theguardian.com/us-news/2026/dec/07/military-civilian-aircraft-traffic-detention-bill",
+   "id": "9f383ab1e0ab",
+   "title": "Thai teen may have been alive when put in suitcase, police say as trial begins",
+   "url": "https://www.scmp.com/week-asia/people/article/3377333/thai-teen-may-have-been-alive-when-put-suitcase-police-say-trial-begins",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-08T13:24:21+00:00",
+   "note": "The trial of an Australian man accused of killing a Thai teenager opened in Pattaya on Tuesday amid claims that his victim may still have been alive when she was stuffed inside a s",
+   "region": "OCEANIA"
+  },
+  {
+   "id": "e884b3250a54",
+   "title": "Pakistan attacks Afghan site after terror attack on mine project",
+   "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "dw"
    ],
-   "published": "2026-12-07T23:19:36+00:00",
-   "note": "Bipartisan deal comes in response to collision of army helicopter and American Airlines jet in January 2025 that killed 67 people Military and civilian aircraft would be required t",
-   "region": "OTHER"
+   "published": "2026-12-08T12:49:00+00:00",
+   "note": "Pakistan says it has killed dozens of militants in an overnight strike in Afghanistan's Nimroz province. The attack comes after Islamabad blamed an assault on a mining site in Balo",
+   "region": "SOUTH_ASIA"
   },
   {
-   "id": "305c55fbbf0c",
-   "title": "Two teens charged with murder over killing of chef in New York subway",
-   "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
-   "component": "internal",
+   "id": "3b99fb23141e",
+   "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+   "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "bbc"
    ],
-   "published": "2026-12-07T23:15:05+00:00",
-   "note": "Death of Liang Jie Cai has set off protests against what officials and political leaders are calling anti-Asian violence Two teens were indicted Monday for the murder of Liang Jie ",
+   "published": "2026-12-08T12:34:08+00:00",
+   "note": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
    "region": "OTHER"
   },
   {
-   "id": "3551450b06c8",
-   "title": "胡塞武装称沙特空袭也门多地 致6人死亡",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744597.shtml",
+   "id": "c5e0b774cdf7",
+   "title": "Indonesia evacuates more than 3,600 from riot-hit Papua city, military says",
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377276/indonesia-evacuates-more-3600-riot-hit-papua-city-military-says",
    "component": "military",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-07T22:12:07+00:00",
-   "note": "据也门胡塞武装方面当地时间7日消息，沙特阿拉伯战机当天对也门多地发动空袭，造成至少6人死亡。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "c3dfd2208851",
-   "title": "伊朗称三艘油轮在霍尔木兹海峡附近触雷起火",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744596.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-07T21:57:38+00:00",
-   "note": "当地时间7日晚，伊朗伊斯兰革命卫队海军表示，过去一小时内，有三艘油轮在霍尔木兹海峡海域触雷爆炸并起火。据了解，其中一艘油轮在霍尔木兹海峡以东触雷，另外两艘则在霍尔木兹海峡盖奈姆岛以西海域触雷。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "775f1fd18409",
-   "title": "Teen indicted for murder in New York subway killing of Chinese chef Jacky Liang",
-   "url": "https://www.scmp.com/news/us/article/3377198/teen-indicted-murder-new-york-subway-killing-chinese-chef-jacky-liang",
-   "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-07T21:59:29+00:00",
-   "note": "A 17-year-old boy has been indicted on a charge of second-degree murder over the fatal beating of Chinese chef Jacky Liang Jiecai on the New York subway, Brooklyn’s top prosecutor ",
+   "published": "2026-12-08T08:50:12+00:00",
+   "note": "More than 3,600 people were ⁠evacuated from a city ⁠in Indonesia’s restive Papua following riots ⁠that left over 60 people dead, an air force spokesperson said, as tensions lingere",
    "region": "OTHER"
   },
   {
-   "id": "ff94bce86d01",
-   "title": "Three teens indicted over killing of Chinese chef in New York",
-   "url": "https://www.france24.com/en/americas/20261207-three-teens-indicted-over-killing-of-chinese-chef-in-new-york",
-   "component": "narrative",
+   "id": "05d2f281c653",
+   "title": "Pakistan confirms air strike in Afghanistan, says ‘more than three dozen’ killed",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3377270/pakistani-air-strike-afghanistan-kills-3-security-personnel-officials-say",
+   "component": "military",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "france24"
+    "scmp"
    ],
-   "published": "2026-12-07T21:19:43+00:00",
-   "note": "New York courts on Monday indicted three teenagers for beating to death a 42-year-old Chinese chef who was travelling on the subway from his work to his Brooklyn home. The incident",
-   "region": "OTHER"
+   "published": "2026-12-08T08:30:12+00:00",
+   "note": "Pakistan confirmed on Tuesday that it had carried out an overnight strike on a site in Afghanistan’s southwest border province of Nimroz, killing “more than three dozen” people. Th",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "b7b7a17be187",
+   "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+   "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-08T02:59:17+00:00",
+   "note": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Sa",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "1b1dc38db001",
@@ -410,174 +425,84 @@
    "region": "OTHER"
   },
   {
-   "id": "923dd6b985e3",
-   "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-   "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
+   "id": "f356db70286f",
+   "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+   "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "aljazeera"
    ],
-   "published": "2026-12-07T18:30:23+00:00",
-   "note": "Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday An investigation has been launched after a woman serving 30 years fo",
-   "region": "OTHER"
-  },
-  {
-   "id": "56586456f2ca",
-   "title": "Who was behind jihadist attack in southern Syria foiled by IDF?",
-   "url": "https://www.france24.com/en/video/20261207-idf-says-foiled-jihadist-attack-in-southern-syria",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-07T16:01:15+00:00",
-   "note": "Last Friday, Israel used helicopters and tanks to target alleged jihadists in southern Syria who tried to storm a zone occupied by Israeli troops. All six suspects were killed. A g",
+   "published": "2026-12-08T15:51:59+00:00",
+   "note": "Experts warn that lifting sanctions could benefit oil-exporting countries without significantly reducing energy prices.",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "3ccf13f0dd83",
-   "title": "Heavy rains in Ecuador unleash deadly landslide and floods",
-   "url": "https://www.france24.com/en/video/20261207-heavy-rains-in-ecuador-unleash-deadly-landslide-and-floods",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
+   "id": "1577d84581cf",
+   "title": "Indonesia’s military evacuates thousands from Papua after riots",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indonesias-military-evacuates-thousands-from-papua-after-riots?traffic_source=rss",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "france24"
+    "aljazeera"
    ],
-   "published": "2026-12-07T15:56:58+00:00",
-   "note": "A landslide in northwest Ecuador killed at least five children from the same family as heavy rains pelted the area, authorities said Sunday. The deaths in the rural community of Nu",
+   "published": "2026-12-08T15:04:42+00:00",
+   "note": "Thousands were evacuated from the Papuan city of Wamena after at least 60 people died in riots last week.",
    "region": "OTHER"
   },
   {
-   "id": "c05002346292",
-   "title": "'Sad and angry': Killing of Chinese chef sparks anger in New York and Beijing",
-   "url": "https://www.france24.com/en/video/20261207-sad-and-angry-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-07T15:55:51+00:00",
-   "note": "A 13-year-old boy is to face family court on Monday accused of taking part in the fatal beating of a Chinese chef in the New York subway that has shaken the city, according to US m",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "09e16c575095",
-   "title": "Bodies of foreigners killed in Pakistan mining camp attack flown to Karachi",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3377184/bodies-foreigners-killed-pakistan-mining-camp-attack-flown-karachi",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-07T14:14:57+00:00",
-   "note": "The bodies of three foreigners killed in the attack on Barrick Mining’s Reko Diq copper-gold mine project in Pakistan have been flown to Karachi, Pakistan said on Monday, as the se",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "da9cfa940a1e",
-   "title": "China unveils dual versions of GJ-12 stealth drone at Zhuhai air show",
-   "url": "https://www.scmp.com/news/china/military/article/3377173/china-unveils-dual-versions-gj-12-stealth-drone-zhuhai-air-show",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-07T12:38:19+00:00",
-   "note": "China has unveiled two distinct versions of a new stealth drone expected to fly alongside manned fighter jets as “loyal wingmen” in collaborative combat, the South China Morning Po",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "f84124951b4d",
-   "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-   "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-07T11:11:22+00:00",
-   "note": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "86b9f183df0a",
-   "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-06T09:43:22+00:00",
-   "note": "Pakistan’s foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news em",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "f45ed251a983",
-   "title": "Manchester prison stuck in vicious cycle of violence, watchdog warns",
-   "url": "https://www.theguardian.com/society/2026/dec/08/manchester-prison-violence-watchdog-intervention",
+   "id": "71b4bdfd0848",
+   "title": "Was it because he was Chinese? New York subway murder heightens concerns about hate crime",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3377330/was-it-because-he-was-chinese-new-york-subway-murder-heightens-concerns-about-hate-crime",
    "component": "narrative",
    "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-08T00:01:44+00:00",
-   "note": "Fresh intervention urged after review finds little progress in tackling high rates of assaults, self-harm and drug use A notorious high-security prison needs another emergency inte",
-   "region": "OTHER"
-  },
-  {
-   "id": "f7bb9897a298",
-   "title": "DC lawmakers call on new Democratic governors to withdraw US National Guard",
-   "url": "https://www.aljazeera.com/news/2026/12/7/dc-lawmakers-call-on-new-democratic-governors-to-withdraw-us-national-guard?traffic_source=rss",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-07T20:01:14+00:00",
-   "note": "Trump relies on mostly Republican governors to support DC deployment, but midterms have brought shift in state leaders.",
-   "region": "OTHER"
-  },
-  {
-   "id": "e22415a5158d",
-   "title": "ICC willing to talk to US about sanctions but will not compromise independence",
-   "url": "https://www.scmp.com/news/world/europe/article/3377194/icc-willing-talk-us-about-sanctions-will-not-concede-independence",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
     "scmp"
    ],
-   "published": "2026-12-07T19:28:15+00:00",
-   "note": "The International Criminal Court (ICC) is open to talks with the United States in an effort to ease the Trump administration’s crippling sanctions but will not compromise its indep",
-   "region": "NORTH_AMERICA"
+   "published": "2026-12-08T12:49:51+00:00",
+   "note": "The murder of a Chinese chef on the New York subway has triggered a wave of concern online about the vulnerability of the Chinese community in the United States. Jacky Liang Jiecai",
+   "region": "OTHER"
   },
   {
-   "id": "50d4102454ce",
-   "title": "UK to supply Ukraine with more long-range missiles, Burnham says during Zelensky visit",
-   "url": "https://www.scmp.com/news/world/europe/article/3377190/uk-supply-ukraine-more-long-range-missiles-burnham-says-during-zelensky-visit",
+   "id": "2130d6d0fcb8",
+   "title": "梁杰财遇袭身亡案12岁嫌疑人前科较多 特朗普：绝不能放任其恶行",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744781.shtml",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-08T05:59:42+00:00",
+   "note": "中新网12月8日电 综合报道，美国纽约市警察局前总警司约翰·切尔日前在社交媒体平台上发文，披露中国公民梁杰财在纽约地铁遇袭身亡案中的两名未成年嫌疑人前科较多，有多次被捕记录，涉及非法持枪、抢劫及袭击等指控。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "598917e4a600",
+   "title": "特朗普：永远不会忘记日本偷袭珍珠港",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744751.shtml",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-08T04:41:02+00:00",
+   "note": "中新网12月8日电 综合报道，85年前的12月7日，日本偷袭美国海军基地珍珠港，并同时对东南亚多地发动攻击，太平洋战争全面爆发。当地时间7日，美国总统特朗普就日本偷袭美国珍珠港在社交媒体发文称，永远不会忘记85年前遭遇的这一惨烈袭击。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "e5ef43f3b02d",
+   "title": "Indonesia pledged 20,000 troops for Gaza. Why won’t it deploy yet?",
+   "url": "https://www.scmp.com/week-asia/politics/article/3377307/indonesia-pledged-20000-troops-gaza-why-wont-it-deploy-yet",
    "component": "military",
    "severity": 4,
    "confidence": 0.34,
@@ -585,31 +510,106 @@
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-07T17:06:52+00:00",
-   "note": "Britain will supply Kyiv with a “significant package” of long-range cruise missiles starting next month, UK Prime Minister Andy Burnham said on Monday as visiting Ukrainian Preside",
-   "region": "RUSSIA_CIS"
+   "published": "2026-12-08T10:32:05+00:00",
+   "note": "Indonesia’s hesitation to commit troops to Gaza highlights a growing dilemma for Jakarta over how to support Palestinian independence from within a US-led peace initiative. Analyst",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "9a5cdd273413",
-   "title": "One of last WW2 Navajo Code Talkers dies",
-   "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
+   "id": "c5d0d5438b45",
+   "title": "Drones debut in Taiwan live-fire drill as PLA piles pressure on its eastern side",
+   "url": "https://www.scmp.com/news/china/military/article/3377266/drones-debut-taiwan-live-fire-drill-pla-piles-pressure-its-eastern-side",
+   "component": "military",
    "severity": 4,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "bbc"
+    "scmp"
    ],
-   "published": "2026-12-07T11:16:10+00:00",
-   "note": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
+   "published": "2026-12-08T09:00:07+00:00",
+   "note": "Taiwan has incorporated drone strikes into its annual eastern defence drills for the first time as the island accelerates efforts to counter a potential amphibious assault by the P",
    "region": "EAST_ASIA"
+  },
+  {
+   "id": "92cb7dcb388d",
+   "title": "中国首次在南海油田开展国家级重大海上溢油应急处置演习",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745119.shtml",
+   "component": "military",
+   "severity": 3,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews_cn"
+   ],
+   "published": "2026-12-08T13:07:21+00:00",
+   "note": "中新社广东惠州12月8日电 (记者 郭军)2026年国家重大海上溢油应急处置演习8日在南海惠西油田海域举行。这是中国首次在南海油田开展国家级重大海上溢油应急处置演习。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "0dd05667e61b",
+   "title": "EU reaches for economic heavy artillery as China trade fears mount",
+   "url": "https://www.scmp.com/news/china/article/3377349/eu-reaches-economic-heavy-artillery-china-trade-fears-mount",
+   "component": "military",
+   "severity": 3,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-08T18:16:22+00:00",
+   "note": "The European Commission will launch a sweeping overhaul of EU economic defences on Wednesday, proposing a muscular new arsenal that would make it easier to impose tariffs on Chines",
+   "region": "EUROPE"
+  },
+  {
+   "id": "50802167458c",
+   "title": "Canada’s special elections give Carney a boost – and a warning",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3377347/canadas-special-elections-give-carney-boost-and-warning",
+   "component": "economy",
+   "severity": 3,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-08T17:22:07+00:00",
+   "note": "Canadian Prime Minister Mark Carney’s Liberals picked ⁠up a seat from ⁠their closest rivals in special elections ⁠on Monday, strengthening his slim majority in parliament as he see",
+   "region": "NORTH_AMERICA"
+  },
+  {
+   "id": "898779d5638f",
+   "title": "France may force budget through after pension concession to the far right",
+   "url": "https://www.france24.com/en/video/20261208-france-may-force-budget-through-after-pension-concession-to-the-far-right",
+   "component": "internal",
+   "severity": 3,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-08T16:28:36+00:00",
+   "note": "France's government has moved closer to forcing key budget bills through parliament after offering a pension concession to the far-right National Rally, which signalled it ​may not",
+   "region": "EUROPE"
+  },
+  {
+   "id": "a09ee95bd037",
+   "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+   "url": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-rdf",
+   "component": "internal",
+   "severity": 3,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-08T16:20:00+00:00",
+   "note": "The Lebanese group Hezbollah has been protesting for over a week now, blocking roads, burning tires and injuring security officers. How likely is it that protests could escalate in",
+   "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "daa9ced5d635",
-   "title": "Anti-Islam onslaught by bacon-wearing Sky News guest breached TV code, Australian media regulator finds",
-   "url": "https://www.theguardian.com/media/2026/dec/08/islam-rant-by-bacon-wearing-sky-news-guest-ryan-williams-breached-tv-code-acma-ntwnfb",
+   "id": "5cf5d4c27b26",
+   "title": "Lawyer says there’s no evidence New York chef’s subway killing was a hate crime",
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/new-york-chef-subway-killing-no-hate-crime-evidence",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -617,65 +617,65 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-08T03:29:31+00:00",
-   "note": "Acma finds September 2025 episode of Freya Fires Up included offensive statements about Muslims by Scottish guest Ryan Williams Get our breaking news email , free app or daily news",
-   "region": "OCEANIA"
-  },
-  {
-   "id": "b7b7a17be187",
-   "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-   "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-08T02:59:17+00:00",
-   "note": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Sa",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "76e42138c4bc",
-   "title": "Dezi Freeman suspected of trying to create child abuse material before killing two police officers during raid, coroner hears",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/08/dezi-freeman-coronial-inquest-suspected-child-abuse-ntwnfb",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-08T02:25:18+00:00",
-   "note": "Victoria police suspected sovereign citizen sexually abused child when 10 officers sent to execute search warrant in Porepunkah in 2025 Get our breaking news email , free app or da",
+   "published": "2026-12-08T17:32:27+00:00",
+   "note": "‘I don’t think we could ever truly know what was in the minds’ of teens charged in fatal beating, says lawyer for family of Jacky Jie Cai Liang A lawyer for the family of Jacky Jie",
    "region": "OTHER"
   },
   {
-   "id": "c9ee79d23b7a",
-   "title": "Reports of up to 100 killed in southern Somalia",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+   "id": "4159239816b6",
+   "title": "Two years after Assad's fall: Inside Syria's political transition",
+   "url": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "france24"
    ],
-   "published": "2026-12-08T02:14:29+00:00",
-   "note": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
+   "published": "2026-12-08T16:43:11+00:00",
+   "note": "On December 8, 2024, insurgents entered Damascus after a lightning offensive launched from northwestern Syria. The advance was led by Ahmad al-Sharaa, then a rebel commander known ",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "307c9578798f",
+   "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+   "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-08T16:42:33+00:00",
+   "note": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
    "region": "AFRICA"
+  },
+  {
+   "id": "7606f283ae6e",
+   "title": "Zelensky urges pressure on Russia after Trump threatens funding cut",
+   "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-08T16:29:42+00:00",
+   "note": "Ukrainian President Volodymyr Zelensky on Tuesday pushed back against US President Donald Trump’s threat to cut aid to Kyiv if the US Congress fails to prevent a government shutdow",
+   "region": "RUSSIA_CIS"
   }
  ],
  "coverage": {
   "sources_ok": 20,
   "sources_failed": 2,
-  "items": 34854,
-  "gdelt_events": 34612,
+  "items": 41746,
+  "gdelt_events": 41495,
   "mode": "live",
   "data_through": "2026-12-07",
-  "clusters": 232,
-  "origins": 236,
+  "clusters": 246,
+  "origins": 247,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1223,31 +1223,31 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "贵州遵义汇川农商银行副行长卢椿被查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744718.shtml",
+    "title": "Convicted murderer escapes Belgian prison dressed as her daughter",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss",
+    "country": "",
+    "source": "aljazeera",
+    "when": "2026-12-08"
+   },
+   {
+    "kind": "judicial",
+    "title": "重庆市南岸区委常委、政法委书记刘永华接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745131.shtml",
     "country": "",
     "source": "chinanews_cn",
     "when": "2026-12-08"
    },
    {
     "kind": "judicial",
-    "title": "青海省柴达木循环经济试验区原党工委委员吴泽忠接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744707.shtml",
-    "country": "",
-    "source": "chinanews_cn",
+    "title": "Sharia court orders mosque caning for 2 Malaysian teens over parked-car tryst",
+    "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377261/sharia-court-orders-mosque-caning-2-malaysian-teens-over-parked-car-tryst",
+    "country": "MY",
+    "source": "scmp",
     "when": "2026-12-08"
    },
    {
     "kind": "judicial",
-    "title": "就黄仁勋复职 英伟达股东起诉董事会",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744729.shtml",
-    "country": "",
-    "source": "chinanews",
-    "when": "2026-12-08"
-   },
-   {
-    "kind": "judicial",
-    "title": "澳洲逮捕疑似中國間諜 涉主動搜集香港活動人士情報",
+    "title": "澳洲華人涉主動替中國國安監視許智峯被捕",
     "url": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/trad?at_medium=RSS&at_campaign=rss",
     "country": "HK",
     "source": "bbc_zh",
@@ -1255,92 +1255,36 @@
    },
    {
     "kind": "judicial",
-    "title": "新疆生产建设兵团发展和改革委员会原副主任梁琦接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744677.shtml",
+    "title": "英伟达股东就黄仁勋复职起诉董事会，英伟达市值4天蒸发超4万亿人民币，司法部长重申暂查无犯罪证据",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744752.shtml",
     "country": "",
-    "source": "chinanews_cn",
+    "source": "chinanews",
     "when": "2026-12-08"
-   },
-   {
-    "kind": "judicial",
-    "title": "水利部原党组成员、副部长田学斌被提起公诉",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744672.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
-    "when": "2026-12-08"
-   },
-   {
-    "kind": "judicial",
-    "title": "Hong Kong must do more to avoid grave injustice for mentally vulnerable",
-    "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3376906/hong-kong-must-do-more-avoid-grave-injustice-mentally-vulnerable",
-    "country": "HK",
-    "source": "scmp",
-    "when": "2026-12-08"
-   },
-   {
-    "kind": "judicial",
-    "title": "3.8万余份孕妇血样被非法走私出境 国家安全部最新提示",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744603.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-07"
-   },
-   {
-    "kind": "judicial",
-    "title": "Two teens charged with murder over killing of chef in New York subway",
-    "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
-    "country": "",
-    "source": "guardian",
-    "when": "2026-12-07"
-   },
-   {
-    "kind": "judicial",
-    "title": "Teen indicted for murder in New York subway killing of Chinese chef Jacky Liang",
-    "url": "https://www.scmp.com/news/us/article/3377198/teen-indicted-murder-new-york-subway-killing-chinese-chef-jacky-liang",
-    "country": "",
-    "source": "scmp",
-    "when": "2026-12-07"
-   },
-   {
-    "kind": "judicial",
-    "title": "Three teens indicted over killing of Chinese chef in New York",
-    "url": "https://www.france24.com/en/americas/20261207-three-teens-indicted-over-killing-of-chinese-chef-in-new-york",
-    "country": "",
-    "source": "france24",
-    "when": "2026-12-07"
-   },
-   {
-    "kind": "judicial",
-    "title": "Convicted murderer escapes Belgian prison by swapping clothes with teen daughter",
-    "url": "https://www.scmp.com/news/world/europe/article/3377192/convicted-murderer-swaps-places-teenage-daughter-escape-belgian-prison",
-    "country": "",
-    "source": "scmp",
-    "when": "2026-12-07"
    }
   ],
-  "notable_total": 15,
+  "notable_total": 5,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 15
+   "notable": 5
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
  "market": {
-  "index": 69.6,
-  "z": 0.496,
+  "index": 73.3,
+  "z": 0.606,
   "rows": [
    {
     "id": "vix",
     "label": "VIX 波动率",
-    "last": 21.67,
-    "chg5": -8.99,
-    "z": 1.165,
+    "last": 23.26,
+    "chg5": 6.45,
+    "z": 1.406,
     "ok": true,
-    "asof": "2026-12-04"
+    "asof": "2026-12-07"
    },
    {
     "id": "oil",
@@ -1354,11 +1298,11 @@
    {
     "id": "hy",
     "label": "高收益债利差",
-    "last": 3.55,
-    "chg5": -3.53,
-    "z": 0.561,
+    "last": 3.63,
+    "chg5": 0.83,
+    "z": 0.649,
     "ok": true,
-    "asof": "2026-12-04"
+    "asof": "2026-12-07"
    },
    {
     "id": "usd",
@@ -1379,13 +1323,13 @@
     "asof": "2026-12-04"
    }
   ],
-  "asof": "2026-12-04",
+  "asof": "2026-12-07",
   "source": "FRED (fredgraph.csv, 无需 key)",
   "health": [
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 105,
+    "items": 106,
     "error": ""
    },
    {
@@ -1397,7 +1341,7 @@
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 105,
+    "items": 106,
     "error": ""
    },
    {
@@ -2235,8 +2179,8 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 46.3,
-  "z": -0.12,
+  "index": 47.5,
+  "z": -0.08,
   "components": [
    {
     "key": "quake_energy",
@@ -2262,10 +2206,10 @@
     "key": "storm_events",
     "label": "灾害事件",
     "weight": 0.2,
-    "value": 1.0,
-    "carry": 1.68,
-    "z": -0.69,
-    "score": 29.7,
+    "value": 2.0,
+    "carry": 1.78,
+    "z": -0.51,
+    "score": 34.6,
     "available": true
    },
    {
@@ -2363,6 +2307,12 @@
    ],
    "eonet": [
     {
+     "t": "Tropical Cyclone 06B",
+     "v": "severe storms",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968"
+    },
+    {
      "t": "Tropical Cyclone Bertrand",
      "v": "severe storms",
      "ts": "",
@@ -2370,6 +2320,24 @@
     }
    ],
    "gdacs": [
+    {
+     "t": "Green forest fire notification in South Sudan",
+     "v": "green",
+     "ts": "2026-12-07 12:59",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034309"
+    },
+    {
+     "t": "Green forest fire notification in South Sudan",
+     "v": "green",
+     "ts": "2026-12-07 12:59",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034310"
+    },
+    {
+     "t": "Green forest fire notification in South Sudan",
+     "v": "green",
+     "ts": "2026-12-07 12:59",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034298"
+    },
     {
      "t": "Green forest fire notification in Cameroon",
      "v": "green",
@@ -2383,64 +2351,46 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034269"
     },
     {
-     "t": "Green forest fire notification in Central African Republic, Sudan",
+     "t": "Green forest fire notification in South Sudan",
      "v": "green",
-     "ts": "2026-12-07 00:07",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034270"
+     "ts": "2026-12-07 12:59",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034312"
+    },
+    {
+     "t": "Green forest fire notification in South Sudan",
+     "v": "green",
+     "ts": "2026-12-07 12:59",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034313"
+    },
+    {
+     "t": "Green forest fire notification in South Sudan",
+     "v": "green",
+     "ts": "2026-12-07 12:59",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034314"
+    },
+    {
+     "t": "Green forest fire notification in South Sudan",
+     "v": "green",
+     "ts": "2026-12-07 12:59",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034315"
+    },
+    {
+     "t": "Green forest fire notification in South Sudan",
+     "v": "green",
+     "ts": "2026-12-07 12:59",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034316"
+    },
+    {
+     "t": "Green forest fire notification in South Sudan",
+     "v": "green",
+     "ts": "2026-12-07 12:59",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034317"
     },
     {
      "t": "Green forest fire notification in South Sudan",
      "v": "green",
      "ts": "2026-12-07 12:59",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034237"
-    },
-    {
-     "t": "Green forest fire notification in South Sudan",
-     "v": "green",
-     "ts": "2026-12-07 12:59",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034271"
-    },
-    {
-     "t": "Green forest fire notification in South Sudan",
-     "v": "green",
-     "ts": "2026-12-07 12:59",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034238"
-    },
-    {
-     "t": "Green forest fire notification in South Sudan",
-     "v": "green",
-     "ts": "2026-12-07 12:59",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034281"
-    },
-    {
-     "t": "Green forest fire notification in South Sudan",
-     "v": "green",
-     "ts": "2026-12-07 12:59",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034252"
-    },
-    {
-     "t": "Green forest fire notification in South Sudan",
-     "v": "green",
-     "ts": "2026-12-07 12:59",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034257"
-    },
-    {
-     "t": "Green forest fire notification in South Sudan",
-     "v": "green",
-     "ts": "2026-12-07 12:59",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034275"
-    },
-    {
-     "t": "Green forest fire notification in South Sudan",
-     "v": "green",
-     "ts": "2026-12-07 12:59",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034186"
-    },
-    {
-     "t": "Green forest fire notification in South Sudan",
-     "v": "green",
-     "ts": "2026-12-07 12:59",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034258"
     }
    ],
    "kp": [
@@ -2454,8 +2404,8 @@
   }
  },
  "epidemic": {
-  "index": 44.8,
-  "z": -0.17,
+  "index": 46.3,
+  "z": -0.12,
   "components": [
    {
     "key": "who_don",
@@ -2481,10 +2431,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.41,
-    "carry": 0.82,
-    "z": -0.12,
-    "score": 46.2,
+    "value": 1.2,
+    "carry": 0.9,
+    "z": 0.04,
+    "score": 51.1,
     "available": true
    }
   ],
@@ -2502,12 +2452,12 @@
   }
  },
  "doom": {
-  "index": 56.2,
-  "z": 0.15,
+  "index": 56.5,
+  "z": 0.16,
   "parts": {
    "military": 0.22,
-   "hazard": -0.09,
-   "epidemic": -0.13
+   "hazard": -0.06,
+   "epidemic": -0.09
   },
   "resonance": 0,
   "partial": false,
@@ -2527,14 +2477,14 @@
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 141,
-   "items": 34612,
+   "files": 144,
+   "items": 41495,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 31,
+   "items": 29,
    "error": "",
    "undated": 0
   },
@@ -2548,14 +2498,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 33,
+   "items": 35,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 7,
+   "items": 12,
    "error": "",
    "undated": 0
   },
@@ -2604,14 +2554,14 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 12,
+   "items": 16,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 105,
+   "items": 106,
    "error": ""
   },
   {
@@ -2623,7 +2573,7 @@
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 105,
+   "items": 106,
    "error": ""
   },
   {
@@ -2677,13 +2627,13 @@
   {
    "source": "nasa:eonet",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "error": ""
   },
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 12,
+   "items": 24,
    "error": ""
   },
   {
@@ -2701,7 +2651,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6425,
+   "items": 12139,
    "error": ""
   },
   {
