@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-09T05:42:04+00:00",
+ "generated_at": "2026-12-09T20:52:57+00:00",
  "date": "2026-12-08",
  "geti": 55.5,
  "delta_z": -0.03,
@@ -245,12 +245,102 @@
  ],
  "events": [
   {
+   "id": "24653145afd1",
+   "title": "Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral",
+   "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-09T20:24:03+00:00",
+   "note": "As Houthi strikes on Saudi Arabia intensify, misleading videos are spreading widely on social media, with some even making their way into international news coverage. From AI-gener",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "291bd8d526d1",
+   "title": "Four men arrested near RAF Fairford cleared of criminal wrongdoing",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-09T19:36:54+00:00",
+   "note": "Police to take no further action against four of five men detained close to Gloucestershire base in September Four of the five men arrested near RAF Fairford in September have been",
+   "region": "OTHER"
+  },
+  {
+   "id": "24a19500c875",
+   "title": "Florida man killed in car crash by 18-year-old driver fleeing from ICE agents",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/jacksonville-florida-ice-deadly-car-crash",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-09T19:31:19+00:00",
+   "note": "The 49-year-old victim was struck in his vehicle by an SUV at an intersection close to the I-95 in Jacksonville A man was killed in Florida on Tuesday by an 18-year-old driver flee",
+   "region": "OTHER"
+  },
+  {
+   "id": "782321ac4950",
+   "title": "Man who killed himself after questioning was let down by police, say friends",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/09/man-who-who-killed-himself-after-police-questioning-was-let-down-by-police-say-friends",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-09T19:11:13+00:00",
+   "note": "Adrian Smith had history of mental illness and jumped from M4 bridge within hours of release A man who killed himself after being accused of being a sex offender by an online “chil",
+   "region": "OTHER"
+  },
+  {
+   "id": "39372198076d",
+   "title": "Child among three killed in Israeli attacks on Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-09T17:28:18+00:00",
+   "note": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "82bebb102bb9",
+   "title": "'Press freedom is your right to know,' says Reporters Without Borders chief Thibaut Bruttin",
+   "url": "https://www.france24.com/en/tv-shows/perspective/20261209-press-freedom-is-your-right-to-know-reporters-without-borders-head-thibaut-bruttin",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-09T14:56:53+00:00",
+   "note": "On the day that Reporters Without Borders revealed that its figures show 35 journalists were killed worldwide in the past year because of their work, the organisation's head told F",
+   "region": "OTHER"
+  },
+  {
    "id": "21f064a7eca2",
    "title": "阿富汗称对巴基斯坦发动报复性空袭已致24人伤亡",
    "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745425.shtml",
    "component": "military",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -260,34 +350,49 @@
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "42b621942e89",
-   "title": "New White House press secretary urged Republican voters in 2016 to ‘stop Trump now’",
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump",
-   "component": "military",
+   "id": "5c1ca7ac47aa",
+   "title": "Liang Jie Cai murder in NYC subway: Local community rattled by deadly attack",
+   "url": "https://www.france24.com/en/video/20261209-liang-jie-cai-murder-in-nyc-subway-local-community-rattled-by-deadly-attack",
+   "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "guardian"
+    "france24"
    ],
-   "published": "2026-12-09T03:05:52+00:00",
-   "note": "Michael Waltz appeared in a campaign ad condemning Trump’s record on military service and his comments about prisoners of war Early in 2016, a decade before Donald Trump would choo",
+   "published": "2026-12-09T14:49:52+00:00",
+   "note": "New York has expanded its police and National Guard presence in the city’s subway system following the beating fatal beating of a Chinese chef, officials announced Tuesday as anger",
    "region": "OTHER"
   },
   {
-   "id": "d20ff8ab3cf3",
-   "title": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
-   "url": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss",
-   "component": "military",
+   "id": "286ab42a27cf",
+   "title": "Asian-American stars face pressure to speak out over killing of Jacky Liang in New York",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3377446/asian-american-stars-face-pressure-speak-out-over-killing-jacky-liang-new-york",
+   "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "scmp"
    ],
-   "published": "2026-12-09T01:23:42+00:00",
-   "note": "Advocates have called for accountability as the death toll from US attacks off Latin America surpasses 250 people.",
+   "published": "2026-12-09T10:11:09+00:00",
+   "note": "Asian-American celebrities like Eileen Gu and Lucy Liu have faced mounting calls to speak out over the killing of a Chinese chef in New York, as internet users urge them to demand ",
    "region": "OTHER"
+  },
+  {
+   "id": "ceb5b8a7f29f",
+   "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+   "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-09T09:31:05+00:00",
+   "note": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
+   "region": "RUSSIA_CIS"
   },
   {
    "id": "a48d993cd347",
@@ -295,7 +400,7 @@
    "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -305,27 +410,12 @@
    "region": "NORTH_AMERICA"
   },
   {
-   "id": "a66324a4b57d",
-   "title": "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies",
-   "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-09T00:33:27+00:00",
-   "note": "Afghanistan said Wednesday it had carried out airstrikes on Pakistani military and intelligence sites in Balochistan, escalating a cross-border conflict that Islamabad has called a",
-   "region": "SOUTH_ASIA"
-  },
-  {
    "id": "353ec34fbce8",
    "title": "AI告訴BBC如何製造並引爆炸彈",
    "url": "https://www.bbc.com/zhongwen/articles/c5rmgpnrd11jo/trad?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "bbc_zh"
@@ -333,51 +423,6 @@
    "published": "2026-12-09T00:20:13+00:00",
    "note": "BBC 的一項調查發現，利用人工智慧（AI）可以取得製作及引爆管狀炸彈的詳細步驟說明。",
    "region": "OTHER"
-  },
-  {
-   "id": "9cea0533e0a3",
-   "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-09T00:07:34+00:00",
-   "note": "Vote all but clears the way for deal with Mohammed bin Salman, who has said kingdom would match any Iranian bomb The US Senate on Tuesday all but cleared the way for Donald Trump t",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "58a515b9aa2a",
-   "title": "阿富汗国防部：对巴基斯坦境内目标发动报复性空袭",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745234.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-08T22:31:00+00:00",
-   "note": "中新网12月9日电 据路透社报道，阿富汗国防部当地时间9日称，阿军方对巴基斯坦俾路支省努什基地区发动报复性空袭，作为对巴基斯坦军方空袭阿富汗尼姆鲁兹省的回应。",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "7405ad6a7109",
-   "title": "阿富汗称对巴基斯坦境内目标实施报复性空袭",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745231.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-08T21:57:52+00:00",
-   "note": "阿富汗国防部9日凌晨在社交媒体发文称，阿军方于8日晚间对巴基斯坦俾路支省努什基地区发动报复性空袭，作为对巴基斯坦军方空袭阿富汗尼姆鲁兹省的回应。",
-   "region": "SOUTH_ASIA"
   },
   {
    "id": "1b1dc38db001",
@@ -395,102 +440,12 @@
    "region": "OTHER"
   },
   {
-   "id": "78ddbb9d954b",
-   "title": "Afghanistan says it hit targets in Pakistan’s Balochistan, as row over mine attack deepens",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3377356/afghanistan-says-it-hit-targets-pakistans-balochistan-row-over-mine-attack-deepens",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-08T22:53:51+00:00",
-   "note": "Afghanistan’s defence ministry said on Wednesday its forces carried out air strikes in Pakistan’s Balochistan province in retaliation for Pakistani strikes on Monday night, killing",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "2a38d7042056",
-   "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
-   "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-08T22:38:48+00:00",
-   "note": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
-   "region": "OTHER"
-  },
-  {
-   "id": "b48b4fe19f35",
-   "title": "Plateau attack victims say security forces didn't help",
-   "url": "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-08T22:28:15+00:00",
-   "note": "In tonight's programme, Nigeria's plateau state struggles to come to terms with the dozens of lives lost in a brutal attack on farming communities. Also, another high-achieving Eas",
-   "region": "AFRICA"
-  },
-  {
-   "id": "50ca543cc8d9",
-   "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-08T21:27:41+00:00",
-   "note": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "8f88226a77d1",
-   "title": "New York boosts National Guard, police subway patrols after Jacky Liang’s killing",
-   "url": "https://www.scmp.com/news/us/article/3377350/new-york-expands-national-guard-subway-patrols-after-chinese-chef-jacky-liangs-killing",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-08T19:03:59+00:00",
-   "note": "New York is increasing the police and National Guard presence on its subway system following the killing of Chinese chef Jacky Liang Jiecai, Governor Kathy Hochul and Mayor Zohran ",
-   "region": "OTHER"
-  },
-  {
-   "id": "4159239816b6",
-   "title": "Two years after Assad's fall: Inside Syria's political transition",
-   "url": "https://www.france24.com/en/video/20261208-two-years-after-assad-s-fall-inside-syria-s-political-transition",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-08T16:43:11+00:00",
-   "note": "On December 8, 2024, insurgents entered Damascus after a lightning offensive launched from northwestern Syria. The advance was led by Ahmad al-Sharaa, then a rebel commander known ",
-   "region": "MIDDLE_EAST"
-  },
-  {
    "id": "307c9578798f",
    "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
    "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "bbc"
@@ -500,161 +455,192 @@
    "region": "AFRICA"
   },
   {
-   "id": "9f383ab1e0ab",
-   "title": "Thai teen may have been alive when put in suitcase, police say as trial begins",
-   "url": "https://www.scmp.com/week-asia/people/article/3377333/thai-teen-may-have-been-alive-when-put-suitcase-police-say-trial-begins",
+   "id": "f6b8ec500ac3",
+   "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+   "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.6,
+   "origins": 2,
+   "sources": [
+    "guardian",
+    "scmp"
+   ],
+   "published": "2026-12-09T12:32:30+00:00",
+   "note": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs? Ira",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "0d3654f19384",
+   "title": "Jacky Liang’s death revives Stop Asian Hate pain: 6 years on, has anything changed?",
+   "url": "https://www.scmp.com/news/us/article/3377492/jacky-liangs-death-revives-stop-asian-hate-pain-6-years-has-anything-changed",
    "component": "narrative",
-   "severity": 5,
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-09T20:16:55+00:00",
+   "note": "Six years after the Stop Asian Hate movement emerged in the US, another violent attack on an Asian-American has reignited a national outpouring of grief and calls for safety and ju",
+   "region": "OTHER"
+  },
+  {
+   "id": "5607feef1904",
+   "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
+   "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-09T19:00:14+00:00",
+   "note": "Attack injures 13 people and is second strike on a skyscraper in Saudi capital in a week Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damage",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "8acad46c1711",
+   "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+   "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-09T17:40:01+00:00",
+   "note": "Air strikes reportedly hit Sanaa, Taiz, Saada as Yemeni government forces intensify attacks on Houthis.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "98b4298aebe4",
+   "title": "Civilians wounded in strikes on eastern DRC",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/civilians-wounded-in-strikes-on-eastern-drc?traffic_source=rss",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-09T17:18:52+00:00",
+   "note": "Strikes on Luvungi in eastern Democratic Republic of the Congo wounded civilians and damaged homes early on Tuesday.",
+   "region": "AFRICA"
+  },
+  {
+   "id": "1d2c646f104d",
+   "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
+   "url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-09T17:07:20+00:00",
+   "note": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build the first home for humans on the",
+   "region": "OTHER"
+  },
+  {
+   "id": "cad4fa8eb2fc",
+   "title": "'Economic asphyxiation': Iran shuts govt amid energy shortages",
+   "url": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-09T15:49:48+00:00",
+   "note": "Businesses have shut down in Iran on Wednesday, after the government declared a public holiday to cope with energy shortages. While this is not an uncommon occurence in the country",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "aae803b58752",
+   "title": "巴基斯坦一警方检查站遇袭 多名警察遭绑架",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745798.shtml",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-09T13:38:45+00:00",
+   "note": "中新社北京12月9日电 伊斯兰堡消息：巴基斯坦西北部开伯尔-普什图省一处警方检查站当地时间9日遭到武装袭击，多名驻守警察被绑架。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "5e4f4306f876",
+   "title": "沙特首都利雅得一大楼遭袭致13人受伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745395.shtml",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-09T04:59:15+00:00",
+   "note": "中新社北京12月9日电 利雅得消息：沙特阿拉伯民防总局当地时间9日凌晨发表声明说，该国首都利雅得一座大楼当日遭胡塞武装袭击，导致13人受伤。",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "59b391d6627f",
+   "title": "Israel’s Eisenkot strikes deal with ultra-Orthodox party, boosting PM bid",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3377471/israels-eisenkot-strikes-deal-ultra-orthodox-party-boosting-pm-bid",
+   "component": "military",
+   "severity": 4,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-08T13:24:21+00:00",
-   "note": "The trial of an Australian man accused of killing a Thai teenager opened in Pattaya on Tuesday amid claims that his victim may still have been alive when she was stuffed inside a s",
-   "region": "OCEANIA"
-  },
-  {
-   "id": "e884b3250a54",
-   "title": "Pakistan attacks Afghan site after terror attack on mine project",
-   "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-08T12:49:00+00:00",
-   "note": "Pakistan says it has killed dozens of militants in an overnight strike in Afghanistan's Nimroz province. The attack comes after Islamabad blamed an assault on a mining site in Balo",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "3b99fb23141e",
-   "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-   "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-08T12:34:08+00:00",
-   "note": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
-   "region": "OTHER"
-  },
-  {
-   "id": "b7b7a17be187",
-   "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-   "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-08T02:59:17+00:00",
-   "note": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper Yemen’s Houthis on Sunday struck a landmark skyscraper in Sa",
+   "published": "2026-12-09T13:27:36+00:00",
+   "note": "Israeli opposition leader Gadi Eisenkot struck a deal with an ultra-Orthodox party that significantly increases the odds that his bid to become prime minister succeeds. Eisenkot pl",
    "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "5e4f4306f876",
-   "title": "沙特首都利雅得一大楼遭袭致13人受伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745395.shtml",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-09T04:59:15+00:00",
-   "note": "中新社北京12月9日电 利雅得消息：沙特阿拉伯民防总局当地时间9日凌晨发表声明说，该国首都利雅得一座大楼当日遭胡塞武装袭击，导致13人受伤。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "c8f6dd9e93e6",
-   "title": "美财政部制裁协助伊朗的全球运输网络",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745237.shtml",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-09T00:10:27+00:00",
-   "note": "中新社华盛顿12月8日电 美国财政部外国资产控制办公室当地时间8日宣布，对一个协助伊朗的全球非法运输网络实施制裁，包括与该网络相关的个人、实体和船只。",
-   "region": "NORTH_AMERICA"
-  },
-  {
-   "id": "47135754e280",
-   "title": "Alan Jones’s graphic texts about alleged victim’s genitals were not ‘just meaningless banter’, prosecutor says",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-09T03:51:07+00:00",
-   "note": "Crown tells trial messages from veteran broadcaster appear to be ‘implicit invitation to sexual activity’ Listen to the podcast Alan Jones on Trial Sign up for Guardian Australia’s",
-   "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "21f064a7eca2",
-   "title": "阿富汗称对巴基斯坦发动报复性空袭已致24人伤亡",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745425.shtml",
+   "id": "24653145afd1",
+   "title": "Houthi strikes on Saudi Arabia: Fake videos of real attacks go viral",
+   "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261209-houthi-strikes-on-saudi-arabia-fake-videos-of-real-attacks-go-viral",
    "component": "military",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "france24"
    ],
-   "published": "2026-12-09T04:59:23+00:00",
-   "note": "中新社北京12月9日电 综合消息：阿富汗国防部当地时间9日通过社交媒体表示，阿军方8日晚间对巴基斯坦俾路支省努什基地区发动报复性空袭。根据初步报告，袭击造成24名巴基斯坦情报和军事人员伤亡。",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "5e4f4306f876",
-   "title": "沙特首都利雅得一大楼遭袭致13人受伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745395.shtml",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-09T04:59:15+00:00",
-   "note": "中新社北京12月9日电 利雅得消息：沙特阿拉伯民防总局当地时间9日凌晨发表声明说，该国首都利雅得一座大楼当日遭胡塞武装袭击，导致13人受伤。",
+   "published": "2026-12-09T20:24:03+00:00",
+   "note": "As Houthi strikes on Saudi Arabia intensify, misleading videos are spreading widely on social media, with some even making their way into international news coverage. From AI-gener",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "47135754e280",
-   "title": "Alan Jones’s graphic texts about alleged victim’s genitals were not ‘just meaningless banter’, prosecutor says",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/09/alan-jones-trial-graphic-texts-genitals-ntwnfb",
+   "id": "0d3654f19384",
+   "title": "Jacky Liang’s death revives Stop Asian Hate pain: 6 years on, has anything changed?",
+   "url": "https://www.scmp.com/news/us/article/3377492/jacky-liangs-death-revives-stop-asian-hate-pain-6-years-has-anything-changed",
    "component": "narrative",
    "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "scmp"
    ],
-   "published": "2026-12-09T03:51:07+00:00",
-   "note": "Crown tells trial messages from veteran broadcaster appear to be ‘implicit invitation to sexual activity’ Listen to the podcast Alan Jones on Trial Sign up for Guardian Australia’s",
+   "published": "2026-12-09T20:16:55+00:00",
+   "note": "Six years after the Stop Asian Hate movement emerged in the US, another violent attack on an Asian-American has reignited a national outpouring of grief and calls for safety and ju",
    "region": "OTHER"
   },
   {
-   "id": "42b621942e89",
-   "title": "New White House press secretary urged Republican voters in 2016 to ‘stop Trump now’",
-   "url": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump",
+   "id": "291bd8d526d1",
+   "title": "Four men arrested near RAF Fairford cleared of criminal wrongdoing",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/09/four-men-arrested-near-raf-fairford-cleared-of-criminal-wrongdoing",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -662,20 +648,35 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-09T03:05:52+00:00",
-   "note": "Michael Waltz appeared in a campaign ad condemning Trump’s record on military service and his comments about prisoners of war Early in 2016, a decade before Donald Trump would choo",
+   "published": "2026-12-09T19:36:54+00:00",
+   "note": "Police to take no further action against four of five men detained close to Gloucestershire base in September Four of the five men arrested near RAF Fairford in September have been",
+   "region": "OTHER"
+  },
+  {
+   "id": "24a19500c875",
+   "title": "Florida man killed in car crash by 18-year-old driver fleeing from ICE agents",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/jacksonville-florida-ice-deadly-car-crash",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-09T19:31:19+00:00",
+   "note": "The 49-year-old victim was struck in his vehicle by an SUV at an intersection close to the I-95 in Jacksonville A man was killed in Florida on Tuesday by an 18-year-old driver flee",
    "region": "OTHER"
   }
  ],
  "coverage": {
   "sources_ok": 20,
   "sources_failed": 2,
-  "items": 42434,
-  "gdelt_events": 42181,
+  "items": 43740,
+  "gdelt_events": 43475,
   "mode": "live",
   "data_through": "2026-12-08",
-  "clusters": 245,
-  "origins": 247,
+  "clusters": 262,
+  "origins": 263,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1223,19 +1224,67 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "贵州省人大常委会原委员丁治学被开除党籍",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745359.shtml",
+    "title": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
+    "url": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-world-4025-rdf",
     "country": "",
-    "source": "chinanews_cn",
+    "source": "dw",
     "when": "2026-12-09"
    },
    {
     "kind": "judicial",
-    "title": "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed",
-    "url": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
+    "title": "西班牙最高法院维持对前巴西国脚阿尔维斯涉性侵案的无罪判决",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745848.shtml",
     "country": "CN",
-    "source": "france24",
-    "when": "2026-12-08"
+    "source": "chinanews",
+    "when": "2026-12-09"
+   },
+   {
+    "kind": "judicial",
+    "title": "China executes former Nanjing official in rare death penalty case over US$330m bribery",
+    "url": "https://www.scmp.com/news/china/politics/article/3377468/china-executes-former-nanjing-official-rare-death-penalty-case-over-us330m-bribery",
+    "country": "CN",
+    "source": "scmp",
+    "when": "2026-12-09"
+   },
+   {
+    "kind": "judicial",
+    "title": "日本自民党总部及首相官邸遇袭案被告获刑15年",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745706.shtml",
+    "country": "JP",
+    "source": "chinanews",
+    "when": "2026-12-09"
+   },
+   {
+    "kind": "judicial",
+    "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
+    "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
+    "country": "NG",
+    "source": "bbc",
+    "when": "2026-12-09"
+   },
+   {
+    "kind": "judicial",
+    "title": "Western ‘double standards’ hinder China’s anti-corruption push, Beijing official warns",
+    "url": "https://www.scmp.com/news/china/politics/article/3377448/western-double-standards-hinder-chinas-anti-corruption-push-beijing-official-warns",
+    "country": "CN",
+    "source": "scmp",
+    "when": "2026-12-09"
+   },
+   {
+    "kind": "judicial",
+    "title": "專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」",
+    "url": "https://www.bbc.com/zhongwen/articles/cm4gn4p41d58o/trad?at_medium=RSS&at_campaign=rss",
+    "country": "CN",
+    "source": "bbc_zh",
+    "when": "2026-12-09"
+   },
+   {
+    "kind": "judicial",
+    "title": "Philippine court orders senator’s arrest before Duterte impeachment verdict",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377438/philippine-court-orders-senators-arrest-duterte-impeachment-verdict",
+    "country": "",
+    "source": "scmp",
+    "when": "2026-12-09"
    },
    {
     "kind": "judicial",
@@ -1246,47 +1295,47 @@
     "when": "2026-12-08"
    }
   ],
-  "notable_total": 3,
+  "notable_total": 9,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 3
+   "notable": 9
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
  "market": {
-  "index": 73.3,
-  "z": 0.606,
+  "index": 69.0,
+  "z": 0.48,
   "rows": [
    {
     "id": "vix",
     "label": "VIX 波动率",
-    "last": 23.26,
-    "chg5": 6.45,
-    "z": 1.406,
+    "last": 21.83,
+    "chg5": 14.41,
+    "z": 1.179,
     "ok": true,
-    "asof": "2026-12-07"
+    "asof": "2026-12-08"
    },
    {
     "id": "oil",
     "label": "WTI 原油",
-    "last": 86.72,
-    "chg5": 6.51,
-    "z": -0.238,
+    "last": 84.21,
+    "chg5": -2.89,
+    "z": -0.345,
     "ok": true,
-    "asof": "2026-12-01"
+    "asof": "2026-12-08"
    },
    {
     "id": "hy",
     "label": "高收益债利差",
-    "last": 3.63,
-    "chg5": 0.83,
-    "z": 0.649,
+    "last": 3.6,
+    "chg5": 2.56,
+    "z": 0.607,
     "ok": true,
-    "asof": "2026-12-07"
+    "asof": "2026-12-08"
    },
    {
     "id": "usd",
@@ -1307,25 +1356,25 @@
     "asof": "2026-12-07"
    }
   ],
-  "asof": "2026-12-07",
+  "asof": "2026-12-08",
   "source": "FRED (fredgraph.csv, 无需 key)",
   "health": [
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 106,
+    "items": 107,
     "error": ""
    },
    {
     "source": "fred:DCOILWTICO",
     "ok": true,
-    "items": 100,
+    "items": 105,
     "error": ""
    },
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 106,
+    "items": 107,
     "error": ""
    },
    {
@@ -2291,7 +2340,7 @@
    ],
    "eonet": [
     {
-     "t": "Tropical Cyclone 06B",
+     "t": "Tropical Cyclone Kaani",
      "v": "severe storms",
      "ts": "",
      "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968"
@@ -2309,24 +2358,6 @@
      "v": "green",
      "ts": "2026-12-08 08:35",
      "u": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001355"
-    },
-    {
-     "t": "Green forest fire notification in Cameroon",
-     "v": "green",
-     "ts": "2026-12-08 08:02",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034289"
-    },
-    {
-     "t": "Green forest fire notification in Cameroon",
-     "v": "green",
-     "ts": "2026-12-08 08:02",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034323"
-    },
-    {
-     "t": "Green forest fire notification in Cameroon",
-     "v": "green",
-     "ts": "2026-12-08 08:02",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034298"
     }
    ],
    "kp": [
@@ -2340,8 +2371,8 @@
   }
  },
  "epidemic": {
-  "index": 44.5,
-  "z": -0.18,
+  "index": 47.3,
+  "z": -0.09,
   "components": [
    {
     "key": "who_don",
@@ -2367,10 +2398,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.0,
-    "carry": 0.81,
-    "z": -0.14,
-    "score": 45.7,
+    "value": 1.51,
+    "carry": 0.96,
+    "z": 0.16,
+    "score": 55.1,
     "available": true
    }
   ],
@@ -2379,8 +2410,8 @@
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 12,
-   "last_seen": "2026-12-07",
+   "active_days": 13,
+   "last_seen": "2026-12-08",
    "ongoing": true
   },
   "evidence": {
@@ -2388,12 +2419,12 @@
   }
  },
  "doom": {
-  "index": 53.3,
-  "z": 0.08,
+  "index": 53.6,
+  "z": 0.09,
   "parts": {
    "military": 0.13,
    "hazard": -0.08,
-   "epidemic": -0.13
+   "epidemic": -0.06
   },
   "resonance": 0,
   "partial": false,
@@ -2413,14 +2444,14 @@
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 141,
-   "items": 42181,
+   "files": 143,
+   "items": 43475,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 26,
+   "items": 34,
    "error": "",
    "undated": 0
   },
@@ -2434,14 +2465,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 38,
+   "items": 41,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 13,
+   "items": 12,
    "error": "",
    "undated": 0
   },
@@ -2490,26 +2521,26 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 17,
+   "items": 19,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 106,
+   "items": 107,
    "error": ""
   },
   {
    "source": "fred:DCOILWTICO",
    "ok": true,
-   "items": 100,
+   "items": 105,
    "error": ""
   },
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 106,
+   "items": 107,
    "error": ""
   },
   {
@@ -2569,7 +2600,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 4,
+   "items": 1,
    "error": ""
   },
   {
@@ -2587,7 +2618,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 5308,
+   "items": 12177,
    "error": ""
   },
   {
