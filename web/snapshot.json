@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-11T05:51:09+00:00",
+ "generated_at": "2026-12-11T23:25:55+00:00",
  "date": "2026-12-10",
  "geti": 56.9,
  "delta_z": 0.18,
@@ -245,64 +245,274 @@
  ],
  "events": [
   {
-   "id": "17beca009f5a",
-   "title": "China reveals hardened military jet shelters that can withstand US bunker bombs",
-   "url": "https://www.scmp.com/news/china/military/article/3377684/china-reveals-hardened-military-jet-shelters-can-withstand-us-bunker-bombs",
+   "id": "1254cc31d042",
+   "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
    "component": "military",
+   "severity": 5,
+   "confidence": 0.74,
+   "origins": 2,
+   "sources": [
+    "aljazeera",
+    "france24"
+   ],
+   "published": "2026-12-11T21:15:44+00:00",
+   "note": "A Russian strike on a municipal bus in Ukraine’s Zaporizhzhia killed 20 people.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "f9ce1b34a1b0",
+   "title": "Milwaukee Islamic center shooting: one person killed and shooter also dead after ‘targeted attack on the Muslim community’ – as it happened",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-11T23:12:29+00:00",
+   "note": "This live blog is now closed. Our full report on the shooting can be read here: One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center The Council on ",
+   "region": "OTHER"
+  },
+  {
+   "id": "7b75272510d3",
+   "title": "At least one killed in shooting at Milwaukee Islamic centre",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-11T23:04:02+00:00",
+   "note": "At least one person has been killed in a shooting at the Islamic Dawah Center in Milwaukee, Wisconsin.",
+   "region": "OTHER"
+  },
+  {
+   "id": "4df49b4aa4f1",
+   "title": "One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center",
+   "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-11T22:57:20+00:00",
+   "note": "Videos circulating online show a man wearing tactical gear lying still on the ground as people surround him Milwaukee Islamic center shooting – latest updates One person was killed",
+   "region": "OTHER"
+  },
+  {
+   "id": "88ef82b53086",
+   "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-11T22:21:56+00:00",
+   "note": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "d6799f2b45eb",
+   "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+   "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-11T21:41:24+00:00",
+   "note": "Former national basketball team player and married couple among those killed in series of strikes across strip Israeli strikes have killed 10 Palestinians in Gaza, including a form",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "318bb395a557",
+   "title": "HRW urges probe into alleged war crimes in Tigray",
+   "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-11T21:21:54+00:00",
+   "note": "First, the shelling of two towns in Tigray by the Ethiopian army in September left at least 62 civilians dead or wounded. Then, Nairobian residents urged to reduce water consumptio",
+   "region": "AFRICA"
+  },
+  {
+   "id": "ca93454b4620",
+   "title": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
+   "component": "diplomacy",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-11T04:49:16+00:00",
-   "note": "While the crowds flock to the flashy fighter jets, massive missiles and futuristic drone systems at this week’s Zhuhai air show, a smaller, quieter exhibit is telling a lesser-know",
+   "published": "2026-12-11T18:59:20+00:00",
+   "note": "US Trade Representative Jamieson Greer on Thursday accused China and American allies of distorting global trade while defending Washington’s use of tariffs, setting a combative ton",
    "region": "EAST_ASIA"
   },
   {
-   "id": "49b6d5a45880",
-   "title": "Florida governor Ron DeSantis crosses grim milestone of 50 executions in office",
-   "url": "https://www.theguardian.com/us-news/2026/dec/10/ron-desantis-50th-florida-execution",
-   "component": "narrative",
+   "id": "47bf7f83c1fe",
+   "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+   "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+   "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-11T16:43:48+00:00",
+   "note": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "da5f9346c874",
+   "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+   "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-11T00:39:34+00:00",
-   "note": "Term-limited governor’s last execution was Willie Crain, 80, who was killed for the 1998 murder of a seven-year-old girl Ron DeSantis, Florida’s pugnacious Republican governor, cro",
-   "region": "OTHER"
+   "published": "2026-12-11T16:40:42+00:00",
+   "note": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage Four killed in suspected car bombing in central Kyiv Pivoting to Ukra",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "c75976ca25c3",
-   "title": "‘Our own journey’: Jacky Liang’s death stirs grief, anger among shared Asian identities",
-   "url": "https://www.scmp.com/week-asia/people/article/3377640/our-own-journey-jacky-liangs-death-stirs-grief-anger-among-shared-asian-identities",
+   "id": "a3e55046e9ba",
+   "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+   "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-11T15:48:47+00:00",
+   "note": "Volodymyr Zelenskyy describes Zaporizhzhia incident as ‘insane and savage’ and a deliberate attack by Moscow Russia has killed 20 people in a strike on a public bus in south-easter",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "9f6a0c0addfc",
+   "title": "Fight against Haitian gangs causes hundreds to flee their homes",
+   "url": "https://www.france24.com/en/video/20261211-fight-against-haitian-gangs-causes-hundreds-to-flee-their-homes",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-11T15:36:19+00:00",
+   "note": "Hundreds of residents of a municipality near Haiti's capital Port-au-Prince have fled in recent days as security forces go on the offensive against gangs that have long controlled ",
+   "region": "LATAM"
+  },
+  {
+   "id": "b6c6ec296fae",
+   "title": "3 workers die after coal mine collapse in Turkey",
+   "url": "https://www.scmp.com/news/world/europe/article/3377801/3-workers-die-after-coal-mine-collapse-turkey",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-11T00:00:11+00:00",
-   "note": "The killing of Jacky Liang Jiecai in New York has stung Asian communities in the US whose own migrant journeys mirrored that of the chef before the 42-year-old Chinese national was",
+   "published": "2026-12-11T15:31:41+00:00",
+   "note": "Three of the miners injured in an accident at a coal mine in the northern Turkish province of Bartın have so far died, the provincial governor said on Friday. A total of 16 people ",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "8e762ffd038f",
+   "title": "Chinese social media hits out at Barack Obama over silence on Jacky Liang’s killing",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-11T13:00:13+00:00",
+   "note": "Former US president Barack Obama has come under fire from Chinese social media users for not publicly commenting on the murder of chef Jacky Liang Jiecai in New York, with some acc",
    "region": "OTHER"
   },
   {
-   "id": "a67782a18c2a",
-   "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
-   "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+   "id": "7be994d3843c",
+   "title": "Zhuhai air show: CASIC offers full coastal defence package – from space to missiles",
+   "url": "https://www.scmp.com/news/china/military/article/3377745/zhuhai-air-show-casic-offers-full-coastal-defence-package-space-missiles",
    "component": "military",
    "severity": 5,
-   "confidence": 0.49,
-   "origins": 2,
+   "confidence": 0.34,
+   "origins": 1,
    "sources": [
-    "bbc",
+    "scmp"
+   ],
+   "published": "2026-12-11T11:00:08+00:00",
+   "note": "China has unveiled an upgraded, export-oriented coastal defence system at the Zhuhai air show, underscoring its push to market a fully integrated, end-to-end “kill chain” solution ",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "d4dccba51ba0",
+   "title": "Ukraine says Russia behind Kyiv car blast that killed military officials",
+   "url": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-11T10:55:56+00:00",
+   "note": "Ukraine accused Russia of being behind a car bombing that killed four people, including senior army officials, in central Kyiv on Friday. The explosion occurred late in the morning",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "4bd5ac15d696",
+   "title": "Suspected gas blast injures couple, forces 50 residents out of Hong Kong flats",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3377713/suspected-gas-blast-injures-couple-forces-50-residents-out-hong-kong-flats",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-11T06:54:12+00:00",
+   "note": "A suspected liquefied petroleum gas (LPG) leak has triggered an explosion and fire at a Hong Kong flat, shattering glass and window frames, injuring a couple and forcing about 50 r",
+   "region": "OTHER"
+  },
+  {
+   "id": "dfbf14182371",
+   "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+   "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
     "guardian"
    ],
-   "published": "2026-12-10T06:07:39+00:00",
-   "note": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+   "published": "2026-12-11T06:23:16+00:00",
+   "note": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastati",
    "region": "LATAM"
   },
   {
@@ -321,21 +531,6 @@
    "region": "EAST_ASIA"
   },
   {
-   "id": "f20fb69aa570",
-   "title": "Small, fast and cheap: Why Russia's new weapons pose a growing threat to Ukraine",
-   "url": "https://www.france24.com/en/tv-shows/the-observers/20261210-small-fast-cheap-russia-new-weapons-growing-threat-ukraine",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-10T17:45:29+00:00",
-   "note": "Russia is deploying a new generation of missiles to intensify its bombardment of Ukraine. Highly manoeuvrable and produced in large quantities, they are designed to overwhelm Ukrai",
-   "region": "RUSSIA_CIS"
-  },
-  {
    "id": "9bd4d3126272",
    "title": "How Russia's war against Ukraine is changing life in Kaliningrad",
    "url": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf",
@@ -349,21 +544,6 @@
    "published": "2026-12-10T05:46:00+00:00",
    "note": "Kaliningrad was long thought of as the most \"European\" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, reside",
    "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "0fdc11cefc4e",
-   "title": "Colombia president says he was targeted by drone strike",
-   "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-10T04:04:00+00:00",
-   "note": "Colombian President Abelardo De La Espriella called the incident in Pasto a \"terrorist attack,\" with US Secretary of State Marco Rubio expressing his concern. One person was killed",
-   "region": "LATAM"
   },
   {
    "id": "87b465b679c6",
@@ -381,302 +561,122 @@
    "region": "EAST_ASIA"
   },
   {
-   "id": "ceb5b8a7f29f",
-   "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-   "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-09T09:31:05+00:00",
-   "note": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "4104c303d381",
-   "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-11T05:39:56+00:00",
-   "note": "The treasurer says the midyear economic and fiscal outlook strikes a ‘careful balance’ but critics say cuts should be aimed at big business Get our daily political email , free app",
-   "region": "OTHER"
-  },
-  {
-   "id": "23ae84b18094",
-   "title": "欧盟第22轮对俄制裁谈判陷入僵局",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746614.shtml",
+   "id": "27faa3e9b325",
+   "title": "冯德莱恩：欧盟各国代表同意对俄第22轮制裁方案",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747282.shtml",
    "component": "diplomacy",
    "severity": 4,
-   "confidence": 0.38,
+   "confidence": 0.64,
    "origins": 1,
    "sources": [
     "chinanews"
    ],
-   "published": "2026-12-10T21:57:21+00:00",
-   "note": "由于保加利亚等国提出异议，在多轮磋商后，欧盟成员国9日未能就第22轮对俄制裁方案达成一致，相关谈判陷入僵局。",
+   "published": "2026-12-11T22:42:52+00:00",
+   "note": "当地时间12月11日，欧盟委员会主席冯德莱恩表示，欧盟成员国政府常驻欧盟代表委员会已就第22轮对俄罗斯制裁方案达成一致。欧盟外长将于14日在比利时布鲁塞尔举行的会议上对该方案进行正式表决。",
    "region": "EUROPE"
   },
   {
-   "id": "613e26ac92df",
-   "title": "In a first, Canada has secretly launched its own overseas spy service, Carney says",
-   "url": "https://www.scmp.com/news/us/article/3377655/first-canada-secretly-launched-its-own-overseas-spy-service-pm-mark-carney",
-   "component": "narrative",
+   "id": "2611289cbe04",
+   "title": "'Life and death moment': International Criminal Court faces growing threats",
+   "url": "https://www.france24.com/en/video/20261211-life-and-death-moment-international-criminal-court-faces-growing-threats",
+   "component": "diplomacy",
    "severity": 4,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "scmp"
+    "france24"
    ],
-   "published": "2026-12-10T21:37:27+00:00",
-   "note": "For the past 18 months, Canadian intelligence officials have been secretly recruiting agents and deploying them to countries around the world, where they are now operating. The sec",
-   "region": "NORTH_AMERICA"
-  },
-  {
-   "id": "969e80894cef",
-   "title": "France’s Le Pen says she will not speak English if president",
-   "url": "https://www.scmp.com/news/world/europe/article/3377654/frances-marine-le-pen-says-she-will-not-speak-english-if-she-wins-presidency",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-10T21:24:15+00:00",
-   "note": "Far-right presidential front runner Marine Le Pen said she had abandoned efforts to learn English, insisting that France’s president should champion the French language. France oft",
-   "region": "EUROPE"
-  },
-  {
-   "id": "9cf7be040ee0",
-   "title": "Salman Rushdie attacker gets 10 more years in US prison on terror charges",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-10T19:53:36+00:00",
-   "note": "The American-Lebanese man who attacked novelist Salman Rushdie with a knife in 2022 was sentenced on Thursday to an additional 10 years in prison on federal terror charges. Hadi Ma",
-   "region": "OTHER"
-  },
-  {
-   "id": "659918fb9da9",
-   "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-   "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-10T19:23:11+00:00",
-   "note": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+   "published": "2026-12-11T17:02:11+00:00",
+   "note": "Nobel Peace Prize laureate Navi Pillay has condemned US and Russian actions against the International Criminal Court (ICC), warning of growing threats to its independence. The Trum",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "f0a1455dea19",
-   "title": "Man who slapped French billionaire says: ‘Je ne regrette rien’",
-   "url": "https://www.theguardian.com/world/2026/dec/10/michel-bosio-regret-nothing-slapped-french-billionaire-vincent-bollore",
+   "id": "374ac0ae813b",
+   "title": "‘I regret nothing’: Here’s why this man slapped French billionaire Vincent Bolloré",
+   "url": "https://www.france24.com/en/video/20261211-i-regret-nothing-here-s-why-this-man-slapped-french-billionaire-vincent-bollor%C3%A9",
    "component": "narrative",
    "severity": 4,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "guardian"
+    "france24"
    ],
-   "published": "2026-12-10T17:14:40+00:00",
-   "note": "Michel Bosio has been locked in decades-long dispute with industrialist Vincent Bolloré A man who slapped the conservative French billionaire Vincent Bolloré in the face as he ente",
-   "region": "OTHER"
-  },
-  {
-   "id": "64886c8a8701",
-   "title": "Nvidia’s Jensen Huang strikes apologetic tone in third Capitol Hill appearance",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-10T16:42:26+00:00",
-   "note": "US congressional scrutiny of Nvidia continues over the export control of advanced chips to China and the CEO’s relationship with a woman US officials allege is a Chinese spy. Jense",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "ac8551fd47ba",
-   "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
-   "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-09T06:37:56+00:00",
-   "note": "The Bengal tiger known as T37, but widely renamed on social media as ‘Tiger Kumar’, slipped out of his enclosure at a Tamil Nadu zoo on Saturday A vast operation to hunt down a man",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "42db50c631db",
-   "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
-   "component": "internal",
-   "severity": 3,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-11T05:11:05+00:00",
-   "note": "Pro-Hezbollah protests entered their 10th day in Beirut, with roadblocks forcing a cabinet meeting postponement.",
-   "region": "OTHER"
-  },
-  {
-   "id": "845f5bbc80b9",
-   "title": "Singapore-registered vehicles with unpaid fines to be barred from leaving Malaysia",
-   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377689/singapore-registered-vehicles-unpaid-fines-be-barred-leaving-malaysia",
-   "component": "diplomacy",
-   "severity": 3,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-11T05:01:38+00:00",
-   "note": "Singapore-registered vehicles with unpaid road transport department summonses will be barred from leaving Malaysia from January next year, according to a senior official. Aedy Fadl",
-   "region": "OTHER"
-  },
-  {
-   "id": "dab069f03492",
-   "title": "Cancer-stricken man thanks Singapore judge for leniency over VietJet flight theft",
-   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377662/cancer-stricken-man-thanks-singapore-judge-leniency-over-vietjet-flight-theft",
-   "component": "narrative",
-   "severity": 3,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-11T00:54:55+00:00",
-   "note": "A man who stole another passenger’s credit card on a VietJet flight was sentenced to a reduced jail term of two months on Thursday, after the prosecution urged a Singapore court to",
-   "region": "OTHER"
-  },
-  {
-   "id": "493ae41b259f",
-   "title": "Brazil may break G20 consensus in Miami and line up with China, Canada on US tariffs",
-   "url": "https://www.scmp.com/news/china/article/3377642/brazil-may-break-g20-consensus-miami-and-line-china-canada-tariffs",
-   "component": "diplomacy",
-   "severity": 3,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-10T16:40:27+00:00",
-   "note": "Brazil may refuse to endorse the final declaration of next week’s G20 leaders’ summit in Miami, as local media reported this week and three independent sources confirmed to the Sou",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "c487b0dcec4e",
-   "title": "Turkish Cypriot election result boosts federal camp ahead of UN talks",
-   "url": "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-world-4025-rdf",
-   "component": "diplomacy",
-   "severity": 3,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-09T15:04:00+00:00",
-   "note": "What does Sunday's election victory for the Turkish Cypriot left mean for talks at the UN in New York on Thursday that seek to resume negotiations aimed at resolving the Cyprus iss",
+   "published": "2026-12-11T15:54:16+00:00",
+   "note": "Michel Bosio, the man who slapped French billionaire Vincent Bollore, said that he had no regrets over the slap and explained why he did it. Bosio will be tried at the Paris crimin",
    "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "4104c303d381",
-   "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
-   "component": "military",
+   "id": "f9ce1b34a1b0",
+   "title": "Milwaukee Islamic center shooting: one person killed and shooter also dead after ‘targeted attack on the Muslim community’ – as it happened",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-11T23:12:29+00:00",
+   "note": "This live blog is now closed. Our full report on the shooting can be read here: One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center The Council on ",
+   "region": "OTHER"
+  },
+  {
+   "id": "7b75272510d3",
+   "title": "At least one killed in shooting at Milwaukee Islamic centre",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-11T23:04:02+00:00",
+   "note": "At least one person has been killed in a shooting at the Islamic Dawah Center in Milwaukee, Wisconsin.",
+   "region": "OTHER"
+  },
+  {
+   "id": "4df49b4aa4f1",
+   "title": "One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center",
+   "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-11T22:57:20+00:00",
+   "note": "Videos circulating online show a man wearing tactical gear lying still on the ground as people surround him Milwaukee Islamic center shooting – latest updates One person was killed",
+   "region": "OTHER"
+  },
+  {
+   "id": "27faa3e9b325",
+   "title": "冯德莱恩：欧盟各国代表同意对俄第22轮制裁方案",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747282.shtml",
+   "component": "diplomacy",
    "severity": 4,
-   "confidence": 0.56,
+   "confidence": 0.64,
    "origins": 1,
    "sources": [
-    "guardian"
+    "chinanews"
    ],
-   "published": "2026-12-11T05:39:56+00:00",
-   "note": "The treasurer says the midyear economic and fiscal outlook strikes a ‘careful balance’ but critics say cuts should be aimed at big business Get our daily political email , free app",
-   "region": "OTHER"
-  },
-  {
-   "id": "17beca009f5a",
-   "title": "China reveals hardened military jet shelters that can withstand US bunker bombs",
-   "url": "https://www.scmp.com/news/china/military/article/3377684/china-reveals-hardened-military-jet-shelters-can-withstand-us-bunker-bombs",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-11T04:49:16+00:00",
-   "note": "While the crowds flock to the flashy fighter jets, massive missiles and futuristic drone systems at this week’s Zhuhai air show, a smaller, quieter exhibit is telling a lesser-know",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "49b6d5a45880",
-   "title": "Florida governor Ron DeSantis crosses grim milestone of 50 executions in office",
-   "url": "https://www.theguardian.com/us-news/2026/dec/10/ron-desantis-50th-florida-execution",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-11T00:39:34+00:00",
-   "note": "Term-limited governor’s last execution was Willie Crain, 80, who was killed for the 1998 murder of a seven-year-old girl Ron DeSantis, Florida’s pugnacious Republican governor, cro",
-   "region": "OTHER"
-  },
-  {
-   "id": "c75976ca25c3",
-   "title": "‘Our own journey’: Jacky Liang’s death stirs grief, anger among shared Asian identities",
-   "url": "https://www.scmp.com/week-asia/people/article/3377640/our-own-journey-jacky-liangs-death-stirs-grief-anger-among-shared-asian-identities",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-11T00:00:11+00:00",
-   "note": "The killing of Jacky Liang Jiecai in New York has stung Asian communities in the US whose own migrant journeys mirrored that of the chef before the 42-year-old Chinese national was",
-   "region": "OTHER"
+   "published": "2026-12-11T22:42:52+00:00",
+   "note": "当地时间12月11日，欧盟委员会主席冯德莱恩表示，欧盟成员国政府常驻欧盟代表委员会已就第22轮对俄罗斯制裁方案达成一致。欧盟外长将于14日在比利时布鲁塞尔举行的会议上对该方案进行正式表决。",
+   "region": "EUROPE"
   }
  ],
  "coverage": {
   "sources_ok": 20,
   "sources_failed": 2,
-  "items": 41568,
-  "gdelt_events": 41307,
+  "items": 40498,
+  "gdelt_events": 40241,
   "mode": "live",
   "data_through": "2026-12-10",
-  "clusters": 258,
-  "origins": 259,
+  "clusters": 254,
+  "origins": 257,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1220,8 +1220,68 @@
   }
  ],
  "policy": {
-  "items": [],
+  "items": [
+   {
+    "type": "control",
+    "country": "",
+    "source": "guardian",
+    "score": 0.3,
+    "signed": 0.3,
+    "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+    "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+    "origins": 1,
+    "when": "2026-12-11"
+   }
+  ],
   "notable": [
+   {
+    "kind": "judicial",
+    "title": "中国官方连打“虎”：王晓东被“双开”、朱昌杰被开除党籍",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747258.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-11"
+   },
+   {
+    "kind": "judicial",
+    "title": "Author Salman Rushdie’s attacker gets 10 extra years prison time",
+    "url": "https://www.france24.com/en/video/20261211-author-salman-rushdie-s-attacker-gets-10-extra-years-prison-time",
+    "country": "IR",
+    "source": "france24",
+    "when": "2026-12-11"
+   },
+   {
+    "kind": "judicial",
+    "title": "中国公安部派工作组赴柬埔寨与柬警方实地踏勘13个电诈园区",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747183.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-11"
+   },
+   {
+    "kind": "judicial",
+    "title": "内蒙古自治区乌兰察布市人大常委会党组成员付海青接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747144.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-11"
+   },
+   {
+    "kind": "judicial",
+    "title": "西成铁路客运专线陕西有限责任公司原董事长晋志毅接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747025.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-11"
+   },
+   {
+    "kind": "judicial",
+    "title": "广发银行杭州分行原党委书记、行长毛锦被“双开”",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746982.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-11"
+   },
    {
     "kind": "judicial",
     "title": "Hong Kong’s ICAC arrests 14 over defective pillars at Tung Chung West MTR station",
@@ -1229,119 +1289,31 @@
     "country": "HK",
     "source": "scmp",
     "when": "2026-12-11"
-   },
-   {
-    "kind": "judicial",
-    "title": "Thai PM Anutin wins no-confidence vote in parliament over corruption",
-    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377678/thai-pm-anutin-wins-no-confidence-vote-parliament-over-corruption",
-    "country": "",
-    "source": "scmp",
-    "when": "2026-12-11"
-   },
-   {
-    "kind": "judicial",
-    "title": "特朗普5天内多次为梁杰财案发声 称已协助梁杰财家人快速赴美",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746727.shtml",
-    "country": "US",
-    "source": "chinanews",
-    "when": "2026-12-11"
-   },
-   {
-    "kind": "judicial",
-    "title": "河南省新乡市政协副主席时常胜接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746709.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-11"
-   },
-   {
-    "kind": "judicial",
-    "title": "CFMEU witness denies feeling intimidated by Mick Gatto’s presence at Big Build inquiry",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/11/cfmeu-witness-denies-feeling-intimidated-mick-gatto-big-build-royal-commission-ntwnfb",
-    "country": "AU",
-    "source": "guardian",
-    "when": "2026-12-11"
-   },
-   {
-    "kind": "judicial",
-    "title": "科技部新质生产力促进中心副主任刘志春接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746686.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-11"
-   },
-   {
-    "kind": "judicial",
-    "title": "Cancer-stricken man thanks Singapore judge for leniency over VietJet flight theft",
-    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377662/cancer-stricken-man-thanks-singapore-judge-leniency-over-vietjet-flight-theft",
-    "country": "CN",
-    "source": "scmp",
-    "when": "2026-12-11"
-   },
-   {
-    "kind": "judicial",
-    "title": "特朗普签行政令：再提梁杰财遇害案，拟对严重暴力罪行未成年嫌犯按成人起诉",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746622.shtml",
-    "country": "US",
-    "source": "chinanews",
-    "when": "2026-12-10"
-   },
-   {
-    "kind": "judicial",
-    "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
-    "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
-    "country": "IL",
-    "source": "guardian",
-    "when": "2026-12-10"
-   },
-   {
-    "kind": "judicial",
-    "title": "Salman Rushdie attacker gets 10 more years in US prison on terror charges",
-    "url": "https://www.scmp.com/news/world/united-states-canada/article/3377651/salman-rushdies-attacker-sentenced-10-years-federal-prison-over-authors-stabbing",
-    "country": "IR",
-    "source": "scmp",
-    "when": "2026-12-10"
-   },
-   {
-    "kind": "judicial",
-    "title": "Man who slapped French billionaire says: ‘Je ne regrette rien’",
-    "url": "https://www.theguardian.com/world/2026/dec/10/michel-bosio-regret-nothing-slapped-french-billionaire-vincent-bollore",
-    "country": "",
-    "source": "guardian",
-    "when": "2026-12-10"
-   },
-   {
-    "kind": "judicial",
-    "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
-    "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
-    "country": "RU",
-    "source": "guardian",
-    "when": "2026-12-10"
    }
   ],
-  "notable_total": 14,
+  "notable_total": 7,
   "counts": {
    "extractive": 0,
-   "control": 0,
+   "control": 1,
    "redistributive": 0,
-   "notable": 14
+   "notable": 7
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
  "market": {
-  "index": 67.1,
-  "z": 0.427,
+  "index": 76.9,
+  "z": 0.72,
   "rows": [
    {
     "id": "vix",
     "label": "VIX 波动率",
-    "last": 20.73,
-    "chg5": 13.84,
-    "z": 0.967,
+    "last": 26.23,
+    "chg5": 42.09,
+    "z": 1.734,
     "ok": true,
-    "asof": "2026-12-09"
+    "asof": "2026-12-10"
    },
    {
     "id": "oil",
@@ -1355,11 +1327,11 @@
    {
     "id": "hy",
     "label": "高收益债利差",
-    "last": 3.65,
-    "chg5": 4.89,
-    "z": 0.659,
+    "last": 3.76,
+    "chg5": 8.05,
+    "z": 0.771,
     "ok": true,
-    "asof": "2026-12-09"
+    "asof": "2026-12-10"
    },
    {
     "id": "usd",
@@ -1373,20 +1345,20 @@
    {
     "id": "ust",
     "label": "美十年期",
-    "last": 4.92,
-    "chg5": -2.96,
-    "z": 0.032,
+    "last": 4.93,
+    "chg5": -2.95,
+    "z": 0.024,
     "ok": true,
-    "asof": "2026-12-09"
+    "asof": "2026-12-10"
    }
   ],
-  "asof": "2026-12-09",
+  "asof": "2026-12-10",
   "source": "FRED (fredgraph.csv, 无需 key)",
   "health": [
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 107,
+    "items": 108,
     "error": ""
    },
    {
@@ -1398,7 +1370,7 @@
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 107,
+    "items": 108,
     "error": ""
    },
    {
@@ -1410,7 +1382,7 @@
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 103,
+    "items": 104,
     "error": ""
    }
   ],
@@ -2388,8 +2360,8 @@
   }
  },
  "epidemic": {
-  "index": 47.1,
-  "z": -0.09,
+  "index": 48.9,
+  "z": -0.03,
   "components": [
    {
     "key": "who_don",
@@ -2405,20 +2377,20 @@
     "key": "policy",
     "label": "政策信号",
     "weight": 0.3,
-    "value": 0.0,
-    "carry": 0.16,
-    "z": -0.45,
-    "score": 36.2,
+    "value": 1.0,
+    "carry": 0.26,
+    "z": -0.26,
+    "score": 42.0,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.38,
+    "value": 0.39,
     "carry": 0.98,
     "z": 0.19,
-    "score": 55.8,
+    "score": 55.9,
     "available": true
    }
   ],
@@ -2432,16 +2404,23 @@
    "ongoing": true
   },
   "evidence": {
-   "who": []
+   "who": [
+    {
+     "t": "Maryland declares state of emergency as cyber-attacks affect government websites",
+     "v": "政策",
+     "ts": "",
+     "u": ""
+    }
+   ]
   }
  },
  "doom": {
-  "index": 54.6,
+  "index": 54.8,
   "z": 0.11,
   "parts": {
    "military": 0.17,
    "hazard": -0.09,
-   "epidemic": -0.07
+   "epidemic": -0.03
   },
   "resonance": 0,
   "partial": false,
@@ -2461,14 +2440,14 @@
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 142,
-   "items": 41307,
+   "files": 141,
+   "items": 40241,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 36,
+   "items": 27,
    "error": "",
    "undated": 0
   },
@@ -2482,14 +2461,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 41,
+   "items": 42,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 11,
+   "items": 12,
    "error": "",
    "undated": 0
   },
@@ -2538,14 +2517,14 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 14,
+   "items": 17,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 107,
+   "items": 108,
    "error": ""
   },
   {
@@ -2557,7 +2536,7 @@
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 107,
+   "items": 108,
    "error": ""
   },
   {
@@ -2569,7 +2548,7 @@
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 103,
+   "items": 104,
    "error": ""
   },
   {
@@ -2635,7 +2614,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 5918,
+   "items": 9985,
    "error": ""
   },
   {
