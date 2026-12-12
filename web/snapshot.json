@@ -1,182 +1,182 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-11T23:25:55+00:00",
- "date": "2026-12-10",
- "geti": 56.9,
- "delta_z": 0.18,
- "delta_pts": 0.3,
+ "generated_at": "2026-12-12T14:45:36+00:00",
+ "date": "2026-12-11",
+ "geti": 58.3,
+ "delta_z": 0.26,
+ "delta_pts": 1.3,
  "confidence": 0.98,
  "history_days": 120,
- "driver_region": "NORTH_AMERICA",
- "driver_label": "北美",
+ "driver_region": "EAST_ASIA",
+ "driver_label": "东亚",
  "regions": [
   {
-   "code": "OTHER",
-   "label": "其他",
-   "score": 71.4,
-   "delta": 2.0,
-   "excluded": true,
-   "drivers": [
-    [
-     "diplomacy",
-     1.17
-    ],
-    [
-     "military",
-     1.1
-    ]
-   ]
-  },
-  {
-   "code": "NORTH_AMERICA",
-   "label": "北美",
-   "score": 70.8,
-   "delta": -1.9,
+   "code": "EAST_ASIA",
+   "label": "东亚",
+   "score": 71.9,
+   "delta": 12.9,
    "excluded": false,
    "drivers": [
     [
-     "diplomacy",
-     1.06
+     "physical",
+     2.1
     ],
     [
-     "economy",
-     1.06
+     "diplomacy",
+     0.74
     ]
    ]
   },
   {
    "code": "SOUTH_ASIA",
    "label": "南亚",
-   "score": 69.4,
-   "delta": 2.1,
+   "score": 71.3,
+   "delta": 2.0,
    "excluded": false,
    "drivers": [
     [
-     "military",
-     1.23
+     "diplomacy",
+     1.09
     ],
     [
+     "military",
+     0.92
+    ]
+   ]
+  },
+  {
+   "code": "NORTH_AMERICA",
+   "label": "北美",
+   "score": 71.1,
+   "delta": 0.3,
+   "excluded": false,
+   "drivers": [
+    [
+     "economy",
+     1.12
+    ],
+    [
+     "military",
+     1.05
+    ]
+   ]
+  },
+  {
+   "code": "OTHER",
+   "label": "其他",
+   "score": 69.7,
+   "delta": -1.6,
+   "excluded": true,
+   "drivers": [
+    [
      "diplomacy",
-     1.18
+     1.11
+    ],
+    [
+     "military",
+     0.98
     ]
    ]
   },
   {
    "code": "MIDDLE_EAST",
    "label": "中东",
-   "score": 62.0,
-   "delta": 4.2,
+   "score": 68.4,
+   "delta": 6.4,
    "excluded": false,
    "drivers": [
+    [
+     "diplomacy",
+     1.11
+    ],
     [
      "military",
-     0.97
-    ],
-    [
-     "diplomacy",
-     0.94
-    ]
-   ]
-  },
-  {
-   "code": "OCEANIA",
-   "label": "大洋洲",
-   "score": 61.9,
-   "delta": 3.4,
-   "excluded": false,
-   "drivers": [
-    [
-     "economy",
-     0.88
-    ],
-    [
-     "diplomacy",
-     0.67
-    ]
-   ]
-  },
-  {
-   "code": "AFRICA",
-   "label": "非洲",
-   "score": 60.8,
-   "delta": 6.2,
-   "excluded": false,
-   "drivers": [
-    [
-     "military",
-     0.91
-    ],
-    [
-     "diplomacy",
-     0.89
+     0.95
     ]
    ]
   },
   {
    "code": "EUROPE",
    "label": "欧洲",
-   "score": 60.4,
-   "delta": 4.7,
+   "score": 56.2,
+   "delta": -4.2,
    "excluded": false,
    "drivers": [
     [
      "diplomacy",
-     0.85
+     0.64
     ],
     [
      "military",
-     0.79
+     0.45
     ]
    ]
   },
   {
-   "code": "EAST_ASIA",
-   "label": "东亚",
-   "score": 59.0,
-   "delta": -2.3,
+   "code": "AFRICA",
+   "label": "非洲",
+   "score": 55.6,
+   "delta": -5.2,
    "excluded": false,
    "drivers": [
     [
      "diplomacy",
-     0.79
+     0.63
     ],
     [
      "military",
-     0.64
+     0.41
+    ]
+   ]
+  },
+  {
+   "code": "OCEANIA",
+   "label": "大洋洲",
+   "score": 55.5,
+   "delta": -6.4,
+   "excluded": false,
+   "drivers": [
+    [
+     "diplomacy",
+     0.62
+    ],
+    [
+     "military",
+     0.27
     ]
    ]
   },
   {
    "code": "LATAM",
    "label": "拉美",
-   "score": 55.3,
-   "delta": 8.9,
+   "score": 50.4,
+   "delta": -4.9,
    "excluded": false,
    "drivers": [
     [
-     "military",
-     0.53
+     "diplomacy",
+     0.14
     ],
     [
-     "diplomacy",
-     0.25
+     "economy",
+     -0.11
     ]
    ]
   },
   {
    "code": "RUSSIA_CIS",
    "label": "俄与独联体",
-   "score": 51.0,
-   "delta": 6.6,
+   "score": 49.5,
+   "delta": -1.5,
    "excluded": false,
    "drivers": [
     [
-     "physical",
-     -0.94
+     "diplomacy",
+     0.34
     ],
     [
-     "military",
-     0.59
+     "physical",
+     -0.31
     ]
    ]
   }
@@ -186,129 +186,189 @@
    "key": "military",
    "label": "军事升级",
    "weight": 0.26,
-   "effective_weight": 0.333,
+   "effective_weight": 0.26,
    "available": true,
-   "z": 1.02,
-   "score": 78.1,
-   "contrib": 0.371
+   "z": 0.42,
+   "score": 62.9,
+   "contrib": 0.146
   },
   {
    "key": "physical",
    "label": "物理征兆",
    "weight": 0.22,
-   "effective_weight": 0.0,
-   "available": false,
-   "z": null,
-   "score": null,
-   "contrib": 0.0
+   "effective_weight": 0.22,
+   "available": true,
+   "z": 2.1,
+   "score": 93.3,
+   "contrib": 0.615
   },
   {
    "key": "diplomacy",
    "label": "外交",
    "weight": 0.18,
-   "effective_weight": 0.231,
+   "effective_weight": 0.18,
    "available": true,
-   "z": 1.06,
-   "score": 78.9,
-   "contrib": 0.266
+   "z": 0.74,
+   "score": 71.5,
+   "contrib": 0.176
   },
   {
    "key": "economy",
    "label": "经济",
    "weight": 0.15,
-   "effective_weight": 0.192,
+   "effective_weight": 0.15,
    "available": true,
-   "z": 1.06,
-   "score": 79.1,
-   "contrib": 0.223
+   "z": 0.21,
+   "score": 56.7,
+   "contrib": 0.043
   },
   {
    "key": "internal",
    "label": "内部动荡",
    "weight": 0.11,
-   "effective_weight": 0.141,
+   "effective_weight": 0.11,
    "available": true,
-   "z": 0.87,
-   "score": 74.9,
-   "contrib": 0.134
+   "z": 0.12,
+   "score": 53.8,
+   "contrib": 0.018
   },
   {
    "key": "narrative",
    "label": "信息/叙事",
    "weight": 0.08,
-   "effective_weight": 0.103,
+   "effective_weight": 0.08,
    "available": true,
-   "z": -0.05,
-   "score": 48.5,
-   "contrib": -0.005
+   "z": 0.03,
+   "score": 51.0,
+   "contrib": 0.003
   }
  ],
  "events": [
   {
-   "id": "1254cc31d042",
-   "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "id": "602f6d95ec55",
+   "title": "外媒：塞尔维亚爆炸事故已致7人死亡 1300人受伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747567.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews",
+    "chinanews"
+   ],
+   "published": "2026-12-12T12:44:20+00:00",
+   "note": "中新网12月12日电 据法新社报道，据最新初步统计，当地时间12日凌晨在塞尔维亚首都贝尔格莱德郊区发生的军工厂爆炸事故已造成7人死亡，另有1300人受伤。",
+   "region": "OTHER"
+  },
+  {
+   "id": "09a127a994b8",
+   "title": "塞尔维亚一军工厂爆炸“几乎被夷为平地” 已确认一名消防员殉职、700余人受伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747479.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-12T09:54:42+00:00",
+   "note": "中新网北京12月12日电 据塞尔维亚广播电视台报道，12月12日凌晨，塞尔维亚首都贝尔格莱德西南约20公里处的巴里奇地区一家军工厂发生剧烈爆炸，已造成700多人受伤，当地居民已被疏散。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "1ee61426a1bb",
+   "title": "Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
    "component": "military",
    "severity": 5,
-   "confidence": 0.74,
-   "origins": 2,
+   "confidence": 0.56,
+   "origins": 1,
    "sources": [
-    "aljazeera",
+    "guardian"
+   ],
+   "published": "2026-12-12T14:33:00+00:00",
+   "note": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia This drone footage shows the aftermath of the explosion in Barič this morni",
+   "region": "OTHER"
+  },
+  {
+   "id": "0ee67deca6f2",
+   "title": "China’s giant CH-9 combat drone unveiled in full arsenal at Zhuhai air show",
+   "url": "https://www.scmp.com/news/china/military/article/3377848/chinas-giant-ch-9-combat-drone-unveiled-full-arsenal-zhuhai-air-show",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-12T14:25:20+00:00",
+   "note": "Drones have been on display this week across China’s largest air show, though few have taken centre stage on an exhibitor’s stand – let alone debuted in public in full combat confi",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "5752688796c2",
+   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-12T14:21:38+00:00",
+   "note": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+   "region": "OTHER"
+  },
+  {
+   "id": "bce83b2845a2",
+   "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+   "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-12T14:17:52+00:00",
+   "note": "More than 1,600 injured after explosion rips through homes in industrial area near Belgrade Europe live – latest updates A powerful blast at a Serbian explosives factory has killed",
+   "region": "EUROPE"
+  },
+  {
+   "id": "c8e096cdd06f",
+   "title": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+   "url": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-rdf",
+   "component": "diplomacy",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-12T14:06:00+00:00",
+   "note": "Indian Prime Minister Narendra Modi's visit to Canada signals an effort to reset ties between the two governments. But tensions remain after the 2023 killing of a Sikh separatist s",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "e60bb813bc35",
+   "title": "What we know: The Serbian factory blast devastating an entire town",
+   "url": "https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town",
+   "component": "physical",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
     "france24"
    ],
-   "published": "2026-12-11T21:15:44+00:00",
-   "note": "A Russian strike on a municipal bus in Ukraine’s Zaporizhzhia killed 20 people.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "f9ce1b34a1b0",
-   "title": "Milwaukee Islamic center shooting: one person killed and shooter also dead after ‘targeted attack on the Muslim community’ – as it happened",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-11T23:12:29+00:00",
-   "note": "This live blog is now closed. Our full report on the shooting can be read here: One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center The Council on ",
+   "published": "2026-12-12T13:57:56+00:00",
+   "note": "A massive blast in a southwest suburb of Serbia's capital Belgrade rocked an explosives factory on Saturday, devastating a nearby small town. A preliminary report puts the death to",
    "region": "OTHER"
   },
   {
-   "id": "7b75272510d3",
-   "title": "At least one killed in shooting at Milwaukee Islamic centre",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-11T23:04:02+00:00",
-   "note": "At least one person has been killed in a shooting at the Islamic Dawah Center in Milwaukee, Wisconsin.",
-   "region": "OTHER"
-  },
-  {
-   "id": "4df49b4aa4f1",
-   "title": "One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center",
-   "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-11T22:57:20+00:00",
-   "note": "Videos circulating online show a man wearing tactical gear lying still on the ground as people surround him Milwaukee Islamic center shooting – latest updates One person was killed",
-   "region": "OTHER"
-  },
-  {
-   "id": "88ef82b53086",
-   "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "id": "854990ed3efe",
+   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -316,9 +376,9 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-11T22:21:56+00:00",
-   "note": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-   "region": "RUSSIA_CIS"
+   "published": "2026-12-12T12:44:39+00:00",
+   "note": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "d6799f2b45eb",
@@ -331,9 +391,174 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-11T21:41:24+00:00",
-   "note": "Former national basketball team player and married couple among those killed in series of strikes across strip Israeli strikes have killed 10 Palestinians in Gaza, including a form",
+   "published": "2026-12-12T11:50:21+00:00",
+   "note": "Former national basketball team player and married couple among those killed in series of strikes Israeli strikes have killed 10 Palestinians in Gaza, including a former national b",
    "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "1f058e8436b0",
+   "title": "Pregnant woman and husband among six killed in Israeli attacks on Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-12T10:02:37+00:00",
+   "note": "Israeli attacks on the enclave continue on second day of Eisenkot taking power.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "f0cb25fec944",
+   "title": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+   "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping",
+   "component": "diplomacy",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-12T09:25:36+00:00",
+   "note": "The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions p",
+   "region": "EUROPE"
+  },
+  {
+   "id": "1626f1ec8db0",
+   "title": "外媒：塞尔维亚首都郊区爆炸致约700人受伤 部分人员死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747451.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-12T08:25:14+00:00",
+   "note": "中新网12月12日电 据法新社援引救援人士的话报道，当地时间12日凌晨，塞尔维亚首都贝尔格莱德西南郊区巴里奇地区发生爆炸，已造成约700人受伤，部分人员死亡。",
+   "region": "OTHER"
+  },
+  {
+   "id": "d4effea27021",
+   "title": "塞尔维亚一军工企业发生爆炸 至少600人受伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747445.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-12T08:04:14+00:00",
+   "note": "当地时间12月12日，塞尔维亚看守政府卫生部通报称，首都贝尔格莱德西南郊区的巴里奇地区发生爆炸事件后，已有600多名伤者在各医疗中心接受了救治。",
+   "region": "OTHER"
+  },
+  {
+   "id": "9b23dd13e7d6",
+   "title": "Large blasts in explosives factory near Belgrade",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-12T08:38:21+00:00",
+   "note": "A series of powerful explosions at a Prva Iskra explosives factory lit up an industrial area near Belgrade, Serbia",
+   "region": "OTHER"
+  },
+  {
+   "id": "79821ba27c8f",
+   "title": "Serbia live: Blasts tear through explosives factory, at least 11 killed",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-12T08:35:15+00:00",
+   "note": "Emergency services race to treat the wounded as residents evacuate town near Belgrade.",
+   "region": "OTHER"
+  },
+  {
+   "id": "8e132101a9a9",
+   "title": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
+   "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-12T06:59:50+00:00",
+   "note": "Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "d75c5904c515",
+   "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
+   "url": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-12T06:28:50+00:00",
+   "note": "​A heavily armed gunman wearing ballistic armor with a swastika opened fire outside an Islamic centre in Milwaukee, killing one person and wounding another before he was shot dead ",
+   "region": "OTHER"
+  },
+  {
+   "id": "8af340e5fd75",
+   "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+   "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-12T00:32:35+00:00",
+   "note": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
+   "region": "OTHER"
+  },
+  {
+   "id": "0529b814e675",
+   "title": "Bound: the Southeast Asians fighting and dying for Russia",
+   "url": "https://www.scmp.com/week-asia/people/article/3377765/bound-southeast-asians-fighting-and-dying-russia",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-12T00:00:13+00:00",
+   "note": "Some of the Southeast Asians now fighting for Russia say they were tricked. One Filipino former security chief says he’s enlisting for the money – and is under no illusions. Mike*,",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "9645d435de36",
+   "title": "Gunman with swastika on his armour kills 1 at US mosque in Wisconsin",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3377809/2-dead-including-suspected-shooter-after-shooting-us-mosque-wisconsin",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-11T21:31:48+00:00",
+   "note": "A 19-year-old armed with multiple weapons and wearing ballistic armour with a swastika on it shot and killed one person and injured a second outside a Milwaukee mosque in a “target",
+   "region": "OTHER"
   },
   {
    "id": "318bb395a557",
@@ -341,7 +566,7 @@
    "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24"
@@ -356,7 +581,7 @@
    "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
    "component": "diplomacy",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -379,238 +604,58 @@
    "published": "2026-12-11T16:43:48+00:00",
    "note": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
    "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "da5f9346c874",
-   "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-   "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-11T16:40:42+00:00",
-   "note": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage Four killed in suspected car bombing in central Kyiv Pivoting to Ukra",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "a3e55046e9ba",
-   "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-   "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-11T15:48:47+00:00",
-   "note": "Volodymyr Zelenskyy describes Zaporizhzhia incident as ‘insane and savage’ and a deliberate attack by Moscow Russia has killed 20 people in a strike on a public bus in south-easter",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "9f6a0c0addfc",
-   "title": "Fight against Haitian gangs causes hundreds to flee their homes",
-   "url": "https://www.france24.com/en/video/20261211-fight-against-haitian-gangs-causes-hundreds-to-flee-their-homes",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-11T15:36:19+00:00",
-   "note": "Hundreds of residents of a municipality near Haiti's capital Port-au-Prince have fled in recent days as security forces go on the offensive against gangs that have long controlled ",
-   "region": "LATAM"
-  },
-  {
-   "id": "b6c6ec296fae",
-   "title": "3 workers die after coal mine collapse in Turkey",
-   "url": "https://www.scmp.com/news/world/europe/article/3377801/3-workers-die-after-coal-mine-collapse-turkey",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-11T15:31:41+00:00",
-   "note": "Three of the miners injured in an accident at a coal mine in the northern Turkish province of Bartın have so far died, the provincial governor said on Friday. A total of 16 people ",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "8e762ffd038f",
-   "title": "Chinese social media hits out at Barack Obama over silence on Jacky Liang’s killing",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3377731/chinese-social-media-hits-out-barack-obama-over-silence-jacky-liangs-killing",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-11T13:00:13+00:00",
-   "note": "Former US president Barack Obama has come under fire from Chinese social media users for not publicly commenting on the murder of chef Jacky Liang Jiecai in New York, with some acc",
-   "region": "OTHER"
-  },
-  {
-   "id": "7be994d3843c",
-   "title": "Zhuhai air show: CASIC offers full coastal defence package – from space to missiles",
-   "url": "https://www.scmp.com/news/china/military/article/3377745/zhuhai-air-show-casic-offers-full-coastal-defence-package-space-missiles",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-11T11:00:08+00:00",
-   "note": "China has unveiled an upgraded, export-oriented coastal defence system at the Zhuhai air show, underscoring its push to market a fully integrated, end-to-end “kill chain” solution ",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "d4dccba51ba0",
-   "title": "Ukraine says Russia behind Kyiv car blast that killed military officials",
-   "url": "https://www.scmp.com/news/world/europe/article/3377767/car-explosion-kills-4-central-kyiv",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-11T10:55:56+00:00",
-   "note": "Ukraine accused Russia of being behind a car bombing that killed four people, including senior army officials, in central Kyiv on Friday. The explosion occurred late in the morning",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "4bd5ac15d696",
-   "title": "Suspected gas blast injures couple, forces 50 residents out of Hong Kong flats",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3377713/suspected-gas-blast-injures-couple-forces-50-residents-out-hong-kong-flats",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-11T06:54:12+00:00",
-   "note": "A suspected liquefied petroleum gas (LPG) leak has triggered an explosion and fire at a Hong Kong flat, shattering glass and window frames, injuring a couple and forcing about 50 r",
-   "region": "OTHER"
-  },
-  {
-   "id": "dfbf14182371",
-   "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-   "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-11T06:23:16+00:00",
-   "note": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastati",
-   "region": "LATAM"
-  },
-  {
-   "id": "71a1474c4e4f",
-   "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-   "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-   "component": "diplomacy",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-10T23:43:05+00:00",
-   "note": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "9bd4d3126272",
-   "title": "How Russia's war against Ukraine is changing life in Kaliningrad",
-   "url": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-10T05:46:00+00:00",
-   "note": "Kaliningrad was long thought of as the most \"European\" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, reside",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "87b465b679c6",
-   "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
-   "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-10T01:56:53+00:00",
-   "note": "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US From submarine-hunting helicopters, uncrewed fight",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "27faa3e9b325",
-   "title": "冯德莱恩：欧盟各国代表同意对俄第22轮制裁方案",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747282.shtml",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-11T22:42:52+00:00",
-   "note": "当地时间12月11日，欧盟委员会主席冯德莱恩表示，欧盟成员国政府常驻欧盟代表委员会已就第22轮对俄罗斯制裁方案达成一致。欧盟外长将于14日在比利时布鲁塞尔举行的会议上对该方案进行正式表决。",
-   "region": "EUROPE"
-  },
-  {
-   "id": "2611289cbe04",
-   "title": "'Life and death moment': International Criminal Court faces growing threats",
-   "url": "https://www.france24.com/en/video/20261211-life-and-death-moment-international-criminal-court-faces-growing-threats",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-11T17:02:11+00:00",
-   "note": "Nobel Peace Prize laureate Navi Pillay has condemned US and Russian actions against the International Criminal Court (ICC), warning of growing threats to its independence. The Trum",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "374ac0ae813b",
-   "title": "‘I regret nothing’: Here’s why this man slapped French billionaire Vincent Bolloré",
-   "url": "https://www.france24.com/en/video/20261211-i-regret-nothing-here-s-why-this-man-slapped-french-billionaire-vincent-bollor%C3%A9",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-11T15:54:16+00:00",
-   "note": "Michel Bosio, the man who slapped French billionaire Vincent Bollore, said that he had no regrets over the slap and explained why he did it. Bosio will be tried at the Paris crimin",
-   "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "f9ce1b34a1b0",
-   "title": "Milwaukee Islamic center shooting: one person killed and shooter also dead after ‘targeted attack on the Muslim community’ – as it happened",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+   "id": "1ee61426a1bb",
+   "title": "Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-12T14:33:00+00:00",
+   "note": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia This drone footage shows the aftermath of the explosion in Barič this morni",
+   "region": "OTHER"
+  },
+  {
+   "id": "0ee67deca6f2",
+   "title": "China’s giant CH-9 combat drone unveiled in full arsenal at Zhuhai air show",
+   "url": "https://www.scmp.com/news/china/military/article/3377848/chinas-giant-ch-9-combat-drone-unveiled-full-arsenal-zhuhai-air-show",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-12T14:25:20+00:00",
+   "note": "Drones have been on display this week across China’s largest air show, though few have taken centre stage on an exhibitor’s stand – let alone debuted in public in full combat confi",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "5752688796c2",
+   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-12T14:21:38+00:00",
+   "note": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+   "region": "OTHER"
+  },
+  {
+   "id": "bce83b2845a2",
+   "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+   "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -618,65 +663,20 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-11T23:12:29+00:00",
-   "note": "This live blog is now closed. Our full report on the shooting can be read here: One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center The Council on ",
-   "region": "OTHER"
-  },
-  {
-   "id": "7b75272510d3",
-   "title": "At least one killed in shooting at Milwaukee Islamic centre",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-11T23:04:02+00:00",
-   "note": "At least one person has been killed in a shooting at the Islamic Dawah Center in Milwaukee, Wisconsin.",
-   "region": "OTHER"
-  },
-  {
-   "id": "4df49b4aa4f1",
-   "title": "One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center",
-   "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-11T22:57:20+00:00",
-   "note": "Videos circulating online show a man wearing tactical gear lying still on the ground as people surround him Milwaukee Islamic center shooting – latest updates One person was killed",
-   "region": "OTHER"
-  },
-  {
-   "id": "27faa3e9b325",
-   "title": "冯德莱恩：欧盟各国代表同意对俄第22轮制裁方案",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747282.shtml",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-11T22:42:52+00:00",
-   "note": "当地时间12月11日，欧盟委员会主席冯德莱恩表示，欧盟成员国政府常驻欧盟代表委员会已就第22轮对俄罗斯制裁方案达成一致。欧盟外长将于14日在比利时布鲁塞尔举行的会议上对该方案进行正式表决。",
+   "published": "2026-12-12T14:17:52+00:00",
+   "note": "More than 1,600 injured after explosion rips through homes in industrial area near Belgrade Europe live – latest updates A powerful blast at a Serbian explosives factory has killed",
    "region": "EUROPE"
   }
  ],
  "coverage": {
-  "sources_ok": 20,
-  "sources_failed": 2,
-  "items": 40498,
-  "gdelt_events": 40241,
+  "sources_ok": 21,
+  "sources_failed": 1,
+  "items": 33744,
+  "gdelt_events": 33487,
   "mode": "live",
-  "data_through": "2026-12-10",
-  "clusters": 254,
-  "origins": 257,
+  "data_through": "2026-12-11",
+  "clusters": 249,
+  "origins": 252,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -685,63 +685,59 @@
   ],
   "components_covered": 58,
   "components_required": 66,
-  "components_saturated": 0,
-  "saturated_ratio": 0.0,
+  "components_saturated": 1,
+  "saturated_ratio": 0.017,
   "note": "覆盖不足时请看置信度，不要看指数"
  },
  "diagnostics": {
-  "region": "NORTH_AMERICA",
+  "region": "EAST_ASIA",
   "history_days": 90,
   "components": {
    "military": {
-    "now": 3.16,
-    "p50": 0.7,
-    "p90": 3.35,
-    "ratio": 4.49,
-    "z": 1.02
+    "now": 0.84,
+    "p50": 0.49,
+    "p90": 1.95,
+    "ratio": 1.72,
+    "z": 0.42
    },
    "physical": {
-    "now": 0.0,
-    "p50": null,
-    "p90": null,
-    "ratio": null,
-    "z": null
+    "now": 0.12,
+    "p50": -14.18,
+    "p90": -8.06,
+    "ratio": -0.01,
+    "z": 2.1
    },
    "diplomacy": {
-    "now": 2.32,
-    "p50": 0.55,
-    "p90": 2.5,
-    "ratio": 4.21,
-    "z": 1.06
+    "now": 0.72,
+    "p50": 0.18,
+    "p90": 0.8,
+    "ratio": 4.1,
+    "z": 0.74
    },
    "economy": {
-    "now": 2.33,
-    "p50": 0.6,
-    "p90": 2.49,
-    "ratio": 3.91,
-    "z": 1.06
+    "now": 0.52,
+    "p50": 0.36,
+    "p90": 1.61,
+    "ratio": 1.43,
+    "z": 0.21
    },
    "internal": {
-    "now": 1.14,
+    "now": 0.43,
     "p50": 0.35,
-    "p90": 1.2,
-    "ratio": 3.28,
-    "z": 0.87
+    "p90": 1.05,
+    "ratio": 1.24,
+    "z": 0.12
    },
    "narrative": {
-    "now": 0.04,
-    "p50": 0.06,
-    "p90": 0.11,
+    "now": 0.05,
+    "p50": 0.03,
+    "p90": 0.09,
     "ratio": null,
-    "z": -0.05
+    "z": 0.03
    }
   }
  },
  "series": [
-  {
-   "date": "2026-08-13",
-   "geti": 50.0
-  },
   {
    "date": "2026-08-14",
    "geti": 50.0
@@ -796,51 +792,51 @@
   },
   {
    "date": "2026-08-27",
-   "geti": 58.6
+   "geti": 50.0
   },
   {
    "date": "2026-08-28",
-   "geti": 57.3
+   "geti": 51.9
   },
   {
    "date": "2026-08-29",
-   "geti": 57.5
+   "geti": 54.2
   },
   {
    "date": "2026-08-30",
-   "geti": 61.6
+   "geti": 59.4
   },
   {
    "date": "2026-08-31",
-   "geti": 62.0
+   "geti": 60.7
   },
   {
    "date": "2026-09-01",
-   "geti": 55.9
+   "geti": 54.9
   },
   {
    "date": "2026-09-02",
-   "geti": 54.4
+   "geti": 53.5
   },
   {
    "date": "2026-09-03",
-   "geti": 50.8
+   "geti": 50.0
   },
   {
    "date": "2026-09-04",
-   "geti": 50.5
+   "geti": 49.9
   },
   {
    "date": "2026-09-05",
-   "geti": 52.6
+   "geti": 52.0
   },
   {
    "date": "2026-09-06",
-   "geti": 51.7
+   "geti": 51.5
   },
   {
    "date": "2026-09-07",
-   "geti": 46.9
+   "geti": 46.8
   },
   {
    "date": "2026-09-08",
@@ -848,75 +844,75 @@
   },
   {
    "date": "2026-09-09",
-   "geti": 45.8
-  },
-  {
-   "date": "2026-09-10",
-   "geti": 43.9
-  },
-  {
-   "date": "2026-09-11",
-   "geti": 42.8
-  },
-  {
-   "date": "2026-09-12",
-   "geti": 46.2
-  },
-  {
-   "date": "2026-09-13",
-   "geti": 47.9
-  },
-  {
-   "date": "2026-09-14",
-   "geti": 47.4
-  },
-  {
-   "date": "2026-09-15",
-   "geti": 46.8
-  },
-  {
-   "date": "2026-09-16",
-   "geti": 47.8
-  },
-  {
-   "date": "2026-09-17",
-   "geti": 48.8
-  },
-  {
-   "date": "2026-09-18",
    "geti": 46.0
   },
   {
+   "date": "2026-09-10",
+   "geti": 44.1
+  },
+  {
+   "date": "2026-09-11",
+   "geti": 43.1
+  },
+  {
+   "date": "2026-09-12",
+   "geti": 46.6
+  },
+  {
+   "date": "2026-09-13",
+   "geti": 48.1
+  },
+  {
+   "date": "2026-09-14",
+   "geti": 47.7
+  },
+  {
+   "date": "2026-09-15",
+   "geti": 47.0
+  },
+  {
+   "date": "2026-09-16",
+   "geti": 48.2
+  },
+  {
+   "date": "2026-09-17",
+   "geti": 49.2
+  },
+  {
+   "date": "2026-09-18",
+   "geti": 46.3
+  },
+  {
    "date": "2026-09-19",
-   "geti": 49.1
+   "geti": 49.4
   },
   {
    "date": "2026-09-20",
-   "geti": 54.7
+   "geti": 55.0
   },
   {
    "date": "2026-09-21",
-   "geti": 51.4
+   "geti": 51.8
   },
   {
    "date": "2026-09-22",
-   "geti": 49.8
+   "geti": 50.2
   },
   {
    "date": "2026-09-23",
-   "geti": 51.7
+   "geti": 52.1
   },
   {
    "date": "2026-09-24",
-   "geti": 48.7
+   "geti": 48.8
   },
   {
    "date": "2026-09-25",
-   "geti": 46.8
+   "geti": 46.9
   },
   {
    "date": "2026-09-26",
-   "geti": 51.7
+   "geti": 51.9
   },
   {
    "date": "2026-09-27",
@@ -928,19 +924,19 @@
   },
   {
    "date": "2026-09-29",
-   "geti": 46.6
+   "geti": 46.7
   },
   {
    "date": "2026-09-30",
-   "geti": 42.6
+   "geti": 42.5
   },
   {
    "date": "2026-10-01",
-   "geti": 39.0
+   "geti": 38.8
   },
   {
    "date": "2026-10-02",
-   "geti": 43.6
+   "geti": 43.5
   },
   {
    "date": "2026-10-03",
@@ -948,143 +944,143 @@
   },
   {
    "date": "2026-10-04",
-   "geti": 43.6
+   "geti": 43.7
   },
   {
    "date": "2026-10-05",
-   "geti": 48.1
+   "geti": 48.4
   },
   {
    "date": "2026-10-06",
-   "geti": 50.3
+   "geti": 50.6
   },
   {
    "date": "2026-10-07",
-   "geti": 49.0
+   "geti": 49.2
   },
   {
    "date": "2026-10-08",
-   "geti": 47.9
+   "geti": 48.1
   },
   {
    "date": "2026-10-09",
-   "geti": 51.2
+   "geti": 51.6
   },
   {
    "date": "2026-10-10",
-   "geti": 56.8
+   "geti": 57.1
   },
   {
    "date": "2026-10-11",
-   "geti": 61.5
+   "geti": 61.7
   },
   {
    "date": "2026-10-12",
-   "geti": 56.6
+   "geti": 56.8
   },
   {
    "date": "2026-10-13",
-   "geti": 56.1
+   "geti": 56.4
   },
   {
    "date": "2026-10-14",
-   "geti": 56.7
-  },
-  {
-   "date": "2026-10-15",
-   "geti": 60.5
-  },
-  {
-   "date": "2026-10-16",
-   "geti": 60.6
-  },
-  {
-   "date": "2026-10-17",
-   "geti": 60.0
-  },
-  {
-   "date": "2026-10-18",
-   "geti": 61.3
-  },
-  {
-   "date": "2026-10-19",
-   "geti": 62.1
-  },
-  {
-   "date": "2026-10-20",
-   "geti": 58.4
-  },
-  {
-   "date": "2026-10-21",
-   "geti": 54.0
-  },
-  {
-   "date": "2026-10-22",
-   "geti": 53.1
-  },
-  {
-   "date": "2026-10-23",
    "geti": 56.9
   },
   {
+   "date": "2026-10-15",
+   "geti": 60.7
+  },
+  {
+   "date": "2026-10-16",
+   "geti": 60.9
+  },
+  {
+   "date": "2026-10-17",
+   "geti": 60.4
+  },
+  {
+   "date": "2026-10-18",
+   "geti": 61.8
+  },
+  {
+   "date": "2026-10-19",
+   "geti": 62.6
+  },
+  {
+   "date": "2026-10-20",
+   "geti": 58.7
+  },
+  {
+   "date": "2026-10-21",
+   "geti": 54.3
+  },
+  {
+   "date": "2026-10-22",
+   "geti": 53.3
+  },
+  {
+   "date": "2026-10-23",
+   "geti": 57.1
+  },
+  {
    "date": "2026-10-24",
-   "geti": 60.0
+   "geti": 60.2
   },
   {
    "date": "2026-10-25",
-   "geti": 65.4
+   "geti": 65.6
   },
   {
    "date": "2026-10-26",
-   "geti": 48.0
+   "geti": 48.2
   },
   {
    "date": "2026-10-27",
-   "geti": 51.1
+   "geti": 51.3
   },
   {
    "date": "2026-10-28",
-   "geti": 51.1
+   "geti": 51.3
   },
   {
    "date": "2026-10-29",
-   "geti": 56.2
+   "geti": 56.4
   },
   {
    "date": "2026-10-30",
-   "geti": 42.1
+   "geti": 42.2
   },
   {
    "date": "2026-10-31",
-   "geti": 51.8
+   "geti": 51.9
   },
   {
    "date": "2026-11-01",
-   "geti": 39.2
+   "geti": 39.3
   },
   {
    "date": "2026-11-02",
-   "geti": 39.1
+   "geti": 39.2
   },
   {
    "date": "2026-11-03",
-   "geti": 54.0
+   "geti": 54.1
   },
   {
    "date": "2026-11-04",
-   "geti": 62.9
+   "geti": 63.0
   },
   {
    "date": "2026-11-05",
-   "geti": 66.4
+   "geti": 66.5
   },
   {
    "date": "2026-11-06",
-   "geti": 69.7
+   "geti": 69.9
   },
   {
    "date": "2026-11-07",
-   "geti": 68.2
+   "geti": 68.3
   },
   {
    "date": "2026-11-08",
@@ -1096,63 +1092,63 @@
   },
   {
    "date": "2026-11-10",
-   "geti": 73.2
+   "geti": 73.3
   },
   {
    "date": "2026-11-11",
-   "geti": 74.8
-  },
-  {
-   "date": "2026-11-12",
-   "geti": 75.2
-  },
-  {
-   "date": "2026-11-13",
-   "geti": 75.2
-  },
-  {
-   "date": "2026-11-14",
-   "geti": 75.4
-  },
-  {
-   "date": "2026-11-15",
    "geti": 74.9
   },
   {
+   "date": "2026-11-12",
+   "geti": 75.3
+  },
+  {
+   "date": "2026-11-13",
+   "geti": 75.3
+  },
+  {
+   "date": "2026-11-14",
+   "geti": 75.5
+  },
+  {
+   "date": "2026-11-15",
+   "geti": 75.1
+  },
+  {
    "date": "2026-11-16",
-   "geti": 74.0
+   "geti": 74.2
   },
   {
    "date": "2026-11-17",
-   "geti": 76.0
+   "geti": 76.2
   },
   {
    "date": "2026-11-18",
-   "geti": 76.3
+   "geti": 76.5
   },
   {
    "date": "2026-11-19",
-   "geti": 76.5
+   "geti": 76.7
   },
   {
    "date": "2026-11-20",
-   "geti": 76.5
+   "geti": 76.7
   },
   {
    "date": "2026-11-21",
-   "geti": 76.0
+   "geti": 76.2
   },
   {
    "date": "2026-11-22",
-   "geti": 72.7
+   "geti": 72.9
   },
   {
    "date": "2026-11-23",
-   "geti": 68.1
+   "geti": 68.3
   },
   {
    "date": "2026-11-24",
-   "geti": 66.2
+   "geti": 66.3
   },
   {
    "date": "2026-11-25",
@@ -1180,15 +1176,15 @@
   },
   {
    "date": "2026-12-01",
-   "geti": 66.7
+   "geti": 66.8
   },
   {
    "date": "2026-12-02",
-   "geti": 69.4
+   "geti": 69.6
   },
   {
    "date": "2026-12-03",
-   "geti": 69.2
+   "geti": 69.3
   },
   {
    "date": "2026-12-04",
@@ -1196,11 +1192,11 @@
   },
   {
    "date": "2026-12-05",
-   "geti": 65.1
+   "geti": 65.2
   },
   {
    "date": "2026-12-06",
-   "geti": 61.2
+   "geti": 61.3
   },
   {
    "date": "2026-12-07",
@@ -1217,86 +1213,30 @@
   {
    "date": "2026-12-10",
    "geti": 56.9
+  },
+  {
+   "date": "2026-12-11",
+   "geti": 58.3
   }
  ],
  "policy": {
-  "items": [
-   {
-    "type": "control",
-    "country": "",
-    "source": "guardian",
-    "score": 0.3,
-    "signed": 0.3,
-    "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-    "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-    "origins": 1,
-    "when": "2026-12-11"
-   }
-  ],
+  "items": [],
   "notable": [
    {
     "kind": "judicial",
-    "title": "中国官方连打“虎”：王晓东被“双开”、朱昌杰被开除党籍",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747258.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
-    "when": "2026-12-11"
-   },
-   {
-    "kind": "judicial",
-    "title": "Author Salman Rushdie’s attacker gets 10 extra years prison time",
-    "url": "https://www.france24.com/en/video/20261211-author-salman-rushdie-s-attacker-gets-10-extra-years-prison-time",
-    "country": "IR",
-    "source": "france24",
-    "when": "2026-12-11"
-   },
-   {
-    "kind": "judicial",
-    "title": "中国公安部派工作组赴柬埔寨与柬警方实地踏勘13个电诈园区",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747183.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
-    "when": "2026-12-11"
-   },
-   {
-    "kind": "judicial",
-    "title": "内蒙古自治区乌兰察布市人大常委会党组成员付海青接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747144.shtml",
+    "title": "江西省委原常委、宣传部原部长卢小青接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747472.shtml",
     "country": "",
     "source": "chinanews_cn",
-    "when": "2026-12-11"
-   },
-   {
-    "kind": "judicial",
-    "title": "西成铁路客运专线陕西有限责任公司原董事长晋志毅接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747025.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
-    "when": "2026-12-11"
-   },
-   {
-    "kind": "judicial",
-    "title": "广发银行杭州分行原党委书记、行长毛锦被“双开”",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746982.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
-    "when": "2026-12-11"
-   },
-   {
-    "kind": "judicial",
-    "title": "Hong Kong’s ICAC arrests 14 over defective pillars at Tung Chung West MTR station",
-    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377690/hong-kongs-icac-arrests-14-over-defective-pillars-tung-chung-west-mtr-station",
-    "country": "HK",
-    "source": "scmp",
-    "when": "2026-12-11"
+    "when": "2026-12-12"
    }
   ],
-  "notable_total": 7,
+  "notable_total": 1,
   "counts": {
    "extractive": 0,
-   "control": 1,
+   "control": 0,
    "redistributive": 0,
-   "notable": 7
+   "notable": 1
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -1358,31 +1298,31 @@
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 108,
+    "items": 107,
     "error": ""
    },
    {
     "source": "fred:DCOILWTICO",
     "ok": true,
-    "items": 104,
+    "items": 103,
     "error": ""
    },
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 108,
+    "items": 107,
     "error": ""
    },
    {
     "source": "fred:DTWEXBGS",
     "ok": true,
-    "items": 100,
+    "items": 99,
     "error": ""
    },
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 104,
+    "items": 103,
     "error": ""
    }
   ],
@@ -2208,27 +2148,27 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 46.2,
-  "z": -0.12,
+  "index": 45.9,
+  "z": -0.13,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 8.3,
-    "carry": 8.95,
-    "z": -0.1,
-    "score": 47.0,
+    "value": 8.45,
+    "carry": 8.9,
+    "z": -0.12,
+    "score": 46.3,
     "available": true
    },
    {
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 10.0,
-    "carry": 14.3,
-    "z": 0.0,
-    "score": 50.0,
+    "value": 11.0,
+    "carry": 13.98,
+    "z": -0.09,
+    "score": 47.3,
     "available": true
    },
    {
@@ -2236,9 +2176,9 @@
     "label": "灾害事件",
     "weight": 0.2,
     "value": 2.0,
-    "carry": 1.82,
-    "z": -0.36,
-    "score": 39.0,
+    "carry": 1.84,
+    "z": -0.32,
+    "score": 40.0,
     "available": true
    },
    {
@@ -2255,83 +2195,83 @@
     "key": "space_weather",
     "label": "地磁扰动",
     "weight": 0.1,
-    "value": 2.33,
-    "carry": 2.62,
-    "z": -0.15,
-    "score": 45.4,
+    "value": 3.0,
+    "carry": 2.66,
+    "z": -0.07,
+    "score": 47.7,
     "available": true
    }
   ],
-  "history_days": 38,
+  "history_days": 39,
   "components_ok": 5,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 14,
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "ongoing": true
   },
   "evidence": {
    "quake": [
     {
-     "t": "Pulau Pulau Tanimbar, Indonesia",
+     "t": "8 km NNW of Minto, Alaska",
+     "v": 5.2,
+     "ts": "2026-12-11T05:00+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"
+    },
+    {
+     "t": "238 km W of Adak, Alaska",
      "v": 5.1,
-     "ts": "2026-12-10T16:22+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhj"
+     "ts": "2026-12-11T13:20+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg"
     },
     {
-     "t": "121 km WNW of Hihifo, Tonga",
-     "v": 5.1,
-     "ts": "2026-12-10T02:07+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhe5"
+     "t": "104 km E of Tomioka, Japan",
+     "v": 5.0,
+     "ts": "2026-12-11T15:53+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ly"
     },
     {
-     "t": "110 km E of Gualaquiza, Ecuador",
+     "t": "77 km ENE of Mutsu, Japan",
+     "v": 5.0,
+     "ts": "2026-12-11T12:58+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld"
+    },
+    {
+     "t": "81 km S of Panguna, Papua New Guinea",
+     "v": 5.0,
+     "ts": "2026-12-11T02:17+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ic"
+    },
+    {
+     "t": "120 km SSE of Sarangani, Philippines",
      "v": 4.9,
-     "ts": "2026-12-10T13:16+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgr"
+     "ts": "2026-12-11T16:24+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4"
     },
     {
-     "t": "269 km ESE of Attu Station, Alaska",
-     "v": 4.9,
-     "ts": "2026-12-10T07:39+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhf7"
+     "t": "53 km E of Onagawa Chō, Japan",
+     "v": 4.8,
+     "ts": "2026-12-11T07:40+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k4"
     },
     {
-     "t": "227 km NW of Port-Olry, Vanuatu",
-     "v": 4.9,
-     "ts": "2026-12-10T05:09+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhet"
+     "t": "16 km ESE of Shi Yomi, India",
+     "v": 4.8,
+     "ts": "2026-12-11T05:46+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je"
     },
     {
-     "t": "296 km S of Aqqan, China",
+     "t": "145 km S of Isangel, Vanuatu",
      "v": 4.7,
-     "ts": "2026-12-10T18:01+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhj2"
+     "ts": "2026-12-11T19:02+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5p8"
     },
     {
-     "t": "44 km WNW of San Antonio de los Cobres, Argentina",
-     "v": 4.7,
-     "ts": "2026-12-10T16:56+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhs"
-    },
-    {
-     "t": "19 km ENE of Caraballeda, Venezuela",
+     "t": "south of the Fiji Islands",
      "v": 4.6,
-     "ts": "2026-12-10T21:21+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr"
-    },
-    {
-     "t": "289 km ESE of Levuka, Fiji",
-     "v": 4.5,
-     "ts": "2026-12-10T11:04+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgd"
-    },
-    {
-     "t": "12 km SE of Kíssamos, Greece",
-     "v": 4.5,
-     "ts": "2026-12-10T00:17+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdn"
+     "ts": "2026-12-11T03:11+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5im"
     }
    ],
    "eonet": [
@@ -2348,20 +2288,57 @@
      "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968"
     }
    ],
-   "gdacs": [],
+   "gdacs": [
+    {
+     "t": "Green notification for tropical cyclone YANI-26. Population affected by Category",
+     "v": "green",
+     "ts": "2026-12-11 20:21",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001356"
+    },
+    {
+     "t": "Green forest fire notification in Botswana",
+     "v": "green",
+     "ts": "2026-12-11 16:01",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034346"
+    },
+    {
+     "t": "Green forest fire notification in Benin",
+     "v": "green",
+     "ts": "2026-12-11 16:03",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034347"
+    },
+    {
+     "t": "Green forest fire notification in Ethiopia, South Sudan",
+     "v": "green",
+     "ts": "2026-12-11 10:11",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034369"
+    },
+    {
+     "t": "Green forest fire notification in Côte d'Ivoire",
+     "v": "green",
+     "ts": "2026-12-11 16:10",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034396"
+    },
+    {
+     "t": "Green forest fire notification in India",
+     "v": "green",
+     "ts": "2026-12-11 12:33",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034399"
+    }
+   ],
    "kp": [
     {
-     "t": "Kp 2.33 峰值（当日 8 个时段）",
-     "v": 2.33,
-     "ts": "2026-12-10",
+     "t": "Kp 3.0 峰值（当日 8 个时段）",
+     "v": 3.0,
+     "ts": "2026-12-11",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
     }
    ]
   }
  },
  "epidemic": {
-  "index": 48.9,
-  "z": -0.03,
+  "index": 46.6,
+  "z": -0.11,
   "components": [
    {
     "key": "who_don",
@@ -2369,58 +2346,51 @@
     "weight": 0.4,
     "value": 0.0,
     "carry": 0.0,
-    "z": -0.04,
-    "score": 48.9,
+    "z": -0.03,
+    "score": 49.0,
     "available": true
    },
    {
     "key": "policy",
     "label": "政策信号",
     "weight": 0.3,
-    "value": 1.0,
-    "carry": 0.26,
-    "z": -0.26,
-    "score": 42.0,
+    "value": 0.0,
+    "carry": 0.23,
+    "z": -0.29,
+    "score": 41.0,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.39,
-    "carry": 0.98,
-    "z": 0.19,
-    "score": 55.9,
+    "value": 0.0,
+    "carry": 0.88,
+    "z": -0.03,
+    "score": 49.2,
     "available": true
    }
   ],
-  "history_days": 38,
+  "history_days": 39,
   "components_ok": 3,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 13,
+   "active_days": 12,
    "last_seen": "2026-12-10",
    "ongoing": true
   },
   "evidence": {
-   "who": [
-    {
-     "t": "Maryland declares state of emergency as cyber-attacks affect government websites",
-     "v": "政策",
-     "ts": "",
-     "u": ""
-    }
-   ]
+   "who": []
   }
  },
  "doom": {
-  "index": 54.8,
-  "z": 0.11,
+  "index": 55.6,
+  "z": 0.14,
   "parts": {
-   "military": 0.17,
-   "hazard": -0.09,
-   "epidemic": -0.03
+   "military": 0.2,
+   "hazard": -0.1,
+   "epidemic": -0.08
   },
   "resonance": 0,
   "partial": false,
@@ -2440,14 +2410,14 @@
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 141,
-   "items": 40241,
+   "files": 144,
+   "items": 33487,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 27,
+   "items": 32,
    "error": "",
    "undated": 0
   },
@@ -2461,14 +2431,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 42,
+   "items": 36,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 12,
+   "items": 10,
    "error": "",
    "undated": 0
   },
@@ -2495,9 +2465,9 @@
   },
   {
    "source": "un_news_zh",
-   "ok": false,
-   "items": 0,
-   "error": "解析到 0 条（可能改版）",
+   "ok": true,
+   "items": 7,
+   "error": "",
    "undated": 0
   },
   {
@@ -2517,38 +2487,38 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 17,
+   "items": 13,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 108,
+   "items": 107,
    "error": ""
   },
   {
    "source": "fred:DCOILWTICO",
    "ok": true,
-   "items": 104,
+   "items": 103,
    "error": ""
   },
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 108,
+   "items": 107,
    "error": ""
   },
   {
    "source": "fred:DTWEXBGS",
    "ok": true,
-   "items": 100,
+   "items": 99,
    "error": ""
   },
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 104,
+   "items": 103,
    "error": ""
   },
   {
@@ -2584,7 +2554,7 @@
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 10,
+   "items": 11,
    "error": ""
   },
   {
@@ -2596,7 +2566,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 0,
+   "items": 6,
    "error": ""
   },
   {
@@ -2614,7 +2584,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 9985,
+   "items": 10905,
    "error": ""
   },
   {
