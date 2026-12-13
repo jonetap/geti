@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-13T05:57:31+00:00",
+ "generated_at": "2026-12-13T21:29:38+00:00",
  "date": "2026-12-12",
  "geti": 56.3,
  "delta_z": 0.06,
@@ -245,21 +245,201 @@
  ],
  "events": [
   {
-   "id": "8def6b8432e6",
-   "title": "Gaza baby saved from womb of mother killed in Israeli strike",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike",
-   "component": "military",
+   "id": "93d287a095a5",
+   "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+   "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+   "component": "narrative",
    "severity": 5,
-   "confidence": 0.8,
+   "confidence": 0.9,
    "origins": 3,
    "sources": [
-    "scmp",
+    "guardian",
     "france24",
+    "scmp"
+   ],
+   "published": "2026-12-13T15:59:39+00:00",
+   "note": "Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700 Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s ou",
+   "region": "OTHER"
+  },
+  {
+   "id": "da7b0b67d476",
+   "title": "Bondi anniversary latest updates: governor general says lifesavers showed ‘what courage looks like’ as hundreds gather on beach to commemorate attack",
+   "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-13T21:12:03+00:00",
+   "note": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks lik",
+   "region": "OTHER"
+  },
+  {
+   "id": "b38df4460f5e",
+   "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
     "bbc"
    ],
-   "published": "2026-12-12T22:20:25+00:00",
-   "note": "Doctors in Gaza said they had managed to rescue a baby from the womb of his deceased mother on Saturday, shortly after she and her husband were killed in an Israeli strike. The hus",
+   "published": "2026-12-13T20:59:41+00:00",
+   "note": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+   "region": "OTHER"
+  },
+  {
+   "id": "f9b4240b0606",
+   "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+   "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+   "component": "diplomacy",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-13T20:00:12+00:00",
+   "note": "UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "6c8166b567ba",
+   "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+   "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-13T19:22:18+00:00",
+   "note": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+   "region": "OTHER"
+  },
+  {
+   "id": "bffae7d495dd",
+   "title": "Woman killed by off-duty US border patrol officer was a paraeducator and mother",
+   "url": "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-13T19:17:55+00:00",
+   "note": "Olivia Kim Quinn remembered as ‘valued member’ of San Francisco schools after reported road-rage shooting by off-duty agent The woman fatally shot by an off-duty Customs and Border",
+   "region": "OTHER"
+  },
+  {
+   "id": "14b22bc6458b",
+   "title": "Silence after the disaster: Looking for clues",
+   "url": "https://www.france24.com/en/tv-shows/spotlight/20261213-silence-after-the-disaster-looking-for-clues",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-13T19:16:49+00:00",
+   "note": "Details cannot be disclosed. The response of Serbia's interim president when asked whether security services were warned of any threat before the blast at an explosive munitions fa",
+   "region": "OTHER"
+  },
+  {
+   "id": "f277b2cbd6a5",
+   "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
+   "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-13T17:15:15+00:00",
+   "note": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion Death toll from factory blast rises to 13 – latest updates Serbi",
+   "region": "OTHER"
+  },
+  {
+   "id": "3f4c62e227b3",
+   "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-13T16:07:42+00:00",
+   "note": "Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'.",
    "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "055b08afafe1",
+   "title": "Should Israel be suspended from international basketball?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/should-israel-be-suspended-from-international-basketball?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-13T16:02:18+00:00",
+   "note": "Palestinian basketball player Musa Khaled Musa has become the 1,023rd athlete killed by Israel since October 2023.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "fb939ea165fd",
+   "title": "Six Colombian soldiers killed in attack near Venezuelan border",
+   "url": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-13T16:00:03+00:00",
+   "note": "President Abelardo de la Espriella has pledged to pursue those responsible as violence by armed groups escalates.",
+   "region": "LATAM"
+  },
+  {
+   "id": "8069a66624f5",
+   "title": "Attack on streets of Austrian capital leaves 4 injured",
+   "url": "https://www.scmp.com/news/world/europe/article/3377909/attack-streets-austrian-capital-leaves-4-injured",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-13T15:52:11+00:00",
+   "note": "Seven people, including a police officer, were injured in an attack on the streets of Vienna this weekend, police in the Austrian capital reported on Sunday, raising the number fro",
+   "region": "OTHER"
+  },
+  {
+   "id": "59c9e85caaaa",
+   "title": "塞军工厂爆炸已致11死 20余名中方伤者无生命危险",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747822.shtml",
+   "component": "diplomacy",
+   "severity": 5,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-13T07:31:47+00:00",
+   "note": "中新社北京12月13日电 贝尔格莱德消息：塞尔维亚看守政府总理马楚特12日通报称，该国军工厂爆炸事故已造成11人死亡、1772人就医。该国13日至15日举行全国哀悼。中国驻塞尔维亚大使馆通报称，20余名中企员工受事故波及受伤，均无生命危险。",
+   "region": "EAST_ASIA"
   },
   {
    "id": "b356cd8f890e",
@@ -267,7 +447,7 @@
    "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747683.shtml",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -282,103 +462,13 @@
    "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747663.shtml",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
    ],
    "published": "2026-12-13T00:52:49+00:00",
    "note": "军工厂爆炸致11死1772伤，爆炸时天空腾起巨大蘑菇云，20余名中方员工受伤，塞尔维亚宣布全国哀悼三天，两地进入紧急状态，最新情况汇总",
-   "region": "OTHER"
-  },
-  {
-   "id": "5d9d49d90669",
-   "title": "Worker dies, another injured after 5-metre fall at Hong Kong construction site",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3377862/rescue-under-way-two-hong-kong-construction-workers-after-5-metre-fall",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-13T03:05:04+00:00",
-   "note": "A worker was killed and another injured after they fell about five metres into a pit at a construction site in Sham Shui Po on Sunday morning. The two men were reportedly installin",
-   "region": "OTHER"
-  },
-  {
-   "id": "a7eabe9718ec",
-   "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
-   "url": "https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-13T01:39:28+00:00",
-   "note": "Serbia on Sunday began three days of national mourning for the victims of a massive blast at an explosives factory near Belgrade that killed 11 people and injured nearly 1,800. A p",
-   "region": "OTHER"
-  },
-  {
-   "id": "bce83b2845a2",
-   "title": "Huge blast at Serbian explosives factory kills at least 11 people",
-   "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-13T01:18:17+00:00",
-   "note": "More than 1,700 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injur",
-   "region": "OTHER"
-  },
-  {
-   "id": "a4e2517985f1",
-   "title": "Global rallies honour Chinese chef Jacky Liang killed in New York subway attack",
-   "url": "https://www.scmp.com/news/us/article/3377856/global-rallies-honour-chinese-chef-jacky-liang-killed-new-york-subway-attack",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-13T00:54:36+00:00",
-   "note": "Thousands of people rallied worldwide on Saturday, chanting, singing and waving signs following the late-night murder of Chinese chef Jacky Liang Jiecai, age 42, in the New York Ci",
-   "region": "OTHER"
-  },
-  {
-   "id": "ee51b28d175a",
-   "title": "Brother of security guard killed at Milwaukee mosque: ‘That was my baby’",
-   "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-13T00:16:43+00:00",
-   "note": "Ismael, whose last name was not given, says volunteer David Alston ‘was the best version of me’ On Friday morning, hours before a 19-year-old garbed in Nazi regalia sprayed gunfire",
-   "region": "OTHER"
-  },
-  {
-   "id": "6c8166b567ba",
-   "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-   "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-13T00:13:23+00:00",
-   "note": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
    "region": "OTHER"
   },
   {
@@ -397,226 +487,87 @@
    "region": "EAST_ASIA"
   },
   {
-   "id": "602f6d95ec55",
-   "title": "外媒：塞尔维亚爆炸事故已致7人死亡 1300人受伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747567.shtml",
-   "component": "narrative",
+   "id": "9b6be43990f4",
+   "title": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
+   "url": "https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids",
+   "component": "military",
    "severity": 5,
-   "confidence": 0.38,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "chinanews",
-    "chinanews"
+    "guardian"
    ],
-   "published": "2026-12-12T12:44:20+00:00",
-   "note": "中新网12月12日电 据法新社报道，据最新初步统计，当地时间12日凌晨在塞尔维亚首都贝尔格莱德郊区发生的军工厂爆炸事故已造成7人死亡，另有1300人受伤。",
-   "region": "OTHER"
+   "published": "2026-12-13T12:47:24+00:00",
+   "note": "Pictures that could help establish whether shootings were carried out in cold blood were never sent for forensic examination Images in this story show the aftermath of an SAS raid ",
+   "region": "SOUTH_ASIA"
   },
   {
-   "id": "09a127a994b8",
-   "title": "塞尔维亚一军工厂爆炸“几乎被夷为平地” 已确认一名消防员殉职、700余人受伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747479.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-12T09:54:42+00:00",
-   "note": "中新网北京12月12日电 据塞尔维亚广播电视台报道，12月12日凌晨，塞尔维亚首都贝尔格莱德西南约20公里处的巴里奇地区一家军工厂发生剧烈爆炸，已造成700多人受伤，当地居民已被疏散。",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "1626f1ec8db0",
-   "title": "外媒：塞尔维亚首都郊区爆炸致约700人受伤 部分人员死亡",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747451.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-12T08:25:14+00:00",
-   "note": "中新网12月12日电 据法新社援引救援人士的话报道，当地时间12日凌晨，塞尔维亚首都贝尔格莱德西南郊区巴里奇地区发生爆炸，已造成约700人受伤，部分人员死亡。",
-   "region": "OTHER"
-  },
-  {
-   "id": "d4effea27021",
-   "title": "塞尔维亚一军工企业发生爆炸 至少600人受伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747445.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-12T08:04:14+00:00",
-   "note": "当地时间12月12日，塞尔维亚看守政府卫生部通报称，首都贝尔格莱德西南郊区的巴里奇地区发生爆炸事件后，已有600多名伤者在各医疗中心接受了救治。",
-   "region": "OTHER"
-  },
-  {
-   "id": "5e56c1b16f17",
-   "title": "Belgrade rallies to help victims of deadly factory explosions",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss",
+   "id": "65c3c1b51122",
+   "title": "2024 pagers explosives victims turn to theatre",
+   "url": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "france24"
    ],
-   "published": "2026-12-12T21:38:38+00:00",
-   "note": "Residents across Belgrade are donating blood and organising emergency supplies after a series of explosions.",
-   "region": "OTHER"
+   "published": "2026-12-13T12:32:32+00:00",
+   "note": "Survivors of Israel’s 2024 pager attacks targeting Hezbollah are sharing their stories on a theatre stage in Beirut. The play, titled Regardless, blends drama with dark comedy and ",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "39001eab148f",
-   "title": "Nicaragua President Ortega in hospital, amid reports of health crisis",
-   "url": "https://www.scmp.com/news/world/americas/article/3377854/nicaragua-president-ortega-hospital-amid-reports-health-crisis",
+   "id": "6e557e147591",
+   "title": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory",
+   "url": "https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory",
    "component": "internal",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-12T20:47:54+00:00",
-   "note": "Nicaragua’s President Daniel Ortega was in hospital in a serious health condition on Friday, according to reports from two independent Nicaraguan media outlets operating in exile. ",
-   "region": "OTHER"
-  },
-  {
-   "id": "05da823c74b4",
-   "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
-   "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
     "france24"
    ],
-   "published": "2026-12-12T20:45:50+00:00",
-   "note": "US President Donald Trump insisted on Saturday that his Russian counterpart Vladimir Putin would “stop” the escalation of the Ukraine war, a day after Russian strikes on civilian b",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "5b3ae533bab8",
-   "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-   "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-12T19:36:43+00:00",
-   "note": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
-   "region": "OTHER"
-  },
-  {
-   "id": "1ee61426a1bb",
-   "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
-   "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-12T17:59:59+00:00",
-   "note": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia In pictures: scenes of devastation after the blasts ‘We lost everything’: s",
-   "region": "OTHER"
-  },
-  {
-   "id": "ce132debd74e",
-   "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-   "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-12T17:59:21+00:00",
-   "note": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
-   "region": "OTHER"
-  },
-  {
-   "id": "63107831c44e",
-   "title": "Serbia: Massive blasts at explosives factory, hundreds wounded",
-   "url": "https://www.france24.com/en/serbia-massive-blasts-at-explosives-factory-hundreds-wounded",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24",
-    "france24"
-   ],
-   "published": "2026-12-12T17:39:10+00:00",
-   "note": "A state of emergency has been declared after a major explosion at an explosives factory near the town of Baric, in Serbia, on Saturday. The death toll currently stands at 11, inclu",
-   "region": "OTHER"
-  },
-  {
-   "id": "fc34c5d1d570",
-   "title": "Court denies request of Boston Marathon bomber to retroactively remove two jurors from case",
-   "url": "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-12T17:09:59+00:00",
-   "note": "Defense claimed potential bias of jurors, which could have led to death sentence being overturned A federal court has denied a request by the Boston Marathon bombing ’s surviving p",
-   "region": "OTHER"
-  },
-  {
-   "id": "d97f342830e9",
-   "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
-   "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-12T16:35:24+00:00",
-   "note": "Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, d",
+   "published": "2026-12-13T11:15:34+00:00",
+   "note": "From Hezbollah supporters blocking major roads in and around Beirut to heavy rains and floods in Ecuador, the Israeli parliament voting on a new government and a blast in Serbia th",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "003967ef1d54",
-   "title": "Several killed in Serbia explosions",
-   "url": "https://www.france24.com/en/video/20261212-several-killed-in-serbia-explosions",
+   "id": "d7147729df3b",
+   "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+   "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "france24"
+    "bbc"
    ],
-   "published": "2026-12-12T15:28:31+00:00",
-   "note": "A state of emergency has been declared after a major explosion at an explosives factory near the town of Baric, in Serbia, on Saturday. The death toll currently stands at 11, inclu",
+   "published": "2026-12-13T10:38:08+00:00",
+   "note": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
    "region": "OTHER"
-  }
- ],
- "breaking": [
+  },
+  {
+   "id": "58f500c70e95",
+   "title": "HAYI terror group, active in Europe, believed to be linked to Iran",
+   "url": "https://www.dw.com/en/hayi-terror-group-active-in-europe-believed-to-be-linked-to-iran/a-80205339?maca=en-rss-en-world-4025-rdf",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-13T07:24:00+00:00",
+   "note": "Harakat Ashab al-Yamin al-Islamiya, or HAYI, has been linked to acts of arson, bomb plots and knifings in Europe since February. Experts believe the group has ties to the Iranian r",
+   "region": "MIDDLE_EAST"
+  },
   {
    "id": "5d9d49d90669",
    "title": "Worker dies, another injured after 5-metre fall at Hong Kong construction site",
    "url": "https://www.scmp.com/news/hong-kong/society/article/3377862/rescue-under-way-two-hong-kong-construction-workers-after-5-metre-fall",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -626,39 +577,41 @@
    "region": "OTHER"
   },
   {
-   "id": "b356cd8f890e",
-   "title": "塞尔维亚全国哀悼三天 军工厂爆炸事故已致11死1772伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747683.shtml",
+   "id": "a4e2517985f1",
+   "title": "Global rallies honour Chinese chef Jacky Liang killed in New York subway attack",
+   "url": "https://www.scmp.com/news/us/article/3377856/global-rallies-honour-chinese-chef-jacky-liang-killed-new-york-subway-attack",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "scmp"
    ],
-   "published": "2026-12-13T01:59:11+00:00",
-   "note": "中新网12月13日电 综合外媒报道，塞尔维亚看守政府总理马楚特12日表示，当天凌晨在塞首都贝尔格莱德郊区发生的军工厂爆炸事故已造成11人死亡、1772人就医。",
+   "published": "2026-12-13T00:54:36+00:00",
+   "note": "Thousands of people rallied worldwide on Saturday, chanting, singing and waving signs following the late-night murder of Chinese chef Jacky Liang Jiecai, age 42, in the New York Ci",
    "region": "OTHER"
   },
   {
-   "id": "a7eabe9718ec",
-   "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
-   "url": "https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
+   "id": "493d91aa6d9d",
+   "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+   "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "france24"
+    "bbc"
    ],
-   "published": "2026-12-13T01:39:28+00:00",
-   "note": "Serbia on Sunday began three days of national mourning for the victims of a massive blast at an explosives factory near Belgrade that killed 11 people and injured nearly 1,800. A p",
+   "published": "2026-12-13T00:02:27+00:00",
+   "note": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
    "region": "OTHER"
-  },
+  }
+ ],
+ "breaking": [
   {
-   "id": "bce83b2845a2",
-   "title": "Huge blast at Serbian explosives factory kills at least 11 people",
-   "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+   "id": "da7b0b67d476",
+   "title": "Bondi anniversary latest updates: governor general says lifesavers showed ‘what courage looks like’ as hundreds gather on beach to commemorate attack",
+   "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -666,20 +619,65 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-13T01:18:17+00:00",
-   "note": "More than 1,700 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injur",
+   "published": "2026-12-13T21:12:03+00:00",
+   "note": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks lik",
+   "region": "OTHER"
+  },
+  {
+   "id": "b38df4460f5e",
+   "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-13T20:59:41+00:00",
+   "note": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+   "region": "OTHER"
+  },
+  {
+   "id": "f9b4240b0606",
+   "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+   "url": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+   "component": "diplomacy",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-13T20:00:12+00:00",
+   "note": "UK prime minister says he wants to ‘stay in the room’ and call for a ceasefire when Russian leader joins by video link Andy Burnham has said he will face down Vladimir Putin at his",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "6c8166b567ba",
+   "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+   "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-13T19:22:18+00:00",
+   "note": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
    "region": "OTHER"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 26447,
-  "gdelt_events": 26199,
+  "items": 22245,
+  "gdelt_events": 22022,
   "mode": "live",
   "data_through": "2026-12-12",
-  "clusters": 240,
-  "origins": 244,
+  "clusters": 214,
+  "origins": 216,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -2163,8 +2161,8 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 52.1,
-  "z": 0.07,
+  "index": 45.9,
+  "z": -0.13,
   "components": [
    {
     "key": "quake_energy",
@@ -2190,10 +2188,10 @@
     "key": "storm_events",
     "label": "灾害事件",
     "weight": 0.2,
-    "value": 6.0,
-    "carry": 2.23,
-    "z": 0.46,
-    "score": 64.1,
+    "value": 1.0,
+    "carry": 1.73,
+    "z": -0.52,
+    "score": 34.3,
     "available": true
    },
    {
@@ -2291,40 +2289,10 @@
    ],
    "eonet": [
     {
-     "t": "Iceberg A76C",
-     "v": "sea and lake ice",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359"
-    },
-    {
-     "t": "Iceberg D32",
-     "v": "sea and lake ice",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288"
-    },
-    {
-     "t": "Iceberg A85",
-     "v": "sea and lake ice",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_12716"
-    },
-    {
-     "t": "Iceberg B52",
-     "v": "sea and lake ice",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_25268"
-    },
-    {
      "t": "Tropical Cyclone Bertrand",
      "v": "severe storms",
      "ts": "",
      "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869"
-    },
-    {
-     "t": "Tropical Cyclone Kaani",
-     "v": "severe storms",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968"
     }
    ],
    "gdacs": [
@@ -2335,25 +2303,13 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034427"
     },
     {
-     "t": "Green forest fire notification in South Sudan, Ethiopia",
-     "v": "green",
-     "ts": "2026-12-12 12:11",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034401"
-    },
-    {
      "t": "Green forest fire notification in Nigeria",
      "v": "green",
      "ts": "2026-12-12 17:23",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034348"
     },
     {
-     "t": "Green forest fire notification in Togo",
-     "v": "green",
-     "ts": "2026-12-12 16:26",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034359"
-    },
-    {
-     "t": "Green forest fire notification in Togo",
+     "t": "Green forest fire notification in Togo, Ghana",
      "v": "green",
      "ts": "2026-12-12 16:26",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034403"
@@ -2382,8 +2338,8 @@
   }
  },
  "epidemic": {
-  "index": 45.0,
-  "z": -0.16,
+  "index": 46.0,
+  "z": -0.13,
   "components": [
    {
     "key": "who_don",
@@ -2409,10 +2365,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.4,
-    "carry": 0.83,
-    "z": -0.11,
-    "score": 46.4,
+    "value": 0.9,
+    "carry": 0.88,
+    "z": -0.01,
+    "score": 49.6,
     "available": true
    }
   ],
@@ -2430,12 +2386,12 @@
   }
  },
  "doom": {
-  "index": 54.7,
-  "z": 0.11,
+  "index": 54.0,
+  "z": 0.1,
   "parts": {
    "military": 0.15,
-   "hazard": 0.05,
-   "epidemic": -0.12
+   "hazard": -0.1,
+   "epidemic": -0.1
   },
   "resonance": 0,
   "partial": false,
@@ -2456,13 +2412,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 26199,
+   "items": 22022,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 28,
+   "items": 24,
    "error": "",
    "undated": 0
   },
@@ -2476,14 +2432,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 31,
+   "items": 25,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 11,
+   "items": 9,
    "error": "",
    "undated": 0
   },
@@ -2511,7 +2467,7 @@
   {
    "source": "un_news_zh",
    "ok": true,
-   "items": 8,
+   "items": 1,
    "error": "",
    "undated": 0
   },
@@ -2532,7 +2488,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 11,
+   "items": 5,
    "error": "",
    "undated": 0
   },
@@ -2605,13 +2561,13 @@
   {
    "source": "nasa:eonet",
    "ok": true,
-   "items": 6,
+   "items": 1,
    "error": ""
   },
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 7,
+   "items": 5,
    "error": ""
   },
   {
@@ -2629,7 +2585,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 5201,
+   "items": 10814,
    "error": ""
   },
   {
