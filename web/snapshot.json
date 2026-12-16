@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-16T05:55:37+00:00",
+ "generated_at": "2026-12-16T17:11:48+00:00",
  "date": "2026-12-15",
  "geti": 60.4,
  "delta_z": 0.13,
@@ -245,12 +245,222 @@
  ],
  "events": [
   {
+   "id": "71b117d4bb03",
+   "title": "2 killed after Israeli artillery shell inadvertently hits UN facility in Syria",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-16T16:47:45+00:00",
+   "note": "Israeli artillery fire in southern Syria inadvertently struck a United Nations facility on Wednesday, the military said in a statement, adding that it had deployed soldiers to the ",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "85a5d93a7d6e",
+   "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-16T16:46:13+00:00",
+   "note": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "76e34a0f8c98",
+   "title": "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
+   "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-16T16:24:39+00:00",
+   "note": "Two UN peacekeepers from Nepal died on Wednesday after an Israeli military strike struck a UN post in southern Syria. Israel expressed regret over the incident, which it said happe",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "c7ee9efe8384",
+   "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-16T16:20:50+00:00",
+   "note": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "21a38acc4169",
+   "title": "Wolves in France: Howl about that? France's love-hate relationship with the wolf",
+   "url": "https://www.france24.com/en/tv-shows/entre-nous/20261216-wolves-in-france-howl-about-that-france-s-love-hate-relationship-with-the-wolf",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-16T15:48:30+00:00",
+   "note": "We take a look at France's complex relationship to wolves, from the buzz over an animated wolf in a much-loved advert, to historic folklore, to the very real problems faced by farm",
+   "region": "EUROPE"
+  },
+  {
+   "id": "74b0de527821",
+   "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
+   "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+   "component": "diplomacy",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-16T15:43:40+00:00",
+   "note": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that brea",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "e6d6af227976",
+   "title": "Israeli fire hits UN post in Syria, UN sources say two killed",
+   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-16T14:53:16+00:00",
+   "note": "Israeli military says an artillery shell “inadvertently” struck the UN facility in southern Syria.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "f5cf28e1f37a",
+   "title": "Death toll in India coal mine blast rises to 18 as hopes of survivors fade",
+   "url": "https://www.france24.com/en/video/20261216-death-toll-in-india-coal-mine-blast-rises-to-18-as-hopes-of-survivors-fade",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-16T14:11:05+00:00",
+   "note": "The death toll from an explosion at an Indian coal mine that trapped 50 miners underground rose to 18 on Wednesday and the chances of finding survivors were bleak, with one senior ",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "044a08c9ec15",
+   "title": "Money and missiles on agenda as Zelensky heads to Paris",
+   "url": "https://www.france24.com/en/video/20261216-money-and-missiles-on-agenda-as-zelensky-heads-to-paris",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-16T14:03:36+00:00",
+   "note": "Ukrainian President Volodymyr Zelensky is set to discuss a Europe-backed air defence project in Paris on Wednesday, as increasing numbers of Russian missiles cause devastation in K",
+   "region": "EUROPE"
+  },
+  {
+   "id": "90c548684e7f",
+   "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
+   "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-16T13:25:17+00:00",
+   "note": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’",
+   "region": "EUROPE"
+  },
+  {
+   "id": "5505c63326a6",
+   "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
+   "url": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-16T13:09:47+00:00",
+   "note": "Dozens of armed attacks have taken place over recent months in Iran's provinces bordering Pakistan and Iraq.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "bebf8624de52",
+   "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-16T12:00:39+00:00",
+   "note": "Analysis of evidence so far points to widespread practice of apparent summary killings and sustained efforts to cover them up By the night of 9 February 2011, the war in Afghanista",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "91439a22b6c9",
+   "title": "印度矿难已致18人遇难 约40人仍被困井下",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749775.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-16T08:30:04+00:00",
+   "note": "中新社北京12月16日电 新德里消息：印度媒体16日报道称，印度东部西孟加拉邦煤矿爆炸事故已造成至少18人遇难，约40名矿工仍被困井下。",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "17d44f2ed3f8",
+   "title": "印度东部矿难已造成18人死亡 约40人仍被困",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749696.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-16T07:23:44+00:00",
+   "note": "中新网12月16日电 据印度媒体16日报道，印度东部西孟加拉邦13日晚发生的煤矿爆炸事故已造成18人死亡，另有约40名矿工仍被困井下。",
+   "region": "SOUTH_ASIA"
+  },
+  {
    "id": "e2c463a1650a",
    "title": "印度东部煤矿爆炸已致7人死亡",
    "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749533.shtml",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -260,129 +470,9 @@
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "6f49f4eb2ceb",
-   "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-   "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-16T04:49:01+00:00",
-   "note": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
-   "region": "LATAM"
-  },
-  {
-   "id": "ef8445dea06d",
-   "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
-   "url": "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-16T04:16:25+00:00",
-   "note": "Workers left an hour early on the night an Air Canada jet smashed into a fire truck on the runway, killing both pilots Two air traffic controllers have been fired for leaving the t",
-   "region": "NORTH_AMERICA"
-  },
-  {
-   "id": "40b27f65acd4",
-   "title": "US fires 2 air traffic controllers who left early on night of deadly LaGuardia crash",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378242/us-fires-2-air-traffic-controllers-who-left-early-night-deadly-laguardia-crash",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-16T03:23:06+00:00",
-   "note": "Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossi",
-   "region": "OTHER"
-  },
-  {
-   "id": "ffc2f7ad579a",
-   "title": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
-   "url": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-16T03:18:17+00:00",
-   "note": "Three Salvadoran soldiers deployed to Haiti by President Nayib Bukele were killed in clashes with local gangs, the military said Tuesday. More than 2,500 Salvadoran personnel were ",
-   "region": "LATAM"
-  },
-  {
-   "id": "79bbf4b04393",
-   "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-16T02:09:22+00:00",
-   "note": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "53d1efba4d59",
-   "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
-   "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-16T01:56:16+00:00",
-   "note": "The shooting comes less than two weeks after separatists attacked a major mining project in the mineral-rich province.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "e40eea1030bc",
-   "title": "In New Zealand, 16-year wait ends as man faces 29 manslaughter charges for mine blast",
-   "url": "https://www.scmp.com/news/asia/australasia/article/3378235/new-zealand-16-year-wait-ends-man-faces-29-manslaughter-charges-mine-blast",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-16T01:48:05+00:00",
-   "note": "New Zealand police said on Wednesday that a man would be extradited from overseas to face 29 counts of manslaughter for a deadly coal mine explosion for which no one has faced crim",
-   "region": "OCEANIA"
-  },
-  {
-   "id": "59acc3ade306",
-   "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
-   "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-15T23:02:39+00:00",
-   "note": "Russian ​forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. On the sidelines of the G20 summit in Florida, US Pre",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "35321920630c",
-   "title": "Mother of Henry Nowak’s killer faces deportation from UK",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk",
+   "id": "1cc0c2e4f835",
+   "title": "Israel’s new security minister vows prison reforms amid scabies outbreak",
+   "url": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
@@ -390,99 +480,39 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-15T21:31:58+00:00",
-   "note": "Kiran Kaur was jailed for removing ceremonial knife Vickrum Digwa used to stab university student from scene The mother of the man who killed the university student Henry Nowak is ",
+   "published": "2026-12-16T07:00:32+00:00",
+   "note": "Exclusive: Yair Golan to review detention policy after abuse of Palestinians normalised under far-right predecessor Israel’s new security minister has committed to improving condit",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "366ed376bdec",
-   "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-   "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
-   "component": "diplomacy",
+   "id": "d2e20a52aa9e",
+   "title": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
+   "url": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "guardian"
+    "bbc_zh"
    ],
-   "published": "2026-12-15T21:00:08+00:00",
-   "note": "White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms The White House has published a 3,000-word d",
-   "region": "RUSSIA_CIS"
+   "published": "2026-12-16T06:00:13+00:00",
+   "note": "美國總統特朗普宣布，古巴政權「即將」倒台。專家接受BBC國際部訪問時表示，未來三週對哈瓦那來說將是「一個特別危險的時刻」。",
+   "region": "OTHER"
   },
   {
-   "id": "20759f63fa62",
-   "title": "Immigration officer charged in killing of US citizen Alex Pretti during Trump crackdown",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown",
+   "id": "7096bbe167be",
+   "title": "US immigration agent charged with murder over Alex Pretti shooting",
+   "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
    "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-15T20:02:01+00:00",
-   "note": "A Minnesota prosecutor charged a federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration",
-   "region": "OTHER"
-  },
-  {
-   "id": "081cdd95436a",
-   "title": "Jacky Liang killing spurs New York to install more subway fare gates, amid safety fears",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378224/jacky-liang-killing-spurs-new-york-install-more-subway-fare-gates-amid-safety-fears",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-15T19:05:49+00:00",
-   "note": "New York will install new fare gates in subway stations across the city, expanding an existing programme after the fatal beating of Chinese immigrant Jacky Liang Jiecai raised worr",
-   "region": "OTHER"
-  },
-  {
-   "id": "0086b5978f57",
-   "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
-   "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-15T17:42:51+00:00",
-   "note": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Burnham will be shocked by ‘strategic defeat’ row about Russia.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "0bf4c3774549",
-   "title": "UN decries Haiti raids that killed nearly 300 people",
-   "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-   "component": "military",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-15T17:32:27+00:00",
-   "note": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-   "region": "LATAM"
-  },
-  {
-   "id": "e285d6814755",
-   "title": "Haiti’s population 'held hostage' by gangs, despite armed intervention",
-   "url": "https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-15T17:30:11+00:00",
-   "note": "The Haitian and Salvadoran armed forces began a joint operation on December 2, targeting the gangs controlling Carrefour, a neighbourhood just outside the Haitian capital, Port-au-",
-   "region": "LATAM"
+   "published": "2026-12-16T00:07:01+00:00",
+   "note": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+   "region": "OTHER"
   },
   {
    "id": "0fc157df39b2",
@@ -490,7 +520,7 @@
    "url": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "guardian"
@@ -505,7 +535,7 @@
    "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "guardian"
@@ -513,66 +543,6 @@
    "published": "2026-12-15T13:59:12+00:00",
    "note": "UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers Nearly 300 people were recorded to have been killed between ",
    "region": "LATAM"
-  },
-  {
-   "id": "f56bfb39a822",
-   "title": "Massive search operation after mine explosion in West Bengal",
-   "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-15T11:15:07+00:00",
-   "note": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "f780e48b9ba0",
-   "title": "Serbian explosives factory blast threatens Europe's tight TNT supply",
-   "url": "https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-15T09:46:52+00:00",
-   "note": "Massive blasts at an explosives factory near Belgrade on Saturday killed 14 people and destroyed hundreds of homes. The cause of the explosions is still unknown but officials warn ",
-   "region": "EUROPE"
-  },
-  {
-   "id": "f66921a51aac",
-   "title": "EU top chief hails Israel's shift from 'extremist' policies on visit to mend ties",
-   "url": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-15T07:01:28+00:00",
-   "note": "EU foreign policy chief Kaja Kallas is in Israel on Tuesday for talks with the new government of Gadi Eisenkot, which is looking to repair ties with Europe that were damaged under ",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "711a8acff560",
-   "title": "G20：普京稱烏克蘭戰爭「並非入侵」 貝安德促「立即停止殺戮」",
-   "url": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/trad?at_medium=RSS&at_campaign=rss",
-   "component": "diplomacy",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "bbc_zh"
-   ],
-   "published": "2026-12-15T04:27:03+00:00",
-   "note": "普京透過視訊連線向與會的世界領袖發言，稱烏克蘭戰爭「並非入侵」；他還抨擊西方對俄羅斯的制裁。",
-   "region": "OTHER"
   },
   {
    "id": "b2adc8d0ea2f",
@@ -590,71 +560,86 @@
    "region": "OTHER"
   },
   {
-   "id": "7a235d218c89",
-   "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-   "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+   "id": "8ac1b30b6e95",
+   "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
    "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-14T14:34:54+00:00",
-   "note": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence",
-   "region": "LATAM"
-  }
- ],
- "breaking": [
-  {
-   "id": "6f49f4eb2ceb",
-   "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-   "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
+   "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-16T04:49:01+00:00",
-   "note": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
-   "region": "LATAM"
+   "published": "2026-12-16T16:15:23+00:00",
+   "note": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "ef8445dea06d",
-   "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
-   "url": "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash",
-   "component": "narrative",
-   "severity": 5,
+   "id": "d15810da30dc",
+   "title": "Romania on the front line against Russian hybrid warfare",
+   "url": "https://www.france24.com/en/tv-shows/focus/20261216-romania-on-the-front-line-against-russian-hybrid-warfare",
+   "component": "military",
+   "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "france24"
    ],
-   "published": "2026-12-16T04:16:25+00:00",
-   "note": "Workers left an hour early on the night an Air Canada jet smashed into a fire truck on the runway, killing both pilots Two air traffic controllers have been fired for leaving the t",
-   "region": "NORTH_AMERICA"
+   "published": "2026-12-16T15:10:45+00:00",
+   "note": "Sharing a 600-kilometre border with Ukraine, Romania is particularly vulnerable to Russia's hybrid war. As host to 3,500 NATO troops, and with the largest NATO base in Europe under",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "40b27f65acd4",
-   "title": "US fires 2 air traffic controllers who left early on night of deadly LaGuardia crash",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378242/us-fires-2-air-traffic-controllers-who-left-early-night-deadly-laguardia-crash",
+   "id": "545947804e34",
+   "title": "Supreme Court to hear Trump’s appeal of US$83 million E. Jean Carroll verdict",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378369/supreme-court-hear-trumps-appeal-us83-million-e-jean-carroll-verdict",
    "component": "narrative",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-16T15:02:20+00:00",
+   "note": "The Supreme Court said on Wednesday that it will hear an appeal of a US$83 million defamation verdict won by writer E. Jean Carroll after she accused US President Donald Trump of s",
+   "region": "OTHER"
+  }
+ ],
+ "breaking": [
+  {
+   "id": "71b117d4bb03",
+   "title": "2 killed after Israeli artillery shell inadvertently hits UN facility in Syria",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-16T03:23:06+00:00",
-   "note": "Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossi",
-   "region": "OTHER"
+   "published": "2026-12-16T16:47:45+00:00",
+   "note": "Israeli artillery fire in southern Syria inadvertently struck a United Nations facility on Wednesday, the military said in a statement, adding that it had deployed soldiers to the ",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "ffc2f7ad579a",
-   "title": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
-   "url": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
+   "id": "85a5d93a7d6e",
+   "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-16T16:46:13+00:00",
+   "note": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "76e34a0f8c98",
+   "title": "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
+   "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -662,20 +647,35 @@
    "sources": [
     "france24"
    ],
-   "published": "2026-12-16T03:18:17+00:00",
-   "note": "Three Salvadoran soldiers deployed to Haiti by President Nayib Bukele were killed in clashes with local gangs, the military said Tuesday. More than 2,500 Salvadoran personnel were ",
-   "region": "LATAM"
+   "published": "2026-12-16T16:24:39+00:00",
+   "note": "Two UN peacekeepers from Nepal died on Wednesday after an Israeli military strike struck a UN post in southern Syria. Israel expressed regret over the incident, which it said happe",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "c7ee9efe8384",
+   "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-16T16:20:50+00:00",
+   "note": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
+   "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 40778,
-  "gdelt_events": 40508,
+  "items": 39857,
+  "gdelt_events": 39600,
   "mode": "live",
   "data_through": "2026-12-15",
-  "clusters": 263,
-  "origins": 264,
+  "clusters": 252,
+  "origins": 254,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1223,84 +1223,52 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "吉林省委常委、统战部部长邱江任上被查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749583.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
-    "when": "2026-12-16"
-   },
-   {
-    "kind": "judicial",
-    "title": "Former Spanish interior minister sentenced to 12 years in corruption case",
-    "url": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss",
-    "country": "",
+    "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+    "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
+    "country": "GB",
     "source": "aljazeera",
     "when": "2026-12-16"
    },
    {
     "kind": "judicial",
-    "title": "US ex-missionary who sexually abused boys in Haiti sentenced to 33 years in prison",
-    "url": "https://www.scmp.com/news/world/americas/article/3378222/us-ex-missionary-who-sexually-abused-boys-haiti-sentenced-33-years-prison",
-    "country": "",
-    "source": "scmp",
-    "when": "2026-12-15"
+    "title": "Jailing of former People’s party minister puts Spain’s likely PM on back foot",
+    "url": "https://www.theguardian.com/world/2026/dec/16/jailing-of-former-peoples-party-minister-puts-spains-likely-pm-on-back-foot",
+    "country": "ES",
+    "source": "guardian",
+    "when": "2026-12-16"
    },
    {
     "kind": "judicial",
-    "title": "Hong Kong marine policeman gets 6 months in jail for repeated assaults on helper",
-    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378209/hong-kong-marine-policeman-gets-6-months-jail-repeated-assaults-helper",
+    "title": "Former equestrian coach sentenced to 9 months’ jail for drug possession in Hong Kong",
+    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378288/former-equestrian-coach-sentenced-9-months-jail-drug-possession-hong-kong",
     "country": "HK",
     "source": "scmp",
-    "when": "2026-12-15"
-   },
-   {
-    "kind": "judicial",
-    "title": "国际观察：东京审判对南京大屠杀的司法定论不容模糊",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749324.shtml",
-    "country": "JP",
-    "source": "chinanews",
-    "when": "2026-12-15"
-   },
-   {
-    "kind": "judicial",
-    "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-    "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-    "country": "",
-    "source": "bbc",
-    "when": "2026-12-15"
-   },
-   {
-    "kind": "judicial",
-    "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
-    "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
-    "country": "JP",
-    "source": "guardian",
-    "when": "2026-12-14"
+    "when": "2026-12-16"
    }
   ],
-  "notable_total": 7,
+  "notable_total": 3,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 7
+   "notable": 3
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
  "market": {
-  "index": 75.4,
-  "z": 0.671,
+  "index": 76.6,
+  "z": 0.71,
   "rows": [
    {
     "id": "vix",
     "label": "VIX 波动率",
-    "last": 24.61,
-    "chg5": 5.8,
-    "z": 1.519,
+    "last": 25.4,
+    "chg5": 16.35,
+    "z": 1.593,
     "ok": true,
-    "asof": "2026-12-14"
+    "asof": "2026-12-15"
    },
    {
     "id": "oil",
@@ -1314,11 +1282,11 @@
    {
     "id": "hy",
     "label": "高收益债利差",
-    "last": 3.85,
-    "chg5": 6.06,
-    "z": 0.837,
+    "last": 3.91,
+    "chg5": 8.61,
+    "z": 0.881,
     "ok": true,
-    "asof": "2026-12-14"
+    "asof": "2026-12-15"
    },
    {
     "id": "usd",
@@ -1339,13 +1307,13 @@
     "asof": "2026-12-14"
    }
   ],
-  "asof": "2026-12-14",
+  "asof": "2026-12-15",
   "source": "FRED (fredgraph.csv, 无需 key)",
   "health": [
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 106,
+    "items": 107,
     "error": ""
    },
    {
@@ -1357,7 +1325,7 @@
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 106,
+    "items": 107,
     "error": ""
    },
    {
@@ -2378,8 +2346,8 @@
   }
  },
  "epidemic": {
-  "index": 44.2,
-  "z": -0.19,
+  "index": 44.3,
+  "z": -0.18,
   "components": [
    {
     "key": "who_don",
@@ -2405,10 +2373,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 1.11,
+    "value": 1.17,
     "carry": 0.83,
-    "z": -0.11,
-    "score": 46.6,
+    "z": -0.1,
+    "score": 47.0,
     "available": true
    }
   ],
@@ -2451,14 +2419,14 @@
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 142,
-   "items": 40508,
+   "files": 141,
+   "items": 39600,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 31,
+   "items": 27,
    "error": "",
    "undated": 0
   },
@@ -2472,14 +2440,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 39,
+   "items": 36,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 10,
+   "items": 11,
    "error": "",
    "undated": 0
   },
@@ -2507,7 +2475,7 @@
   {
    "source": "un_news_zh",
    "ok": true,
-   "items": 14,
+   "items": 8,
    "error": "",
    "undated": 0
   },
@@ -2528,14 +2496,14 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 17,
+   "items": 16,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 106,
+   "items": 107,
    "error": ""
   },
   {
@@ -2547,7 +2515,7 @@
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 106,
+   "items": 107,
    "error": ""
   },
   {
@@ -2625,7 +2593,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 5571,
+   "items": 12132,
    "error": ""
   },
   {
