@@ -1,182 +1,182 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-14T13:59:10+00:00",
- "date": "2026-12-13",
- "geti": 55.3,
- "delta_z": 0.08,
- "delta_pts": -1.0,
+ "generated_at": "2026-12-16T05:55:37+00:00",
+ "date": "2026-12-15",
+ "geti": 60.4,
+ "delta_z": 0.13,
+ "delta_pts": -2.6,
  "confidence": 0.98,
  "history_days": 120,
- "driver_region": "SOUTH_ASIA",
- "driver_label": "南亚",
+ "driver_region": "NORTH_AMERICA",
+ "driver_label": "北美",
  "regions": [
-  {
-   "code": "SOUTH_ASIA",
-   "label": "南亚",
-   "score": 69.3,
-   "delta": 3.1,
-   "excluded": false,
-   "drivers": [
-    [
-     "military",
-     1.15
-    ],
-    [
-     "diplomacy",
-     0.86
-    ]
-   ]
-  },
   {
    "code": "NORTH_AMERICA",
    "label": "北美",
-   "score": 68.1,
-   "delta": -2.3,
+   "score": 70.9,
+   "delta": 5.4,
    "excluded": false,
    "drivers": [
     [
-     "military",
-     1.03
+     "diplomacy",
+     1.08
     ],
     [
-     "diplomacy",
-     0.81
+     "military",
+     1.04
     ]
    ]
   },
   {
    "code": "OTHER",
    "label": "其他",
-   "score": 67.1,
-   "delta": -9.0,
+   "score": 70.1,
+   "delta": 0.0,
    "excluded": true,
    "drivers": [
     [
      "diplomacy",
-     0.96
+     1.24
     ],
     [
-     "military",
-     0.93
+     "economy",
+     1.01
     ]
    ]
   },
   {
-   "code": "EAST_ASIA",
-   "label": "东亚",
-   "score": 63.5,
-   "delta": 10.3,
-   "excluded": false,
-   "drivers": [
-    [
-     "physical",
-     0.83
-    ],
-    [
-     "diplomacy",
-     0.72
-    ]
-   ]
-  },
-  {
-   "code": "MIDDLE_EAST",
-   "label": "中东",
-   "score": 62.9,
-   "delta": 1.9,
+   "code": "SOUTH_ASIA",
+   "label": "南亚",
+   "score": 68.4,
+   "delta": -13.6,
    "excluded": false,
    "drivers": [
     [
      "military",
-     0.85
+     1.29
     ],
     [
      "diplomacy",
-     0.71
+     1.19
     ]
    ]
   },
   {
    "code": "EUROPE",
    "label": "欧洲",
-   "score": 56.5,
-   "delta": -8.2,
+   "score": 66.3,
+   "delta": -10.4,
    "excluded": false,
    "drivers": [
     [
-     "military",
-     0.51
+     "diplomacy",
+     1.07
     ],
     [
+     "military",
+     0.84
+    ]
+   ]
+  },
+  {
+   "code": "MIDDLE_EAST",
+   "label": "中东",
+   "score": 62.6,
+   "delta": -15.8,
+   "excluded": false,
+   "drivers": [
+    [
      "diplomacy",
-     0.51
+     1.03
+    ],
+    [
+     "military",
+     0.94
     ]
    ]
   },
   {
    "code": "AFRICA",
    "label": "非洲",
-   "score": 56.1,
-   "delta": -1.0,
+   "score": 61.6,
+   "delta": -15.3,
    "excluded": false,
    "drivers": [
     [
      "diplomacy",
-     0.77
+     0.91
     ],
     [
      "military",
-     0.64
-    ]
-   ]
-  },
-  {
-   "code": "RUSSIA_CIS",
-   "label": "俄与独联体",
-   "score": 50.2,
-   "delta": -3.9,
-   "excluded": false,
-   "drivers": [
-    [
-     "physical",
-     -0.49
-    ],
-    [
-     "diplomacy",
-     0.41
-    ]
-   ]
-  },
-  {
-   "code": "OCEANIA",
-   "label": "大洋洲",
-   "score": 50.1,
-   "delta": -0.3,
-   "excluded": false,
-   "drivers": [
-    [
-     "internal",
-     -0.24
-    ],
-    [
-     "diplomacy",
-     0.16
+     0.86
     ]
    ]
   },
   {
    "code": "LATAM",
    "label": "拉美",
-   "score": 45.9,
-   "delta": -5.7,
+   "score": 56.8,
+   "delta": 8.3,
    "excluded": false,
    "drivers": [
     [
-     "economy",
-     -0.21
+     "diplomacy",
+     0.54
     ],
     [
+     "military",
+     0.32
+    ]
+   ]
+  },
+  {
+   "code": "RUSSIA_CIS",
+   "label": "俄与独联体",
+   "score": 56.0,
+   "delta": -13.5,
+   "excluded": false,
+   "drivers": [
+    [
      "diplomacy",
-     -0.2
+     0.74
+    ],
+    [
+     "physical",
+     -0.69
+    ]
+   ]
+  },
+  {
+   "code": "EAST_ASIA",
+   "label": "东亚",
+   "score": 55.2,
+   "delta": -18.3,
+   "excluded": false,
+   "drivers": [
+    [
+     "diplomacy",
+     0.8
+    ],
+    [
+     "physical",
+     -0.43
+    ]
+   ]
+  },
+  {
+   "code": "OCEANIA",
+   "label": "大洋洲",
+   "score": 54.8,
+   "delta": -2.1,
+   "excluded": false,
+   "drivers": [
+    [
+     "diplomacy",
+     0.43
+    ],
+    [
+     "military",
+     0.2
     ]
    ]
   }
@@ -186,83 +186,68 @@
    "key": "military",
    "label": "军事升级",
    "weight": 0.26,
-   "effective_weight": 0.26,
+   "effective_weight": 0.333,
    "available": true,
-   "z": 1.15,
-   "score": 80.8,
-   "contrib": 0.458
+   "z": 1.04,
+   "score": 78.7,
+   "contrib": 0.374
   },
   {
    "key": "physical",
    "label": "物理征兆",
    "weight": 0.22,
-   "effective_weight": 0.22,
-   "available": true,
-   "z": 0.38,
-   "score": 61.5,
-   "contrib": 0.127
+   "effective_weight": 0.0,
+   "available": false,
+   "z": null,
+   "score": null,
+   "contrib": 0.0
   },
   {
    "key": "diplomacy",
    "label": "外交",
    "weight": 0.18,
-   "effective_weight": 0.18,
+   "effective_weight": 0.231,
    "available": true,
-   "z": 0.86,
-   "score": 74.5,
-   "contrib": 0.238
+   "z": 1.08,
+   "score": 79.4,
+   "contrib": 0.268
   },
   {
    "key": "economy",
    "label": "经济",
    "weight": 0.15,
-   "effective_weight": 0.15,
+   "effective_weight": 0.192,
    "available": true,
-   "z": 0.6,
-   "score": 67.8,
-   "contrib": 0.137
+   "z": 1.0,
+   "score": 77.7,
+   "contrib": 0.207
   },
   {
    "key": "internal",
    "label": "内部动荡",
    "weight": 0.11,
-   "effective_weight": 0.11,
+   "effective_weight": 0.141,
    "available": true,
-   "z": 0.22,
-   "score": 56.8,
-   "contrib": 0.037
+   "z": 0.95,
+   "score": 76.6,
+   "contrib": 0.144
   },
   {
    "key": "narrative",
    "label": "信息/叙事",
    "weight": 0.08,
-   "effective_weight": 0.08,
+   "effective_weight": 0.103,
    "available": true,
-   "z": 0.02,
-   "score": 50.6,
-   "contrib": 0.002
+   "z": -0.07,
+   "score": 47.8,
+   "contrib": -0.008
   }
  ],
  "events": [
   {
-   "id": "3566ae6f46e9",
-   "title": "节日期间实施3次停火 俄罗斯国防部公布停火安排",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748654.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-14T13:50:42+00:00",
-   "note": "中新网12月14日电 当地时间14日，俄罗斯国防部在社交媒体上发布消息称，自2026年12月24日至2027年1月8日期间，将在特别军事行动交火线上停火3次，每次持续2天。",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "4f6718674df1",
-   "title": "塞尔维亚军工厂爆炸事故遇难人数增至14人",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748367.shtml",
+   "id": "e2c463a1650a",
+   "title": "印度东部煤矿爆炸已致7人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749533.shtml",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.64,
@@ -270,74 +255,29 @@
    "sources": [
     "chinanews"
    ],
-   "published": "2026-12-14T09:23:18+00:00",
-   "note": "中新社北京12月14日电 贝尔格莱德消息：塞尔维亚看守政府内务部长达契奇证实，截至当地时间13日晚，该国军工厂爆炸事故遇难人数上升至14人。塞看守政府卫生部13日通报称，事故受伤人数为1727人。",
-   "region": "EAST_ASIA"
+   "published": "2026-12-16T03:03:36+00:00",
+   "note": "中新网12月16日电 据印度亚洲国际新闻社16日报道，印度东部西孟加拉邦一座煤矿13日晚发生爆炸，已造成7名矿工死亡。地方官员表示，遇难者家属已接到通知。",
+   "region": "SOUTH_ASIA"
   },
   {
-   "id": "d9592c84bd24",
-   "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
-   "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
+   "id": "6f49f4eb2ceb",
+   "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+   "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "aljazeera"
    ],
-   "published": "2026-12-14T13:45:09+00:00",
-   "note": "Yuki Watanabe hired ‘pawns’ on social media to carry out a series of violent robberies in which one person was killed A Japanese court has sentenced the ringleader of a criminal ga",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "938ed02e8058",
-   "title": "Ruins smoulder in Serbian town, two days after blast",
-   "url": "https://www.france24.com/en/video/20261214-ruins-smoulder-in-serbian-town-two-days-after-blast",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-14T13:17:20+00:00",
-   "note": "Serbia on Monday marked the second day of national mourning after a devastating explosion in the town of Baric early on Saturday killed at least 14 people. The cause of the blast, ",
-   "region": "OTHER"
-  },
-  {
-   "id": "45c66fe4fc63",
-   "title": "Robot dogs, drones and data: China’s AI-driven, connected vision of future warfare",
-   "url": "https://www.scmp.com/news/china/military/article/3377980/robot-dogs-drones-and-data-chinas-ai-driven-connected-vision-future-warfare",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-14T13:00:08+00:00",
-   "note": "China is developing a new generation of electronic military systems built around unmanned platforms and electromagnetic warfare in the hope of achieving zero casualties in future c",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "4efac2e89f61",
-   "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-   "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-14T12:38:03+00:00",
-   "note": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+   "published": "2026-12-16T04:49:01+00:00",
+   "note": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
    "region": "LATAM"
   },
   {
-   "id": "ca0d36d4ee58",
-   "title": "Rob Reiner’s son Jake says parents did not argue with his brother Nick before their killing",
-   "url": "https://www.theguardian.com/film/2026/dec/14/rob-reiner-son-jake-nick-conan-obrien",
+   "id": "ef8445dea06d",
+   "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -345,14 +285,14 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-14T12:25:52+00:00",
-   "note": "On first anniversary of parents’ death, Jake says reported argument at Conan O’Brien’s party ‘didn’t happen’ On the first anniversary of the deaths of Rob Reiner and Michele Singer",
-   "region": "OTHER"
+   "published": "2026-12-16T04:16:25+00:00",
+   "note": "Workers left an hour early on the night an Air Canada jet smashed into a fire truck on the runway, killing both pilots Two air traffic controllers have been fired for leaving the t",
+   "region": "NORTH_AMERICA"
   },
   {
-   "id": "ed52c7cb079c",
-   "title": "Australia remembers Bondi attack, promises to curb antisemitism",
-   "url": "https://www.scmp.com/news/asia/australasia/article/3378033/australia-remembers-bondi-attack-promises-curb-antisemitism",
+   "id": "40b27f65acd4",
+   "title": "US fires 2 air traffic controllers who left early on night of deadly LaGuardia crash",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378242/us-fires-2-air-traffic-controllers-who-left-early-night-deadly-laguardia-crash",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -360,134 +300,59 @@
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-14T12:14:48+00:00",
-   "note": "Australia paused on Monday to remember victims of the worst attack on Jews in its history, as the interior minister said he was haunted by the government’s failure to prevent the s",
-   "region": "OCEANIA"
+   "published": "2026-12-16T03:23:06+00:00",
+   "note": "Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossi",
+   "region": "OTHER"
   },
   {
-   "id": "46f35c05089d",
-   "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-   "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-   "component": "narrative",
+   "id": "ffc2f7ad579a",
+   "title": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
+   "url": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "france24"
    ],
-   "published": "2026-12-14T12:09:25+00:00",
-   "note": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at lea",
-   "region": "EAST_ASIA"
+   "published": "2026-12-16T03:18:17+00:00",
+   "note": "Three Salvadoran soldiers deployed to Haiti by President Nayib Bukele were killed in clashes with local gangs, the military said Tuesday. More than 2,500 Salvadoran personnel were ",
+   "region": "LATAM"
   },
   {
-   "id": "f6f06f59c41e",
-   "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
-   "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
-   "component": "narrative",
+   "id": "79bbf4b04393",
+   "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-14T11:48:32+00:00",
-   "note": "Local officials blame Houthi attacks for civilian casualties, attack on amputee centre at al-Thawra General Hospital.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "45dd2bad8b4d",
-   "title": "Earthquake kills at least 62, injures 129 in China's freezing northwest",
-   "url": "https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-14T11:35:44+00:00",
-   "note": "Rescuers scoured collapsed buildings after an earthquake struck a rugged wintry area of northwestern China on Monday, killing at least 61 people and injuring 121. Footage from stat",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "241ec6b521f8",
-   "title": "Eisenkot announces Israel inquiry into Oct 7 security failures",
-   "url": "https://www.france24.com/en/video/20261214-eisenkot-announces-israel-inquiry-into-oct-7-security-failures",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-14T11:27:56+00:00",
-   "note": "More than three years after the Hamas-led attacks of October 7th, Israel's new prime minister Gadi Eisenkot wants an independent inquiry into how the country was caught so badly of",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "720a9b009665",
-   "title": "Nigeria becomes deadliest conflict-hit country after Ukraine",
-   "url": "https://www.scmp.com/news/world/africa/article/3378029/nigeria-becomes-deadliest-conflict-hit-country-after-ukraine",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-14T11:01:02+00:00",
-   "note": "Nigeria has emerged as the world’s second deadliest conflict-hit country after war-torn Ukraine, recording over 15,400 deaths in 12 months up to November 2026, global conflict moni",
+   "published": "2026-12-16T02:09:22+00:00",
+   "note": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "6bc140c77b0f",
-   "title": "Six killed in military helicopter crash in Indonesia",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/six-killed-in-military-helicopter-crash-in-indonesia?traffic_source=rss",
-   "component": "military",
+   "id": "53d1efba4d59",
+   "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+   "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-14T11:00:20+00:00",
-   "note": "Six killed in military helicopter crash in Indonesia",
-   "region": "OTHER"
+   "published": "2026-12-16T01:56:16+00:00",
+   "note": "The shooting comes less than two weeks after separatists attacked a major mining project in the mineral-rich province.",
+   "region": "SOUTH_ASIA"
   },
   {
-   "id": "f47e60579e69",
-   "title": "Scores killed as earthquake strikes mountainous Chinese region",
-   "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-14T09:19:52+00:00",
-   "note": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "c262fd3c1524",
-   "title": "Serbia bolsters security at military facilities following deadly blast",
-   "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-14T09:02:28+00:00",
-   "note": "Officials are investigating what caused the explosion at an arms factory and have not ruled out sabotage.",
-   "region": "OTHER"
-  },
-  {
-   "id": "7e33856940fd",
-   "title": "3 women taken to hospital after explosion at Hong Kong industrial building",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3378001/3-women-taken-hospital-after-explosion-and-fire-hong-kong-industrial-building",
+   "id": "e40eea1030bc",
+   "title": "In New Zealand, 16-year wait ends as man faces 29 manslaughter charges for mine blast",
+   "url": "https://www.scmp.com/news/asia/australasia/article/3378235/new-zealand-16-year-wait-ends-man-faces-29-manslaughter-charges-mine-blast",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -495,104 +360,164 @@
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-14T08:46:13+00:00",
-   "note": "Two women were left unconscious and a third was injured on Monday in an explosion at a food factory in Hong Kong where shattered window fragments were strewn across the street and ",
-   "region": "OTHER"
+   "published": "2026-12-16T01:48:05+00:00",
+   "note": "New Zealand police said on Wednesday that a man would be extradited from overseas to face 29 counts of manslaughter for a deadly coal mine explosion for which no one has faced crim",
+   "region": "OCEANIA"
   },
   {
-   "id": "719c9041f739",
-   "title": "菲律宾首都地区发生枪击事件 致4死1伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748300.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-14T07:17:39+00:00",
-   "note": "中新社马尼拉12月14日电 菲律宾媒体14日报道，菲律宾首都地区帕赛市当天发生一起警方与嫌疑人交火事件，造成4人死亡、1人受伤，死者包括一名警察、一名保安、一名嫌疑人和一名旁观者。",
-   "region": "OTHER"
-  },
-  {
-   "id": "100c338fbe03",
-   "title": "胡塞武装称沙特主导联军空袭也门一医院 致6死9伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748269.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-14T06:15:35+00:00",
-   "note": "据也门胡塞武装方面14日早间消息，沙特主导联军空袭也门荷台达省巴吉勒乡村医院产科急诊楼，造成6人死亡、9人受伤。(总台记者 张雨辰)",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "25f09705aa69",
-   "title": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
-   "url": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-14T07:45:38+00:00",
-   "note": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "e87851d79677",
-   "title": "Kuwait condemns ‘dangerous escalation’ after Iranian drones target base used by US",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3377976/kuwait-condemns-dangerous-escalation-after-iranian-drones-target-base-used-us",
+   "id": "59acc3ade306",
+   "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
+   "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
    "component": "military",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "scmp"
+    "france24"
    ],
-   "published": "2026-12-14T07:25:01+00:00",
-   "note": "Kuwait issued a strong condemnation on Monday as its air defences scrambled to intercept an Iranian drone attack, the first since a deadly strike blamed on Iran in November. The oi",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-15T23:02:39+00:00",
+   "note": "Russian ​forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. On the sidelines of the G20 summit in Florida, US Pre",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "67ba8e17d10b",
-   "title": "Race to find survivors as dozens feared trapped in India coal mine",
-   "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+   "id": "35321920630c",
+   "title": "Mother of Henry Nowak’s killer faces deportation from UK",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk",
    "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-14T06:57:45+00:00",
-   "note": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "2e442c792d21",
-   "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-   "url": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-   "component": "military",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-14T05:00:25+00:00",
-   "note": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK A munition produced in the UK by a British subsidiary of a US defenc",
+   "published": "2026-12-15T21:31:58+00:00",
+   "note": "Kiran Kaur was jailed for removing ceremonial knife Vickrum Digwa used to stab university student from scene The mother of the man who killed the university student Henry Nowak is ",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "f84da96d7f61",
-   "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
-   "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+   "id": "366ed376bdec",
+   "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+   "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+   "component": "diplomacy",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-15T21:00:08+00:00",
+   "note": "White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms The White House has published a 3,000-word d",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "20759f63fa62",
+   "title": "Immigration officer charged in killing of US citizen Alex Pretti during Trump crackdown",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-15T20:02:01+00:00",
+   "note": "A Minnesota prosecutor charged a federal officer on Tuesday in the January shooting of Alex Pretti, the intensive care nurse killed during a chaotic White House-ordered immigration",
+   "region": "OTHER"
+  },
+  {
+   "id": "081cdd95436a",
+   "title": "Jacky Liang killing spurs New York to install more subway fare gates, amid safety fears",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378224/jacky-liang-killing-spurs-new-york-install-more-subway-fare-gates-amid-safety-fears",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-15T19:05:49+00:00",
+   "note": "New York will install new fare gates in subway stations across the city, expanding an existing programme after the fatal beating of Chinese immigrant Jacky Liang Jiecai raised worr",
+   "region": "OTHER"
+  },
+  {
+   "id": "0086b5978f57",
+   "title": "Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row",
+   "url": "https://www.theguardian.com/world/2026/dec/15/burnham-russia-g20-strategic-defeat",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-15T17:42:51+00:00",
+   "note": "Downing St criticises Boris Johnson for suggesting decision rows back on UK policy over Russia’s invasion of Ukraine Burnham will be shocked by ‘strategic defeat’ row about Russia.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "0bf4c3774549",
+   "title": "UN decries Haiti raids that killed nearly 300 people",
+   "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-15T17:32:27+00:00",
+   "note": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+   "region": "LATAM"
+  },
+  {
+   "id": "e285d6814755",
+   "title": "Haiti’s population 'held hostage' by gangs, despite armed intervention",
+   "url": "https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-15T17:30:11+00:00",
+   "note": "The Haitian and Salvadoran armed forces began a joint operation on December 2, targeting the gangs controlling Carrefour, a neighbourhood just outside the Haitian capital, Port-au-",
+   "region": "LATAM"
+  },
+  {
+   "id": "0fc157df39b2",
+   "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
+   "url": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-15T14:29:54+00:00",
+   "note": "Rescuers are navigating deep tunnels filled with toxic gas as relatives of missing miners clash with police Dangerously high levels of toxic gases ⁠and difficulties reaching miners",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "1bf9d144e158",
+   "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+   "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-15T13:59:12+00:00",
+   "note": "UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers Nearly 300 people were recorded to have been killed between ",
+   "region": "LATAM"
+  },
+  {
+   "id": "f56bfb39a822",
+   "title": "Massive search operation after mine explosion in West Bengal",
+   "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
@@ -600,31 +525,106 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-14T01:45:17+00:00",
-   "note": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
-   "region": "OCEANIA"
+   "published": "2026-12-15T11:15:07+00:00",
+   "note": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "f780e48b9ba0",
+   "title": "Serbian explosives factory blast threatens Europe's tight TNT supply",
+   "url": "https://www.france24.com/en/europe/20261215-serbian-explosives-plant-blast-threatens-already-tight-european-tnt-supply",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-15T09:46:52+00:00",
+   "note": "Massive blasts at an explosives factory near Belgrade on Saturday killed 14 people and destroyed hundreds of homes. The cause of the explosions is still unknown but officials warn ",
+   "region": "EUROPE"
+  },
+  {
+   "id": "f66921a51aac",
+   "title": "EU top chief hails Israel's shift from 'extremist' policies on visit to mend ties",
+   "url": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-15T07:01:28+00:00",
+   "note": "EU foreign policy chief Kaja Kallas is in Israel on Tuesday for talks with the new government of Gadi Eisenkot, which is looking to repair ties with Europe that were damaged under ",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "711a8acff560",
+   "title": "G20：普京稱烏克蘭戰爭「並非入侵」 貝安德促「立即停止殺戮」",
+   "url": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/trad?at_medium=RSS&at_campaign=rss",
+   "component": "diplomacy",
+   "severity": 5,
+   "confidence": 0.17,
+   "origins": 1,
+   "sources": [
+    "bbc_zh"
+   ],
+   "published": "2026-12-15T04:27:03+00:00",
+   "note": "普京透過視訊連線向與會的世界領袖發言，稱烏克蘭戰爭「並非入侵」；他還抨擊西方對俄羅斯的制裁。",
+   "region": "OTHER"
+  },
+  {
+   "id": "b2adc8d0ea2f",
+   "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+   "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.17,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-14T23:08:01+00:00",
+   "note": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
+   "region": "OTHER"
+  },
+  {
+   "id": "7a235d218c89",
+   "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+   "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.17,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-14T14:34:54+00:00",
+   "note": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence",
+   "region": "LATAM"
   }
  ],
  "breaking": [
   {
-   "id": "3566ae6f46e9",
-   "title": "节日期间实施3次停火 俄罗斯国防部公布停火安排",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748654.shtml",
-   "component": "military",
+   "id": "6f49f4eb2ceb",
+   "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+   "url": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
+   "component": "narrative",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "aljazeera"
    ],
-   "published": "2026-12-14T13:50:42+00:00",
-   "note": "中新网12月14日电 当地时间14日，俄罗斯国防部在社交媒体上发布消息称，自2026年12月24日至2027年1月8日期间，将在特别军事行动交火线上停火3次，每次持续2天。",
-   "region": "RUSSIA_CIS"
+   "published": "2026-12-16T04:49:01+00:00",
+   "note": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
+   "region": "LATAM"
   },
   {
-   "id": "d9592c84bd24",
-   "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
-   "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
+   "id": "ef8445dea06d",
+   "title": "Two LaGuardia airport controllers fired for leaving work early on night of deadly plane smash",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -632,50 +632,50 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-14T13:45:09+00:00",
-   "note": "Yuki Watanabe hired ‘pawns’ on social media to carry out a series of violent robberies in which one person was killed A Japanese court has sentenced the ringleader of a criminal ga",
-   "region": "EAST_ASIA"
+   "published": "2026-12-16T04:16:25+00:00",
+   "note": "Workers left an hour early on the night an Air Canada jet smashed into a fire truck on the runway, killing both pilots Two air traffic controllers have been fired for leaving the t",
+   "region": "NORTH_AMERICA"
   },
   {
-   "id": "938ed02e8058",
-   "title": "Ruins smoulder in Serbian town, two days after blast",
-   "url": "https://www.france24.com/en/video/20261214-ruins-smoulder-in-serbian-town-two-days-after-blast",
+   "id": "40b27f65acd4",
+   "title": "US fires 2 air traffic controllers who left early on night of deadly LaGuardia crash",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378242/us-fires-2-air-traffic-controllers-who-left-early-night-deadly-laguardia-crash",
    "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-14T13:17:20+00:00",
-   "note": "Serbia on Monday marked the second day of national mourning after a devastating explosion in the town of Baric early on Saturday killed at least 14 people. The cause of the blast, ",
-   "region": "OTHER"
-  },
-  {
-   "id": "45c66fe4fc63",
-   "title": "Robot dogs, drones and data: China’s AI-driven, connected vision of future warfare",
-   "url": "https://www.scmp.com/news/china/military/article/3377980/robot-dogs-drones-and-data-chinas-ai-driven-connected-vision-future-warfare",
-   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-14T13:00:08+00:00",
-   "note": "China is developing a new generation of electronic military systems built around unmanned platforms and electromagnetic warfare in the hope of achieving zero casualties in future c",
-   "region": "EAST_ASIA"
+   "published": "2026-12-16T03:23:06+00:00",
+   "note": "Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossi",
+   "region": "OTHER"
+  },
+  {
+   "id": "ffc2f7ad579a",
+   "title": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
+   "url": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-16T03:18:17+00:00",
+   "note": "Three Salvadoran soldiers deployed to Haiti by President Nayib Bukele were killed in clashes with local gangs, the military said Tuesday. More than 2,500 Salvadoran personnel were ",
+   "region": "LATAM"
   }
  ],
  "coverage": {
-  "sources_ok": 20,
-  "sources_failed": 2,
-  "items": 25056,
-  "gdelt_events": 24820,
+  "sources_ok": 21,
+  "sources_failed": 1,
+  "items": 40778,
+  "gdelt_events": 40508,
   "mode": "live",
-  "data_through": "2026-12-13",
-  "clusters": 229,
-  "origins": 231,
+  "data_through": "2026-12-15",
+  "clusters": 263,
+  "origins": 264,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -689,62 +689,54 @@
   "note": "覆盖不足时请看置信度，不要看指数"
  },
  "diagnostics": {
-  "region": "SOUTH_ASIA",
+  "region": "NORTH_AMERICA",
   "history_days": 90,
   "components": {
    "military": {
-    "now": 1.34,
-    "p50": 0.24,
-    "p90": 1.42,
-    "ratio": 5.58,
-    "z": 1.15
+    "now": 3.67,
+    "p50": 0.84,
+    "p90": 3.36,
+    "ratio": 4.37,
+    "z": 1.04
    },
    "physical": {
-    "now": -3.63,
-    "p50": -4.59,
-    "p90": -2.19,
-    "ratio": 0.79,
-    "z": 0.38
+    "now": 0.0,
+    "p50": null,
+    "p90": null,
+    "ratio": null,
+    "z": null
    },
    "diplomacy": {
-    "now": 0.78,
-    "p50": 0.13,
-    "p90": 1.16,
-    "ratio": 5.97,
-    "z": 0.86
+    "now": 2.69,
+    "p50": 0.68,
+    "p90": 2.5,
+    "ratio": 3.96,
+    "z": 1.08
    },
    "economy": {
-    "now": 0.8,
-    "p50": 0.32,
-    "p90": 1.86,
-    "ratio": 2.46,
-    "z": 0.6
+    "now": 2.56,
+    "p50": 0.74,
+    "p90": 2.49,
+    "ratio": 3.46,
+    "z": 1.0
    },
    "internal": {
-    "now": 0.51,
-    "p50": 0.35,
-    "p90": 2.2,
-    "ratio": 1.45,
-    "z": 0.22
+    "now": 1.35,
+    "p50": 0.42,
+    "p90": 1.2,
+    "ratio": 3.23,
+    "z": 0.95
    },
    "narrative": {
-    "now": 0.06,
-    "p50": 0.05,
+    "now": 0.02,
+    "p50": 0.06,
     "p90": 0.11,
     "ratio": null,
-    "z": 0.02
+    "z": -0.07
    }
   }
  },
  "series": [
-  {
-   "date": "2026-08-16",
-   "geti": 50.0
-  },
-  {
-   "date": "2026-08-17",
-   "geti": 50.0
-  },
   {
    "date": "2026-08-18",
    "geti": 50.0
@@ -795,35 +787,35 @@
   },
   {
    "date": "2026-08-30",
-   "geti": 56.4
+   "geti": 50.0
   },
   {
    "date": "2026-08-31",
-   "geti": 58.7
+   "geti": 50.0
   },
   {
    "date": "2026-09-01",
-   "geti": 53.6
+   "geti": 47.9
   },
   {
    "date": "2026-09-02",
-   "geti": 52.6
+   "geti": 49.1
   },
   {
    "date": "2026-09-03",
-   "geti": 49.4
+   "geti": 47.2
   },
   {
    "date": "2026-09-04",
-   "geti": 49.5
+   "geti": 48.4
   },
   {
    "date": "2026-09-05",
-   "geti": 51.6
+   "geti": 51.1
   },
   {
    "date": "2026-09-06",
-   "geti": 51.6
+   "geti": 51.3
   },
   {
    "date": "2026-09-07",
@@ -831,11 +823,11 @@
   },
   {
    "date": "2026-09-08",
-   "geti": 47.4
+   "geti": 47.3
   },
   {
    "date": "2026-09-09",
-   "geti": 46.1
+   "geti": 46.0
   },
   {
    "date": "2026-09-10",
@@ -847,31 +839,31 @@
   },
   {
    "date": "2026-09-12",
-   "geti": 46.5
+   "geti": 46.7
   },
   {
    "date": "2026-09-13",
-   "geti": 48.1
+   "geti": 48.4
   },
   {
    "date": "2026-09-14",
-   "geti": 47.9
+   "geti": 48.1
   },
   {
    "date": "2026-09-15",
-   "geti": 46.9
+   "geti": 47.3
   },
   {
    "date": "2026-09-16",
-   "geti": 47.8
+   "geti": 48.2
   },
   {
    "date": "2026-09-17",
-   "geti": 48.9
+   "geti": 49.1
   },
   {
    "date": "2026-09-18",
-   "geti": 46.0
+   "geti": 46.2
   },
   {
    "date": "2026-09-19",
@@ -883,7 +875,7 @@
   },
   {
    "date": "2026-09-21",
-   "geti": 51.8
+   "geti": 51.7
   },
   {
    "date": "2026-09-22",
@@ -891,115 +883,115 @@
   },
   {
    "date": "2026-09-23",
-   "geti": 52.0
+   "geti": 51.8
   },
   {
    "date": "2026-09-24",
-   "geti": 48.7
+   "geti": 48.5
   },
   {
    "date": "2026-09-25",
-   "geti": 47.0
+   "geti": 46.8
   },
   {
    "date": "2026-09-26",
-   "geti": 51.9
+   "geti": 51.6
   },
   {
    "date": "2026-09-27",
-   "geti": 51.3
+   "geti": 51.1
   },
   {
    "date": "2026-09-28",
-   "geti": 49.0
+   "geti": 48.9
   },
   {
    "date": "2026-09-29",
-   "geti": 46.5
+   "geti": 46.4
   },
   {
    "date": "2026-09-30",
-   "geti": 42.3
+   "geti": 42.4
   },
   {
    "date": "2026-10-01",
-   "geti": 38.5
+   "geti": 38.6
   },
   {
    "date": "2026-10-02",
-   "geti": 43.3
+   "geti": 43.2
   },
   {
    "date": "2026-10-03",
-   "geti": 44.6
+   "geti": 44.7
   },
   {
    "date": "2026-10-04",
-   "geti": 43.4
+   "geti": 43.6
   },
   {
    "date": "2026-10-05",
-   "geti": 48.1
+   "geti": 48.2
   },
   {
    "date": "2026-10-06",
-   "geti": 50.3
+   "geti": 50.4
   },
   {
    "date": "2026-10-07",
-   "geti": 49.1
+   "geti": 49.0
   },
   {
    "date": "2026-10-08",
-   "geti": 48.0
+   "geti": 47.8
   },
   {
    "date": "2026-10-09",
-   "geti": 51.4
+   "geti": 51.2
   },
   {
    "date": "2026-10-10",
-   "geti": 57.0
+   "geti": 56.8
   },
   {
    "date": "2026-10-11",
-   "geti": 61.6
+   "geti": 61.4
   },
   {
    "date": "2026-10-12",
-   "geti": 56.7
+   "geti": 56.5
   },
   {
    "date": "2026-10-13",
-   "geti": 56.3
+   "geti": 56.0
   },
   {
    "date": "2026-10-14",
-   "geti": 56.9
+   "geti": 56.6
   },
   {
    "date": "2026-10-15",
-   "geti": 60.7
-  },
-  {
-   "date": "2026-10-16",
-   "geti": 60.9
-  },
-  {
-   "date": "2026-10-17",
    "geti": 60.4
   },
   {
+   "date": "2026-10-16",
+   "geti": 60.6
+  },
+  {
+   "date": "2026-10-17",
+   "geti": 60.2
+  },
+  {
    "date": "2026-10-18",
-   "geti": 61.8
+   "geti": 61.6
   },
   {
    "date": "2026-10-19",
-   "geti": 62.6
+   "geti": 62.5
   },
   {
    "date": "2026-10-20",
-   "geti": 58.8
+   "geti": 58.7
   },
   {
    "date": "2026-10-21",
@@ -1011,7 +1003,7 @@
   },
   {
    "date": "2026-10-23",
-   "geti": 57.1
+   "geti": 57.0
   },
   {
    "date": "2026-10-24",
@@ -1019,31 +1011,31 @@
   },
   {
    "date": "2026-10-25",
-   "geti": 65.7
+   "geti": 65.6
   },
   {
    "date": "2026-10-26",
-   "geti": 48.2
+   "geti": 48.1
   },
   {
    "date": "2026-10-27",
-   "geti": 51.3
+   "geti": 51.2
   },
   {
    "date": "2026-10-28",
-   "geti": 51.4
+   "geti": 51.2
   },
   {
    "date": "2026-10-29",
-   "geti": 56.4
+   "geti": 56.3
   },
   {
    "date": "2026-10-30",
-   "geti": 42.2
+   "geti": 42.1
   },
   {
    "date": "2026-10-31",
-   "geti": 52.0
+   "geti": 51.9
   },
   {
    "date": "2026-11-01",
@@ -1051,103 +1043,103 @@
   },
   {
    "date": "2026-11-02",
-   "geti": 39.2
+   "geti": 39.1
   },
   {
    "date": "2026-11-03",
-   "geti": 54.1
+   "geti": 54.0
   },
   {
    "date": "2026-11-04",
-   "geti": 63.0
+   "geti": 62.9
   },
   {
    "date": "2026-11-05",
-   "geti": 66.5
+   "geti": 66.4
   },
   {
    "date": "2026-11-06",
-   "geti": 69.8
+   "geti": 69.7
   },
   {
    "date": "2026-11-07",
-   "geti": 68.2
+   "geti": 68.1
   },
   {
    "date": "2026-11-08",
-   "geti": 70.7
+   "geti": 70.5
   },
   {
    "date": "2026-11-09",
-   "geti": 70.8
+   "geti": 70.6
   },
   {
    "date": "2026-11-10",
-   "geti": 73.2
-  },
-  {
-   "date": "2026-11-11",
-   "geti": 74.8
-  },
-  {
-   "date": "2026-11-12",
-   "geti": 75.2
-  },
-  {
-   "date": "2026-11-13",
-   "geti": 75.2
-  },
-  {
-   "date": "2026-11-14",
-   "geti": 75.4
-  },
-  {
-   "date": "2026-11-15",
-   "geti": 75.0
-  },
-  {
-   "date": "2026-11-16",
-   "geti": 74.1
-  },
-  {
-   "date": "2026-11-17",
-   "geti": 76.2
-  },
-  {
-   "date": "2026-11-18",
-   "geti": 76.5
-  },
-  {
-   "date": "2026-11-19",
-   "geti": 76.8
-  },
-  {
-   "date": "2026-11-20",
-   "geti": 76.8
-  },
-  {
-   "date": "2026-11-21",
-   "geti": 76.3
-  },
-  {
-   "date": "2026-11-22",
    "geti": 73.0
   },
   {
+   "date": "2026-11-11",
+   "geti": 74.7
+  },
+  {
+   "date": "2026-11-12",
+   "geti": 75.1
+  },
+  {
+   "date": "2026-11-13",
+   "geti": 75.1
+  },
+  {
+   "date": "2026-11-14",
+   "geti": 75.3
+  },
+  {
+   "date": "2026-11-15",
+   "geti": 74.9
+  },
+  {
+   "date": "2026-11-16",
+   "geti": 74.0
+  },
+  {
+   "date": "2026-11-17",
+   "geti": 76.0
+  },
+  {
+   "date": "2026-11-18",
+   "geti": 76.3
+  },
+  {
+   "date": "2026-11-19",
+   "geti": 76.6
+  },
+  {
+   "date": "2026-11-20",
+   "geti": 76.6
+  },
+  {
+   "date": "2026-11-21",
+   "geti": 76.1
+  },
+  {
+   "date": "2026-11-22",
+   "geti": 72.9
+  },
+  {
    "date": "2026-11-23",
-   "geti": 68.3
+   "geti": 68.2
   },
   {
    "date": "2026-11-24",
-   "geti": 66.3
+   "geti": 66.4
   },
   {
    "date": "2026-11-25",
-   "geti": 63.4
+   "geti": 63.5
   },
   {
    "date": "2026-11-26",
-   "geti": 64.1
+   "geti": 64.2
   },
   {
    "date": "2026-11-27",
@@ -1163,23 +1155,23 @@
   },
   {
    "date": "2026-11-30",
-   "geti": 62.1
+   "geti": 62.0
   },
   {
    "date": "2026-12-01",
-   "geti": 66.9
+   "geti": 66.8
   },
   {
    "date": "2026-12-02",
-   "geti": 69.7
+   "geti": 69.5
   },
   {
    "date": "2026-12-03",
-   "geti": 69.4
+   "geti": 69.2
   },
   {
    "date": "2026-12-04",
-   "geti": 69.1
+   "geti": 69.0
   },
   {
    "date": "2026-12-05",
@@ -1216,6 +1208,14 @@
   {
    "date": "2026-12-13",
    "geti": 55.3
+  },
+  {
+   "date": "2026-12-14",
+   "geti": 63.0
+  },
+  {
+   "date": "2026-12-15",
+   "geti": 60.4
   }
  ],
  "policy": {
@@ -1223,100 +1223,84 @@
   "notable": [
    {
     "kind": "judicial",
+    "title": "吉林省委常委、统战部部长邱江任上被查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749583.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-16"
+   },
+   {
+    "kind": "judicial",
+    "title": "Former Spanish interior minister sentenced to 12 years in corruption case",
+    "url": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss",
+    "country": "",
+    "source": "aljazeera",
+    "when": "2026-12-16"
+   },
+   {
+    "kind": "judicial",
+    "title": "US ex-missionary who sexually abused boys in Haiti sentenced to 33 years in prison",
+    "url": "https://www.scmp.com/news/world/americas/article/3378222/us-ex-missionary-who-sexually-abused-boys-haiti-sentenced-33-years-prison",
+    "country": "",
+    "source": "scmp",
+    "when": "2026-12-15"
+   },
+   {
+    "kind": "judicial",
+    "title": "Hong Kong marine policeman gets 6 months in jail for repeated assaults on helper",
+    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378209/hong-kong-marine-policeman-gets-6-months-jail-repeated-assaults-helper",
+    "country": "HK",
+    "source": "scmp",
+    "when": "2026-12-15"
+   },
+   {
+    "kind": "judicial",
+    "title": "国际观察：东京审判对南京大屠杀的司法定论不容模糊",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749324.shtml",
+    "country": "JP",
+    "source": "chinanews",
+    "when": "2026-12-15"
+   },
+   {
+    "kind": "judicial",
+    "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+    "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+    "country": "",
+    "source": "bbc",
+    "when": "2026-12-15"
+   },
+   {
+    "kind": "judicial",
     "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
     "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
     "country": "JP",
     "source": "guardian",
     "when": "2026-12-14"
-   },
-   {
-    "kind": "judicial",
-    "title": "四川航空集团有限责任公司原副总经理徐云接受纪律审查和监察调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748553.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-14"
-   },
-   {
-    "kind": "judicial",
-    "title": "内蒙古自治区通辽市人大常委会原二级巡视员张华接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748525.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-14"
-   },
-   {
-    "kind": "judicial",
-    "title": "From defence to civilian research, more names vanish from China’s top academy list",
-    "url": "https://www.scmp.com/news/china/science/article/3378020/defence-civilian-research-more-names-vanish-chinas-top-academys-list",
-    "country": "CN",
-    "source": "scmp",
-    "when": "2026-12-14"
-   },
-   {
-    "kind": "judicial",
-    "title": "韩国前行政安全部长官李祥敏涉内乱案被判有期徒刑9年",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748430.shtml",
-    "country": "KR",
-    "source": "chinanews",
-    "when": "2026-12-14"
-   },
-   {
-    "kind": "judicial",
-    "title": "Retired property adviser guilty of plotting HK$2.1m bribe to rig renovation bid",
-    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378007/retired-property-adviser-guilty-plotting-hk21m-bribe-rig-renovation-bid",
-    "country": "HK",
-    "source": "scmp",
-    "when": "2026-12-14"
-   },
-   {
-    "kind": "judicial",
-    "title": "Big Build inquiry hears CFMEU became ‘more akin to a bikie club’ than union, as Mick Gatto attends as spectator",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
-    "country": "",
-    "source": "guardian",
-    "when": "2026-12-14"
-   },
-   {
-    "kind": "judicial",
-    "title": "Hong Kong civil servant charged for allegedly taking bribes to secure building contracts",
-    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377979/hong-kong-civil-servant-charged-allegedly-taking-bribes-secure-building-contracts",
-    "country": "HK",
-    "source": "scmp",
-    "when": "2026-12-14"
-   },
-   {
-    "kind": "judicial",
-    "title": "Nacc finds ‘serious corrupt conduct’ by agency head who gave $77,000 contract to friend he had ‘romantic’ feelings for",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/14/nacc-corruption-aged-care-head-gave-77000-dollar-contract-to-friend-ntwnfb",
-    "country": "",
-    "source": "guardian",
-    "when": "2026-12-14"
    }
   ],
-  "notable_total": 9,
+  "notable_total": 7,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 9
+   "notable": 7
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
  "market": {
-  "index": 76.9,
-  "z": 0.72,
+  "index": 75.4,
+  "z": 0.671,
   "rows": [
    {
     "id": "vix",
     "label": "VIX 波动率",
-    "last": 26.23,
-    "chg5": 42.09,
-    "z": 1.734,
+    "last": 24.61,
+    "chg5": 5.8,
+    "z": 1.519,
     "ok": true,
-    "asof": "2026-12-10"
+    "asof": "2026-12-14"
    },
    {
     "id": "oil",
@@ -1330,62 +1314,62 @@
    {
     "id": "hy",
     "label": "高收益债利差",
-    "last": 3.76,
-    "chg5": 8.05,
-    "z": 0.771,
+    "last": 3.85,
+    "chg5": 6.06,
+    "z": 0.837,
     "ok": true,
-    "asof": "2026-12-10"
+    "asof": "2026-12-14"
    },
    {
     "id": "usd",
     "label": "广义美元",
-    "last": 124.589,
-    "chg5": 0.48,
-    "z": -0.121,
+    "last": 125.16,
+    "chg5": 0.46,
+    "z": -0.127,
     "ok": true,
-    "asof": "2026-12-04"
+    "asof": "2026-12-11"
    },
    {
     "id": "ust",
     "label": "美十年期",
-    "last": 4.93,
-    "chg5": -2.95,
-    "z": 0.024,
+    "last": 4.86,
+    "chg5": -2.99,
+    "z": 0.081,
     "ok": true,
-    "asof": "2026-12-10"
+    "asof": "2026-12-14"
    }
   ],
-  "asof": "2026-12-10",
+  "asof": "2026-12-14",
   "source": "FRED (fredgraph.csv, 无需 key)",
   "health": [
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 105,
+    "items": 106,
     "error": ""
    },
    {
     "source": "fred:DCOILWTICO",
     "ok": true,
-    "items": 101,
+    "items": 100,
     "error": ""
    },
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 105,
+    "items": 106,
     "error": ""
    },
    {
     "source": "fred:DTWEXBGS",
     "ok": true,
-    "items": 97,
+    "items": 101,
     "error": ""
    },
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 101,
+    "items": 102,
     "error": ""
    }
   ],
@@ -2211,17 +2195,17 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 45.6,
-  "z": -0.14,
+  "index": 40.3,
+  "z": -0.31,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 8.77,
-    "carry": 8.87,
-    "z": -0.13,
-    "score": 46.0,
+    "value": 8.63,
+    "carry": 8.04,
+    "z": -0.48,
+    "score": 35.5,
     "available": true
    },
    {
@@ -2229,19 +2213,19 @@
     "label": "强震次数",
     "weight": 0.2,
     "value": 19.0,
-    "carry": 14.88,
-    "z": 0.16,
-    "score": 55.1,
+    "carry": 13.99,
+    "z": -0.08,
+    "score": 47.4,
     "available": true
    },
    {
     "key": "storm_events",
     "label": "灾害事件",
     "weight": 0.2,
-    "value": 1.0,
-    "carry": 1.67,
-    "z": -0.63,
-    "score": 31.3,
+    "value": 2.0,
+    "carry": 1.56,
+    "z": -0.55,
+    "score": 33.5,
     "available": true
    },
    {
@@ -2249,92 +2233,92 @@
     "label": "红色预警",
     "weight": 0.16,
     "value": 0.0,
-    "carry": 0.01,
-    "z": -0.01,
-    "score": 49.6,
+    "carry": 0.0,
+    "z": -0.02,
+    "score": 49.2,
     "available": true
    },
    {
     "key": "space_weather",
     "label": "地磁扰动",
     "weight": 0.1,
-    "value": 2.0,
-    "carry": 2.7,
-    "z": -0.02,
-    "score": 49.4,
+    "value": 3.67,
+    "carry": 2.56,
+    "z": -0.2,
+    "score": 43.7,
     "available": true
    }
   ],
-  "history_days": 41,
+  "history_days": 42,
   "components_ok": 5,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 14,
-   "last_seen": "2026-12-13",
+   "active_days": 13,
+   "last_seen": "2026-12-15",
    "ongoing": true
   },
   "evidence": {
    "quake": [
     {
-     "t": "73 km ENE of Dingxi, China",
-     "v": 5.4,
-     "ts": "2026-12-13T21:13+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+     "t": "24 km NW of Norsup, Vanuatu",
+     "v": 5.3,
+     "ts": "2026-12-15T19:12+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1"
     },
     {
-     "t": "266 km ESE of Attu Station, Alaska",
-     "v": 5.4,
-     "ts": "2026-12-13T19:45+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61d"
+     "t": "52 km ENE of Ossora, Russia",
+     "v": 5.3,
+     "ts": "2026-12-15T06:21+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3"
     },
     {
-     "t": "5 km ESE of Santa Catarina Roatina, Mexico",
+     "t": "South Sandwich Islands region",
      "v": 5.2,
-     "ts": "2026-12-13T22:09+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z"
+     "ts": "2026-12-15T14:11+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw"
     },
     {
-     "t": "144 km ESE of Kimbe, Papua New Guinea",
-     "v": 5.1,
-     "ts": "2026-12-13T18:15+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u616"
-    },
-    {
-     "t": "15 km SW of Lata, Solomon Islands",
-     "v": 5.1,
-     "ts": "2026-12-13T08:39+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5za"
-    },
-    {
-     "t": "212 km ESE of Yigo Village, Guam",
-     "v": 5.0,
-     "ts": "2026-12-13T08:55+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zg"
-    },
-    {
-     "t": "Mariana Islands region",
-     "v": 5.0,
-     "ts": "2026-12-13T01:15+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh"
-    },
-    {
-     "t": "28 km SSW of Mendi, Papua New Guinea",
+     "t": "271 km SSW of Pagar Alam, Indonesia",
      "v": 4.9,
-     "ts": "2026-12-13T01:51+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xn"
+     "ts": "2026-12-15T14:05+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu"
     },
     {
-     "t": "150 km W of Houma, Tonga",
+     "t": "3 km WNW of Nuing, Philippines",
+     "v": 4.9,
+     "ts": "2026-12-15T13:11+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br"
+    },
+    {
+     "t": "Bonin Islands, Japan region",
      "v": 4.8,
-     "ts": "2026-12-13T17:13+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u612"
+     "ts": "2026-12-15T17:52+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl"
     },
     {
-     "t": "19 km WNW of Ōtsuchi, Japan",
+     "t": "48 km E of Ossora, Russia",
+     "v": 4.8,
+     "ts": "2026-12-15T08:08+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac"
+    },
+    {
+     "t": "68 km E of Ossora, Russia",
+     "v": 4.8,
+     "ts": "2026-12-15T02:54+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699"
+    },
+    {
+     "t": "92 km SE of Gul’cha, Kyrgyzstan",
      "v": 4.7,
-     "ts": "2026-12-13T16:53+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u611"
+     "ts": "2026-12-15T18:54+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw"
+    },
+    {
+     "t": "6 km NW of Sarangani, Philippines",
+     "v": 4.7,
+     "ts": "2026-12-15T13:01+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq"
     }
    ],
    "eonet": [
@@ -2343,35 +2327,59 @@
      "v": "severe storms",
      "ts": "",
      "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869"
+    },
+    {
+     "t": "Tropical Cyclone Yani",
+     "v": "severe storms",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088"
     }
    ],
    "gdacs": [
     {
-     "t": "Green earthquake (Magnitude 5.4M, Depth:10km) in China 13/12/2026 21:13 UTC, 40 ",
+     "t": "Green forest fire notification in Sudan, South Sudan",
      "v": "green",
-     "ts": "2026-12-13 21:29",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582524"
+     "ts": "2026-12-15 16:12",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034492"
     },
     {
-     "t": "Green forest fire notification in Ghana, Burkina Faso",
+     "t": "Green forest fire notification in Chad, Central African Republic",
      "v": "green",
-     "ts": "2026-12-13 16:05",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034434"
+     "ts": "2026-12-15 16:39",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034474"
+    },
+    {
+     "t": "Green forest fire notification in Benin, Burkina Faso",
+     "v": "green",
+     "ts": "2026-12-15 05:43",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034412"
+    },
+    {
+     "t": "Green forest fire notification in Benin, Burkina Faso",
+     "v": "green",
+     "ts": "2026-12-15 05:43",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034324"
+    },
+    {
+     "t": "Green forest fire notification in Benin, Burkina Faso",
+     "v": "green",
+     "ts": "2026-12-15 05:43",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034478"
     }
    ],
    "kp": [
     {
-     "t": "Kp 2.0 峰值（当日 5 个时段）",
-     "v": 2.0,
-     "ts": "2026-12-13",
+     "t": "Kp 3.67 峰值（当日 8 个时段）",
+     "v": 3.67,
+     "ts": "2026-12-15",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
     }
    ]
   }
  },
  "epidemic": {
-  "index": 45.6,
-  "z": -0.14,
+  "index": 44.2,
+  "z": -0.19,
   "components": [
    {
     "key": "who_don",
@@ -2380,7 +2388,7 @@
     "value": 0.0,
     "carry": 0.0,
     "z": -0.03,
-    "score": 49.1,
+    "score": 49.2,
     "available": true
    },
    {
@@ -2388,29 +2396,29 @@
     "label": "政策信号",
     "weight": 0.3,
     "value": 0.0,
-    "carry": 0.13,
-    "z": -0.43,
-    "score": 36.9,
+    "carry": 0.1,
+    "z": -0.48,
+    "score": 35.4,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.85,
-    "carry": 0.88,
-    "z": -0.01,
-    "score": 49.8,
+    "value": 1.11,
+    "carry": 0.83,
+    "z": -0.11,
+    "score": 46.6,
     "available": true
    }
   ],
-  "history_days": 41,
+  "history_days": 42,
   "components_ok": 3,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 12,
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-15",
    "ongoing": true
   },
   "evidence": {
@@ -2418,12 +2426,12 @@
   }
  },
  "doom": {
-  "index": 53.1,
-  "z": 0.08,
+  "index": 56.3,
+  "z": 0.15,
   "parts": {
-   "military": 0.13,
-   "hazard": -0.11,
-   "epidemic": -0.11
+   "military": 0.25,
+   "hazard": -0.24,
+   "epidemic": -0.14
   },
   "resonance": 0,
   "partial": false,
@@ -2443,14 +2451,14 @@
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 144,
-   "items": 24820,
+   "files": 142,
+   "items": 40508,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 23,
+   "items": 31,
    "error": "",
    "undated": 0
   },
@@ -2464,7 +2472,7 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 30,
+   "items": 39,
    "error": "",
    "undated": 0
   },
@@ -2498,9 +2506,9 @@
   },
   {
    "source": "un_news_zh",
-   "ok": false,
-   "items": 0,
-   "error": "解析到 0 条（可能改版）",
+   "ok": true,
+   "items": 14,
+   "error": "",
    "undated": 0
   },
   {
@@ -2520,38 +2528,38 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 14,
+   "items": 17,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 105,
+   "items": 106,
    "error": ""
   },
   {
    "source": "fred:DCOILWTICO",
    "ok": true,
-   "items": 101,
+   "items": 100,
    "error": ""
   },
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 105,
+   "items": 106,
    "error": ""
   },
   {
    "source": "fred:DTWEXBGS",
    "ok": true,
-   "items": 97,
+   "items": 101,
    "error": ""
   },
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 101,
+   "items": 102,
    "error": ""
   },
   {
@@ -2593,19 +2601,19 @@
   {
    "source": "nasa:eonet",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "error": ""
   },
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 2,
+   "items": 5,
    "error": ""
   },
   {
    "source": "noaa:swpc",
    "ok": true,
-   "items": 5,
+   "items": 8,
    "error": ""
   },
   {
@@ -2617,7 +2625,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 9424,
+   "items": 5571,
    "error": ""
   },
   {
