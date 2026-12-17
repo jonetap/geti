@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-17T00:02:01+00:00",
+ "generated_at": "2026-12-17T05:49:03+00:00",
  "date": "2026-12-16",
  "geti": 58.7,
  "delta_z": 0.14,
@@ -245,49 +245,64 @@
  ],
  "events": [
   {
-   "id": "7e99359ff3f9",
-   "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
-   "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
+   "id": "45eeeecb064b",
+   "title": "伊朗称4艘油轮在霍尔木兹海峡爆炸 宣布海峡通行管控进入“新阶段”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750217.shtml",
    "component": "narrative",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-17T05:32:17+00:00",
+   "note": "中新社北京12月17日电 综合消息：伊朗伊斯兰革命卫队海军当地时间16日发表声明称，4艘“违规”油轮当日在霍尔木兹海峡东部和西部海域爆炸起火，并宣布霍尔木兹海峡海上交通管理、智能监测和通行管控“已进入新阶段”。",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "b51967230c10",
+   "title": "早期宇宙形成恒星为何大很多？天文研究发现迄今最贫金属星系揭秘",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750174.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-17T02:55:10+00:00",
+   "note": "中新网北京12月17日电 (记者 孙自法)为何早期宇宙形成的恒星比近期形成的恒星要大得多？天文学家最新研究发现来自宇宙大爆炸后10亿年、迄今所知最贫金属星系，为破解这一宇宙谜题提供了直接证据。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "dd7d5c4d4d8e",
+   "title": "以军炮击联合国驻地致4死 叙利亚谴责局势升级",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750132.shtml",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-17T02:13:50+00:00",
+   "note": "中新社北京12月17日电 综合消息：当地时间16日，以色列炮兵击中叙利亚南部的一处联合国设施，造成4名联合国人员死亡。以军方和联合国均证实了这一消息。以色列称此次袭击系意外事件，而叙利亚则将其定性为危险的局势升级。",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "f45ed902059a",
+   "title": "UK mosques warned to stay vigilant after emailed bomb threats",
+   "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-16T23:44:59+00:00",
-   "note": "Killing of San Francisco paraeducator by off-duty federal officer has sparked widespread scrutiny and vigils The family of the San Francisco educator killed by an off-duty US Custo",
-   "region": "OTHER"
-  },
-  {
-   "id": "76f0502227e6",
-   "title": "Alen Zheng, accused of planting bomb at US base, arrested after China kicks him out",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378385/alen-zheng-accused-planting-bomb-us-base-arrested-after-china-kicks-him-out",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-16T22:34:38+00:00",
-   "note": "A man who fled to China after leaving an explosive device outside MacDill Air Force Base in Tampa this year has been arrested and returned to the US to face charges along with his ",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "aaa5126c0d36",
-   "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-   "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-16T21:30:21+00:00",
-   "note": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-   "region": "OTHER"
+   "published": "2026-12-17T05:00:06+00:00",
+   "note": "Dozens of threatening messages claim links to recent attempted mass shooting in Milwaukee Mosques around Britain have been warned to be vigilant after dozens received threats of im",
+   "region": "EUROPE"
   },
   {
    "id": "85a5d93a7d6e",
@@ -300,74 +315,44 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-16T20:46:34+00:00",
+   "published": "2026-12-17T04:43:02+00:00",
    "note": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "bb23f28332f8",
-   "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
-   "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-16T20:19:39+00:00",
-   "note": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN sta",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "76e34a0f8c98",
-   "title": "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
-   "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-16T20:13:49+00:00",
-   "note": "",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "c383f4c1cb40",
-   "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
-   "url": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
+   "id": "d9e021223a59",
+   "title": "Learjet pilots ignored storm warnings before fatal crash in Florida, NTSB says",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378405/learjet-pilots-ignored-storm-warnings-fatal-crash-florida-ntsb-says",
    "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-17T04:07:19+00:00",
+   "note": "The Learjet that crashed in Florida last month, killing nine people, had turned to avoid the worst of the weather in its original path, but its pilots did not heed additional warni",
+   "region": "OTHER"
+  },
+  {
+   "id": "e3dbe2f43c74",
+   "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-16T19:53:55+00:00",
-   "note": "Close Your Eyes Hind, co-produced by Al Jazeera, is one of 15 films in contention for best live action short.",
+   "published": "2026-12-17T00:21:08+00:00",
+   "note": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "c277d2d11940",
-   "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-   "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-16T19:26:16+00:00",
-   "note": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-   "region": "OTHER"
-  },
-  {
-   "id": "2526dcccecc3",
-   "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
-   "url": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
+   "id": "7af5e1a5c3c9",
+   "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+   "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -375,14 +360,14 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-16T19:11:48+00:00",
-   "note": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handfu",
-   "region": "OTHER"
+   "published": "2026-12-17T00:01:58+00:00",
+   "note": "Two leaders first spoke in December 1999 when concerns over civilian victims of Russia’s war in Chechnya were growing Tony Blair wished to “create a firm basis for doing business” ",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "29f2c3c5ac93",
-   "title": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
+   "id": "3d553d0d3a17",
+   "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -390,9 +375,24 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-16T18:22:32+00:00",
-   "note": "UN Secretary-General Antonio Guterres expressed “profound sorrow” over the killing of two Nepalese peacekeepers.",
+   "published": "2026-12-17T00:00:00+00:00",
+   "note": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
    "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "968c7dee9d67",
+   "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+   "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-16T23:57:32+00:00",
+   "note": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.",
+   "region": "OTHER"
   },
   {
    "id": "91439a22b6c9",
@@ -410,34 +410,109 @@
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "17d44f2ed3f8",
-   "title": "印度东部矿难已造成18人死亡 约40人仍被困",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749696.shtml",
+   "id": "7e99359ff3f9",
+   "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.38,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "guardian"
    ],
-   "published": "2026-12-16T07:23:44+00:00",
-   "note": "中新网12月16日电 据印度媒体16日报道，印度东部西孟加拉邦13日晚发生的煤矿爆炸事故已造成18人死亡，另有约40名矿工仍被困井下。",
-   "region": "SOUTH_ASIA"
+   "published": "2026-12-16T23:44:59+00:00",
+   "note": "Killing of San Francisco paraeducator by off-duty federal officer has sparked widespread scrutiny and vigils The family of the San Francisco educator killed by an off-duty US Custo",
+   "region": "OTHER"
   },
   {
-   "id": "e2c463a1650a",
-   "title": "印度东部煤矿爆炸已致7人死亡",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749533.shtml",
-   "component": "narrative",
+   "id": "76f0502227e6",
+   "title": "Alen Zheng, accused of planting bomb at US base, arrested after China kicks him out",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378385/alen-zheng-accused-planting-bomb-us-base-arrested-after-china-kicks-him-out",
+   "component": "military",
    "severity": 5,
-   "confidence": 0.38,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "scmp"
    ],
-   "published": "2026-12-16T03:03:36+00:00",
-   "note": "中新网12月16日电 据印度亚洲国际新闻社16日报道，印度东部西孟加拉邦一座煤矿13日晚发生爆炸，已造成7名矿工死亡。地方官员表示，遇难者家属已接到通知。",
-   "region": "SOUTH_ASIA"
+   "published": "2026-12-16T22:34:38+00:00",
+   "note": "A man who fled to China after leaving an explosive device outside MacDill Air Force Base in Tampa this year has been arrested and returned to the US to face charges along with his ",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "aaa5126c0d36",
+   "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+   "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-16T21:30:21+00:00",
+   "note": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+   "region": "OTHER"
+  },
+  {
+   "id": "bb23f28332f8",
+   "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-16T20:19:39+00:00",
+   "note": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN sta",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "76e34a0f8c98",
+   "title": "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
+   "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-16T20:13:49+00:00",
+   "note": "",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "c277d2d11940",
+   "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+   "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-16T19:26:16+00:00",
+   "note": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+   "region": "OTHER"
+  },
+  {
+   "id": "2526dcccecc3",
+   "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
+   "url": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-16T19:11:48+00:00",
+   "note": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handfu",
+   "region": "OTHER"
   },
   {
    "id": "71b117d4bb03",
@@ -452,21 +527,6 @@
    ],
    "published": "2026-12-16T16:47:45+00:00",
    "note": "At ⁠least four Nepalese peacekeepers were killed and several were ⁠injured when a shell fired by the Israeli military hit a United Nations facility in southern Syria on Wednesday. ",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "c7ee9efe8384",
-   "title": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-16T16:20:50+00:00",
-   "note": "The UN says it is investigating the incident described by Israel as 'inadvertent'.",
    "region": "MIDDLE_EAST"
   },
   {
@@ -485,21 +545,6 @@
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "90c548684e7f",
-   "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
-   "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-16T13:25:17+00:00",
-   "note": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’",
-   "region": "EUROPE"
-  },
-  {
    "id": "bebf8624de52",
    "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
    "url": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
@@ -513,6 +558,21 @@
    "published": "2026-12-16T12:00:39+00:00",
    "note": "Analysis of evidence so far points to widespread practice of apparent summary killings and sustained efforts to cover them up By the night of 9 February 2011, the war in Afghanista",
    "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "57d41fe21999",
+   "title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
+   "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-world-4025-rdf",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-16T11:11:00+00:00",
+   "note": "At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal w",
+   "region": "OTHER"
   },
   {
    "id": "1cc0c2e4f835",
@@ -543,139 +603,79 @@
    "published": "2026-12-16T06:00:13+00:00",
    "note": "美國總統特朗普宣布，古巴政權「即將」倒台。專家接受BBC國際部訪問時表示，未來三週對哈瓦那來說將是「一個特別危險的時刻」。",
    "region": "OTHER"
-  },
-  {
-   "id": "7096bbe167be",
-   "title": "US immigration agent charged with murder over Alex Pretti shooting",
-   "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-16T00:07:01+00:00",
-   "note": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
-   "region": "OTHER"
-  },
-  {
-   "id": "0fc157df39b2",
-   "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
-   "url": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-15T14:29:54+00:00",
-   "note": "Rescuers are navigating deep tunnels filled with toxic gas as relatives of missing miners clash with police Dangerously high levels of toxic gases ⁠and difficulties reaching miners",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "1bf9d144e158",
-   "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
-   "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-15T13:59:12+00:00",
-   "note": "UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers Nearly 300 people were recorded to have been killed between ",
-   "region": "LATAM"
-  },
-  {
-   "id": "edbde1e30c77",
-   "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
-   "component": "internal",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-16T22:32:00+00:00",
-   "note": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
-   "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "7e99359ff3f9",
-   "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
-   "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
+   "id": "45eeeecb064b",
+   "title": "伊朗称4艘油轮在霍尔木兹海峡爆炸 宣布海峡通行管控进入“新阶段”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750217.shtml",
    "component": "narrative",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-17T05:32:17+00:00",
+   "note": "中新社北京12月17日电 综合消息：伊朗伊斯兰革命卫队海军当地时间16日发表声明称，4艘“违规”油轮当日在霍尔木兹海峡东部和西部海域爆炸起火，并宣布霍尔木兹海峡海上交通管理、智能监测和通行管控“已进入新阶段”。",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "f45ed902059a",
+   "title": "UK mosques warned to stay vigilant after emailed bomb threats",
+   "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-16T23:44:59+00:00",
-   "note": "Killing of San Francisco paraeducator by off-duty federal officer has sparked widespread scrutiny and vigils The family of the San Francisco educator killed by an off-duty US Custo",
-   "region": "OTHER"
+   "published": "2026-12-17T05:00:06+00:00",
+   "note": "Dozens of threatening messages claim links to recent attempted mass shooting in Milwaukee Mosques around Britain have been warned to be vigilant after dozens received threats of im",
+   "region": "EUROPE"
   },
   {
-   "id": "76f0502227e6",
-   "title": "Alen Zheng, accused of planting bomb at US base, arrested after China kicks him out",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378385/alen-zheng-accused-planting-bomb-us-base-arrested-after-china-kicks-him-out",
+   "id": "85a5d93a7d6e",
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
    "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-17T04:43:02+00:00",
+   "note": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "d9e021223a59",
+   "title": "Learjet pilots ignored storm warnings before fatal crash in Florida, NTSB says",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378405/learjet-pilots-ignored-storm-warnings-fatal-crash-florida-ntsb-says",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-16T22:34:38+00:00",
-   "note": "A man who fled to China after leaving an explosive device outside MacDill Air Force Base in Tampa this year has been arrested and returned to the US to face charges along with his ",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "edbde1e30c77",
-   "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
-   "component": "internal",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-16T22:32:00+00:00",
-   "note": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
-   "region": "OTHER"
-  },
-  {
-   "id": "aaa5126c0d36",
-   "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-   "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-16T21:30:21+00:00",
-   "note": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+   "published": "2026-12-17T04:07:19+00:00",
+   "note": "The Learjet that crashed in Florida last month, killing nine people, had turned to avoid the worst of the weather in its original path, but its pilots did not heed additional warni",
    "region": "OTHER"
   }
  ],
  "coverage": {
-  "sources_ok": 21,
-  "sources_failed": 1,
-  "items": 43555,
-  "gdelt_events": 43298,
+  "sources_ok": 20,
+  "sources_failed": 2,
+  "items": 43104,
+  "gdelt_events": 42855,
   "mode": "live",
   "data_through": "2026-12-16",
-  "clusters": 254,
-  "origins": 255,
+  "clusters": 244,
+  "origins": 247,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1223,6 +1223,62 @@
   "notable": [
    {
     "kind": "judicial",
+    "title": "Trump vetoes Epstein files bill minutes before deadline",
+    "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline",
+    "country": "",
+    "source": "france24",
+    "when": "2026-12-17"
+   },
+   {
+    "kind": "judicial",
+    "title": "原甘肃省农信联社党委副书记、主任李峰接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750189.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-17"
+   },
+   {
+    "kind": "judicial",
+    "title": "平顶山市卫东区委原书记张伟严重违纪违法被“双开”",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750184.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-17"
+   },
+   {
+    "kind": "judicial",
+    "title": "Venezuelan shot by ICE sentenced to time served, faces deportation",
+    "url": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
+    "country": "VE",
+    "source": "aljazeera",
+    "when": "2026-12-17"
+   },
+   {
+    "kind": "judicial",
+    "title": "湖南省生态环境厅原党组副书记、副厅长黄宇被“双开”",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750148.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-17"
+   },
+   {
+    "kind": "judicial",
+    "title": "青海省教育厅原党组成员宁栋被开除党籍",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750150.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-17"
+   },
+   {
+    "kind": "judicial",
+    "title": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
+    "url": "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission",
+    "country": "",
+    "source": "guardian",
+    "when": "2026-12-17"
+   },
+   {
+    "kind": "judicial",
     "title": "Alen Zheng, accused of planting bomb at US base, arrested after China kicks him out",
     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378385/alen-zheng-accused-planting-bomb-us-base-arrested-after-china-kicks-him-out",
     "country": "CN",
@@ -1238,12 +1294,12 @@
     "when": "2026-12-16"
    }
   ],
-  "notable_total": 2,
+  "notable_total": 9,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 2
+   "notable": 9
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2155,16 +2211,16 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 41.2,
-  "z": -0.29,
+  "index": 41.5,
+  "z": -0.27,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 9.02,
+    "value": 9.04,
     "carry": 8.14,
-    "z": -0.44,
+    "z": -0.43,
     "score": 36.7,
     "available": true
    },
@@ -2172,10 +2228,10 @@
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 14.0,
-    "carry": 14.01,
-    "z": -0.08,
-    "score": 47.6,
+    "value": 16.0,
+    "carry": 14.21,
+    "z": -0.02,
+    "score": 49.3,
     "available": true
    },
    {
@@ -2257,6 +2313,12 @@
      "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6"
     },
     {
+     "t": "55 km ENE of Ossora, Russia",
+     "v": 4.9,
+     "ts": "2026-12-16T23:36+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv"
+    },
+    {
      "t": "64 km NE of Ossora, Russia",
      "v": 4.9,
      "ts": "2026-12-16T20:49+00:00",
@@ -2273,12 +2335,6 @@
      "v": 4.8,
      "ts": "2026-12-16T17:27+00:00",
      "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6k3"
-    },
-    {
-     "t": "3 km E of Kimbe, Papua New Guinea",
-     "v": 4.6,
-     "ts": "2026-12-16T08:09+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hu"
     }
    ],
    "eonet": [
@@ -2297,7 +2353,7 @@
    ],
    "gdacs": [
     {
-     "t": "Green earthquake (Magnitude 5.7M, Depth:158.592km) in Rat Islands, Aleutian Isla",
+     "t": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands ",
      "v": "green",
      "ts": "2026-12-16 21:19",
      "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582943"
@@ -2309,6 +2365,12 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816"
     },
     {
+     "t": "Green forest fire notification in Nigeria",
+     "v": "green",
+     "ts": "2026-12-16 17:25",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034532"
+    },
+    {
      "t": "Volcanic eruption is on going for Kanlaon in Philippines",
      "v": "green",
      "ts": "2026-12-16 07:27",
@@ -2318,25 +2380,7 @@
      "t": "Green forest fire notification in Nigeria",
      "v": "green",
      "ts": "2026-12-16 17:25",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034532"
-    },
-    {
-     "t": "Green forest fire notification in South Sudan, Sudan",
-     "v": "green",
-     "ts": "2026-12-16 20:04",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034535"
-    },
-    {
-     "t": "Green forest fire notification in Benin, Nigeria",
-     "v": "green",
-     "ts": "2026-12-16 20:04",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034536"
-    },
-    {
-     "t": "Green forest fire notification in Chad",
-     "v": "green",
-     "ts": "2026-12-16 20:08",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034539"
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034556"
     },
     {
      "t": "Green forest fire notification in Central African Republic, South Sudan",
@@ -2345,10 +2389,10 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034541"
     },
     {
-     "t": "Green forest fire notification in Central African Republic, Chad",
+     "t": "Green forest fire notification in Central African Republic, Sudan",
      "v": "green",
-     "ts": "2026-12-16 20:16",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034545"
+     "ts": "2026-12-16 17:35",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034462"
     },
     {
      "t": "Green forest fire notification in Central African Republic, Sudan",
@@ -2363,15 +2407,27 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034439"
     },
     {
+     "t": "Green forest fire notification in Nigeria",
+     "v": "green",
+     "ts": "2026-12-16 17:25",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034427"
+    },
+    {
+     "t": "Green forest fire notification in Nigeria",
+     "v": "green",
+     "ts": "2026-12-16 17:25",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034550"
+    },
+    {
      "t": "Green forest fire notification in Central African Republic, Sudan",
      "v": "green",
      "ts": "2026-12-16 17:35",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034462"
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034481"
     }
    ],
    "kp": [
     {
-     "t": "Kp 2.33 峰值（当日 7 个时段）",
+     "t": "Kp 2.33 峰值（当日 8 个时段）",
      "v": 2.33,
      "ts": "2026-12-16",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
@@ -2407,10 +2463,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 1.56,
-    "carry": 0.89,
-    "z": 0.03,
-    "score": 50.9,
+    "value": 1.61,
+    "carry": 0.9,
+    "z": 0.04,
+    "score": 51.2,
     "available": true
    }
   ],
@@ -2429,7 +2485,7 @@
  },
  "doom": {
   "index": 55.2,
-  "z": 0.12,
+  "z": 0.13,
   "parts": {
    "military": 0.21,
    "hazard": -0.21,
@@ -2454,13 +2510,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 143,
-   "items": 43298,
+   "items": 42855,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 27,
+   "items": 28,
    "error": "",
    "undated": 0
   },
@@ -2508,9 +2564,9 @@
   },
   {
    "source": "un_news_zh",
-   "ok": true,
-   "items": 8,
-   "error": "",
+   "ok": false,
+   "items": 0,
+   "error": "解析到 0 条（可能改版）",
    "undated": 0
   },
   {
@@ -2530,7 +2586,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 15,
+   "items": 14,
    "error": "",
    "undated": 0
   },
@@ -2597,7 +2653,7 @@
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 14,
+   "items": 16,
    "error": ""
   },
   {
@@ -2609,13 +2665,13 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 28,
+   "items": 25,
    "error": ""
   },
   {
    "source": "noaa:swpc",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "error": ""
   },
   {
@@ -2627,7 +2683,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 9334,
+   "items": 5844,
    "error": ""
   },
   {

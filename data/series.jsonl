@@ -321,6 +321,7 @@
 {"r":"AFRICA","c":"economy","d":"2026-12-14","v":127.3501}
 {"r":"AFRICA","c":"economy","d":"2026-12-15","v":249.282}
 {"r":"AFRICA","c":"economy","d":"2026-12-16","v":48.495}
+{"r":"AFRICA","c":"economy","d":"2026-12-17","v":31.234}
 {"r":"AFRICA","c":"internal","d":"2026-07-09","v":1.0133}
 {"r":"AFRICA","c":"internal","d":"2026-07-10","v":0.9827}
 {"r":"AFRICA","c":"internal","d":"2026-07-11","v":57.3333}
@@ -702,6 +703,7 @@
 {"r":"AFRICA","c":"narrative","d":"2026-12-14","v":1.3734}
 {"r":"AFRICA","c":"narrative","d":"2026-12-15","v":1.3789}
 {"r":"AFRICA","c":"narrative","d":"2026-12-16","v":1.404}
+{"r":"AFRICA","c":"narrative","d":"2026-12-17","v":1.4562}
 {"r":"AFRICA","c":"physical","d":"2026-11-03","v":-4.9139}
 {"r":"AFRICA","c":"physical","d":"2026-11-04","v":-1.8475}
 {"r":"AFRICA","c":"physical","d":"2026-11-05","v":-1.2242}
@@ -4821,6 +4823,7 @@
 {"r":"OCEANIA","c":"economy","d":"2026-12-14","v":67.2816}
 {"r":"OCEANIA","c":"economy","d":"2026-12-15","v":110.5444}
 {"r":"OCEANIA","c":"economy","d":"2026-12-16","v":47.9067}
+{"r":"OCEANIA","c":"economy","d":"2026-12-17","v":83.7365}
 {"r":"OCEANIA","c":"internal","d":"2026-07-09","v":1.0133}
 {"r":"OCEANIA","c":"internal","d":"2026-07-10","v":54.0555}
 {"r":"OCEANIA","c":"internal","d":"2026-07-11","v":0.9827}
