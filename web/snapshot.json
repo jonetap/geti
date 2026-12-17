@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-17T12:58:48+00:00",
+ "generated_at": "2026-12-17T19:44:29+00:00",
  "date": "2026-12-16",
  "geti": 58.7,
  "delta_z": 0.14,
@@ -245,12 +245,117 @@
  ],
  "events": [
   {
+   "id": "5d27d566a09e",
+   "title": "Israel-Syria security deal in high demand, but details still unclear",
+   "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-17T19:32:00+00:00",
+   "note": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even th",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "017c64873de8",
+   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-17T17:37:09+00:00",
+   "note": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "ea4ee96d3bab",
+   "title": "DR Congo: Uvira residents face growing disruption as fighting escalates",
+   "url": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-17T15:51:49+00:00",
+   "note": "Fighting in the eastern Democratic Republic of Congo is disrupting daily life. In South Kivu, one of eight provinces affected by the Ebola outbreak, renewed clashes are compounding",
+   "region": "AFRICA"
+  },
+  {
+   "id": "515472b58a13",
+   "title": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
+   "url": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-17T15:48:53+00:00",
+   "note": "US Commerce Secretary Howard Lutnick took a combative tone Thursday as he testified before lawmakers on the Nvidia scandal, pushing back on accusations that he was soft on national",
+   "region": "OTHER"
+  },
+  {
+   "id": "555953028a32",
+   "title": "Lutnick expects Alice Huang indictment, defends chip controls in US Senate hearing",
+   "url": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing",
+   "component": "economy",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-17T15:16:12+00:00",
+   "note": "US Commerce Secretary Howard Lutnick on Thursday said he expected Alice Huang, an alleged Chinese espionage asset who had an affair with Nvidia’s founder, to be indicted “very very",
+   "region": "OTHER"
+  },
+  {
+   "id": "2aef31b5d1bf",
+   "title": "Deadly explosion at Turkish factory: 'Working conditions there are like hell'",
+   "url": "https://www.france24.com/en/tv-shows/the-observers/20261217-deadly-blast-turkish-factory-working-conditions-hell",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-17T14:45:18+00:00",
+   "note": "An explosion at a steel factory in Turkey on November 9 killed 19 people, highlighting ongoing concerns over workplace safety in the country. As of November 13, more than 2,000 wor",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "815b0d1dfc73",
+   "title": "印度矿难遇难人数升至33人",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750657.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-17T13:18:46+00:00",
+   "note": "中新社北京12月17日电 新德里消息：印度媒体17日报道说，印度东部西孟加拉邦一处煤矿13日晚发生爆炸事故，截至17日，事故已造成33人死亡，仍有数十人被困井下。",
+   "region": "SOUTH_ASIA"
+  },
+  {
    "id": "5e5ba7a16f0f",
    "title": "以军宣布：打死哈马斯政治局成员之子及海军部队指挥官",
    "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750531.shtml",
    "component": "military",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -260,87 +365,12 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "37af544ae9cf",
-   "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-   "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-17T12:30:24+00:00",
-   "note": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "89599bd4948e",
-   "title": "House moves to override Trump’s last-minute veto of Epstein bill – live",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-17T12:29:28+00:00",
-   "note": "Republican House speaker to call vote to override Trump’s veto; president called bill ‘unconstitutional’ in a statement as he denied the measure from becoming law Sign up for the B",
-   "region": "OTHER"
-  },
-  {
-   "id": "6dca0be00527",
-   "title": "EU leaders agree Ukraine can take further step in membership bid",
-   "url": "https://www.france24.com/en/video/20261217-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid",
-   "component": "diplomacy",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-17T11:04:00+00:00",
-   "note": "European Union ⁠leaders agreed on Wednesday ​to advance Ukraine's bid to join the bloc by opening up the ​full range of membership negotiations even as the country battles Russia's",
-   "region": "EUROPE"
-  },
-  {
-   "id": "524cb6cec662",
-   "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-17T11:00:40+00:00",
-   "note": "Hearing follows a report alleging Howard Lutnick used his position to benefit Cantor Fitzgerald, now run by his sons, whose clients have financial ties to the chipmaker Howard Lutn",
-   "region": "OTHER"
-  },
-  {
-   "id": "3f69d97e251d",
-   "title": "Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria",
-   "url": "https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-17T10:52:52+00:00",
-   "note": "Israeli forces killed four UN peacekeepers from Nepal on Wednesday in what it called an accidental strike inside Syria, posing an early challenge for Prime Minister Gadi Eisenkot a",
-   "region": "MIDDLE_EAST"
-  },
-  {
    "id": "1e41dedab04f",
    "title": "India, Canada signal reset in ties with security task force formation",
    "url": "https://www.scmp.com/week-asia/politics/article/3378498/india-canada-signal-reset-ties-security-task-force-formation",
    "component": "diplomacy",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -355,7 +385,7 @@
    "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -370,7 +400,7 @@
    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378491/third-kwong-appeals-abby-choi-murder-conviction-after-father-and-brother",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -380,27 +410,12 @@
    "region": "OTHER"
   },
   {
-   "id": "41cecab4fba4",
-   "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
-   "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-17T08:35:06+00:00",
-   "note": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops.",
-   "region": "MIDDLE_EAST"
-  },
-  {
    "id": "b2e868ff7b85",
    "title": "Nepal bets on ‘green’ mountain AI hubs – right beside unstable glacial lakes",
    "url": "https://www.scmp.com/week-asia/health-environment/article/3378451/nepal-bets-green-mountain-ai-hubs-right-beside-unstable-glacial-lakes",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -408,81 +423,6 @@
    "published": "2026-12-17T07:32:08+00:00",
    "note": "Months after demanding global climate reparations over a flood that killed more than 5,000 people, Nepal has signed a preliminary US$2.5 billion artificial intelligence data centre",
    "region": "OTHER"
-  },
-  {
-   "id": "9785ce885a27",
-   "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
-   "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-17T07:00:07+00:00",
-   "note": "Vessels used in centuries-long wars between Russian and Ottoman empires ‘burned to ashes’ during airstrike Three unique 18th-century ships, the jewels of the collection of the Chai",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "45eeeecb064b",
-   "title": "伊朗称4艘油轮在霍尔木兹海峡爆炸 宣布海峡通行管控进入“新阶段”",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750217.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-17T05:32:17+00:00",
-   "note": "中新社北京12月17日电 综合消息：伊朗伊斯兰革命卫队海军当地时间16日发表声明称，4艘“违规”油轮当日在霍尔木兹海峡东部和西部海域爆炸起火，并宣布霍尔木兹海峡海上交通管理、智能监测和通行管控“已进入新阶段”。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "b51967230c10",
-   "title": "早期宇宙形成恒星为何大很多？天文研究发现迄今最贫金属星系揭秘",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750174.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-17T02:55:10+00:00",
-   "note": "中新网北京12月17日电 (记者 孙自法)为何早期宇宙形成的恒星比近期形成的恒星要大得多？天文学家最新研究发现来自宇宙大爆炸后10亿年、迄今所知最贫金属星系，为破解这一宇宙谜题提供了直接证据。",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "dd7d5c4d4d8e",
-   "title": "以军炮击联合国驻地致4死 叙利亚谴责局势升级",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750132.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-17T02:13:50+00:00",
-   "note": "中新社北京12月17日电 综合消息：当地时间16日，以色列炮兵击中叙利亚南部的一处联合国设施，造成4名联合国人员死亡。以军方和联合国均证实了这一消息。以色列称此次袭击系意外事件，而叙利亚则将其定性为危险的局势升级。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "85a5d93a7d6e",
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-17T04:43:02+00:00",
-   "note": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-   "region": "MIDDLE_EAST"
   },
   {
    "id": "aaa5126c0d36",
@@ -515,36 +455,6 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "c277d2d11940",
-   "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-   "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-16T19:26:16+00:00",
-   "note": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-   "region": "OTHER"
-  },
-  {
-   "id": "90c548684e7f",
-   "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
-   "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-16T13:25:17+00:00",
-   "note": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’",
-   "region": "EUROPE"
-  },
-  {
    "id": "2f5857bbf4c4",
    "title": "以色列军方袭击戈兰高地联合国阵地，两名尼泊尔维和人员遇难",
    "url": "https://news.un.org/feed/view/zh/story/2026/12/1143373",
@@ -558,6 +468,21 @@
    "published": "2026-12-16T12:00:00+00:00",
    "note": "联合国秘书长古特雷斯在举行其最后一次正式记者会时向记者表示，周三凌晨，两名尼泊尔维和人员在位于以色列与叙利亚边境的一片非军事区戈兰高地的阵地遭到以色列国防军的炮击，不幸遇难。",
    "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "90c548684e7f",
+   "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
+   "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.17,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-16T13:25:17+00:00",
+   "note": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’",
+   "region": "EUROPE"
   },
   {
    "id": "bebf8624de52",
@@ -603,13 +528,104 @@
    "published": "2026-12-16T06:00:13+00:00",
    "note": "美國總統特朗普宣布，古巴政權「即將」倒台。專家接受BBC國際部訪問時表示，未來三週對哈瓦那來說將是「一個特別危險的時刻」。",
    "region": "OTHER"
+  },
+  {
+   "id": "3ebb0131d2dd",
+   "title": "欧盟对俄罗斯发起第22轮制裁",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews",
+    "chinanews"
+   ],
+   "published": "2026-12-17T16:03:34+00:00",
+   "note": "中新社布鲁塞尔12月17日电 (记者 德永健)欧盟17日对俄罗斯发起第22轮制裁，涉及能源、金融、贸易、体育、签证等多个领域，同时将针对俄罗斯的经济制裁延长至2029年12月末。",
+   "region": "EUROPE"
+  },
+  {
+   "id": "d4c3ac149bf0",
+   "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+   "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+   "component": "internal",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-17T15:09:39+00:00",
+   "note": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-pre",
+   "region": "OTHER"
+  },
+  {
+   "id": "a6ca74ecf069",
+   "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
+   "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-17T14:54:44+00:00",
+   "note": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout fr",
+   "region": "EUROPE"
+  },
+  {
+   "id": "fdcbc567c876",
+   "title": "Hygon bets on new GPU, software compatibility to power China’s 10-trillion-parameter AI push",
+   "url": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-17T12:30:13+00:00",
+   "note": "Chinese AI chipmaker Hygon Information Technology is betting that its newly unveiled DCU-4G processor and compatibility with mainstream software will help scale domestic artificial",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "2bc05649ee80",
+   "title": "Hong Kong barrister whipped students’ buttocks in ‘rite of passage’, court hears",
+   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378509/hong-kong-barrister-whipped-students-buttocks-rite-passage-court-hears",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-17T11:20:51+00:00",
+   "note": "A Hong Kong barrister molested two students by touching and whipping their buttocks under the guise of physical punishment and a self-styled rite of passage about a decade ago, a c",
+   "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "37af544ae9cf",
-   "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-   "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+   "id": "5d27d566a09e",
+   "title": "Israel-Syria security deal in high demand, but details still unclear",
+   "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-17T19:32:00+00:00",
+   "note": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even th",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "017c64873de8",
+   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -617,65 +633,51 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-17T12:30:24+00:00",
-   "note": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
-   "region": "RUSSIA_CIS"
+   "published": "2026-12-17T17:37:09+00:00",
+   "note": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "89599bd4948e",
-   "title": "House moves to override Trump’s last-minute veto of Epstein bill – live",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
+   "id": "3ebb0131d2dd",
+   "title": "欧盟对俄罗斯发起第22轮制裁",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.64,
    "origins": 1,
    "sources": [
-    "guardian"
+    "chinanews",
+    "chinanews"
    ],
-   "published": "2026-12-17T12:29:28+00:00",
-   "note": "Republican House speaker to call vote to override Trump’s veto; president called bill ‘unconstitutional’ in a statement as he denied the measure from becoming law Sign up for the B",
-   "region": "OTHER"
+   "published": "2026-12-17T16:03:34+00:00",
+   "note": "中新社布鲁塞尔12月17日电 (记者 德永健)欧盟17日对俄罗斯发起第22轮制裁，涉及能源、金融、贸易、体育、签证等多个领域，同时将针对俄罗斯的经济制裁延长至2029年12月末。",
+   "region": "EUROPE"
   },
   {
-   "id": "6dca0be00527",
-   "title": "EU leaders agree Ukraine can take further step in membership bid",
-   "url": "https://www.france24.com/en/video/20261217-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid",
-   "component": "diplomacy",
+   "id": "ea4ee96d3bab",
+   "title": "DR Congo: Uvira residents face growing disruption as fighting escalates",
+   "url": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "france24"
    ],
-   "published": "2026-12-17T11:04:00+00:00",
-   "note": "European Union ⁠leaders agreed on Wednesday ​to advance Ukraine's bid to join the bloc by opening up the ​full range of membership negotiations even as the country battles Russia's",
-   "region": "EUROPE"
-  },
-  {
-   "id": "524cb6cec662",
-   "title": "US commerce secretary to face Senate questions over family ties to former firm with $1bn in Nvidia stock",
-   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-17T11:00:40+00:00",
-   "note": "Hearing follows a report alleging Howard Lutnick used his position to benefit Cantor Fitzgerald, now run by his sons, whose clients have financial ties to the chipmaker Howard Lutn",
-   "region": "OTHER"
+   "published": "2026-12-17T15:51:49+00:00",
+   "note": "Fighting in the eastern Democratic Republic of Congo is disrupting daily life. In South Kivu, one of eight provinces affected by the Ebola outbreak, renewed clashes are compounding",
+   "region": "AFRICA"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 41156,
-  "gdelt_events": 40902,
+  "items": 43794,
+  "gdelt_events": 43541,
   "mode": "live",
   "data_through": "2026-12-16",
-  "clusters": 250,
-  "origins": 251,
+  "clusters": 246,
+  "origins": 248,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1219,38 +1221,58 @@
   }
  ],
  "policy": {
-  "items": [],
+  "items": [
+   {
+    "type": "extractive",
+    "country": "",
+    "source": "guardian",
+    "score": 0.3,
+    "signed": 0.3,
+    "title": "Government blocks six councils from extraordinary council tax rises of up to 150%",
+    "url": "https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises",
+    "origins": 1,
+    "when": "2026-12-17"
+   }
+  ],
   "notable": [
+   {
+    "kind": "judicial",
+    "title": "US House and Senate override Trump’s veto of Epstein bill to make it law without his approval",
+    "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
+    "country": "",
+    "source": "guardian",
+    "when": "2026-12-17"
+   },
+   {
+    "kind": "judicial",
+    "title": "Top French court sets stage for Le Pen appeal ruling before election",
+    "url": "https://www.france24.com/en/video/20261217-top-french-court-sets-stage-for-le-pen-appeal-ruling-before-election",
+    "country": "FR",
+    "source": "france24",
+    "when": "2026-12-17"
+   },
+   {
+    "kind": "judicial",
+    "title": "Vincent Bolloré corruption trial: French billionaire's defence denies \"all allegations\"",
+    "url": "https://www.france24.com/en/video/20261217-vincent-bollor%C3%A9-corruption-trial-french-billionaire-s-defence-denies-all-allegations",
+    "country": "FR",
+    "source": "france24",
+    "when": "2026-12-17"
+   },
+   {
+    "kind": "judicial",
+    "title": "Lutnick expects Alice Huang indictment, defends chip controls in US Senate hearing",
+    "url": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing",
+    "country": "CN",
+    "source": "scmp",
+    "when": "2026-12-17"
+   },
    {
     "kind": "judicial",
     "title": "Singaporean soldier jailed for abandoning military service to fight for Ukraine",
     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378514/singaporean-soldier-jailed-abandoning-military-service-fight-ukraine",
     "country": "RU",
     "source": "scmp",
-    "when": "2026-12-17"
-   },
-   {
-    "kind": "judicial",
-    "title": "Congress looks set to overturn Trump’s veto on more Epstein disclosures | First Thing",
-    "url": "https://www.theguardian.com/us-news/2026/dec/17/first-thing-congress-looks-set-to-overturn-trumps-veto-on-more-epstein-disclosures",
-    "country": "",
-    "source": "guardian",
-    "when": "2026-12-17"
-   },
-   {
-    "kind": "judicial",
-    "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
-    "url": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
-    "country": "ES",
-    "source": "guardian",
-    "when": "2026-12-17"
-   },
-   {
-    "kind": "judicial",
-    "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-    "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-    "country": "",
-    "source": "bbc",
     "when": "2026-12-17"
    },
    {
@@ -1278,29 +1300,29 @@
     "when": "2026-12-17"
    }
   ],
-  "notable_total": 7,
+  "notable_total": 8,
   "counts": {
-   "extractive": 0,
+   "extractive": 1,
    "control": 0,
    "redistributive": 0,
-   "notable": 7
+   "notable": 8
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
  "market": {
-  "index": 73.8,
-  "z": 0.621,
+  "index": 70.7,
+  "z": 0.528,
   "rows": [
    {
     "id": "vix",
     "label": "VIX 波动率",
-    "last": 25.4,
-    "chg5": 16.35,
-    "z": 1.593,
+    "last": 23.77,
+    "chg5": 14.66,
+    "z": 1.362,
     "ok": true,
-    "asof": "2026-12-15"
+    "asof": "2026-12-16"
    },
    {
     "id": "oil",
@@ -1314,11 +1336,11 @@
    {
     "id": "hy",
     "label": "高收益债利差",
-    "last": 3.91,
-    "chg5": 8.61,
-    "z": 0.881,
+    "last": 3.89,
+    "chg5": 6.58,
+    "z": 0.834,
     "ok": true,
-    "asof": "2026-12-15"
+    "asof": "2026-12-16"
    },
    {
     "id": "usd",
@@ -1339,13 +1361,13 @@
     "asof": "2026-12-15"
    }
   ],
-  "asof": "2026-12-15",
+  "asof": "2026-12-16",
   "source": "FRED (fredgraph.csv, 无需 key)",
   "health": [
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 107,
+    "items": 108,
     "error": ""
    },
    {
@@ -1357,7 +1379,7 @@
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 107,
+    "items": 108,
     "error": ""
    },
    {
@@ -2321,20 +2343,6 @@
      "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6k3"
     }
    ],
-   "eonet": [
-    {
-     "t": "Tropical Cyclone Bertrand",
-     "v": "severe storms",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869"
-    },
-    {
-     "t": "Tropical Cyclone Yani",
-     "v": "severe storms",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088"
-    }
-   ],
    "gdacs": [
     {
      "t": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands ",
@@ -2364,13 +2372,19 @@
      "t": "Green forest fire notification in Central African Republic, South Sudan",
      "v": "green",
      "ts": "2026-12-16 17:07",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034578"
+    },
+    {
+     "t": "Green forest fire notification in Central African Republic, South Sudan",
+     "v": "green",
+     "ts": "2026-12-16 17:07",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034541"
     },
     {
-     "t": "Green forest fire notification in Central African Republic, Sudan",
+     "t": "Green forest fire notification in Central African Republic, South Sudan",
      "v": "green",
-     "ts": "2026-12-16 17:35",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034439"
+     "ts": "2026-12-16 17:07",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034490"
     },
     {
      "t": "Green forest fire notification in Nigeria",
@@ -2379,10 +2393,10 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034568"
     },
     {
-     "t": "Green forest fire notification in Central African Republic, South Sudan",
+     "t": "Green forest fire notification in Central African Republic, Sudan",
      "v": "green",
-     "ts": "2026-12-16 17:07",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034490"
+     "ts": "2026-12-16 17:35",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034439"
     },
     {
      "t": "Green forest fire notification in Central African Republic, Sudan",
@@ -2401,12 +2415,6 @@
      "v": "green",
      "ts": "2026-12-16 17:25",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034427"
-    },
-    {
-     "t": "Green forest fire notification in Nigeria",
-     "v": "green",
-     "ts": "2026-12-16 17:25",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034550"
     }
    ],
    "kp": [
@@ -2420,8 +2428,8 @@
   }
  },
  "epidemic": {
-  "index": 43.9,
-  "z": -0.2,
+  "index": 44.7,
+  "z": -0.17,
   "components": [
    {
     "key": "who_don",
@@ -2447,10 +2455,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.79,
-    "carry": 0.82,
-    "z": -0.13,
-    "score": 46.1,
+    "value": 1.19,
+    "carry": 0.86,
+    "z": -0.05,
+    "score": 48.6,
     "available": true
    }
   ],
@@ -2468,12 +2476,12 @@
   }
  },
  "doom": {
-  "index": 55.1,
+  "index": 55.2,
   "z": 0.12,
   "parts": {
    "military": 0.21,
    "hazard": -0.21,
-   "epidemic": -0.15
+   "epidemic": -0.13
   },
   "resonance": 0,
   "partial": false,
@@ -2485,22 +2493,21 @@
  },
  "manual": {
   "items": [],
-  "unseen": 0,
-  "note": "人工提交 0 条，其中 0 条抓取器没有收录——这类条目也可能是我们的盲区。本层不计分。",
-  "mode": "shadow"
+  "note": "读取人工线索失败：HTTPError: HTTP Error 403: rate limit exceeded（不影响指数）",
+  "mode": "failed"
  },
  "adapters": [
   {
    "source": "gdelt_recent",
    "ok": true,
    "files": 143,
-   "items": 40902,
+   "items": 43541,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 28,
+   "items": 26,
    "error": "",
    "undated": 0
   },
@@ -2514,14 +2521,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 37,
+   "items": 36,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 11,
+   "items": 12,
    "error": "",
    "undated": 0
   },
@@ -2549,7 +2556,7 @@
   {
    "source": "un_news_zh",
    "ok": true,
-   "items": 5,
+   "items": 6,
    "error": "",
    "undated": 0
   },
@@ -2577,7 +2584,7 @@
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 107,
+   "items": 108,
    "error": ""
   },
   {
@@ -2589,7 +2596,7 @@
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 107,
+   "items": 108,
    "error": ""
   },
   {
@@ -2642,14 +2649,14 @@
   },
   {
    "source": "nasa:eonet",
-   "ok": true,
-   "items": 2,
-   "error": ""
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 26,
+   "items": 27,
    "error": ""
   },
   {
@@ -2667,13 +2674,14 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 9371,
+   "items": 12272,
    "error": ""
   },
   {
    "source": "manual:intel",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   }
  ]
 }
