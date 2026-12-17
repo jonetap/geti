@@ -1,10 +1,10 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-16T17:11:48+00:00",
- "date": "2026-12-15",
- "geti": 60.4,
- "delta_z": 0.13,
- "delta_pts": -2.6,
+ "generated_at": "2026-12-17T00:02:01+00:00",
+ "date": "2026-12-16",
+ "geti": 58.7,
+ "delta_z": 0.14,
+ "delta_pts": -1.7,
  "confidence": 0.98,
  "history_days": 120,
  "driver_region": "NORTH_AMERICA",
@@ -13,170 +13,170 @@
   {
    "code": "NORTH_AMERICA",
    "label": "北美",
-   "score": 70.9,
-   "delta": 5.4,
+   "score": 70.4,
+   "delta": -0.5,
    "excluded": false,
    "drivers": [
     [
-     "diplomacy",
-     1.08
-    ],
-    [
      "military",
-     1.04
-    ]
-   ]
-  },
-  {
-   "code": "OTHER",
-   "label": "其他",
-   "score": 70.1,
-   "delta": 0.0,
-   "excluded": true,
-   "drivers": [
-    [
-     "diplomacy",
-     1.24
+     1.03
     ],
     [
-     "economy",
-     1.01
+     "diplomacy",
+     1.02
     ]
    ]
   },
   {
    "code": "SOUTH_ASIA",
    "label": "南亚",
-   "score": 68.4,
-   "delta": -13.6,
+   "score": 69.5,
+   "delta": 1.1,
    "excluded": false,
    "drivers": [
     [
-     "military",
-     1.29
+     "physical",
+     1.12
     ],
     [
-     "diplomacy",
-     1.19
+     "military",
+     0.98
     ]
    ]
   },
   {
    "code": "EUROPE",
    "label": "欧洲",
-   "score": 66.3,
-   "delta": -10.4,
+   "score": 67.8,
+   "delta": 1.4,
    "excluded": false,
    "drivers": [
     [
+     "physical",
+     1.77
+    ],
+    [
      "diplomacy",
-     1.07
+     0.61
+    ]
+   ]
+  },
+  {
+   "code": "OTHER",
+   "label": "其他",
+   "score": 65.0,
+   "delta": -5.1,
+   "excluded": true,
+   "drivers": [
+    [
+     "diplomacy",
+     0.84
     ],
     [
      "military",
-     0.84
+     0.77
     ]
    ]
   },
   {
    "code": "MIDDLE_EAST",
    "label": "中东",
-   "score": 62.6,
-   "delta": -15.8,
+   "score": 63.1,
+   "delta": 0.6,
    "excluded": false,
    "drivers": [
     [
-     "diplomacy",
-     1.03
+     "physical",
+     0.92
     ],
     [
-     "military",
-     0.94
-    ]
-   ]
-  },
-  {
-   "code": "AFRICA",
-   "label": "非洲",
-   "score": 61.6,
-   "delta": -15.3,
-   "excluded": false,
-   "drivers": [
-    [
      "diplomacy",
-     0.91
-    ],
-    [
-     "military",
-     0.86
-    ]
-   ]
-  },
-  {
-   "code": "LATAM",
-   "label": "拉美",
-   "score": 56.8,
-   "delta": 8.3,
-   "excluded": false,
-   "drivers": [
-    [
-     "diplomacy",
-     0.54
-    ],
-    [
-     "military",
-     0.32
+     0.51
     ]
    ]
   },
   {
    "code": "RUSSIA_CIS",
    "label": "俄与独联体",
-   "score": 56.0,
-   "delta": -13.5,
+   "score": 62.3,
+   "delta": 6.3,
    "excluded": false,
    "drivers": [
     [
-     "diplomacy",
-     0.74
+     "physical",
+     0.88
     ],
     [
+     "diplomacy",
+     0.56
+    ]
+   ]
+  },
+  {
+   "code": "AFRICA",
+   "label": "非洲",
+   "score": 62.1,
+   "delta": 0.5,
+   "excluded": false,
+   "drivers": [
+    [
      "physical",
-     -0.69
+     0.69
+    ],
+    [
+     "military",
+     0.48
     ]
    ]
   },
   {
    "code": "EAST_ASIA",
    "label": "东亚",
-   "score": 55.2,
-   "delta": -18.3,
+   "score": 59.1,
+   "delta": 4.0,
+   "excluded": false,
+   "drivers": [
+    [
+     "physical",
+     0.77
+    ],
+    [
+     "diplomacy",
+     0.65
+    ]
+   ]
+  },
+  {
+   "code": "LATAM",
+   "label": "拉美",
+   "score": 55.6,
+   "delta": -1.2,
    "excluded": false,
    "drivers": [
     [
      "diplomacy",
-     0.8
+     0.48
     ],
     [
-     "physical",
-     -0.43
+     "military",
+     0.35
     ]
    ]
   },
   {
    "code": "OCEANIA",
    "label": "大洋洲",
-   "score": 54.8,
-   "delta": -2.1,
+   "score": 55.4,
+   "delta": 0.7,
    "excluded": false,
    "drivers": [
     [
      "diplomacy",
-     0.43
+     0.35
     ],
     [
-     "military",
-     0.2
+     "internal",
+     0.23
     ]
    ]
   }
@@ -188,9 +188,9 @@
    "weight": 0.26,
    "effective_weight": 0.333,
    "available": true,
-   "z": 1.04,
-   "score": 78.7,
-   "contrib": 0.374
+   "z": 1.03,
+   "score": 78.3,
+   "contrib": 0.383
   },
   {
    "key": "physical",
@@ -208,9 +208,9 @@
    "weight": 0.18,
    "effective_weight": 0.231,
    "available": true,
-   "z": 1.08,
-   "score": 79.4,
-   "contrib": 0.268
+   "z": 1.02,
+   "score": 78.1,
+   "contrib": 0.262
   },
   {
    "key": "economy",
@@ -218,9 +218,9 @@
    "weight": 0.15,
    "effective_weight": 0.192,
    "available": true,
-   "z": 1.0,
-   "score": 77.7,
-   "contrib": 0.207
+   "z": 0.99,
+   "score": 77.4,
+   "contrib": 0.212
   },
   {
    "key": "internal",
@@ -228,9 +228,9 @@
    "weight": 0.11,
    "effective_weight": 0.141,
    "available": true,
-   "z": 0.95,
-   "score": 76.6,
-   "contrib": 0.144
+   "z": 0.88,
+   "score": 75.1,
+   "contrib": 0.139
   },
   {
    "key": "narrative",
@@ -238,16 +238,31 @@
    "weight": 0.08,
    "effective_weight": 0.103,
    "available": true,
-   "z": -0.07,
-   "score": 47.8,
-   "contrib": -0.008
+   "z": -0.03,
+   "score": 49.0,
+   "contrib": -0.004
   }
  ],
  "events": [
   {
-   "id": "71b117d4bb03",
-   "title": "2 killed after Israeli artillery shell inadvertently hits UN facility in Syria",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria",
+   "id": "7e99359ff3f9",
+   "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-16T23:44:59+00:00",
+   "note": "Killing of San Francisco paraeducator by off-duty federal officer has sparked widespread scrutiny and vigils The family of the San Francisco educator killed by an off-duty US Custo",
+   "region": "OTHER"
+  },
+  {
+   "id": "76f0502227e6",
+   "title": "Alen Zheng, accused of planting bomb at US base, arrested after China kicks him out",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378385/alen-zheng-accused-planting-bomb-us-base-arrested-after-china-kicks-him-out",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -255,13 +270,28 @@
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-16T16:47:45+00:00",
-   "note": "Israeli artillery fire in southern Syria inadvertently struck a United Nations facility on Wednesday, the military said in a statement, adding that it had deployed soldiers to the ",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-16T22:34:38+00:00",
+   "note": "A man who fled to China after leaving an explosive device outside MacDill Air Force Base in Tampa this year has been arrested and returned to the US to face charges along with his ",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "aaa5126c0d36",
+   "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+   "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-16T21:30:21+00:00",
+   "note": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+   "region": "OTHER"
   },
   {
    "id": "85a5d93a7d6e",
-   "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
    "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
@@ -270,13 +300,28 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-16T16:46:13+00:00",
-   "note": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+   "published": "2026-12-16T20:46:34+00:00",
+   "note": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "bb23f28332f8",
+   "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-16T20:19:39+00:00",
+   "note": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN sta",
    "region": "MIDDLE_EAST"
   },
   {
    "id": "76e34a0f8c98",
-   "title": "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
+   "title": "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
    "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
    "component": "military",
    "severity": 5,
@@ -285,119 +330,14 @@
    "sources": [
     "france24"
    ],
-   "published": "2026-12-16T16:24:39+00:00",
-   "note": "Two UN peacekeepers from Nepal died on Wednesday after an Israeli military strike struck a UN post in southern Syria. Israel expressed regret over the incident, which it said happe",
+   "published": "2026-12-16T20:13:49+00:00",
+   "note": "",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "c7ee9efe8384",
-   "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-16T16:20:50+00:00",
-   "note": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "21a38acc4169",
-   "title": "Wolves in France: Howl about that? France's love-hate relationship with the wolf",
-   "url": "https://www.france24.com/en/tv-shows/entre-nous/20261216-wolves-in-france-howl-about-that-france-s-love-hate-relationship-with-the-wolf",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-16T15:48:30+00:00",
-   "note": "We take a look at France's complex relationship to wolves, from the buzz over an animated wolf in a much-loved advert, to historic folklore, to the very real problems faced by farm",
-   "region": "EUROPE"
-  },
-  {
-   "id": "74b0de527821",
-   "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
-   "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-   "component": "diplomacy",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-16T15:43:40+00:00",
-   "note": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that brea",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "e6d6af227976",
-   "title": "Israeli fire hits UN post in Syria, UN sources say two killed",
-   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-16T14:53:16+00:00",
-   "note": "Israeli military says an artillery shell “inadvertently” struck the UN facility in southern Syria.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "f5cf28e1f37a",
-   "title": "Death toll in India coal mine blast rises to 18 as hopes of survivors fade",
-   "url": "https://www.france24.com/en/video/20261216-death-toll-in-india-coal-mine-blast-rises-to-18-as-hopes-of-survivors-fade",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-16T14:11:05+00:00",
-   "note": "The death toll from an explosion at an Indian coal mine that trapped 50 miners underground rose to 18 on Wednesday and the chances of finding survivors were bleak, with one senior ",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "044a08c9ec15",
-   "title": "Money and missiles on agenda as Zelensky heads to Paris",
-   "url": "https://www.france24.com/en/video/20261216-money-and-missiles-on-agenda-as-zelensky-heads-to-paris",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-16T14:03:36+00:00",
-   "note": "Ukrainian President Volodymyr Zelensky is set to discuss a Europe-backed air defence project in Paris on Wednesday, as increasing numbers of Russian missiles cause devastation in K",
-   "region": "EUROPE"
-  },
-  {
-   "id": "90c548684e7f",
-   "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
-   "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-16T13:25:17+00:00",
-   "note": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’",
-   "region": "EUROPE"
-  },
-  {
-   "id": "5505c63326a6",
-   "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
-   "url": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
+   "id": "c383f4c1cb40",
+   "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
+   "url": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -405,14 +345,29 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-16T13:09:47+00:00",
-   "note": "Dozens of armed attacks have taken place over recent months in Iran's provinces bordering Pakistan and Iraq.",
+   "published": "2026-12-16T19:53:55+00:00",
+   "note": "Close Your Eyes Hind, co-produced by Al Jazeera, is one of 15 films in contention for best live action short.",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "bebf8624de52",
-   "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
+   "id": "c277d2d11940",
+   "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+   "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-16T19:26:16+00:00",
+   "note": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+   "region": "OTHER"
+  },
+  {
+   "id": "2526dcccecc3",
+   "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
+   "url": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -420,9 +375,24 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-16T12:00:39+00:00",
-   "note": "Analysis of evidence so far points to widespread practice of apparent summary killings and sustained efforts to cover them up By the night of 9 February 2011, the war in Afghanista",
-   "region": "SOUTH_ASIA"
+   "published": "2026-12-16T19:11:48+00:00",
+   "note": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handfu",
+   "region": "OTHER"
+  },
+  {
+   "id": "29f2c3c5ac93",
+   "title": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/un-chief-guterres-mourns-two-peacekeepers-killed-by-israeli-fire?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-16T18:22:32+00:00",
+   "note": "UN Secretary-General Antonio Guterres expressed “profound sorrow” over the killing of two Nepalese peacekeepers.",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "91439a22b6c9",
@@ -467,6 +437,81 @@
    ],
    "published": "2026-12-16T03:03:36+00:00",
    "note": "中新网12月16日电 据印度亚洲国际新闻社16日报道，印度东部西孟加拉邦一座煤矿13日晚发生爆炸，已造成7名矿工死亡。地方官员表示，遇难者家属已接到通知。",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "71b117d4bb03",
+   "title": "Israeli artillery hits a UN facility in Syria, killing 4 Nepalese peacekeepers",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-16T16:47:45+00:00",
+   "note": "At ⁠least four Nepalese peacekeepers were killed and several were ⁠injured when a shell fired by the Israeli military hit a United Nations facility in southern Syria on Wednesday. ",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "c7ee9efe8384",
+   "title": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-16T16:20:50+00:00",
+   "note": "The UN says it is investigating the incident described by Israel as 'inadvertent'.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "74b0de527821",
+   "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
+   "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+   "component": "diplomacy",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-16T15:43:40+00:00",
+   "note": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that brea",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "90c548684e7f",
+   "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
+   "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-16T13:25:17+00:00",
+   "note": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’",
+   "region": "EUROPE"
+  },
+  {
+   "id": "bebf8624de52",
+   "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-16T12:00:39+00:00",
+   "note": "Analysis of evidence so far points to widespread practice of apparent summary killings and sustained efforts to cover them up By the night of 9 February 2011, the war in Afghanista",
    "region": "SOUTH_ASIA"
   },
   {
@@ -545,71 +590,41 @@
    "region": "LATAM"
   },
   {
-   "id": "b2adc8d0ea2f",
-   "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
-   "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-14T23:08:01+00:00",
-   "note": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
-   "region": "OTHER"
-  },
-  {
-   "id": "8ac1b30b6e95",
-   "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-   "component": "military",
+   "id": "edbde1e30c77",
+   "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+   "component": "internal",
    "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-16T16:15:23+00:00",
-   "note": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "d15810da30dc",
-   "title": "Romania on the front line against Russian hybrid warfare",
-   "url": "https://www.france24.com/en/tv-shows/focus/20261216-romania-on-the-front-line-against-russian-hybrid-warfare",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-16T15:10:45+00:00",
-   "note": "Sharing a 600-kilometre border with Ukraine, Romania is particularly vulnerable to Russia's hybrid war. As host to 3,500 NATO troops, and with the largest NATO base in Europe under",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "545947804e34",
-   "title": "Supreme Court to hear Trump’s appeal of US$83 million E. Jean Carroll verdict",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378369/supreme-court-hear-trumps-appeal-us83-million-e-jean-carroll-verdict",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-16T15:02:20+00:00",
-   "note": "The Supreme Court said on Wednesday that it will hear an appeal of a US$83 million defamation verdict won by writer E. Jean Carroll after she accused US President Donald Trump of s",
+   "published": "2026-12-16T22:32:00+00:00",
+   "note": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
    "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "71b117d4bb03",
-   "title": "2 killed after Israeli artillery shell inadvertently hits UN facility in Syria",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3378377/2-killed-after-israeli-artillery-shell-inadvertently-hits-un-facility-syria",
+   "id": "7e99359ff3f9",
+   "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
+   "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-16T23:44:59+00:00",
+   "note": "Killing of San Francisco paraeducator by off-duty federal officer has sparked widespread scrutiny and vigils The family of the San Francisco educator killed by an off-duty US Custo",
+   "region": "OTHER"
+  },
+  {
+   "id": "76f0502227e6",
+   "title": "Alen Zheng, accused of planting bomb at US base, arrested after China kicks him out",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378385/alen-zheng-accused-planting-bomb-us-base-arrested-after-china-kicks-him-out",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -617,65 +632,50 @@
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-16T16:47:45+00:00",
-   "note": "Israeli artillery fire in southern Syria inadvertently struck a United Nations facility on Wednesday, the military said in a statement, adding that it had deployed soldiers to the ",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-16T22:34:38+00:00",
+   "note": "A man who fled to China after leaving an explosive device outside MacDill Air Force Base in Tampa this year has been arrested and returned to the US to face charges along with his ",
+   "region": "EAST_ASIA"
   },
   {
-   "id": "85a5d93a7d6e",
-   "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "component": "military",
+   "id": "edbde1e30c77",
+   "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+   "component": "internal",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-16T22:32:00+00:00",
+   "note": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill",
+   "region": "OTHER"
+  },
+  {
+   "id": "aaa5126c0d36",
+   "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+   "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-16T16:46:13+00:00",
-   "note": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "76e34a0f8c98",
-   "title": "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
-   "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-16T16:24:39+00:00",
-   "note": "Two UN peacekeepers from Nepal died on Wednesday after an Israeli military strike struck a UN post in southern Syria. Israel expressed regret over the incident, which it said happe",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "c7ee9efe8384",
-   "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-16T16:20:50+00:00",
-   "note": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating.",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-16T21:30:21+00:00",
+   "note": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+   "region": "OTHER"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 39857,
-  "gdelt_events": 39600,
+  "items": 43555,
+  "gdelt_events": 43298,
   "mode": "live",
-  "data_through": "2026-12-15",
-  "clusters": 252,
-  "origins": 254,
+  "data_through": "2026-12-16",
+  "clusters": 254,
+  "origins": 255,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -693,11 +693,11 @@
   "history_days": 90,
   "components": {
    "military": {
-    "now": 3.67,
-    "p50": 0.84,
-    "p90": 3.36,
-    "ratio": 4.37,
-    "z": 1.04
+    "now": 3.7,
+    "p50": 0.88,
+    "p90": 3.37,
+    "ratio": 4.22,
+    "z": 1.03
    },
    "physical": {
     "now": 0.0,
@@ -707,40 +707,36 @@
     "z": null
    },
    "diplomacy": {
-    "now": 2.69,
-    "p50": 0.68,
-    "p90": 2.5,
-    "ratio": 3.96,
-    "z": 1.08
+    "now": 2.61,
+    "p50": 0.73,
+    "p90": 2.54,
+    "ratio": 3.58,
+    "z": 1.02
    },
    "economy": {
-    "now": 2.56,
-    "p50": 0.74,
-    "p90": 2.49,
-    "ratio": 3.46,
-    "z": 1.0
+    "now": 2.71,
+    "p50": 0.82,
+    "p90": 2.5,
+    "ratio": 3.3,
+    "z": 0.99
    },
    "internal": {
-    "now": 1.35,
-    "p50": 0.42,
-    "p90": 1.2,
-    "ratio": 3.23,
-    "z": 0.95
+    "now": 1.32,
+    "p50": 0.45,
+    "p90": 1.22,
+    "ratio": 2.92,
+    "z": 0.88
    },
    "narrative": {
-    "now": 0.02,
+    "now": 0.04,
     "p50": 0.06,
     "p90": 0.11,
     "ratio": null,
-    "z": -0.07
+    "z": -0.03
    }
   }
  },
  "series": [
-  {
-   "date": "2026-08-18",
-   "geti": 50.0
-  },
   {
    "date": "2026-08-19",
    "geti": 50.0
@@ -795,23 +791,23 @@
   },
   {
    "date": "2026-09-01",
-   "geti": 47.9
+   "geti": 50.0
   },
   {
    "date": "2026-09-02",
-   "geti": 49.1
+   "geti": 50.3
   },
   {
    "date": "2026-09-03",
-   "geti": 47.2
+   "geti": 47.9
   },
   {
    "date": "2026-09-04",
-   "geti": 48.4
+   "geti": 48.7
   },
   {
    "date": "2026-09-05",
-   "geti": 51.1
+   "geti": 51.2
   },
   {
    "date": "2026-09-06",
@@ -819,19 +815,19 @@
   },
   {
    "date": "2026-09-07",
-   "geti": 46.9
+   "geti": 46.8
   },
   {
    "date": "2026-09-08",
-   "geti": 47.3
+   "geti": 47.2
   },
   {
    "date": "2026-09-09",
-   "geti": 46.0
+   "geti": 45.8
   },
   {
    "date": "2026-09-10",
-   "geti": 44.2
+   "geti": 44.1
   },
   {
    "date": "2026-09-11",
@@ -839,23 +835,23 @@
   },
   {
    "date": "2026-09-12",
-   "geti": 46.7
+   "geti": 46.9
   },
   {
    "date": "2026-09-13",
-   "geti": 48.4
+   "geti": 48.8
   },
   {
    "date": "2026-09-14",
-   "geti": 48.1
+   "geti": 48.3
   },
   {
    "date": "2026-09-15",
-   "geti": 47.3
+   "geti": 47.5
   },
   {
    "date": "2026-09-16",
-   "geti": 48.2
+   "geti": 48.3
   },
   {
    "date": "2026-09-17",
@@ -863,7 +859,7 @@
   },
   {
    "date": "2026-09-18",
-   "geti": 46.2
+   "geti": 46.3
   },
   {
    "date": "2026-09-19",
@@ -875,7 +871,7 @@
   },
   {
    "date": "2026-09-21",
-   "geti": 51.7
+   "geti": 51.8
   },
   {
    "date": "2026-09-22",
@@ -883,123 +879,123 @@
   },
   {
    "date": "2026-09-23",
-   "geti": 51.8
+   "geti": 51.9
   },
   {
    "date": "2026-09-24",
-   "geti": 48.5
+   "geti": 48.7
   },
   {
    "date": "2026-09-25",
-   "geti": 46.8
+   "geti": 47.0
   },
   {
    "date": "2026-09-26",
-   "geti": 51.6
+   "geti": 51.8
   },
   {
    "date": "2026-09-27",
-   "geti": 51.1
+   "geti": 51.3
   },
   {
    "date": "2026-09-28",
-   "geti": 48.9
+   "geti": 49.1
   },
   {
    "date": "2026-09-29",
-   "geti": 46.4
+   "geti": 46.5
   },
   {
    "date": "2026-09-30",
-   "geti": 42.4
+   "geti": 42.5
   },
   {
    "date": "2026-10-01",
-   "geti": 38.6
+   "geti": 38.8
   },
   {
    "date": "2026-10-02",
-   "geti": 43.2
+   "geti": 43.3
   },
   {
    "date": "2026-10-03",
-   "geti": 44.7
+   "geti": 44.8
   },
   {
    "date": "2026-10-04",
-   "geti": 43.6
+   "geti": 43.7
   },
   {
    "date": "2026-10-05",
-   "geti": 48.2
+   "geti": 48.0
   },
   {
    "date": "2026-10-06",
-   "geti": 50.4
+   "geti": 50.1
   },
   {
    "date": "2026-10-07",
-   "geti": 49.0
+   "geti": 48.8
   },
   {
    "date": "2026-10-08",
-   "geti": 47.8
+   "geti": 47.6
   },
   {
    "date": "2026-10-09",
-   "geti": 51.2
+   "geti": 50.7
   },
   {
    "date": "2026-10-10",
-   "geti": 56.8
+   "geti": 56.4
   },
   {
    "date": "2026-10-11",
-   "geti": 61.4
+   "geti": 61.0
   },
   {
    "date": "2026-10-12",
-   "geti": 56.5
+   "geti": 56.2
   },
   {
    "date": "2026-10-13",
-   "geti": 56.0
+   "geti": 55.8
   },
   {
    "date": "2026-10-14",
-   "geti": 56.6
+   "geti": 56.4
   },
   {
    "date": "2026-10-15",
-   "geti": 60.4
-  },
-  {
-   "date": "2026-10-16",
-   "geti": 60.6
-  },
-  {
-   "date": "2026-10-17",
    "geti": 60.2
   },
   {
+   "date": "2026-10-16",
+   "geti": 60.4
+  },
+  {
+   "date": "2026-10-17",
+   "geti": 60.1
+  },
+  {
    "date": "2026-10-18",
-   "geti": 61.6
+   "geti": 61.4
   },
   {
    "date": "2026-10-19",
-   "geti": 62.5
+   "geti": 62.3
   },
   {
    "date": "2026-10-20",
-   "geti": 58.7
+   "geti": 58.6
   },
   {
    "date": "2026-10-21",
-   "geti": 54.3
+   "geti": 54.2
   },
   {
    "date": "2026-10-22",
-   "geti": 53.3
+   "geti": 53.2
   },
   {
    "date": "2026-10-23",
@@ -1007,95 +1003,95 @@
   },
   {
    "date": "2026-10-24",
-   "geti": 60.2
+   "geti": 60.1
   },
   {
    "date": "2026-10-25",
-   "geti": 65.6
+   "geti": 65.4
   },
   {
    "date": "2026-10-26",
-   "geti": 48.1
+   "geti": 48.0
   },
   {
    "date": "2026-10-27",
-   "geti": 51.2
+   "geti": 51.0
   },
   {
    "date": "2026-10-28",
-   "geti": 51.2
+   "geti": 51.0
   },
   {
    "date": "2026-10-29",
-   "geti": 56.3
+   "geti": 56.0
   },
   {
    "date": "2026-10-30",
-   "geti": 42.1
+   "geti": 41.9
   },
   {
    "date": "2026-10-31",
-   "geti": 51.9
+   "geti": 51.6
   },
   {
    "date": "2026-11-01",
-   "geti": 39.3
-  },
-  {
-   "date": "2026-11-02",
    "geti": 39.1
   },
   {
+   "date": "2026-11-02",
+   "geti": 38.9
+  },
+  {
    "date": "2026-11-03",
-   "geti": 54.0
+   "geti": 53.8
   },
   {
    "date": "2026-11-04",
-   "geti": 62.9
+   "geti": 62.7
   },
   {
    "date": "2026-11-05",
-   "geti": 66.4
+   "geti": 66.1
   },
   {
    "date": "2026-11-06",
-   "geti": 69.7
+   "geti": 69.4
   },
   {
    "date": "2026-11-07",
-   "geti": 68.1
+   "geti": 67.8
   },
   {
    "date": "2026-11-08",
-   "geti": 70.5
+   "geti": 70.3
   },
   {
    "date": "2026-11-09",
-   "geti": 70.6
+   "geti": 70.4
   },
   {
    "date": "2026-11-10",
-   "geti": 73.0
+   "geti": 72.8
   },
   {
    "date": "2026-11-11",
-   "geti": 74.7
+   "geti": 74.5
   },
   {
    "date": "2026-11-12",
-   "geti": 75.1
+   "geti": 74.9
   },
   {
    "date": "2026-11-13",
-   "geti": 75.1
+   "geti": 75.0
   },
   {
    "date": "2026-11-14",
-   "geti": 75.3
+   "geti": 75.2
   },
   {
    "date": "2026-11-15",
-   "geti": 74.9
+   "geti": 74.8
   },
   {
    "date": "2026-11-16",
@@ -1107,51 +1103,51 @@
   },
   {
    "date": "2026-11-18",
-   "geti": 76.3
+   "geti": 76.2
   },
   {
    "date": "2026-11-19",
-   "geti": 76.6
+   "geti": 76.5
   },
   {
    "date": "2026-11-20",
-   "geti": 76.6
+   "geti": 76.5
   },
   {
    "date": "2026-11-21",
-   "geti": 76.1
+   "geti": 76.0
   },
   {
    "date": "2026-11-22",
-   "geti": 72.9
+   "geti": 72.7
   },
   {
    "date": "2026-11-23",
-   "geti": 68.2
+   "geti": 68.1
   },
   {
    "date": "2026-11-24",
-   "geti": 66.4
+   "geti": 66.2
   },
   {
    "date": "2026-11-25",
-   "geti": 63.5
+   "geti": 63.4
   },
   {
    "date": "2026-11-26",
-   "geti": 64.2
+   "geti": 64.0
   },
   {
    "date": "2026-11-27",
-   "geti": 62.1
+   "geti": 62.0
   },
   {
    "date": "2026-11-28",
-   "geti": 63.9
+   "geti": 63.8
   },
   {
    "date": "2026-11-29",
-   "geti": 66.8
+   "geti": 66.7
   },
   {
    "date": "2026-11-30",
@@ -1159,11 +1155,11 @@
   },
   {
    "date": "2026-12-01",
-   "geti": 66.8
+   "geti": 66.7
   },
   {
    "date": "2026-12-02",
-   "geti": 69.5
+   "geti": 69.4
   },
   {
    "date": "2026-12-03",
@@ -1175,11 +1171,11 @@
   },
   {
    "date": "2026-12-05",
-   "geti": 65.2
+   "geti": 65.1
   },
   {
    "date": "2026-12-06",
-   "geti": 61.3
+   "geti": 61.2
   },
   {
    "date": "2026-12-07",
@@ -1187,7 +1183,7 @@
   },
   {
    "date": "2026-12-08",
-   "geti": 55.6
+   "geti": 55.5
   },
   {
    "date": "2026-12-09",
@@ -1199,7 +1195,7 @@
   },
   {
    "date": "2026-12-11",
-   "geti": 58.3
+   "geti": 58.2
   },
   {
    "date": "2026-12-12",
@@ -1216,6 +1212,10 @@
   {
    "date": "2026-12-15",
    "geti": 60.4
+  },
+  {
+   "date": "2026-12-16",
+   "geti": 58.7
   }
  ],
  "policy": {
@@ -1223,43 +1223,35 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
-    "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
+    "title": "Alen Zheng, accused of planting bomb at US base, arrested after China kicks him out",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378385/alen-zheng-accused-planting-bomb-us-base-arrested-after-china-kicks-him-out",
+    "country": "CN",
+    "source": "scmp",
+    "when": "2026-12-16"
+   },
+   {
+    "kind": "judicial",
+    "title": "UK ‘lone wolf’ who plotted to behead King Charles sentenced to 20 years",
+    "url": "https://www.scmp.com/news/world/europe/article/3378382/uk-lone-wolf-who-plotted-behead-king-charles-sentenced-20-years",
     "country": "GB",
-    "source": "aljazeera",
-    "when": "2026-12-16"
-   },
-   {
-    "kind": "judicial",
-    "title": "Jailing of former People’s party minister puts Spain’s likely PM on back foot",
-    "url": "https://www.theguardian.com/world/2026/dec/16/jailing-of-former-peoples-party-minister-puts-spains-likely-pm-on-back-foot",
-    "country": "ES",
-    "source": "guardian",
-    "when": "2026-12-16"
-   },
-   {
-    "kind": "judicial",
-    "title": "Former equestrian coach sentenced to 9 months’ jail for drug possession in Hong Kong",
-    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378288/former-equestrian-coach-sentenced-9-months-jail-drug-possession-hong-kong",
-    "country": "HK",
     "source": "scmp",
     "when": "2026-12-16"
    }
   ],
-  "notable_total": 3,
+  "notable_total": 2,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 3
+   "notable": 2
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
  "market": {
-  "index": 76.6,
-  "z": 0.71,
+  "index": 73.8,
+  "z": 0.621,
   "rows": [
    {
     "id": "vix",
@@ -1273,11 +1265,11 @@
    {
     "id": "oil",
     "label": "WTI 原油",
-    "last": 84.21,
-    "chg5": -2.89,
-    "z": -0.345,
+    "last": 77.73,
+    "chg5": -7.7,
+    "z": -0.612,
     "ok": true,
-    "asof": "2026-12-08"
+    "asof": "2026-12-15"
    },
    {
     "id": "hy",
@@ -1300,11 +1292,11 @@
    {
     "id": "ust",
     "label": "美十年期",
-    "last": 4.86,
-    "chg5": -2.99,
-    "z": 0.081,
+    "last": 4.84,
+    "chg5": -3.39,
+    "z": 0.097,
     "ok": true,
-    "asof": "2026-12-14"
+    "asof": "2026-12-15"
    }
   ],
   "asof": "2026-12-15",
@@ -1319,7 +1311,7 @@
    {
     "source": "fred:DCOILWTICO",
     "ok": true,
-    "items": 100,
+    "items": 105,
     "error": ""
    },
    {
@@ -1337,7 +1329,7 @@
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 102,
+    "items": 103,
     "error": ""
    }
   ],
@@ -2163,27 +2155,27 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 40.3,
-  "z": -0.31,
+  "index": 41.2,
+  "z": -0.29,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 8.63,
-    "carry": 8.04,
-    "z": -0.48,
-    "score": 35.5,
+    "value": 9.02,
+    "carry": 8.14,
+    "z": -0.44,
+    "score": 36.7,
     "available": true
    },
    {
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 19.0,
-    "carry": 13.99,
+    "value": 14.0,
+    "carry": 14.01,
     "z": -0.08,
-    "score": 47.4,
+    "score": 47.6,
     "available": true
    },
    {
@@ -2191,9 +2183,9 @@
     "label": "灾害事件",
     "weight": 0.2,
     "value": 2.0,
-    "carry": 1.56,
-    "z": -0.55,
-    "score": 33.5,
+    "carry": 1.6,
+    "z": -0.47,
+    "score": 35.7,
     "available": true
    },
    {
@@ -2203,90 +2195,90 @@
     "value": 0.0,
     "carry": 0.0,
     "z": -0.02,
-    "score": 49.2,
+    "score": 49.3,
     "available": true
    },
    {
     "key": "space_weather",
     "label": "地磁扰动",
     "weight": 0.1,
-    "value": 3.67,
-    "carry": 2.56,
-    "z": -0.2,
-    "score": 43.7,
+    "value": 2.33,
+    "carry": 2.54,
+    "z": -0.24,
+    "score": 42.6,
     "available": true
    }
   ],
-  "history_days": 42,
+  "history_days": 43,
   "components_ok": 5,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 13,
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "ongoing": true
   },
   "evidence": {
    "quake": [
     {
-     "t": "24 km NW of Norsup, Vanuatu",
-     "v": 5.3,
-     "ts": "2026-12-15T19:12+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1"
-    },
-    {
-     "t": "52 km ENE of Ossora, Russia",
-     "v": 5.3,
-     "ts": "2026-12-15T06:21+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3"
-    },
-    {
-     "t": "South Sandwich Islands region",
-     "v": 5.2,
-     "ts": "2026-12-15T14:11+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw"
-    },
-    {
-     "t": "271 km SSW of Pagar Alam, Indonesia",
-     "v": 4.9,
-     "ts": "2026-12-15T14:05+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu"
-    },
-    {
-     "t": "3 km WNW of Nuing, Philippines",
-     "v": 4.9,
-     "ts": "2026-12-15T13:11+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br"
+     "t": "Rat Islands, Aleutian Islands, Alaska",
+     "v": 5.7,
+     "ts": "2026-12-16T21:13+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me"
     },
     {
      "t": "Bonin Islands, Japan region",
+     "v": 5.7,
+     "ts": "2026-12-16T01:00+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx"
+    },
+    {
+     "t": "91 km SW of El Palmarcito, Mexico",
+     "v": 5.4,
+     "ts": "2026-12-16T05:59+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb"
+    },
+    {
+     "t": "southeast of Easter Island",
+     "v": 5.2,
+     "ts": "2026-12-16T10:53+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik"
+    },
+    {
+     "t": "277 km SSW of Severo-Kuril’sk, Russia",
+     "v": 5.0,
+     "ts": "2026-12-16T09:47+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia"
+    },
+    {
+     "t": "150 km ENE of Santa Cruz das Flores, Portugal",
+     "v": 5.0,
+     "ts": "2026-12-16T04:53+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6"
+    },
+    {
+     "t": "64 km NE of Ossora, Russia",
+     "v": 4.9,
+     "ts": "2026-12-16T20:49+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6m1"
+    },
+    {
+     "t": "27 km E of Marihatag, Philippines",
+     "v": 4.9,
+     "ts": "2026-12-16T11:51+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq"
+    },
+    {
+     "t": "268 km SSW of Severo-Kuril’sk, Russia",
      "v": 4.8,
-     "ts": "2026-12-15T17:52+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl"
+     "ts": "2026-12-16T17:27+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6k3"
     },
     {
-     "t": "48 km E of Ossora, Russia",
-     "v": 4.8,
-     "ts": "2026-12-15T08:08+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac"
-    },
-    {
-     "t": "68 km E of Ossora, Russia",
-     "v": 4.8,
-     "ts": "2026-12-15T02:54+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699"
-    },
-    {
-     "t": "92 km SE of Gul’cha, Kyrgyzstan",
-     "v": 4.7,
-     "ts": "2026-12-15T18:54+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw"
-    },
-    {
-     "t": "6 km NW of Sarangani, Philippines",
-     "v": 4.7,
-     "ts": "2026-12-15T13:01+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq"
+     "t": "3 km E of Kimbe, Papua New Guinea",
+     "v": 4.6,
+     "ts": "2026-12-16T08:09+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hu"
     }
    ],
    "eonet": [
@@ -2305,49 +2297,91 @@
    ],
    "gdacs": [
     {
-     "t": "Green forest fire notification in Sudan, South Sudan",
+     "t": "Green earthquake (Magnitude 5.7M, Depth:158.592km) in Rat Islands, Aleutian Isla",
      "v": "green",
-     "ts": "2026-12-15 16:12",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034492"
+     "ts": "2026-12-16 21:19",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582943"
     },
     {
-     "t": "Green forest fire notification in Chad, Central African Republic",
+     "t": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Regio",
      "v": "green",
-     "ts": "2026-12-15 16:39",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034474"
+     "ts": "2026-12-16 01:12",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816"
     },
     {
-     "t": "Green forest fire notification in Benin, Burkina Faso",
+     "t": "Volcanic eruption is on going for Kanlaon in Philippines",
      "v": "green",
-     "ts": "2026-12-15 05:43",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034412"
+     "ts": "2026-12-16 07:27",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154"
     },
     {
-     "t": "Green forest fire notification in Benin, Burkina Faso",
+     "t": "Green forest fire notification in Nigeria",
      "v": "green",
-     "ts": "2026-12-15 05:43",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034324"
+     "ts": "2026-12-16 17:25",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034532"
     },
     {
-     "t": "Green forest fire notification in Benin, Burkina Faso",
+     "t": "Green forest fire notification in South Sudan, Sudan",
      "v": "green",
-     "ts": "2026-12-15 05:43",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034478"
+     "ts": "2026-12-16 20:04",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034535"
+    },
+    {
+     "t": "Green forest fire notification in Benin, Nigeria",
+     "v": "green",
+     "ts": "2026-12-16 20:04",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034536"
+    },
+    {
+     "t": "Green forest fire notification in Chad",
+     "v": "green",
+     "ts": "2026-12-16 20:08",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034539"
+    },
+    {
+     "t": "Green forest fire notification in Central African Republic, South Sudan",
+     "v": "green",
+     "ts": "2026-12-16 17:07",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034541"
+    },
+    {
+     "t": "Green forest fire notification in Central African Republic, Chad",
+     "v": "green",
+     "ts": "2026-12-16 20:16",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034545"
+    },
+    {
+     "t": "Green forest fire notification in Central African Republic, Sudan",
+     "v": "green",
+     "ts": "2026-12-16 17:35",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034459"
+    },
+    {
+     "t": "Green forest fire notification in Central African Republic, Sudan",
+     "v": "green",
+     "ts": "2026-12-16 17:35",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034439"
+    },
+    {
+     "t": "Green forest fire notification in Central African Republic, Sudan",
+     "v": "green",
+     "ts": "2026-12-16 17:35",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034462"
     }
    ],
    "kp": [
     {
-     "t": "Kp 3.67 峰值（当日 8 个时段）",
-     "v": 3.67,
-     "ts": "2026-12-15",
+     "t": "Kp 2.33 峰值（当日 7 个时段）",
+     "v": 2.33,
+     "ts": "2026-12-16",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
     }
    ]
   }
  },
  "epidemic": {
-  "index": 44.3,
-  "z": -0.18,
+  "index": 45.4,
+  "z": -0.15,
   "components": [
    {
     "key": "who_don",
@@ -2364,29 +2398,29 @@
     "label": "政策信号",
     "weight": 0.3,
     "value": 0.0,
-    "carry": 0.1,
-    "z": -0.48,
-    "score": 35.4,
+    "carry": 0.09,
+    "z": -0.49,
+    "score": 35.1,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 1.17,
-    "carry": 0.83,
-    "z": -0.1,
-    "score": 47.0,
+    "value": 1.56,
+    "carry": 0.89,
+    "z": 0.03,
+    "score": 50.9,
     "available": true
    }
   ],
-  "history_days": 42,
+  "history_days": 43,
   "components_ok": 3,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 12,
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "ongoing": true
   },
   "evidence": {
@@ -2394,12 +2428,12 @@
   }
  },
  "doom": {
-  "index": 56.3,
-  "z": 0.15,
+  "index": 55.2,
+  "z": 0.12,
   "parts": {
-   "military": 0.25,
-   "hazard": -0.24,
-   "epidemic": -0.14
+   "military": 0.21,
+   "hazard": -0.21,
+   "epidemic": -0.11
   },
   "resonance": 0,
   "partial": false,
@@ -2419,8 +2453,8 @@
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 141,
-   "items": 39600,
+   "files": 143,
+   "items": 43298,
    "error": ""
   },
   {
@@ -2447,7 +2481,7 @@
   {
    "source": "dw",
    "ok": true,
-   "items": 11,
+   "items": 12,
    "error": "",
    "undated": 0
   },
@@ -2496,7 +2530,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 16,
+   "items": 15,
    "error": "",
    "undated": 0
   },
@@ -2509,7 +2543,7 @@
   {
    "source": "fred:DCOILWTICO",
    "ok": true,
-   "items": 100,
+   "items": 105,
    "error": ""
   },
   {
@@ -2527,7 +2561,7 @@
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 102,
+   "items": 103,
    "error": ""
   },
   {
@@ -2563,7 +2597,7 @@
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 19,
+   "items": 14,
    "error": ""
   },
   {
@@ -2575,13 +2609,13 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 5,
+   "items": 28,
    "error": ""
   },
   {
    "source": "noaa:swpc",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "error": ""
   },
   {
@@ -2593,7 +2627,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 12132,
+   "items": 9334,
    "error": ""
   },
   {
