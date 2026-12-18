@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-18T09:31:53+00:00",
+ "generated_at": "2026-12-18T17:42:27+00:00",
  "date": "2026-12-17",
  "geti": 49.4,
  "delta_z": -0.45,
@@ -245,12 +245,177 @@
  ],
  "events": [
   {
+   "id": "b13c5ef388f6",
+   "title": "塞尔维亚军工厂爆炸事故遇难人数上升至16人",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751440.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-18T15:50:31+00:00",
+   "note": "当地时间12月18日，塞尔维亚看守政府内务部紧急情况管理部门负责人卢卡·乔希奇在紧急情况指挥部会议上通报称，塞尔维亚军工厂爆炸事故遇难人数上升至16人。",
+   "region": "OTHER"
+  },
+  {
+   "id": "bb8a269efdd3",
+   "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-18T17:34:43+00:00",
+   "note": "Court overturns murder conviction and orders a new trial for Richard Allen who was accused of killing two teen girls An appeals court in Indiana on Friday overturned the murder con",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "d18f509732b9",
+   "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-18T17:30:04+00:00",
+   "note": "Prosecutors want judge Margaret Garnett to impose a life sentence after Mangione pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan c",
+   "region": "OTHER"
+  },
+  {
+   "id": "f07ce7248d7d",
+   "title": "Luigi Mangione appears in Manhattan federal court for sentencing",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-18T17:05:45+00:00",
+   "note": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione sentencing – live Luigi Mangione appeared in the fed",
+   "region": "OTHER"
+  },
+  {
+   "id": "6fcba58cfef8",
+   "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-18T16:34:30+00:00",
+   "note": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
+   "region": "OTHER"
+  },
+  {
+   "id": "d063d39b486d",
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-18T16:25:48+00:00",
+   "note": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "region": "OTHER"
+  },
+  {
+   "id": "4a2115d112ff",
+   "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+   "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-18T15:33:47+00:00",
+   "note": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
+   "region": "AFRICA"
+  },
+  {
+   "id": "4c15b56fdb10",
+   "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+   "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-18T14:55:45+00:00",
+   "note": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
+   "region": "AFRICA"
+  },
+  {
+   "id": "febff89f793e",
+   "title": "\"Music heals, explosions kill\": Raving in a warzone",
+   "url": "https://www.france24.com/en/video/20261218-music-heals-explosions-kill-raving-in-a-warzone",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-18T14:16:54+00:00",
+   "note": "In Ukraine, despite the war, techno parties still go on. On the dance floor, civilians and soldiers dance to stay alive, in a country where every night could be their last. FRANCE ",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "4ab356dfdde0",
+   "title": "Mangione faces sentencing over killing of US health care boss",
+   "url": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-18T11:12:37+00:00",
+   "note": "Luigi Mangione will be sentenced Friday on federal stalking charges related to his deadly shooting of a US health insurance executive in New York, with prosecutors seeking life in ",
+   "region": "OTHER"
+  },
+  {
+   "id": "e0d001da89b6",
+   "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
+   "url": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-18T11:08:17+00:00",
+   "note": "An inquiry into last year's Bondi shootings cleared Australia's intelligence agencies from blame on Friday but said that Jewish Australians face a \"significant and continuing\" thre",
+   "region": "OCEANIA"
+  },
+  {
    "id": "2efb9a8ecfe9",
    "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
    "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "bbc"
@@ -260,57 +425,12 @@
    "region": "OTHER"
   },
   {
-   "id": "f07ce7248d7d",
-   "title": "Luigi Mangione to appear in Manhattan federal court for sentencing",
-   "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-18T08:00:03+00:00",
-   "note": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione is scheduled to appear at Manhattan federal court on",
-   "region": "OTHER"
-  },
-  {
-   "id": "73bfb5e8e6b8",
-   "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-18T07:49:13+00:00",
-   "note": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "f1920cf7e859",
-   "title": "Dozens dead in India coal mine explosion, rescuers still searching for survivors",
-   "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-18T07:36:07+00:00",
-   "note": "At least 42 people have been confirmed dead after an explosion in a coal mine in West Bengal almost a week ago, authorities said. In all, 58 people were trapped in the mine followi",
-   "region": "SOUTH_ASIA"
-  },
-  {
    "id": "93f6d908c1c7",
    "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
    "url": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -320,27 +440,12 @@
    "region": "EAST_ASIA"
   },
   {
-   "id": "961e8e0a2195",
-   "title": "US military strike on boat in the Caribbean kills three people",
-   "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-18T07:23:53+00:00",
-   "note": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels.",
-   "region": "OTHER"
-  },
-  {
    "id": "22751ac59374",
    "title": "Nepalis demand Israel ‘answer for the attack’ after UN peacekeepers killed in Syria",
    "url": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -350,27 +455,12 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "01c95268b3ec",
-   "title": "Death toll from India coal mine explosion rises to 42",
-   "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-18T06:40:21+00:00",
-   "note": "Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit.",
-   "region": "SOUTH_ASIA"
-  },
-  {
    "id": "dd5fc349dad1",
    "title": "Peruvian rescuers battle unstable ground in race to find survivors after mudslide",
    "url": "https://www.scmp.com/news/world/americas/article/3378581/peruvian-rescuers-battle-unstable-ground-race-find-survivors-after-mudslide",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -380,27 +470,12 @@
    "region": "OTHER"
   },
   {
-   "id": "3139a672e2d3",
-   "title": "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-18T05:37:03+00:00",
-   "note": "Heavy rains have killed people and left hundreds homeless in Tanzania’s largest city, Dar es Salaam.",
-   "region": "OTHER"
-  },
-  {
    "id": "ab5eedca40a8",
    "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
    "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -415,7 +490,7 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -423,141 +498,6 @@
    "published": "2026-12-18T05:00:03+00:00",
    "note": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Bela",
    "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "597274401518",
-   "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
-   "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-18T04:54:09+00:00",
-   "note": "Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson.",
-   "region": "OTHER"
-  },
-  {
-   "id": "c2b0491d71d8",
-   "title": "Australia inquiry finds no intelligence failure before Bondi attack",
-   "url": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-18T04:16:03+00:00",
-   "note": "Australia’s royal commission has recommended sweeping measures to combat antisemitism, including reforms to gun licensing, hate-crime reporting and education, while finding no inte",
-   "region": "OCEANIA"
-  },
-  {
-   "id": "3864401df243",
-   "title": "戈兰联合国阵地遭炮击致四名尼泊尔维和人员遇难 安理会及秘书长要求彻查",
-   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143376",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.43,
-   "origins": 1,
-   "sources": [
-    "un_news_zh"
-   ],
-   "published": "2026-12-17T12:00:00+00:00",
-   "note": "联合国秘书长古特雷斯周四强烈谴责前一天发生在戈兰分离区的一起袭击事件。联合国脱离接触观察员部队一处阵地遭到炮击，造成四名尼泊尔维和人员遇难、另有十一人受伤。",
-   "region": "OTHER"
-  },
-  {
-   "id": "63578857faf0",
-   "title": "Forest fires raise flooding risks in Indonesia, officials urge mitigation steps",
-   "url": "https://www.scmp.com/week-asia/health-environment/article/3378524/forest-fires-raise-flooding-risks-indonesia-officials-urge-mitigation-steps",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-18T02:00:22+00:00",
-   "note": "Indonesia’s devastating forest and land fires this year could leave parts of the country particularly vulnerable to flooding as monsoon rains intensify, a disaster management exper",
-   "region": "OTHER"
-  },
-  {
-   "id": "1de2ddbb39c4",
-   "title": "China unveils reusable drone interceptor to counter swarm attacks, cut air defence costs",
-   "url": "https://www.scmp.com/news/china/military/article/3378468/china-unveils-reusable-drone-interceptor-counter-swarm-attacks-cut-air-defence-costs",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-18T01:00:07+00:00",
-   "note": "China’s leading military aircraft maker has released further details of a new low-cost, reusable interceptor designed to counter drone swarms during high-intensity, sustained air c",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "04f7fcdc016b",
-   "title": "Australia’s Bondi shooting inquiry clears spy agencies but flags flawed gun licensing",
-   "url": "https://www.scmp.com/news/asia/australasia/article/3378538/australias-bondi-shooting-inquiry-clears-spy-agencies-flags-flawed-gun-licensing",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-18T00:49:54+00:00",
-   "note": "An Australian inquiry into last year’s Bondi shootings said on Friday there was “no reasonable basis” to say intelligence failures led to the nation’s worst-ever antisemitic attack",
-   "region": "OCEANIA"
-  },
-  {
-   "id": "d063d39b486d",
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-18T00:32:48+00:00",
-   "note": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "region": "OTHER"
-  },
-  {
-   "id": "24b59919cdf8",
-   "title": "Jacky Liang killing: US judge releases 15-year-old girl arrested in New York subway attack",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378536/jacky-liang-killing-us-judge-releases-15-year-old-girl-arrested-after-subway-beating",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-17T22:48:20+00:00",
-   "note": "A teenage girl arrested after the beating on a New York City subway platform that killed Chinese immigrant chef Jacky Liang Jiecai – an attack that triggered worldwide outrage – wa",
-   "region": "OTHER"
-  },
-  {
-   "id": "8c366c9e8d50",
-   "title": "Will safety concerns and subsidy cutbacks clip the wings of China’s drone makers?",
-   "url": "https://www.scmp.com/economy/china-economy/article/3378484/will-safety-concerns-and-subsidy-cutbacks-clip-wings-chinas-drone-makers",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-17T22:00:14+00:00",
-   "note": "When a small plane slammed into one of Beijing’s tallest skyscrapers – just a few kilometres from the Zhongnanhai leadership compound – on June 26, it struck a nerve among China’s ",
-   "region": "EAST_ASIA"
   },
   {
    "id": "5d27d566a09e",
@@ -575,55 +515,130 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "ea4ee96d3bab",
-   "title": "DR Congo: Uvira residents face growing disruption as fighting escalates",
-   "url": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
-   "component": "narrative",
+   "id": "3864401df243",
+   "title": "戈兰联合国阵地遭炮击致四名尼泊尔维和人员遇难 安理会及秘书长要求彻查",
+   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143376",
+   "component": "military",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.22,
    "origins": 1,
    "sources": [
-    "france24"
+    "un_news_zh"
    ],
-   "published": "2026-12-17T15:51:49+00:00",
-   "note": "Fighting in the eastern Democratic Republic of Congo is disrupting daily life. In South Kivu, one of eight provinces affected by the Ebola outbreak, renewed clashes are compounding",
-   "region": "AFRICA"
+   "published": "2026-12-17T12:00:00+00:00",
+   "note": "联合国秘书长古特雷斯周四强烈谴责前一天发生在戈兰分离区的一起袭击事件。联合国脱离接触观察员部队一处阵地遭到炮击，造成四名尼泊尔维和人员遇难、另有十一人受伤。",
+   "region": "OTHER"
   },
   {
-   "id": "555953028a32",
-   "title": "Lutnick expects Alice Huang indictment, defends chip controls in US Senate hearing",
-   "url": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing",
-   "component": "economy",
+   "id": "4e5afb87e13d",
+   "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
+   "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
+   "component": "military",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
-    "scmp"
+    "guardian"
    ],
-   "published": "2026-12-17T15:16:12+00:00",
-   "note": "US Commerce Secretary Howard Lutnick on Thursday said he expected Alice Huang, an alleged Chinese espionage asset who had an affair with Nvidia’s founder, to be indicted “very very",
-   "region": "OTHER"
-  }
- ],
- "breaking": [
+   "published": "2026-12-17T10:00:10+00:00",
+   "note": "UK and US leaders learned of military action only after bombing began, newly declassified papers show The leaders of the UK and the US only learned their forces were involved in st",
+   "region": "MIDDLE_EAST"
+  },
   {
-   "id": "2efb9a8ecfe9",
-   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+   "id": "aaa5126c0d36",
+   "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+   "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
+   "confidence": 0.17,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-16T21:30:21+00:00",
+   "note": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+   "region": "OTHER"
+  },
+  {
+   "id": "9eed751646a0",
+   "title": "Russian strike sets wooden Ukrainian church ablaze",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-18T16:17:39+00:00",
+   "note": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "41cde30d7392",
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-18T08:22:27+00:00",
-   "note": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+   "published": "2026-12-18T15:16:26+00:00",
+   "note": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "78d8f7963121",
+   "title": "'We need a shield for our operations in the EU': International Criminal Court judge Guillou",
+   "url": "https://www.france24.com/en/tv-shows/talking-europe/20261218-we-need-a-shield-for-our-operations-in-the-eu-international-criminal-court-judge-guillou",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-18T14:54:18+00:00",
+   "note": "This year's Sakharov Prize, the EU's top human rights accolade, was awarded to the International Criminal Court and its officials. With their decision to honour the court, members ",
+   "region": "OTHER"
+  }
+ ],
+ "breaking": [
+  {
+   "id": "bb8a269efdd3",
+   "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-18T17:34:43+00:00",
+   "note": "Court overturns murder conviction and orders a new trial for Richard Allen who was accused of killing two teen girls An appeals court in Indiana on Friday overturned the murder con",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "d18f509732b9",
+   "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-18T17:30:04+00:00",
+   "note": "Prosecutors want judge Margaret Garnett to impose a life sentence after Mangione pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan c",
    "region": "OTHER"
   },
   {
    "id": "f07ce7248d7d",
-   "title": "Luigi Mangione to appear in Manhattan federal court for sentencing",
+   "title": "Luigi Mangione appears in Manhattan federal court for sentencing",
    "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
    "component": "narrative",
    "severity": 5,
@@ -632,50 +647,35 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-18T08:00:03+00:00",
-   "note": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione is scheduled to appear at Manhattan federal court on",
+   "published": "2026-12-18T17:05:45+00:00",
+   "note": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione sentencing – live Luigi Mangione appeared in the fed",
    "region": "OTHER"
   },
   {
-   "id": "73bfb5e8e6b8",
-   "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-   "component": "narrative",
+   "id": "6fcba58cfef8",
+   "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-18T07:49:13+00:00",
-   "note": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "f1920cf7e859",
-   "title": "Dozens dead in India coal mine explosion, rescuers still searching for survivors",
-   "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-18T07:36:07+00:00",
-   "note": "At least 42 people have been confirmed dead after an explosion in a coal mine in West Bengal almost a week ago, authorities said. In all, 58 people were trapped in the mine followi",
-   "region": "SOUTH_ASIA"
+   "published": "2026-12-18T16:34:30+00:00",
+   "note": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
+   "region": "OTHER"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 43814,
-  "gdelt_events": 43558,
+  "items": 43453,
+  "gdelt_events": 43203,
   "mode": "live",
   "data_through": "2026-12-17",
-  "clusters": 250,
-  "origins": 253,
+  "clusters": 246,
+  "origins": 248,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1223,42 +1223,50 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "天津市交通运输委员会原党委委员郭子杰被开除党籍",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751059.shtml",
-    "country": "",
-    "source": "chinanews_cn",
+    "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
+    "country": "IN",
+    "source": "guardian",
     "when": "2026-12-18"
    },
    {
     "kind": "judicial",
-    "title": "湖南建设投资集团有限责任公司原党委书记蔡典维被“双开”",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751056.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-18"
-   },
-   {
-    "kind": "judicial",
-    "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
-    "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
-    "country": "",
-    "source": "aljazeera",
-    "when": "2026-12-18"
-   },
-   {
-    "kind": "judicial",
-    "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
-    "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+    "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
     "country": "",
     "source": "guardian",
     "when": "2026-12-18"
    },
    {
     "kind": "judicial",
-    "title": "UK jails 2 men for spying on London-based journalists for Iran’s Revolutionary Guard",
-    "url": "https://www.scmp.com/news/world/europe/article/3378547/uk-jails-2-men-spying-london-based-journalists-irans-revolutionary-guard",
-    "country": "GB",
-    "source": "scmp",
+    "title": "US man who faced nine execution dates told by judge he can walk free from court",
+    "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+    "country": "",
+    "source": "bbc",
+    "when": "2026-12-18"
+   },
+   {
+    "kind": "judicial",
+    "title": "中国官方连打“虎”：张灼华被开除公职、梁潮平被开除党籍",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751324.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-18"
+   },
+   {
+    "kind": "judicial",
+    "title": "Mangione faces sentencing over killing of US health care boss",
+    "url": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss",
+    "country": "US",
+    "source": "france24",
+    "when": "2026-12-18"
+   },
+   {
+    "kind": "judicial",
+    "title": "纽约地铁两名青少年涉持刀抢劫被起诉 特朗普称纽约、芝加哥和洛杉矶面临“犯罪浪潮”",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751165.shtml",
+    "country": "US",
+    "source": "chinanews",
     "when": "2026-12-18"
    },
    {
@@ -1268,47 +1276,31 @@
     "country": "GB",
     "source": "guardian",
     "when": "2026-12-18"
-   },
-   {
-    "kind": "judicial",
-    "title": "US Congress overrides Trump’s Epstein veto in show of bipartisan defiance",
-    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378527/us-congress-overrides-epstein-bill-veto-rebuke-trump",
-    "country": "",
-    "source": "scmp",
-    "when": "2026-12-17"
-   },
-   {
-    "kind": "judicial",
-    "title": "Lutnick expects Alice Huang indictment, defends chip controls in US Senate hearing",
-    "url": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing",
-    "country": "CN",
-    "source": "scmp",
-    "when": "2026-12-17"
    }
   ],
-  "notable_total": 8,
+  "notable_total": 7,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 8
+   "notable": 7
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
  "market": {
-  "index": 70.7,
-  "z": 0.528,
+  "index": 59.8,
+  "z": 0.238,
   "rows": [
    {
     "id": "vix",
     "label": "VIX 波动率",
-    "last": 23.77,
-    "chg5": 14.66,
-    "z": 1.362,
+    "last": 20.38,
+    "chg5": -22.3,
+    "z": 0.725,
     "ok": true,
-    "asof": "2026-12-16"
+    "asof": "2026-12-17"
    },
    {
     "id": "oil",
@@ -1322,11 +1314,11 @@
    {
     "id": "hy",
     "label": "高收益债利差",
-    "last": 3.89,
-    "chg5": 6.58,
-    "z": 0.834,
+    "last": 3.71,
+    "chg5": -1.33,
+    "z": 0.6,
     "ok": true,
-    "asof": "2026-12-16"
+    "asof": "2026-12-17"
    },
    {
     "id": "usd",
@@ -1347,13 +1339,13 @@
     "asof": "2026-12-16"
    }
   ],
-  "asof": "2026-12-16",
+  "asof": "2026-12-17",
   "source": "FRED (fredgraph.csv, 无需 key)",
   "health": [
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 107,
+    "items": 108,
     "error": ""
    },
    {
@@ -1365,7 +1357,7 @@
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 107,
+    "items": 108,
     "error": ""
    },
    {
@@ -2327,6 +2319,12 @@
    ],
    "gdacs": [
     {
+     "t": "Green forest fire notification in Ethiopia",
+     "v": "green",
+     "ts": "2026-12-17 16:03",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034610"
+    },
+    {
      "t": "Green forest fire notification in Senegal, Gambia",
      "v": "green",
      "ts": "2026-12-17 16:03",
@@ -2337,6 +2335,12 @@
      "v": "green",
      "ts": "2026-12-17 16:03",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034560"
+    },
+    {
+     "t": "Green forest fire notification in Ethiopia",
+     "v": "green",
+     "ts": "2026-12-17 16:03",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034575"
     },
     {
      "t": "Green forest fire notification in Benin, Nigeria",
@@ -2351,46 +2355,10 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034539"
     },
     {
-     "t": "Green forest fire notification in Ethiopia",
-     "v": "green",
-     "ts": "2026-12-17 16:03",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034575"
-    },
-    {
      "t": "Green forest fire notification in Central African Republic, Chad",
      "v": "green",
      "ts": "2026-12-17 12:22",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034545"
-    },
-    {
-     "t": "Green flood alert in Paraguay",
-     "v": "green",
-     "ts": "2026-12-17 05:06",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104323"
-    },
-    {
-     "t": "Green forest fire notification in South Africa",
-     "v": "green",
-     "ts": "2026-12-17 04:24",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433"
-    },
-    {
-     "t": "Green forest fire notification in South Africa",
-     "v": "green",
-     "ts": "2026-12-17 04:24",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034507"
-    },
-    {
-     "t": "Green forest fire notification in South Africa",
-     "v": "green",
-     "ts": "2026-12-17 04:24",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034527"
-    },
-    {
-     "t": "Green forest fire notification in South Africa",
-     "v": "green",
-     "ts": "2026-12-17 04:24",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034549"
     }
    ],
    "kp": [
@@ -2404,8 +2372,8 @@
   }
  },
  "epidemic": {
-  "index": 43.0,
-  "z": -0.23,
+  "index": 43.7,
+  "z": -0.2,
   "components": [
    {
     "key": "who_don",
@@ -2431,10 +2399,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.0,
-    "carry": 0.77,
-    "z": -0.21,
-    "score": 43.5,
+    "value": 0.4,
+    "carry": 0.81,
+    "z": -0.13,
+    "score": 45.9,
     "available": true
    }
   ],
@@ -2443,8 +2411,8 @@
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 11,
-   "last_seen": "2026-12-16",
+   "active_days": 12,
+   "last_seen": "2026-12-17",
    "ongoing": true
   },
   "evidence": {
@@ -2452,12 +2420,12 @@
   }
  },
  "doom": {
-  "index": 47.6,
+  "index": 47.7,
   "z": -0.06,
   "parts": {
    "military": -0.01,
    "hazard": -0.23,
-   "epidemic": -0.17
+   "epidemic": -0.15
   },
   "resonance": 0,
   "partial": false,
@@ -2478,13 +2446,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 43558,
+   "items": 43203,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 22,
+   "items": 21,
    "error": "",
    "undated": 0
   },
@@ -2498,14 +2466,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 39,
+   "items": 38,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 12,
+   "items": 13,
    "error": "",
    "undated": 0
   },
@@ -2533,7 +2501,7 @@
   {
    "source": "un_news_zh",
    "ok": true,
-   "items": 10,
+   "items": 6,
    "error": "",
    "undated": 0
   },
@@ -2554,14 +2522,14 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 14,
+   "items": 13,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 107,
+   "items": 108,
    "error": ""
   },
   {
@@ -2573,7 +2541,7 @@
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 107,
+   "items": 108,
    "error": ""
   },
   {
@@ -2633,7 +2601,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 11,
+   "items": 7,
    "error": ""
   },
   {
@@ -2651,7 +2619,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6939,
+   "items": 13501,
    "error": ""
   },
   {
