@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-18T00:31:46+00:00",
+ "generated_at": "2026-12-18T09:31:53+00:00",
  "date": "2026-12-17",
  "geti": 49.4,
  "delta_z": -0.45,
@@ -245,54 +245,9 @@
  ],
  "events": [
   {
-   "id": "24b59919cdf8",
-   "title": "Jacky Liang killing: US judge releases 15-year-old girl arrested after subway beating",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378536/jacky-liang-killing-us-judge-releases-15-year-old-girl-arrested-after-subway-beating",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-17T22:48:20+00:00",
-   "note": "A 15-year-old girl who was arrested after the New York subway beating that killed Chinese cook Jacky Liang Jiecai was released by a US judge on Thursday and will be allowed to live",
-   "region": "OTHER"
-  },
-  {
-   "id": "bf336049af5e",
-   "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-17T22:31:11+00:00",
-   "note": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "8c366c9e8d50",
-   "title": "Will safety concerns and subsidy cutbacks clip the wings of China’s drone makers?",
-   "url": "https://www.scmp.com/economy/china-economy/article/3378484/will-safety-concerns-and-subsidy-cutbacks-clip-wings-chinas-drone-makers",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-17T22:00:14+00:00",
-   "note": "When a small plane slammed into one of Beijing’s tallest skyscrapers – just a few kilometres from the Zhongnanhai leadership compound – on June 26, it struck a nerve among China’s ",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "a97500808c50",
-   "title": "At least 13 killed by mudslide in Peruvian Andes",
-   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+   "id": "2efb9a8ecfe9",
+   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -300,14 +255,74 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-17T20:51:07+00:00",
-   "note": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+   "published": "2026-12-18T08:22:27+00:00",
+   "note": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
    "region": "OTHER"
   },
   {
-   "id": "77b8fa574a60",
-   "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+   "id": "f07ce7248d7d",
+   "title": "Luigi Mangione to appear in Manhattan federal court for sentencing",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-18T08:00:03+00:00",
+   "note": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione is scheduled to appear at Manhattan federal court on",
+   "region": "OTHER"
+  },
+  {
+   "id": "73bfb5e8e6b8",
+   "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-18T07:49:13+00:00",
+   "note": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "f1920cf7e859",
+   "title": "Dozens dead in India coal mine explosion, rescuers still searching for survivors",
+   "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-18T07:36:07+00:00",
+   "note": "At least 42 people have been confirmed dead after an explosion in a coal mine in West Bengal almost a week ago, authorities said. In all, 58 people were trapped in the mine followi",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "93f6d908c1c7",
+   "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-18T07:30:08+00:00",
+   "note": "China is stepping up its fight against rampant online scams by mobilising its mobile carriers and internet giants – and turning to artificial intelligence to combat the very techno",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "961e8e0a2195",
+   "title": "US military strike on boat in the Caribbean kills three people",
+   "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -315,39 +330,129 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-17T20:39:15+00:00",
-   "note": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+   "published": "2026-12-18T07:23:53+00:00",
+   "note": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels.",
+   "region": "OTHER"
+  },
+  {
+   "id": "22751ac59374",
+   "title": "Nepalis demand Israel ‘answer for the attack’ after UN peacekeepers killed in Syria",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-18T07:07:05+00:00",
+   "note": "Dozens of Nepalis protested outside the ⁠embassy of Israel ⁠in Kathmandu on Friday, two ⁠days after an Israeli artillery strike killed four nationals of the Himalayan nation who we",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "f45ed902059a",
-   "title": "UK mosques warned to stay vigilant after emailed bomb threats",
-   "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
-   "component": "military",
+   "id": "01c95268b3ec",
+   "title": "Death toll from India coal mine explosion rises to 42",
+   "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-18T06:40:21+00:00",
+   "note": "Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "dd5fc349dad1",
+   "title": "Peruvian rescuers battle unstable ground in race to find survivors after mudslide",
+   "url": "https://www.scmp.com/news/world/americas/article/3378581/peruvian-rescuers-battle-unstable-ground-race-find-survivors-after-mudslide",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-18T06:06:41+00:00",
+   "note": "A mudslide in the Peruvian Andes buried several hillside homes, killing at least 19 people and displacing dozens of families, authorities said. More than a dozen people were missin",
+   "region": "OTHER"
+  },
+  {
+   "id": "3139a672e2d3",
+   "title": "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-18T05:37:03+00:00",
+   "note": "Heavy rains have killed people and left hundreds homeless in Tanzania’s largest city, Dar es Salaam.",
+   "region": "OTHER"
+  },
+  {
+   "id": "ab5eedca40a8",
+   "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+   "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-17T20:01:31+00:00",
-   "note": "Counter-terrorism police to step up ‘visible presence’ after threatening messages claimed links to mass shooting attempt in US Mosques around Britain have been warned to be vigilan",
-   "region": "OTHER"
+   "published": "2026-12-18T05:33:27+00:00",
+   "note": "Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading Rescuers battled toxic gases on the sixth day of operations ⁠at an unde",
+   "region": "SOUTH_ASIA"
   },
   {
-   "id": "5d27d566a09e",
-   "title": "Israel-Syria security deal in high demand, but details still unclear",
-   "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
+   "id": "0a53fd493612",
+   "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "dw"
+    "guardian"
    ],
-   "published": "2026-12-17T19:32:00+00:00",
-   "note": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even th",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-18T05:00:03+00:00",
+   "note": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Bela",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "597274401518",
+   "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+   "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-18T04:54:09+00:00",
+   "note": "Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson.",
+   "region": "OTHER"
+  },
+  {
+   "id": "c2b0491d71d8",
+   "title": "Australia inquiry finds no intelligence failure before Bondi attack",
+   "url": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-18T04:16:03+00:00",
+   "note": "Australia’s royal commission has recommended sweeping measures to combat antisemitism, including reforms to gun licensing, hate-crime reporting and education, while finding no inte",
+   "region": "OCEANIA"
   },
   {
    "id": "3864401df243",
@@ -365,33 +470,108 @@
    "region": "OTHER"
   },
   {
-   "id": "815b0d1dfc73",
-   "title": "印度矿难遇难人数升至33人",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750657.shtml",
+   "id": "63578857faf0",
+   "title": "Forest fires raise flooding risks in Indonesia, officials urge mitigation steps",
+   "url": "https://www.scmp.com/week-asia/health-environment/article/3378524/forest-fires-raise-flooding-risks-indonesia-officials-urge-mitigation-steps",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.38,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "scmp"
    ],
-   "published": "2026-12-17T13:18:46+00:00",
-   "note": "中新社北京12月17日电 新德里消息：印度媒体17日报道说，印度东部西孟加拉邦一处煤矿13日晚发生爆炸事故，截至17日，事故已造成33人死亡，仍有数十人被困井下。",
-   "region": "SOUTH_ASIA"
+   "published": "2026-12-18T02:00:22+00:00",
+   "note": "Indonesia’s devastating forest and land fires this year could leave parts of the country particularly vulnerable to flooding as monsoon rains intensify, a disaster management exper",
+   "region": "OTHER"
   },
   {
-   "id": "5e5ba7a16f0f",
-   "title": "以军宣布：打死哈马斯政治局成员之子及海军部队指挥官",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750531.shtml",
+   "id": "1de2ddbb39c4",
+   "title": "China unveils reusable drone interceptor to counter swarm attacks, cut air defence costs",
+   "url": "https://www.scmp.com/news/china/military/article/3378468/china-unveils-reusable-drone-interceptor-counter-swarm-attacks-cut-air-defence-costs",
    "component": "military",
    "severity": 5,
-   "confidence": 0.38,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "scmp"
    ],
-   "published": "2026-12-17T10:51:42+00:00",
-   "note": "中新网12月17日电 据以色列媒体报道，以色列国防军17日表示，本周以军在加沙地带实施两次空袭，打死一名巴勒斯坦伊斯兰抵抗运动(哈马斯)高级官员的儿子，以及哈马斯海军部队的一名指挥官。",
+   "published": "2026-12-18T01:00:07+00:00",
+   "note": "China’s leading military aircraft maker has released further details of a new low-cost, reusable interceptor designed to counter drone swarms during high-intensity, sustained air c",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "04f7fcdc016b",
+   "title": "Australia’s Bondi shooting inquiry clears spy agencies but flags flawed gun licensing",
+   "url": "https://www.scmp.com/news/asia/australasia/article/3378538/australias-bondi-shooting-inquiry-clears-spy-agencies-flags-flawed-gun-licensing",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-18T00:49:54+00:00",
+   "note": "An Australian inquiry into last year’s Bondi shootings said on Friday there was “no reasonable basis” to say intelligence failures led to the nation’s worst-ever antisemitic attack",
+   "region": "OCEANIA"
+  },
+  {
+   "id": "d063d39b486d",
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-18T00:32:48+00:00",
+   "note": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "region": "OTHER"
+  },
+  {
+   "id": "24b59919cdf8",
+   "title": "Jacky Liang killing: US judge releases 15-year-old girl arrested in New York subway attack",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378536/jacky-liang-killing-us-judge-releases-15-year-old-girl-arrested-after-subway-beating",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-17T22:48:20+00:00",
+   "note": "A teenage girl arrested after the beating on a New York City subway platform that killed Chinese immigrant chef Jacky Liang Jiecai – an attack that triggered worldwide outrage – wa",
+   "region": "OTHER"
+  },
+  {
+   "id": "8c366c9e8d50",
+   "title": "Will safety concerns and subsidy cutbacks clip the wings of China’s drone makers?",
+   "url": "https://www.scmp.com/economy/china-economy/article/3378484/will-safety-concerns-and-subsidy-cutbacks-clip-wings-chinas-drone-makers",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-17T22:00:14+00:00",
+   "note": "When a small plane slammed into one of Beijing’s tallest skyscrapers – just a few kilometres from the Zhongnanhai leadership compound – on June 26, it struck a nerve among China’s ",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "5d27d566a09e",
+   "title": "Israel-Syria security deal in high demand, but details still unclear",
+   "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-17T19:32:00+00:00",
+   "note": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even th",
    "region": "MIDDLE_EAST"
   },
   {
@@ -410,21 +590,6 @@
    "region": "AFRICA"
   },
   {
-   "id": "515472b58a13",
-   "title": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
-   "url": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-17T15:48:53+00:00",
-   "note": "US Commerce Secretary Howard Lutnick took a combative tone Thursday as he testified before lawmakers on the Nvidia scandal, pushing back on accusations that he was soft on national",
-   "region": "OTHER"
-  },
-  {
    "id": "555953028a32",
    "title": "Lutnick expects Alice Huang indictment, defends chip controls in US Senate hearing",
    "url": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing",
@@ -438,209 +603,43 @@
    "published": "2026-12-17T15:16:12+00:00",
    "note": "US Commerce Secretary Howard Lutnick on Thursday said he expected Alice Huang, an alleged Chinese espionage asset who had an affair with Nvidia’s founder, to be indicted “very very",
    "region": "OTHER"
-  },
-  {
-   "id": "1e41dedab04f",
-   "title": "India, Canada signal reset in ties with security task force formation",
-   "url": "https://www.scmp.com/week-asia/politics/article/3378498/india-canada-signal-reset-ties-security-task-force-formation",
-   "component": "diplomacy",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-17T10:39:40+00:00",
-   "note": "The announcement of a proposed joint security task force between India and Canada during a visit by Indian Prime Minister Narendra Modi to Ottawa last week has raised hopes of a tu",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "4e5afb87e13d",
-   "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
-   "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-17T10:00:10+00:00",
-   "note": "UK and US leaders learned of military action only after bombing began, newly declassified papers show The leaders of the UK and the US only learned their forces were involved in st",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "8546c869f3ec",
-   "title": "Third Kwong appeals Abby Choi murder conviction after father and brother",
-   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378491/third-kwong-appeals-abby-choi-murder-conviction-after-father-and-brother",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-17T09:49:59+00:00",
-   "note": "Anthony Kwong Kong-kit, the elder brother of Abby Choi Tin-fung’s ex-husband, has appealed his murder conviction, with all three Kwongs now seeking to overturn their life sentences",
-   "region": "OTHER"
-  },
-  {
-   "id": "2f5857bbf4c4",
-   "title": "以色列军方袭击戈兰高地联合国阵地，两名尼泊尔维和人员遇难",
-   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143373",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.22,
-   "origins": 1,
-   "sources": [
-    "un_news_zh"
-   ],
-   "published": "2026-12-16T12:00:00+00:00",
-   "note": "联合国秘书长古特雷斯在举行其最后一次正式记者会时向记者表示，周三凌晨，两名尼泊尔维和人员在位于以色列与叙利亚边境的一片非军事区戈兰高地的阵地遭到以色列国防军的炮击，不幸遇难。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "aaa5126c0d36",
-   "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-   "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-16T21:30:21+00:00",
-   "note": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-   "region": "OTHER"
-  },
-  {
-   "id": "bb23f28332f8",
-   "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
-   "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-16T20:19:39+00:00",
-   "note": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN sta",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "90c548684e7f",
-   "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
-   "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-16T13:25:17+00:00",
-   "note": "Application to European court of human rights claims actor and director killed judge in self-defence in Adana motel In the late afternoon of 13 September 1974, at the end of a day’",
-   "region": "EUROPE"
-  },
-  {
-   "id": "bebf8624de52",
-   "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-16T12:00:39+00:00",
-   "note": "Analysis of evidence so far points to widespread practice of apparent summary killings and sustained efforts to cover them up By the night of 9 February 2011, the war in Afghanista",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "d2e20a52aa9e",
-   "title": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
-   "url": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "bbc_zh"
-   ],
-   "published": "2026-12-16T06:00:13+00:00",
-   "note": "美國總統特朗普宣布，古巴政權「即將」倒台。專家接受BBC國際部訪問時表示，未來三週對哈瓦那來說將是「一個特別危險的時刻」。",
-   "region": "OTHER"
-  },
-  {
-   "id": "b29fd47017d4",
-   "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-18T00:00:00+00:00",
-   "note": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "3ebb0131d2dd",
-   "title": "欧盟对俄罗斯发起第22轮制裁",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews",
-    "chinanews"
-   ],
-   "published": "2026-12-17T16:03:34+00:00",
-   "note": "中新社布鲁塞尔12月17日电 (记者 德永健)欧盟17日对俄罗斯发起第22轮制裁，涉及能源、金融、贸易、体育、签证等多个领域，同时将针对俄罗斯的经济制裁延长至2029年12月末。",
-   "region": "EUROPE"
   }
  ],
  "breaking": [
   {
-   "id": "b29fd47017d4",
-   "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-18T00:00:00+00:00",
-   "note": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "24b59919cdf8",
-   "title": "Jacky Liang killing: US judge releases 15-year-old girl arrested after subway beating",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378536/jacky-liang-killing-us-judge-releases-15-year-old-girl-arrested-after-subway-beating",
+   "id": "2efb9a8ecfe9",
+   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "scmp"
+    "bbc"
    ],
-   "published": "2026-12-17T22:48:20+00:00",
-   "note": "A 15-year-old girl who was arrested after the New York subway beating that killed Chinese cook Jacky Liang Jiecai was released by a US judge on Thursday and will be allowed to live",
+   "published": "2026-12-18T08:22:27+00:00",
+   "note": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
    "region": "OTHER"
   },
   {
-   "id": "bf336049af5e",
-   "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+   "id": "f07ce7248d7d",
+   "title": "Luigi Mangione to appear in Manhattan federal court for sentencing",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-18T08:00:03+00:00",
+   "note": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione is scheduled to appear at Manhattan federal court on",
+   "region": "OTHER"
+  },
+  {
+   "id": "73bfb5e8e6b8",
+   "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -648,35 +647,35 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-17T22:31:11+00:00",
-   "note": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+   "published": "2026-12-18T07:49:13+00:00",
+   "note": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "8c366c9e8d50",
-   "title": "Will safety concerns and subsidy cutbacks clip the wings of China’s drone makers?",
-   "url": "https://www.scmp.com/economy/china-economy/article/3378484/will-safety-concerns-and-subsidy-cutbacks-clip-wings-chinas-drone-makers",
-   "component": "military",
+   "id": "f1920cf7e859",
+   "title": "Dozens dead in India coal mine explosion, rescuers still searching for survivors",
+   "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "scmp"
+    "france24"
    ],
-   "published": "2026-12-17T22:00:14+00:00",
-   "note": "When a small plane slammed into one of Beijing’s tallest skyscrapers – just a few kilometres from the Zhongnanhai leadership compound – on June 26, it struck a nerve among China’s ",
-   "region": "EAST_ASIA"
+   "published": "2026-12-18T07:36:07+00:00",
+   "note": "At least 42 people have been confirmed dead after an explosion in a coal mine in West Bengal almost a week ago, authorities said. In all, 58 people were trapped in the mine followi",
+   "region": "SOUTH_ASIA"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 45122,
-  "gdelt_events": 44865,
+  "items": 43814,
+  "gdelt_events": 43558,
   "mode": "live",
   "data_through": "2026-12-17",
-  "clusters": 251,
-  "origins": 252,
+  "clusters": 250,
+  "origins": 253,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1220,20 +1219,56 @@
   }
  ],
  "policy": {
-  "items": [
+  "items": [],
+  "notable": [
    {
-    "type": "extractive",
+    "kind": "judicial",
+    "title": "天津市交通运输委员会原党委委员郭子杰被开除党籍",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751059.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-18"
+   },
+   {
+    "kind": "judicial",
+    "title": "湖南建设投资集团有限责任公司原党委书记蔡典维被“双开”",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751056.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-18"
+   },
+   {
+    "kind": "judicial",
+    "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+    "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
+    "country": "",
+    "source": "aljazeera",
+    "when": "2026-12-18"
+   },
+   {
+    "kind": "judicial",
+    "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+    "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
     "country": "",
     "source": "guardian",
-    "score": 0.3,
-    "signed": 0.3,
-    "title": "Six English authorities blocked from extraordinary council tax rises of up to 150%",
-    "url": "https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises",
-    "origins": 1,
-    "when": "2026-12-17"
-   }
-  ],
-  "notable": [
+    "when": "2026-12-18"
+   },
+   {
+    "kind": "judicial",
+    "title": "UK jails 2 men for spying on London-based journalists for Iran’s Revolutionary Guard",
+    "url": "https://www.scmp.com/news/world/europe/article/3378547/uk-jails-2-men-spying-london-based-journalists-irans-revolutionary-guard",
+    "country": "GB",
+    "source": "scmp",
+    "when": "2026-12-18"
+   },
+   {
+    "kind": "judicial",
+    "title": "Two Iranian men jailed for spying on UK-based journalists",
+    "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+    "country": "GB",
+    "source": "guardian",
+    "when": "2026-12-18"
+   },
    {
     "kind": "judicial",
     "title": "US Congress overrides Trump’s Epstein veto in show of bipartisan defiance",
@@ -1244,59 +1279,19 @@
    },
    {
     "kind": "judicial",
-    "title": "Top French court sets stage for Le Pen appeal ruling before election",
-    "url": "https://www.france24.com/en/video/20261217-top-french-court-sets-stage-for-le-pen-appeal-ruling-before-election",
-    "country": "FR",
-    "source": "france24",
-    "when": "2026-12-17"
-   },
-   {
-    "kind": "judicial",
     "title": "Lutnick expects Alice Huang indictment, defends chip controls in US Senate hearing",
     "url": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing",
     "country": "CN",
     "source": "scmp",
     "when": "2026-12-17"
-   },
-   {
-    "kind": "judicial",
-    "title": "Singaporean soldier jailed for abandoning military service to fight for Ukraine",
-    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378514/singaporean-soldier-jailed-abandoning-military-service-fight-ukraine",
-    "country": "RU",
-    "source": "scmp",
-    "when": "2026-12-17"
-   },
-   {
-    "kind": "judicial",
-    "title": "Retired Hong Kong adviser gets 7 months over HK$2.1m bribery plot for renovation work",
-    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378496/retired-hong-kong-adviser-gets-7-months-over-hk21m-bribery-plot-renovation-work",
-    "country": "HK",
-    "source": "scmp",
-    "when": "2026-12-17"
-   },
-   {
-    "kind": "judicial",
-    "title": "Third Kwong appeals Abby Choi murder conviction after father and brother",
-    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378491/third-kwong-appeals-abby-choi-murder-conviction-after-father-and-brother",
-    "country": "HK",
-    "source": "scmp",
-    "when": "2026-12-17"
-   },
-   {
-    "kind": "judicial",
-    "title": "韩国6名高考作弊考生被禁考十年",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750317.shtml",
-    "country": "KR",
-    "source": "chinanews",
-    "when": "2026-12-17"
    }
   ],
-  "notable_total": 7,
+  "notable_total": 8,
   "counts": {
-   "extractive": 1,
+   "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 7
+   "notable": 8
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2332,22 +2327,16 @@
    ],
    "gdacs": [
     {
-     "t": "Green forest fire notification in Nigeria",
-     "v": "green",
-     "ts": "2026-12-17 22:05",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034556"
-    },
-    {
-     "t": "Green forest fire notification in Ethiopia",
+     "t": "Green forest fire notification in Senegal, Gambia",
      "v": "green",
      "ts": "2026-12-17 16:03",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034575"
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034588"
     },
     {
-     "t": "Green forest fire notification in South Sudan, Sudan",
+     "t": "Green forest fire notification in Senegal, Gambia",
      "v": "green",
-     "ts": "2026-12-17 22:20",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034535"
+     "ts": "2026-12-17 16:03",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034560"
     },
     {
      "t": "Green forest fire notification in Benin, Nigeria",
@@ -2362,6 +2351,12 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034539"
     },
     {
+     "t": "Green forest fire notification in Ethiopia",
+     "v": "green",
+     "ts": "2026-12-17 16:03",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034575"
+    },
+    {
      "t": "Green forest fire notification in Central African Republic, Chad",
      "v": "green",
      "ts": "2026-12-17 12:22",
@@ -2374,34 +2369,28 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104323"
     },
     {
-     "t": "Green forest fire notification in Nigeria",
+     "t": "Green forest fire notification in South Africa",
      "v": "green",
-     "ts": "2026-12-17 22:05",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034594"
+     "ts": "2026-12-17 04:24",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034433"
     },
     {
-     "t": "Green forest fire notification in Nigeria",
+     "t": "Green forest fire notification in South Africa",
      "v": "green",
-     "ts": "2026-12-17 22:05",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034568"
+     "ts": "2026-12-17 04:24",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034507"
     },
     {
-     "t": "Green forest fire notification in Nigeria",
+     "t": "Green forest fire notification in South Africa",
      "v": "green",
-     "ts": "2026-12-17 22:05",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034427"
+     "ts": "2026-12-17 04:24",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034527"
     },
     {
-     "t": "Green forest fire notification in Côte d'Ivoire, Burkina Faso",
+     "t": "Green forest fire notification in South Africa",
      "v": "green",
-     "ts": "2026-12-17 20:45",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034569"
-    },
-    {
-     "t": "Green forest fire notification in Nigeria",
-     "v": "green",
-     "ts": "2026-12-17 22:05",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034550"
+     "ts": "2026-12-17 04:24",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034549"
     }
    ],
    "kp": [
@@ -2415,8 +2404,8 @@
   }
  },
  "epidemic": {
-  "index": 44.4,
-  "z": -0.18,
+  "index": 43.0,
+  "z": -0.23,
   "components": [
    {
     "key": "who_don",
@@ -2442,10 +2431,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.78,
-    "carry": 0.85,
-    "z": -0.06,
-    "score": 48.3,
+    "value": 0.0,
+    "carry": 0.77,
+    "z": -0.21,
+    "score": 43.5,
     "available": true
    }
   ],
@@ -2454,8 +2443,8 @@
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 12,
-   "last_seen": "2026-12-17",
+   "active_days": 11,
+   "last_seen": "2026-12-16",
    "ongoing": true
   },
   "evidence": {
@@ -2463,12 +2452,12 @@
   }
  },
  "doom": {
-  "index": 47.7,
-  "z": -0.05,
+  "index": 47.6,
+  "z": -0.06,
   "parts": {
    "military": -0.01,
    "hazard": -0.23,
-   "epidemic": -0.13
+   "epidemic": -0.17
   },
   "resonance": 0,
   "partial": false,
@@ -2488,14 +2477,14 @@
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 142,
-   "items": 44865,
+   "files": 144,
+   "items": 43558,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 28,
+   "items": 22,
    "error": "",
    "undated": 0
   },
@@ -2509,14 +2498,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 38,
+   "items": 39,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 11,
+   "items": 12,
    "error": "",
    "undated": 0
   },
@@ -2544,7 +2533,7 @@
   {
    "source": "un_news_zh",
    "ok": true,
-   "items": 8,
+   "items": 10,
    "error": "",
    "undated": 0
   },
@@ -2565,7 +2554,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 13,
+   "items": 14,
    "error": "",
    "undated": 0
   },
@@ -2644,7 +2633,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 21,
+   "items": 11,
    "error": ""
   },
   {
@@ -2662,7 +2651,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 9436,
+   "items": 6939,
    "error": ""
   },
   {
