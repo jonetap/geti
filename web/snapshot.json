@@ -1,10 +1,10 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-17T19:44:29+00:00",
- "date": "2026-12-16",
- "geti": 58.7,
- "delta_z": 0.14,
- "delta_pts": -1.7,
+ "generated_at": "2026-12-18T00:31:46+00:00",
+ "date": "2026-12-17",
+ "geti": 49.4,
+ "delta_z": -0.45,
+ "delta_pts": -9.3,
  "confidence": 0.98,
  "history_days": 120,
  "driver_region": "NORTH_AMERICA",
@@ -13,170 +13,170 @@
   {
    "code": "NORTH_AMERICA",
    "label": "北美",
-   "score": 70.4,
-   "delta": -0.5,
+   "score": 64.0,
+   "delta": -6.4,
    "excluded": false,
    "drivers": [
     [
      "military",
-     1.03
+     0.7
     ],
     [
      "diplomacy",
-     1.02
-    ]
-   ]
-  },
-  {
-   "code": "SOUTH_ASIA",
-   "label": "南亚",
-   "score": 69.5,
-   "delta": 1.1,
-   "excluded": false,
-   "drivers": [
-    [
-     "physical",
-     1.12
-    ],
-    [
-     "military",
-     0.98
-    ]
-   ]
-  },
-  {
-   "code": "EUROPE",
-   "label": "欧洲",
-   "score": 67.8,
-   "delta": 1.4,
-   "excluded": false,
-   "drivers": [
-    [
-     "physical",
-     1.77
-    ],
-    [
-     "diplomacy",
-     0.61
-    ]
-   ]
-  },
-  {
-   "code": "OTHER",
-   "label": "其他",
-   "score": 65.0,
-   "delta": -5.1,
-   "excluded": true,
-   "drivers": [
-    [
-     "diplomacy",
-     0.84
-    ],
-    [
-     "military",
-     0.77
-    ]
-   ]
-  },
-  {
-   "code": "MIDDLE_EAST",
-   "label": "中东",
-   "score": 63.1,
-   "delta": 0.6,
-   "excluded": false,
-   "drivers": [
-    [
-     "physical",
-     0.92
-    ],
-    [
-     "diplomacy",
-     0.51
+     0.7
     ]
    ]
   },
   {
    "code": "RUSSIA_CIS",
    "label": "俄与独联体",
-   "score": 62.3,
-   "delta": 6.3,
+   "score": 56.4,
+   "delta": -5.9,
    "excluded": false,
    "drivers": [
     [
      "physical",
-     0.88
-    ],
-    [
-     "diplomacy",
-     0.56
-    ]
-   ]
-  },
-  {
-   "code": "AFRICA",
-   "label": "非洲",
-   "score": 62.1,
-   "delta": 0.5,
-   "excluded": false,
-   "drivers": [
-    [
-     "physical",
-     0.69
+     1.81
     ],
     [
      "military",
-     0.48
+     -0.55
     ]
    ]
   },
   {
-   "code": "EAST_ASIA",
-   "label": "东亚",
-   "score": 59.1,
-   "delta": 4.0,
+   "code": "SOUTH_ASIA",
+   "label": "南亚",
+   "score": 56.1,
+   "delta": -13.4,
    "excluded": false,
    "drivers": [
     [
      "physical",
-     0.77
+     0.97
     ],
     [
-     "diplomacy",
-     0.65
+     "economy",
+     -0.48
     ]
    ]
   },
   {
-   "code": "LATAM",
-   "label": "拉美",
-   "score": 55.6,
-   "delta": -1.2,
+   "code": "OTHER",
+   "label": "其他",
+   "score": 53.7,
+   "delta": -11.3,
+   "excluded": true,
+   "drivers": [
+    [
+     "economy",
+     0.46
+    ],
+    [
+     "diplomacy",
+     0.41
+    ]
+   ]
+  },
+  {
+   "code": "EUROPE",
+   "label": "欧洲",
+   "score": 52.3,
+   "delta": -15.5,
    "excluded": false,
    "drivers": [
     [
-     "diplomacy",
-     0.48
+     "physical",
+     0.94
     ],
     [
-     "military",
-     0.35
+     "internal",
+     -0.37
+    ]
+   ]
+  },
+  {
+   "code": "MIDDLE_EAST",
+   "label": "中东",
+   "score": 51.3,
+   "delta": -11.8,
+   "excluded": false,
+   "drivers": [
+    [
+     "economy",
+     -0.53
+    ],
+    [
+     "internal",
+     -0.43
     ]
    ]
   },
   {
    "code": "OCEANIA",
    "label": "大洋洲",
-   "score": 55.4,
-   "delta": 0.7,
+   "score": 50.8,
+   "delta": -4.7,
    "excluded": false,
    "drivers": [
     [
-     "diplomacy",
-     0.35
+     "economy",
+     1.28
     ],
     [
-     "internal",
-     0.23
+     "military",
+     -0.34
+    ]
+   ]
+  },
+  {
+   "code": "EAST_ASIA",
+   "label": "东亚",
+   "score": 49.8,
+   "delta": -9.4,
+   "excluded": false,
+   "drivers": [
+    [
+     "military",
+     -0.6
+    ],
+    [
+     "physical",
+     0.59
+    ]
+   ]
+  },
+  {
+   "code": "AFRICA",
+   "label": "非洲",
+   "score": 48.8,
+   "delta": -13.3,
+   "excluded": false,
+   "drivers": [
+    [
+     "economy",
+     0.72
+    ],
+    [
+     "military",
+     -0.68
+    ]
+   ]
+  },
+  {
+   "code": "LATAM",
+   "label": "拉美",
+   "score": 44.6,
+   "delta": -10.9,
+   "excluded": false,
+   "drivers": [
+    [
+     "economy",
+     -0.52
+    ],
+    [
+     "diplomacy",
+     -0.43
     ]
    ]
   }
@@ -188,9 +188,9 @@
    "weight": 0.26,
    "effective_weight": 0.333,
    "available": true,
-   "z": 1.03,
-   "score": 78.3,
-   "contrib": 0.383
+   "z": 0.7,
+   "score": 70.6,
+   "contrib": 0.396
   },
   {
    "key": "physical",
@@ -208,9 +208,9 @@
    "weight": 0.18,
    "effective_weight": 0.231,
    "available": true,
-   "z": 1.02,
-   "score": 78.1,
-   "contrib": 0.262
+   "z": 0.7,
+   "score": 70.6,
+   "contrib": 0.274
   },
   {
    "key": "economy",
@@ -218,9 +218,9 @@
    "weight": 0.15,
    "effective_weight": 0.192,
    "available": true,
-   "z": 0.99,
-   "score": 77.4,
-   "contrib": 0.212
+   "z": 0.59,
+   "score": 67.5,
+   "contrib": 0.191
   },
   {
    "key": "internal",
@@ -228,9 +228,9 @@
    "weight": 0.11,
    "effective_weight": 0.141,
    "available": true,
-   "z": 0.88,
-   "score": 75.1,
-   "contrib": 0.139
+   "z": 0.52,
+   "score": 65.6,
+   "contrib": 0.123
   },
   {
    "key": "narrative",
@@ -238,12 +238,102 @@
    "weight": 0.08,
    "effective_weight": 0.103,
    "available": true,
-   "z": -0.03,
-   "score": 49.0,
-   "contrib": -0.004
+   "z": 0.09,
+   "score": 52.7,
+   "contrib": 0.015
   }
  ],
  "events": [
+  {
+   "id": "24b59919cdf8",
+   "title": "Jacky Liang killing: US judge releases 15-year-old girl arrested after subway beating",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378536/jacky-liang-killing-us-judge-releases-15-year-old-girl-arrested-after-subway-beating",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-17T22:48:20+00:00",
+   "note": "A 15-year-old girl who was arrested after the New York subway beating that killed Chinese cook Jacky Liang Jiecai was released by a US judge on Thursday and will be allowed to live",
+   "region": "OTHER"
+  },
+  {
+   "id": "bf336049af5e",
+   "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-17T22:31:11+00:00",
+   "note": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "8c366c9e8d50",
+   "title": "Will safety concerns and subsidy cutbacks clip the wings of China’s drone makers?",
+   "url": "https://www.scmp.com/economy/china-economy/article/3378484/will-safety-concerns-and-subsidy-cutbacks-clip-wings-chinas-drone-makers",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-17T22:00:14+00:00",
+   "note": "When a small plane slammed into one of Beijing’s tallest skyscrapers – just a few kilometres from the Zhongnanhai leadership compound – on June 26, it struck a nerve among China’s ",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "a97500808c50",
+   "title": "At least 13 killed by mudslide in Peruvian Andes",
+   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-17T20:51:07+00:00",
+   "note": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+   "region": "OTHER"
+  },
+  {
+   "id": "77b8fa574a60",
+   "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-17T20:39:15+00:00",
+   "note": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "f45ed902059a",
+   "title": "UK mosques warned to stay vigilant after emailed bomb threats",
+   "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-17T20:01:31+00:00",
+   "note": "Counter-terrorism police to step up ‘visible presence’ after threatening messages claimed links to mass shooting attempt in US Mosques around Britain have been warned to be vigilan",
+   "region": "OTHER"
+  },
   {
    "id": "5d27d566a09e",
    "title": "Israel-Syria security deal in high demand, but details still unclear",
@@ -260,79 +350,19 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "017c64873de8",
-   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+   "id": "3864401df243",
+   "title": "戈兰联合国阵地遭炮击致四名尼泊尔维和人员遇难 安理会及秘书长要求彻查",
+   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143376",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.43,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "un_news_zh"
    ],
-   "published": "2026-12-17T17:37:09+00:00",
-   "note": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "ea4ee96d3bab",
-   "title": "DR Congo: Uvira residents face growing disruption as fighting escalates",
-   "url": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-17T15:51:49+00:00",
-   "note": "Fighting in the eastern Democratic Republic of Congo is disrupting daily life. In South Kivu, one of eight provinces affected by the Ebola outbreak, renewed clashes are compounding",
-   "region": "AFRICA"
-  },
-  {
-   "id": "515472b58a13",
-   "title": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
-   "url": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-17T15:48:53+00:00",
-   "note": "US Commerce Secretary Howard Lutnick took a combative tone Thursday as he testified before lawmakers on the Nvidia scandal, pushing back on accusations that he was soft on national",
+   "published": "2026-12-17T12:00:00+00:00",
+   "note": "联合国秘书长古特雷斯周四强烈谴责前一天发生在戈兰分离区的一起袭击事件。联合国脱离接触观察员部队一处阵地遭到炮击，造成四名尼泊尔维和人员遇难、另有十一人受伤。",
    "region": "OTHER"
-  },
-  {
-   "id": "555953028a32",
-   "title": "Lutnick expects Alice Huang indictment, defends chip controls in US Senate hearing",
-   "url": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing",
-   "component": "economy",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-17T15:16:12+00:00",
-   "note": "US Commerce Secretary Howard Lutnick on Thursday said he expected Alice Huang, an alleged Chinese espionage asset who had an affair with Nvidia’s founder, to be indicted “very very",
-   "region": "OTHER"
-  },
-  {
-   "id": "2aef31b5d1bf",
-   "title": "Deadly explosion at Turkish factory: 'Working conditions there are like hell'",
-   "url": "https://www.france24.com/en/tv-shows/the-observers/20261217-deadly-blast-turkish-factory-working-conditions-hell",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-17T14:45:18+00:00",
-   "note": "An explosion at a steel factory in Turkey on November 9 killed 19 people, highlighting ongoing concerns over workplace safety in the country. As of November 13, more than 2,000 wor",
-   "region": "MIDDLE_EAST"
   },
   {
    "id": "815b0d1dfc73",
@@ -363,6 +393,51 @@
    "published": "2026-12-17T10:51:42+00:00",
    "note": "中新网12月17日电 据以色列媒体报道，以色列国防军17日表示，本周以军在加沙地带实施两次空袭，打死一名巴勒斯坦伊斯兰抵抗运动(哈马斯)高级官员的儿子，以及哈马斯海军部队的一名指挥官。",
    "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "ea4ee96d3bab",
+   "title": "DR Congo: Uvira residents face growing disruption as fighting escalates",
+   "url": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-17T15:51:49+00:00",
+   "note": "Fighting in the eastern Democratic Republic of Congo is disrupting daily life. In South Kivu, one of eight provinces affected by the Ebola outbreak, renewed clashes are compounding",
+   "region": "AFRICA"
+  },
+  {
+   "id": "515472b58a13",
+   "title": "REPLAY: US Commerce secretary faces Senate grilling amid Nvidia scandal",
+   "url": "https://www.france24.com/en/video/20261217-replay-us-commerce-secretary-faces-senate-grilling-amid-nvidia-scandal",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-17T15:48:53+00:00",
+   "note": "US Commerce Secretary Howard Lutnick took a combative tone Thursday as he testified before lawmakers on the Nvidia scandal, pushing back on accusations that he was soft on national",
+   "region": "OTHER"
+  },
+  {
+   "id": "555953028a32",
+   "title": "Lutnick expects Alice Huang indictment, defends chip controls in US Senate hearing",
+   "url": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing",
+   "component": "economy",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-17T15:16:12+00:00",
+   "note": "US Commerce Secretary Howard Lutnick on Thursday said he expected Alice Huang, an alleged Chinese espionage asset who had an affair with Nvidia’s founder, to be indicted “very very",
+   "region": "OTHER"
   },
   {
    "id": "1e41dedab04f",
@@ -410,19 +485,19 @@
    "region": "OTHER"
   },
   {
-   "id": "b2e868ff7b85",
-   "title": "Nepal bets on ‘green’ mountain AI hubs – right beside unstable glacial lakes",
-   "url": "https://www.scmp.com/week-asia/health-environment/article/3378451/nepal-bets-green-mountain-ai-hubs-right-beside-unstable-glacial-lakes",
-   "component": "narrative",
+   "id": "2f5857bbf4c4",
+   "title": "以色列军方袭击戈兰高地联合国阵地，两名尼泊尔维和人员遇难",
+   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143373",
+   "component": "military",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.22,
    "origins": 1,
    "sources": [
-    "scmp"
+    "un_news_zh"
    ],
-   "published": "2026-12-17T07:32:08+00:00",
-   "note": "Months after demanding global climate reparations over a flood that killed more than 5,000 people, Nepal has signed a preliminary US$2.5 billion artificial intelligence data centre",
-   "region": "OTHER"
+   "published": "2026-12-16T12:00:00+00:00",
+   "note": "联合国秘书长古特雷斯在举行其最后一次正式记者会时向记者表示，周三凌晨，两名尼泊尔维和人员在位于以色列与叙利亚边境的一片非军事区戈兰高地的阵地遭到以色列国防军的炮击，不幸遇难。",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "aaa5126c0d36",
@@ -430,7 +505,7 @@
    "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "bbc"
@@ -445,28 +520,13 @@
    "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
    "component": "military",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "guardian"
    ],
    "published": "2026-12-16T20:19:39+00:00",
    "note": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN sta",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "2f5857bbf4c4",
-   "title": "以色列军方袭击戈兰高地联合国阵地，两名尼泊尔维和人员遇难",
-   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143373",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.22,
-   "origins": 1,
-   "sources": [
-    "un_news_zh"
-   ],
-   "published": "2026-12-16T12:00:00+00:00",
-   "note": "联合国秘书长古特雷斯在举行其最后一次正式记者会时向记者表示，周三凌晨，两名尼泊尔维和人员在位于以色列与叙利亚边境的一片非军事区戈兰高地的阵地遭到以色列国防军的炮击，不幸遇难。",
    "region": "MIDDLE_EAST"
   },
   {
@@ -500,21 +560,6 @@
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "57d41fe21999",
-   "title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
-   "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-world-4025-rdf",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-16T11:11:00+00:00",
-   "note": "At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal w",
-   "region": "OTHER"
-  },
-  {
    "id": "d2e20a52aa9e",
    "title": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
    "url": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss",
@@ -530,12 +575,27 @@
    "region": "OTHER"
   },
   {
+   "id": "b29fd47017d4",
+   "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-18T00:00:00+00:00",
+   "note": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+   "region": "MIDDLE_EAST"
+  },
+  {
    "id": "3ebb0131d2dd",
    "title": "欧盟对俄罗斯发起第22轮制裁",
    "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
    "component": "diplomacy",
    "severity": 4,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews",
@@ -544,140 +604,79 @@
    "published": "2026-12-17T16:03:34+00:00",
    "note": "中新社布鲁塞尔12月17日电 (记者 德永健)欧盟17日对俄罗斯发起第22轮制裁，涉及能源、金融、贸易、体育、签证等多个领域，同时将针对俄罗斯的经济制裁延长至2029年12月末。",
    "region": "EUROPE"
-  },
-  {
-   "id": "d4c3ac149bf0",
-   "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-   "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-   "component": "internal",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-17T15:09:39+00:00",
-   "note": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-pre",
-   "region": "OTHER"
-  },
-  {
-   "id": "a6ca74ecf069",
-   "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
-   "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-17T14:54:44+00:00",
-   "note": "Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals Ukraine’s Zelenskyy also just posted a short readout fr",
-   "region": "EUROPE"
-  },
-  {
-   "id": "fdcbc567c876",
-   "title": "Hygon bets on new GPU, software compatibility to power China’s 10-trillion-parameter AI push",
-   "url": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-17T12:30:13+00:00",
-   "note": "Chinese AI chipmaker Hygon Information Technology is betting that its newly unveiled DCU-4G processor and compatibility with mainstream software will help scale domestic artificial",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "2bc05649ee80",
-   "title": "Hong Kong barrister whipped students’ buttocks in ‘rite of passage’, court hears",
-   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378509/hong-kong-barrister-whipped-students-buttocks-rite-passage-court-hears",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-17T11:20:51+00:00",
-   "note": "A Hong Kong barrister molested two students by touching and whipping their buttocks under the guise of physical punishment and a self-styled rite of passage about a decade ago, a c",
-   "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "5d27d566a09e",
-   "title": "Israel-Syria security deal in high demand, but details still unclear",
-   "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
+   "id": "b29fd47017d4",
+   "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
    "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-18T00:00:00+00:00",
+   "note": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "24b59919cdf8",
+   "title": "Jacky Liang killing: US judge releases 15-year-old girl arrested after subway beating",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378536/jacky-liang-killing-us-judge-releases-15-year-old-girl-arrested-after-subway-beating",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "dw"
+    "scmp"
    ],
-   "published": "2026-12-17T19:32:00+00:00",
-   "note": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even th",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-17T22:48:20+00:00",
+   "note": "A 15-year-old girl who was arrested after the New York subway beating that killed Chinese cook Jacky Liang Jiecai was released by a US judge on Thursday and will be allowed to live",
+   "region": "OTHER"
   },
   {
-   "id": "017c64873de8",
-   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-   "component": "military",
+   "id": "bf336049af5e",
+   "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-17T17:37:09+00:00",
-   "note": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+   "published": "2026-12-17T22:31:11+00:00",
+   "note": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "3ebb0131d2dd",
-   "title": "欧盟对俄罗斯发起第22轮制裁",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews",
-    "chinanews"
-   ],
-   "published": "2026-12-17T16:03:34+00:00",
-   "note": "中新社布鲁塞尔12月17日电 (记者 德永健)欧盟17日对俄罗斯发起第22轮制裁，涉及能源、金融、贸易、体育、签证等多个领域，同时将针对俄罗斯的经济制裁延长至2029年12月末。",
-   "region": "EUROPE"
-  },
-  {
-   "id": "ea4ee96d3bab",
-   "title": "DR Congo: Uvira residents face growing disruption as fighting escalates",
-   "url": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates",
-   "component": "narrative",
+   "id": "8c366c9e8d50",
+   "title": "Will safety concerns and subsidy cutbacks clip the wings of China’s drone makers?",
+   "url": "https://www.scmp.com/economy/china-economy/article/3378484/will-safety-concerns-and-subsidy-cutbacks-clip-wings-chinas-drone-makers",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "france24"
+    "scmp"
    ],
-   "published": "2026-12-17T15:51:49+00:00",
-   "note": "Fighting in the eastern Democratic Republic of Congo is disrupting daily life. In South Kivu, one of eight provinces affected by the Ebola outbreak, renewed clashes are compounding",
-   "region": "AFRICA"
+   "published": "2026-12-17T22:00:14+00:00",
+   "note": "When a small plane slammed into one of Beijing’s tallest skyscrapers – just a few kilometres from the Zhongnanhai leadership compound – on June 26, it struck a nerve among China’s ",
+   "region": "EAST_ASIA"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 43794,
-  "gdelt_events": 43541,
+  "items": 45122,
+  "gdelt_events": 44865,
   "mode": "live",
-  "data_through": "2026-12-16",
-  "clusters": 246,
-  "origins": 248,
+  "data_through": "2026-12-17",
+  "clusters": 251,
+  "origins": 252,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -695,11 +694,11 @@
   "history_days": 90,
   "components": {
    "military": {
-    "now": 3.7,
-    "p50": 0.88,
-    "p90": 3.37,
-    "ratio": 4.22,
-    "z": 1.03
+    "now": 2.49,
+    "p50": 0.92,
+    "p90": 3.42,
+    "ratio": 2.71,
+    "z": 0.7
    },
    "physical": {
     "now": 0.0,
@@ -709,40 +708,36 @@
     "z": null
    },
    "diplomacy": {
-    "now": 2.61,
-    "p50": 0.73,
-    "p90": 2.54,
-    "ratio": 3.58,
-    "z": 1.02
+    "now": 1.83,
+    "p50": 0.75,
+    "p90": 2.55,
+    "ratio": 2.45,
+    "z": 0.7
    },
    "economy": {
-    "now": 2.71,
-    "p50": 0.82,
-    "p90": 2.5,
-    "ratio": 3.3,
-    "z": 0.99
+    "now": 2.07,
+    "p50": 1.06,
+    "p90": 2.52,
+    "ratio": 1.95,
+    "z": 0.59
    },
    "internal": {
-    "now": 1.32,
-    "p50": 0.45,
-    "p90": 1.22,
-    "ratio": 2.92,
-    "z": 0.88
+    "now": 0.93,
+    "p50": 0.48,
+    "p90": 1.24,
+    "ratio": 1.92,
+    "z": 0.52
    },
    "narrative": {
-    "now": 0.04,
+    "now": 0.11,
     "p50": 0.06,
     "p90": 0.11,
     "ratio": null,
-    "z": -0.03
+    "z": 0.09
    }
   }
  },
  "series": [
-  {
-   "date": "2026-08-19",
-   "geti": 50.0
-  },
   {
    "date": "2026-08-20",
    "geti": 50.0
@@ -797,27 +792,27 @@
   },
   {
    "date": "2026-09-02",
-   "geti": 50.3
+   "geti": 50.0
   },
   {
    "date": "2026-09-03",
-   "geti": 47.9
+   "geti": 47.8
   },
   {
    "date": "2026-09-04",
-   "geti": 48.7
+   "geti": 48.4
   },
   {
    "date": "2026-09-05",
-   "geti": 51.2
+   "geti": 50.8
   },
   {
    "date": "2026-09-06",
-   "geti": 51.3
+   "geti": 51.0
   },
   {
    "date": "2026-09-07",
-   "geti": 46.8
+   "geti": 46.7
   },
   {
    "date": "2026-09-08",
@@ -825,75 +820,75 @@
   },
   {
    "date": "2026-09-09",
-   "geti": 45.8
+   "geti": 45.7
   },
   {
    "date": "2026-09-10",
-   "geti": 44.1
+   "geti": 43.7
   },
   {
    "date": "2026-09-11",
-   "geti": 43.1
+   "geti": 42.6
   },
   {
    "date": "2026-09-12",
-   "geti": 46.9
+   "geti": 46.6
   },
   {
    "date": "2026-09-13",
-   "geti": 48.8
+   "geti": 48.6
   },
   {
    "date": "2026-09-14",
-   "geti": 48.3
+   "geti": 47.8
   },
   {
    "date": "2026-09-15",
-   "geti": 47.5
-  },
-  {
-   "date": "2026-09-16",
-   "geti": 48.3
-  },
-  {
-   "date": "2026-09-17",
-   "geti": 49.1
-  },
-  {
-   "date": "2026-09-18",
-   "geti": 46.3
-  },
-  {
-   "date": "2026-09-19",
-   "geti": 49.3
-  },
-  {
-   "date": "2026-09-20",
-   "geti": 54.9
-  },
-  {
-   "date": "2026-09-21",
-   "geti": 51.8
-  },
-  {
-   "date": "2026-09-22",
-   "geti": 50.1
-  },
-  {
-   "date": "2026-09-23",
-   "geti": 51.9
-  },
-  {
-   "date": "2026-09-24",
-   "geti": 48.7
-  },
-  {
-   "date": "2026-09-25",
    "geti": 47.0
   },
   {
+   "date": "2026-09-16",
+   "geti": 47.9
+  },
+  {
+   "date": "2026-09-17",
+   "geti": 48.8
+  },
+  {
+   "date": "2026-09-18",
+   "geti": 46.0
+  },
+  {
+   "date": "2026-09-19",
+   "geti": 49.0
+  },
+  {
+   "date": "2026-09-20",
+   "geti": 54.7
+  },
+  {
+   "date": "2026-09-21",
+   "geti": 51.6
+  },
+  {
+   "date": "2026-09-22",
+   "geti": 49.6
+  },
+  {
+   "date": "2026-09-23",
+   "geti": 51.4
+  },
+  {
+   "date": "2026-09-24",
+   "geti": 48.4
+  },
+  {
+   "date": "2026-09-25",
+   "geti": 46.8
+  },
+  {
    "date": "2026-09-26",
-   "geti": 51.8
+   "geti": 51.7
   },
   {
    "date": "2026-09-27",
@@ -913,27 +908,27 @@
   },
   {
    "date": "2026-10-01",
-   "geti": 38.8
+   "geti": 38.9
   },
   {
    "date": "2026-10-02",
-   "geti": 43.3
+   "geti": 43.5
   },
   {
    "date": "2026-10-03",
-   "geti": 44.8
+   "geti": 45.0
   },
   {
    "date": "2026-10-04",
-   "geti": 43.7
+   "geti": 43.9
   },
   {
    "date": "2026-10-05",
-   "geti": 48.0
+   "geti": 48.1
   },
   {
    "date": "2026-10-06",
-   "geti": 50.1
+   "geti": 50.2
   },
   {
    "date": "2026-10-07",
@@ -961,115 +956,115 @@
   },
   {
    "date": "2026-10-13",
-   "geti": 55.8
+   "geti": 55.7
   },
   {
    "date": "2026-10-14",
-   "geti": 56.4
+   "geti": 56.3
   },
   {
    "date": "2026-10-15",
-   "geti": 60.2
+   "geti": 60.1
   },
   {
    "date": "2026-10-16",
-   "geti": 60.4
+   "geti": 60.3
   },
   {
    "date": "2026-10-17",
-   "geti": 60.1
+   "geti": 59.9
   },
   {
    "date": "2026-10-18",
-   "geti": 61.4
+   "geti": 61.1
   },
   {
    "date": "2026-10-19",
-   "geti": 62.3
+   "geti": 62.0
   },
   {
    "date": "2026-10-20",
-   "geti": 58.6
+   "geti": 58.3
   },
   {
    "date": "2026-10-21",
-   "geti": 54.2
-  },
-  {
-   "date": "2026-10-22",
-   "geti": 53.2
-  },
-  {
-   "date": "2026-10-23",
-   "geti": 57.0
-  },
-  {
-   "date": "2026-10-24",
-   "geti": 60.1
-  },
-  {
-   "date": "2026-10-25",
-   "geti": 65.4
-  },
-  {
-   "date": "2026-10-26",
-   "geti": 48.0
-  },
-  {
-   "date": "2026-10-27",
-   "geti": 51.0
-  },
-  {
-   "date": "2026-10-28",
-   "geti": 51.0
-  },
-  {
-   "date": "2026-10-29",
-   "geti": 56.0
-  },
-  {
-   "date": "2026-10-30",
-   "geti": 41.9
-  },
-  {
-   "date": "2026-10-31",
-   "geti": 51.6
-  },
-  {
-   "date": "2026-11-01",
-   "geti": 39.1
-  },
-  {
-   "date": "2026-11-02",
-   "geti": 38.9
-  },
-  {
-   "date": "2026-11-03",
    "geti": 53.8
   },
   {
+   "date": "2026-10-22",
+   "geti": 52.9
+  },
+  {
+   "date": "2026-10-23",
+   "geti": 56.6
+  },
+  {
+   "date": "2026-10-24",
+   "geti": 59.6
+  },
+  {
+   "date": "2026-10-25",
+   "geti": 65.0
+  },
+  {
+   "date": "2026-10-26",
+   "geti": 47.7
+  },
+  {
+   "date": "2026-10-27",
+   "geti": 50.7
+  },
+  {
+   "date": "2026-10-28",
+   "geti": 50.6
+  },
+  {
+   "date": "2026-10-29",
+   "geti": 55.6
+  },
+  {
+   "date": "2026-10-30",
+   "geti": 41.6
+  },
+  {
+   "date": "2026-10-31",
+   "geti": 51.3
+  },
+  {
+   "date": "2026-11-01",
+   "geti": 38.9
+  },
+  {
+   "date": "2026-11-02",
+   "geti": 38.6
+  },
+  {
+   "date": "2026-11-03",
+   "geti": 53.6
+  },
+  {
    "date": "2026-11-04",
-   "geti": 62.7
+   "geti": 62.5
   },
   {
    "date": "2026-11-05",
-   "geti": 66.1
+   "geti": 65.9
   },
   {
    "date": "2026-11-06",
-   "geti": 69.4
+   "geti": 69.3
   },
   {
    "date": "2026-11-07",
-   "geti": 67.8
+   "geti": 67.7
   },
   {
    "date": "2026-11-08",
-   "geti": 70.3
+   "geti": 70.2
   },
   {
    "date": "2026-11-09",
-   "geti": 70.4
+   "geti": 70.3
   },
   {
    "date": "2026-11-10",
@@ -1089,39 +1084,39 @@
   },
   {
    "date": "2026-11-14",
-   "geti": 75.2
+   "geti": 75.1
   },
   {
    "date": "2026-11-15",
-   "geti": 74.8
+   "geti": 74.5
   },
   {
    "date": "2026-11-16",
-   "geti": 74.0
+   "geti": 73.5
   },
   {
    "date": "2026-11-17",
-   "geti": 76.0
+   "geti": 75.6
   },
   {
    "date": "2026-11-18",
-   "geti": 76.2
+   "geti": 75.9
   },
   {
    "date": "2026-11-19",
-   "geti": 76.5
+   "geti": 76.3
   },
   {
    "date": "2026-11-20",
-   "geti": 76.5
+   "geti": 76.4
   },
   {
    "date": "2026-11-21",
-   "geti": 76.0
+   "geti": 75.9
   },
   {
    "date": "2026-11-22",
-   "geti": 72.7
+   "geti": 72.6
   },
   {
    "date": "2026-11-23",
@@ -1137,15 +1132,15 @@
   },
   {
    "date": "2026-11-26",
-   "geti": 64.0
+   "geti": 64.1
   },
   {
    "date": "2026-11-27",
-   "geti": 62.0
+   "geti": 62.1
   },
   {
    "date": "2026-11-28",
-   "geti": 63.8
+   "geti": 63.9
   },
   {
    "date": "2026-11-29",
@@ -1157,15 +1152,15 @@
   },
   {
    "date": "2026-12-01",
-   "geti": 66.7
+   "geti": 66.8
   },
   {
    "date": "2026-12-02",
-   "geti": 69.4
+   "geti": 69.5
   },
   {
    "date": "2026-12-03",
-   "geti": 69.2
+   "geti": 69.3
   },
   {
    "date": "2026-12-04",
@@ -1173,7 +1168,7 @@
   },
   {
    "date": "2026-12-05",
-   "geti": 65.1
+   "geti": 65.2
   },
   {
    "date": "2026-12-06",
@@ -1197,7 +1192,7 @@
   },
   {
    "date": "2026-12-11",
-   "geti": 58.2
+   "geti": 58.3
   },
   {
    "date": "2026-12-12",
@@ -1218,6 +1213,10 @@
   {
    "date": "2026-12-16",
    "geti": 58.7
+  },
+  {
+   "date": "2026-12-17",
+   "geti": 49.4
   }
  ],
  "policy": {
@@ -1228,7 +1227,7 @@
     "source": "guardian",
     "score": 0.3,
     "signed": 0.3,
-    "title": "Government blocks six councils from extraordinary council tax rises of up to 150%",
+    "title": "Six English authorities blocked from extraordinary council tax rises of up to 150%",
     "url": "https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises",
     "origins": 1,
     "when": "2026-12-17"
@@ -1237,24 +1236,16 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "US House and Senate override Trump’s veto of Epstein bill to make it law without his approval",
-    "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
+    "title": "US Congress overrides Trump’s Epstein veto in show of bipartisan defiance",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378527/us-congress-overrides-epstein-bill-veto-rebuke-trump",
     "country": "",
-    "source": "guardian",
+    "source": "scmp",
     "when": "2026-12-17"
    },
    {
     "kind": "judicial",
     "title": "Top French court sets stage for Le Pen appeal ruling before election",
     "url": "https://www.france24.com/en/video/20261217-top-french-court-sets-stage-for-le-pen-appeal-ruling-before-election",
-    "country": "FR",
-    "source": "france24",
-    "when": "2026-12-17"
-   },
-   {
-    "kind": "judicial",
-    "title": "Vincent Bolloré corruption trial: French billionaire's defence denies \"all allegations\"",
-    "url": "https://www.france24.com/en/video/20261217-vincent-bollor%C3%A9-corruption-trial-french-billionaire-s-defence-denies-all-allegations",
     "country": "FR",
     "source": "france24",
     "when": "2026-12-17"
@@ -1300,12 +1291,12 @@
     "when": "2026-12-17"
    }
   ],
-  "notable_total": 8,
+  "notable_total": 7,
   "counts": {
    "extractive": 1,
    "control": 0,
    "redistributive": 0,
-   "notable": 8
+   "notable": 7
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -1354,11 +1345,11 @@
    {
     "id": "ust",
     "label": "美十年期",
-    "last": 4.84,
-    "chg5": -3.39,
-    "z": 0.097,
+    "last": 4.9,
+    "chg5": -0.41,
+    "z": 0.048,
     "ok": true,
-    "asof": "2026-12-15"
+    "asof": "2026-12-16"
    }
   ],
   "asof": "2026-12-16",
@@ -1367,25 +1358,25 @@
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 108,
+    "items": 107,
     "error": ""
    },
    {
     "source": "fred:DCOILWTICO",
     "ok": true,
-    "items": 105,
+    "items": 104,
     "error": ""
    },
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 108,
+    "items": 107,
     "error": ""
    },
    {
     "source": "fred:DTWEXBGS",
     "ok": true,
-    "items": 101,
+    "items": 100,
     "error": ""
    },
    {
@@ -1398,61 +1389,57 @@
   "mode": "live"
  },
  "food": {
-  "index": 73.2,
-  "z": 0.604,
+  "index": 60.7,
+  "z": 0.26,
   "rows": [
    {
     "id": "wheat",
     "label": "小麦",
-    "last": 217.49,
-    "mom": -11.89,
-    "z": 0.66,
+    "last": 196.35,
+    "mom": -9.72,
+    "z": 0.18,
     "ok": true,
-    "asof": "2026-10"
+    "asof": "2026-11"
    },
    {
     "id": "corn",
     "label": "玉米",
-    "last": 216.92,
-    "mom": -8.44,
-    "z": 0.2,
+    "last": 210.29,
+    "mom": -3.06,
+    "z": 0.02,
     "ok": true,
-    "asof": "2026-10"
+    "asof": "2026-11"
    },
    {
     "id": "rice",
     "label": "大米",
-    "last": 467.0,
-    "mom": 0.12,
-    "z": 0.65,
+    "last": 438.52,
+    "mom": -4.7,
+    "z": 0.38,
     "ok": true,
-    "asof": "2026-10"
+    "asof": "2026-11"
    },
    {
     "id": "sugar",
     "label": "糖",
-    "last": 20.22,
-    "mom": 12.81,
-    "z": 0.91,
+    "last": 18.19,
+    "mom": -10.04,
+    "z": 0.46,
     "ok": true,
-    "asof": "2026-10"
+    "asof": "2026-11"
    },
    {
     "id": "food",
     "label": "食品价格指数",
-    "last": 138.71,
-    "mom": -1.52,
-    "z": 0.23,
+    "last": 130.04,
+    "mom": -3.51,
+    "z": -0.0,
     "ok": true,
-    "asof": "2026-10"
+    "asof": "2026-11"
    }
   ],
   "series": {
    "wheat": [
-    [
-     "2023-11",
-     216.0
-    ],
     [
      "2023-12",
      229.633
@@ -1592,13 +1579,13 @@
     [
      "2026-10",
      217.491
+    ],
+    [
+     "2026-11",
+     196.351
     ]
    ],
    "corn": [
-    [
-     "2023-11",
-     209.04
-    ],
     [
      "2023-12",
      207.398
@@ -1738,13 +1725,13 @@
     [
      "2026-10",
      216.923
+    ],
+    [
+     "2026-11",
+     210.292
     ]
    ],
    "rice": [
-    [
-     "2023-11",
-     555.409
-    ],
     [
      "2023-12",
      603.238
@@ -1879,18 +1866,18 @@
     ],
     [
      "2026-09",
-     466.455
+     464.0
     ],
     [
      "2026-10",
-     467.0
+     460.136
+    ],
+    [
+     "2026-11",
+     438.524
     ]
    ],
    "sugar": [
-    [
-     "2023-11",
-     27.31
-    ],
     [
      "2023-12",
      22.146
@@ -2030,13 +2017,13 @@
     [
      "2026-10",
      20.219
+    ],
+    [
+     "2026-11",
+     18.189
     ]
    ],
    "food": [
-    [
-     "2023-11",
-     135.743
-    ],
     [
      "2023-12",
      133.879
@@ -2171,62 +2158,66 @@
     ],
     [
      "2026-09",
-     140.848
+     140.835
     ],
     [
      "2026-10",
-     138.708
+     134.774
+    ],
+    [
+     "2026-11",
+     130.039
     ]
    ]
   },
-  "asof": "2026-10-01",
-  "lag_months": 2,
+  "asof": "2026-11-01",
+  "lag_months": 1,
   "source": "FRED / IMF 商品价格（月度）",
   "health": [
    {
     "source": "fred:PWHEAMTUSDM",
     "ok": true,
-    "items": 36,
+    "items": 37,
     "error": ""
    },
    {
     "source": "fred:PMAIZMTUSDM",
     "ok": true,
-    "items": 36,
+    "items": 37,
     "error": ""
    },
    {
     "source": "fred:PRICENPQUSDM",
     "ok": true,
-    "items": 36,
+    "items": 37,
     "error": ""
    },
    {
     "source": "fred:PSUGAISAUSDM",
     "ok": true,
-    "items": 36,
+    "items": 37,
     "error": ""
    },
    {
     "source": "fred:PFOODINDEXM",
     "ok": true,
-    "items": 36,
+    "items": 37,
     "error": ""
    }
   ],
   "mode": "live"
  },
  "hazard": {
-  "index": 41.5,
-  "z": -0.27,
+  "index": 40.6,
+  "z": -0.3,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 9.04,
-    "carry": 8.14,
-    "z": -0.43,
+    "value": 8.15,
+    "carry": 8.13,
+    "z": -0.44,
     "score": 36.7,
     "available": true
    },
@@ -2234,10 +2225,10 @@
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 16.0,
-    "carry": 14.21,
-    "z": -0.02,
-    "score": 49.3,
+    "value": 7.0,
+    "carry": 13.45,
+    "z": -0.23,
+    "score": 42.8,
     "available": true
    },
    {
@@ -2245,9 +2236,9 @@
     "label": "灾害事件",
     "weight": 0.2,
     "value": 2.0,
-    "carry": 1.6,
-    "z": -0.47,
-    "score": 35.7,
+    "carry": 1.64,
+    "z": -0.4,
+    "score": 37.8,
     "available": true
    },
    {
@@ -2265,171 +2256,167 @@
     "label": "地磁扰动",
     "weight": 0.1,
     "value": 2.33,
-    "carry": 2.54,
-    "z": -0.24,
-    "score": 42.6,
+    "carry": 2.51,
+    "z": -0.27,
+    "score": 41.6,
     "available": true
    }
   ],
-  "history_days": 43,
+  "history_days": 44,
   "components_ok": 5,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 13,
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "ongoing": true
   },
   "evidence": {
    "quake": [
     {
-     "t": "Rat Islands, Aleutian Islands, Alaska",
-     "v": 5.7,
-     "ts": "2026-12-16T21:13+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me"
+     "t": "80 km N of Ruteng, Indonesia",
+     "v": 5.1,
+     "ts": "2026-12-17T14:36+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1"
+    },
+    {
+     "t": "south of Africa",
+     "v": 5.0,
+     "ts": "2026-12-17T08:18+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk"
+    },
+    {
+     "t": "South Sandwich Islands region",
+     "v": 4.8,
+     "ts": "2026-12-17T18:57+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m"
+    },
+    {
+     "t": "94 km N of Ruteng, Indonesia",
+     "v": 4.8,
+     "ts": "2026-12-17T15:42+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6td"
+    },
+    {
+     "t": "167 km SSE of King Cove, Alaska",
+     "v": 4.8,
+     "ts": "2026-12-17T10:25+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6s0"
+    },
+    {
+     "t": "174 km SSE of Alo, Wallis and Futuna",
+     "v": 4.7,
+     "ts": "2026-12-17T09:27+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rt"
     },
     {
      "t": "Bonin Islands, Japan region",
-     "v": 5.7,
-     "ts": "2026-12-16T01:00+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx"
+     "v": 4.5,
+     "ts": "2026-12-17T16:53+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6uf"
+    }
+   ],
+   "eonet": [
+    {
+     "t": "Tropical Cyclone Bertrand",
+     "v": "severe storms",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869"
     },
     {
-     "t": "91 km SW of El Palmarcito, Mexico",
-     "v": 5.4,
-     "ts": "2026-12-16T05:59+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb"
-    },
-    {
-     "t": "southeast of Easter Island",
-     "v": 5.2,
-     "ts": "2026-12-16T10:53+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik"
-    },
-    {
-     "t": "277 km SSW of Severo-Kuril’sk, Russia",
-     "v": 5.0,
-     "ts": "2026-12-16T09:47+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ia"
-    },
-    {
-     "t": "150 km ENE of Santa Cruz das Flores, Portugal",
-     "v": 5.0,
-     "ts": "2026-12-16T04:53+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6"
-    },
-    {
-     "t": "55 km ENE of Ossora, Russia",
-     "v": 4.9,
-     "ts": "2026-12-16T23:36+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6nv"
-    },
-    {
-     "t": "64 km NE of Ossora, Russia",
-     "v": 4.9,
-     "ts": "2026-12-16T20:49+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6m1"
-    },
-    {
-     "t": "27 km E of Marihatag, Philippines",
-     "v": 4.9,
-     "ts": "2026-12-16T11:51+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6iq"
-    },
-    {
-     "t": "268 km SSW of Severo-Kuril’sk, Russia",
-     "v": 4.8,
-     "ts": "2026-12-16T17:27+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6k3"
+     "t": "Tropical Cyclone Yani",
+     "v": "severe storms",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088"
     }
    ],
    "gdacs": [
     {
-     "t": "Green earthquake (Magnitude 5.7M, Depth:146km) in Rat Islands, Aleutian Islands ",
-     "v": "green",
-     "ts": "2026-12-16 21:19",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582943"
-    },
-    {
-     "t": "Green earthquake (Magnitude 5.7M, Depth:550.078km) in Bonin Islands, Japan Regio",
-     "v": "green",
-     "ts": "2026-12-16 01:12",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582816"
-    },
-    {
-     "t": "Volcanic eruption is on going for Kanlaon in Philippines",
-     "v": "green",
-     "ts": "2026-12-16 07:27",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=VO&eventid=1000154"
-    },
-    {
      "t": "Green forest fire notification in Nigeria",
      "v": "green",
-     "ts": "2026-12-16 17:25",
+     "ts": "2026-12-17 22:05",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034556"
     },
     {
-     "t": "Green forest fire notification in Central African Republic, South Sudan",
+     "t": "Green forest fire notification in Ethiopia",
      "v": "green",
-     "ts": "2026-12-16 17:07",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034578"
+     "ts": "2026-12-17 16:03",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034575"
     },
     {
-     "t": "Green forest fire notification in Central African Republic, South Sudan",
+     "t": "Green forest fire notification in South Sudan, Sudan",
      "v": "green",
-     "ts": "2026-12-16 17:07",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034541"
+     "ts": "2026-12-17 22:20",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034535"
     },
     {
-     "t": "Green forest fire notification in Central African Republic, South Sudan",
+     "t": "Green forest fire notification in Benin, Nigeria",
      "v": "green",
-     "ts": "2026-12-16 17:07",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034490"
+     "ts": "2026-12-17 04:02",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034536"
+    },
+    {
+     "t": "Green forest fire notification in Chad",
+     "v": "green",
+     "ts": "2026-12-17 04:03",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034539"
+    },
+    {
+     "t": "Green forest fire notification in Central African Republic, Chad",
+     "v": "green",
+     "ts": "2026-12-17 12:22",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034545"
+    },
+    {
+     "t": "Green flood alert in Paraguay",
+     "v": "green",
+     "ts": "2026-12-17 05:06",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104323"
     },
     {
      "t": "Green forest fire notification in Nigeria",
      "v": "green",
-     "ts": "2026-12-16 17:25",
+     "ts": "2026-12-17 22:05",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034594"
+    },
+    {
+     "t": "Green forest fire notification in Nigeria",
+     "v": "green",
+     "ts": "2026-12-17 22:05",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034568"
     },
     {
-     "t": "Green forest fire notification in Central African Republic, Sudan",
+     "t": "Green forest fire notification in Nigeria",
      "v": "green",
-     "ts": "2026-12-16 17:35",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034439"
+     "ts": "2026-12-17 22:05",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034427"
     },
     {
-     "t": "Green forest fire notification in Central African Republic, Sudan",
+     "t": "Green forest fire notification in Côte d'Ivoire, Burkina Faso",
      "v": "green",
-     "ts": "2026-12-16 17:35",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034459"
-    },
-    {
-     "t": "Green forest fire notification in Central African Republic, Sudan",
-     "v": "green",
-     "ts": "2026-12-16 17:35",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034462"
+     "ts": "2026-12-17 20:45",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034569"
     },
     {
      "t": "Green forest fire notification in Nigeria",
      "v": "green",
-     "ts": "2026-12-16 17:25",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034427"
+     "ts": "2026-12-17 22:05",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034550"
     }
    ],
    "kp": [
     {
      "t": "Kp 2.33 峰值（当日 8 个时段）",
      "v": 2.33,
-     "ts": "2026-12-16",
+     "ts": "2026-12-17",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
     }
    ]
   }
  },
  "epidemic": {
-  "index": 44.7,
-  "z": -0.17,
+  "index": 44.4,
+  "z": -0.18,
   "components": [
    {
     "key": "who_don",
@@ -2437,8 +2424,8 @@
     "weight": 0.4,
     "value": 0.0,
     "carry": 0.0,
-    "z": -0.03,
-    "score": 49.2,
+    "z": -0.02,
+    "score": 49.3,
     "available": true
    },
    {
@@ -2446,29 +2433,29 @@
     "label": "政策信号",
     "weight": 0.3,
     "value": 0.0,
-    "carry": 0.09,
-    "z": -0.49,
-    "score": 35.1,
+    "carry": 0.07,
+    "z": -0.51,
+    "score": 34.5,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 1.19,
-    "carry": 0.86,
-    "z": -0.05,
-    "score": 48.6,
+    "value": 0.78,
+    "carry": 0.85,
+    "z": -0.06,
+    "score": 48.3,
     "available": true
    }
   ],
-  "history_days": 43,
+  "history_days": 44,
   "components_ok": 3,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 12,
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "ongoing": true
   },
   "evidence": {
@@ -2476,11 +2463,11 @@
   }
  },
  "doom": {
-  "index": 55.2,
-  "z": 0.12,
+  "index": 47.7,
+  "z": -0.05,
   "parts": {
-   "military": 0.21,
-   "hazard": -0.21,
+   "military": -0.01,
+   "hazard": -0.23,
    "epidemic": -0.13
   },
   "resonance": 0,
@@ -2493,21 +2480,22 @@
  },
  "manual": {
   "items": [],
-  "note": "读取人工线索失败：HTTPError: HTTP Error 403: rate limit exceeded（不影响指数）",
-  "mode": "failed"
+  "unseen": 0,
+  "note": "人工提交 0 条，其中 0 条抓取器没有收录——这类条目也可能是我们的盲区。本层不计分。",
+  "mode": "shadow"
  },
  "adapters": [
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 143,
-   "items": 43541,
+   "files": 142,
+   "items": 44865,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 26,
+   "items": 28,
    "error": "",
    "undated": 0
   },
@@ -2521,14 +2509,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 36,
+   "items": 38,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 12,
+   "items": 11,
    "error": "",
    "undated": 0
   },
@@ -2556,7 +2544,7 @@
   {
    "source": "un_news_zh",
    "ok": true,
-   "items": 6,
+   "items": 8,
    "error": "",
    "undated": 0
   },
@@ -2577,32 +2565,32 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 14,
+   "items": 13,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 108,
+   "items": 107,
    "error": ""
   },
   {
    "source": "fred:DCOILWTICO",
    "ok": true,
-   "items": 105,
+   "items": 104,
    "error": ""
   },
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 108,
+   "items": 107,
    "error": ""
   },
   {
    "source": "fred:DTWEXBGS",
    "ok": true,
-   "items": 101,
+   "items": 100,
    "error": ""
   },
   {
@@ -2614,49 +2602,49 @@
   {
    "source": "fred:PWHEAMTUSDM",
    "ok": true,
-   "items": 36,
+   "items": 37,
    "error": ""
   },
   {
    "source": "fred:PMAIZMTUSDM",
    "ok": true,
-   "items": 36,
+   "items": 37,
    "error": ""
   },
   {
    "source": "fred:PRICENPQUSDM",
    "ok": true,
-   "items": 36,
+   "items": 37,
    "error": ""
   },
   {
    "source": "fred:PSUGAISAUSDM",
    "ok": true,
-   "items": 36,
+   "items": 37,
    "error": ""
   },
   {
    "source": "fred:PFOODINDEXM",
    "ok": true,
-   "items": 36,
+   "items": 37,
    "error": ""
   },
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 16,
+   "items": 7,
    "error": ""
   },
   {
    "source": "nasa:eonet",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "items": 2,
+   "error": ""
   },
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 27,
+   "items": 21,
    "error": ""
   },
   {
@@ -2674,14 +2662,13 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 12272,
+   "items": 9436,
    "error": ""
   },
   {
    "source": "manual:intel",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+   "ok": true,
+   "items": 0
   }
  ]
 }
