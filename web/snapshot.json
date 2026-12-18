@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-18T17:42:27+00:00",
+ "generated_at": "2026-12-18T21:57:06+00:00",
  "date": "2026-12-17",
  "geti": 49.4,
  "delta_z": -0.45,
@@ -245,64 +245,141 @@
  ],
  "events": [
   {
-   "id": "b13c5ef388f6",
-   "title": "塞尔维亚军工厂爆炸事故遇难人数上升至16人",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751440.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-18T15:50:31+00:00",
-   "note": "当地时间12月18日，塞尔维亚看守政府内务部紧急情况管理部门负责人卢卡·乔希奇在紧急情况指挥部会议上通报称，塞尔维亚军工厂爆炸事故遇难人数上升至16人。",
-   "region": "OTHER"
-  },
-  {
-   "id": "bb8a269efdd3",
-   "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
-   "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-18T17:34:43+00:00",
-   "note": "Court overturns murder conviction and orders a new trial for Richard Allen who was accused of killing two teen girls An appeals court in Indiana on Friday overturned the murder con",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "d18f509732b9",
-   "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-18T17:30:04+00:00",
-   "note": "Prosecutors want judge Margaret Garnett to impose a life sentence after Mangione pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan c",
-   "region": "OTHER"
-  },
-  {
    "id": "f07ce7248d7d",
-   "title": "Luigi Mangione appears in Manhattan federal court for sentencing",
+   "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
    "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
    "component": "narrative",
    "severity": 5,
+   "confidence": 0.82,
+   "origins": 2,
+   "sources": [
+    "guardian",
+    "guardian",
+    "france24"
+   ],
+   "published": "2026-12-18T21:45:18+00:00",
+   "note": "Prosecutors asked for life sentence after Mangione pleaded guilty to fatally shooting Brian Thompson Luigi Mangione sentencing – live Luigi Mangione has been sentenced to 35 years ",
+   "region": "OTHER"
+  },
+  {
+   "id": "d5ead1e756a1",
+   "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-18T21:45:52+00:00",
+   "note": "Luigi Mangione was sentenced to more than 35 years in federal ⁠prison on Friday for stalking and fatally shooting a health insurance executive on a Manhattan pavement, a deeply pol",
+   "region": "OTHER"
+  },
+  {
+   "id": "6c3707e4a7e8",
+   "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
+   "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-18T21:38:49+00:00",
+   "note": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+   "region": "OTHER"
+  },
+  {
+   "id": "a5d51d843879",
+   "title": "Jacky Liang is laid to rest as family and officials mourn his death",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378681/jacky-liang-laid-rest-family-and-officials-mourn-his-death",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-18T21:23:04+00:00",
+   "note": "Chinese immigrant chef Jacky Liang Jiecai, who died after being beaten on a Brooklyn subway platform, was laid to rest in New York on Friday, as crowds of mourners, outraged over h",
+   "region": "OTHER"
+  },
+  {
+   "id": "da5d4131ce8b",
+   "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+   "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-18T21:18:24+00:00",
+   "note": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+   "region": "OTHER"
+  },
+  {
+   "id": "4e2c0c8b83a8",
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-18T19:55:02+00:00",
+   "note": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+   "region": "OTHER"
+  },
+  {
+   "id": "26035962de3c",
+   "title": "Serbia raises death toll from arms factory explosions to 16 people",
+   "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-18T19:47:42+00:00",
+   "note": "Searches continue as European experts assess whether evacuated residents can safely return home.",
+   "region": "EUROPE"
+  },
+  {
+   "id": "0cdd5aed8e47",
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "component": "narrative",
+   "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-18T17:05:45+00:00",
-   "note": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione sentencing – live Luigi Mangione appeared in the fed",
+   "published": "2026-12-18T19:23:13+00:00",
+   "note": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced mo",
    "region": "OTHER"
+  },
+  {
+   "id": "99bd4d89bf11",
+   "title": "Protesters rally outside Israeli Embassy in Kathmandu",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-18T18:46:43+00:00",
+   "note": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "6fcba58cfef8",
@@ -335,12 +412,27 @@
    "region": "OTHER"
   },
   {
+   "id": "b13c5ef388f6",
+   "title": "塞尔维亚军工厂爆炸事故遇难人数上升至16人",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751440.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-18T15:50:31+00:00",
+   "note": "当地时间12月18日，塞尔维亚看守政府内务部紧急情况管理部门负责人卢卡·乔希奇在紧急情况指挥部会议上通报称，塞尔维亚军工厂爆炸事故遇难人数上升至16人。",
+   "region": "OTHER"
+  },
+  {
    "id": "4a2115d112ff",
    "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
    "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "aljazeera"
@@ -355,7 +447,7 @@
    "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "aljazeera"
@@ -370,7 +462,7 @@
    "url": "https://www.france24.com/en/video/20261218-music-heals-explosions-kill-raving-in-a-warzone",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24"
@@ -378,51 +470,6 @@
    "published": "2026-12-18T14:16:54+00:00",
    "note": "In Ukraine, despite the war, techno parties still go on. On the dance floor, civilians and soldiers dance to stay alive, in a country where every night could be their last. FRANCE ",
    "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "4ab356dfdde0",
-   "title": "Mangione faces sentencing over killing of US health care boss",
-   "url": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-18T11:12:37+00:00",
-   "note": "Luigi Mangione will be sentenced Friday on federal stalking charges related to his deadly shooting of a US health insurance executive in New York, with prosecutors seeking life in ",
-   "region": "OTHER"
-  },
-  {
-   "id": "e0d001da89b6",
-   "title": "Jewish Australians still at risk after Bondi attacks, inquiry finds",
-   "url": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-18T11:08:17+00:00",
-   "note": "An inquiry into last year's Bondi shootings cleared Australia's intelligence agencies from blame on Friday but said that Jewish Australians face a \"significant and continuing\" thre",
-   "region": "OCEANIA"
-  },
-  {
-   "id": "2efb9a8ecfe9",
-   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-18T08:22:27+00:00",
-   "note": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-   "region": "OTHER"
   },
   {
    "id": "93f6d908c1c7",
@@ -485,36 +532,6 @@
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "0a53fd493612",
-   "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
-   "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-18T05:00:03+00:00",
-   "note": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Bela",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "5d27d566a09e",
-   "title": "Israel-Syria security deal in high demand, but details still unclear",
-   "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-17T19:32:00+00:00",
-   "note": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even th",
-   "region": "MIDDLE_EAST"
-  },
-  {
    "id": "3864401df243",
    "title": "戈兰联合国阵地遭炮击致四名尼泊尔维和人员遇难 安理会及秘书长要求彻查",
    "url": "https://news.un.org/feed/view/zh/story/2026/12/1143376",
@@ -528,6 +545,21 @@
    "published": "2026-12-17T12:00:00+00:00",
    "note": "联合国秘书长古特雷斯周四强烈谴责前一天发生在戈兰分离区的一起袭击事件。联合国脱离接触观察员部队一处阵地遭到炮击，造成四名尼泊尔维和人员遇难、另有十一人受伤。",
    "region": "OTHER"
+  },
+  {
+   "id": "5d27d566a09e",
+   "title": "Israel-Syria security deal in high demand, but details still unclear",
+   "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.17,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-17T19:32:00+00:00",
+   "note": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even th",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "4e5afb87e13d",
@@ -545,19 +577,19 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "aaa5126c0d36",
-   "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-   "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
+   "id": "41cde30d7392",
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-16T21:30:21+00:00",
-   "note": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-   "region": "OTHER"
+   "published": "2026-12-18T21:45:15+00:00",
+   "note": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "region": "RUSSIA_CIS"
   },
   {
    "id": "9eed751646a0",
@@ -573,6 +605,40 @@
    "published": "2026-12-18T16:17:39+00:00",
    "note": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
    "region": "RUSSIA_CIS"
+  }
+ ],
+ "breaking": [
+  {
+   "id": "d5ead1e756a1",
+   "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-18T21:45:52+00:00",
+   "note": "Luigi Mangione was sentenced to more than 35 years in federal ⁠prison on Friday for stalking and fatally shooting a health insurance executive on a Manhattan pavement, a deeply pol",
+   "region": "OTHER"
+  },
+  {
+   "id": "f07ce7248d7d",
+   "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.82,
+   "origins": 2,
+   "sources": [
+    "guardian",
+    "guardian",
+    "france24"
+   ],
+   "published": "2026-12-18T21:45:18+00:00",
+   "note": "Prosecutors asked for life sentence after Mangione pleaded guilty to fatally shooting Brian Thompson Luigi Mangione sentencing – live Luigi Mangione has been sentenced to 35 years ",
+   "region": "OTHER"
   },
   {
    "id": "41cde30d7392",
@@ -585,97 +651,35 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-18T15:16:26+00:00",
+   "published": "2026-12-18T21:45:15+00:00",
    "note": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "78d8f7963121",
-   "title": "'We need a shield for our operations in the EU': International Criminal Court judge Guillou",
-   "url": "https://www.france24.com/en/tv-shows/talking-europe/20261218-we-need-a-shield-for-our-operations-in-the-eu-international-criminal-court-judge-guillou",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-18T14:54:18+00:00",
-   "note": "This year's Sakharov Prize, the EU's top human rights accolade, was awarded to the International Criminal Court and its officials. With their decision to honour the court, members ",
-   "region": "OTHER"
-  }
- ],
- "breaking": [
-  {
-   "id": "bb8a269efdd3",
-   "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
-   "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
+   "id": "6c3707e4a7e8",
+   "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
+   "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
    "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-18T17:34:43+00:00",
-   "note": "Court overturns murder conviction and orders a new trial for Richard Allen who was accused of killing two teen girls An appeals court in Indiana on Friday overturned the murder con",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "d18f509732b9",
-   "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-18T17:30:04+00:00",
-   "note": "Prosecutors want judge Margaret Garnett to impose a life sentence after Mangione pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan c",
-   "region": "OTHER"
-  },
-  {
-   "id": "f07ce7248d7d",
-   "title": "Luigi Mangione appears in Manhattan federal court for sentencing",
-   "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-18T17:05:45+00:00",
-   "note": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione sentencing – live Luigi Mangione appeared in the fed",
-   "region": "OTHER"
-  },
-  {
-   "id": "6fcba58cfef8",
-   "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-   "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-18T16:34:30+00:00",
-   "note": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
+   "published": "2026-12-18T21:38:49+00:00",
+   "note": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
    "region": "OTHER"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 43453,
-  "gdelt_events": 43203,
+  "items": 44122,
+  "gdelt_events": 43872,
   "mode": "live",
   "data_through": "2026-12-17",
-  "clusters": 246,
-  "origins": 248,
+  "clusters": 245,
+  "origins": 247,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1223,18 +1227,26 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
-    "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
-    "country": "IN",
+    "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
+    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
+    "country": "",
+    "source": "scmp",
+    "when": "2026-12-18"
+   },
+   {
+    "kind": "judicial",
+    "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+    "country": "",
     "source": "guardian",
     "when": "2026-12-18"
    },
    {
     "kind": "judicial",
-    "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
-    "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+    "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
+    "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
     "country": "",
-    "source": "guardian",
+    "source": "aljazeera",
     "when": "2026-12-18"
    },
    {
@@ -1251,14 +1263,6 @@
     "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751324.shtml",
     "country": "CN",
     "source": "chinanews_cn",
-    "when": "2026-12-18"
-   },
-   {
-    "kind": "judicial",
-    "title": "Mangione faces sentencing over killing of US health care boss",
-    "url": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss",
-    "country": "US",
-    "source": "france24",
     "when": "2026-12-18"
    },
    {
@@ -1332,11 +1336,11 @@
    {
     "id": "ust",
     "label": "美十年期",
-    "last": 4.9,
-    "chg5": -0.41,
-    "z": 0.048,
+    "last": 4.99,
+    "chg5": 1.22,
+    "z": -0.024,
     "ok": true,
-    "asof": "2026-12-16"
+    "asof": "2026-12-17"
    }
   ],
   "asof": "2026-12-17",
@@ -1369,7 +1373,7 @@
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 103,
+    "items": 104,
     "error": ""
    }
   ],
@@ -2195,8 +2199,8 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 40.6,
-  "z": -0.3,
+  "index": 39.4,
+  "z": -0.34,
   "components": [
    {
     "key": "quake_energy",
@@ -2222,10 +2226,10 @@
     "key": "storm_events",
     "label": "灾害事件",
     "weight": 0.2,
-    "value": 2.0,
-    "carry": 1.64,
-    "z": -0.4,
-    "score": 37.8,
+    "value": 1.0,
+    "carry": 1.54,
+    "z": -0.59,
+    "score": 32.4,
     "available": true
    },
    {
@@ -2304,12 +2308,6 @@
     }
    ],
    "eonet": [
-    {
-     "t": "Tropical Cyclone Bertrand",
-     "v": "severe storms",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869"
-    },
     {
      "t": "Tropical Cyclone Yani",
      "v": "severe storms",
@@ -2420,11 +2418,11 @@
   }
  },
  "doom": {
-  "index": 47.7,
+  "index": 47.5,
   "z": -0.06,
   "parts": {
    "military": -0.01,
-   "hazard": -0.23,
+   "hazard": -0.26,
    "epidemic": -0.15
   },
   "resonance": 0,
@@ -2437,22 +2435,21 @@
  },
  "manual": {
   "items": [],
-  "unseen": 0,
-  "note": "人工提交 0 条，其中 0 条抓取器没有收录——这类条目也可能是我们的盲区。本层不计分。",
-  "mode": "shadow"
+  "note": "读取人工线索失败：HTTPError: HTTP Error 403: rate limit exceeded（不影响指数）",
+  "mode": "failed"
  },
  "adapters": [
   {
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 43203,
+   "items": 43872,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 21,
+   "items": 20,
    "error": "",
    "undated": 0
   },
@@ -2466,7 +2463,7 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 38,
+   "items": 39,
    "error": "",
    "undated": 0
   },
@@ -2553,7 +2550,7 @@
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 103,
+   "items": 104,
    "error": ""
   },
   {
@@ -2595,7 +2592,7 @@
   {
    "source": "nasa:eonet",
    "ok": true,
-   "items": 2,
+   "items": 1,
    "error": ""
   },
   {
@@ -2619,13 +2616,14 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 13501,
+   "items": 12182,
    "error": ""
   },
   {
    "source": "manual:intel",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   }
  ]
 }
