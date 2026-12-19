@@ -1,10 +1,10 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-18T21:57:06+00:00",
- "date": "2026-12-17",
- "geti": 49.4,
- "delta_z": -0.45,
- "delta_pts": -9.3,
+ "generated_at": "2026-12-19T05:07:22+00:00",
+ "date": "2026-12-18",
+ "geti": 41.2,
+ "delta_z": -0.63,
+ "delta_pts": -8.2,
  "confidence": 0.98,
  "history_days": 120,
  "driver_region": "NORTH_AMERICA",
@@ -13,170 +13,170 @@
   {
    "code": "NORTH_AMERICA",
    "label": "北美",
-   "score": 64.0,
-   "delta": -6.4,
+   "score": 61.3,
+   "delta": -2.7,
    "excluded": false,
    "drivers": [
-    [
-     "military",
-     0.7
-    ],
     [
      "diplomacy",
-     0.7
-    ]
-   ]
-  },
-  {
-   "code": "RUSSIA_CIS",
-   "label": "俄与独联体",
-   "score": 56.4,
-   "delta": -5.9,
-   "excluded": false,
-   "drivers": [
-    [
-     "physical",
-     1.81
+     0.95
     ],
     [
      "military",
-     -0.55
-    ]
-   ]
-  },
-  {
-   "code": "SOUTH_ASIA",
-   "label": "南亚",
-   "score": 56.1,
-   "delta": -13.4,
-   "excluded": false,
-   "drivers": [
-    [
-     "physical",
-     0.97
-    ],
-    [
-     "economy",
-     -0.48
+     0.46
     ]
    ]
   },
   {
    "code": "OTHER",
    "label": "其他",
-   "score": 53.7,
-   "delta": -11.3,
+   "score": 54.8,
+   "delta": 1.2,
    "excluded": true,
    "drivers": [
     [
      "economy",
-     0.46
+     0.35
     ],
     [
      "diplomacy",
-     0.41
+     0.34
     ]
    ]
   },
   {
    "code": "EUROPE",
    "label": "欧洲",
-   "score": 52.3,
-   "delta": -15.5,
+   "score": 52.7,
+   "delta": 0.4,
    "excluded": false,
    "drivers": [
     [
-     "physical",
-     0.94
+     "diplomacy",
+     0.18
     ],
     [
-     "internal",
-     -0.37
+     "physical",
+     0.17
     ]
    ]
   },
   {
    "code": "MIDDLE_EAST",
    "label": "中东",
-   "score": 51.3,
-   "delta": -11.8,
+   "score": 51.0,
+   "delta": -0.4,
    "excluded": false,
    "drivers": [
-    [
-     "economy",
-     -0.53
-    ],
-    [
-     "internal",
-     -0.43
-    ]
-   ]
-  },
-  {
-   "code": "OCEANIA",
-   "label": "大洋洲",
-   "score": 50.8,
-   "delta": -4.7,
-   "excluded": false,
-   "drivers": [
-    [
-     "economy",
-     1.28
-    ],
     [
      "military",
-     -0.34
+     0.18
+    ],
+    [
+     "diplomacy",
+     0.16
     ]
    ]
   },
   {
    "code": "EAST_ASIA",
    "label": "东亚",
-   "score": 49.8,
-   "delta": -9.4,
+   "score": 49.9,
+   "delta": 0.1,
    "excluded": false,
    "drivers": [
     [
-     "military",
-     -0.6
+     "diplomacy",
+     0.6
     ],
     [
      "physical",
-     0.59
+     -0.27
     ]
    ]
   },
   {
-   "code": "AFRICA",
-   "label": "非洲",
-   "score": 48.8,
-   "delta": -13.3,
+   "code": "SOUTH_ASIA",
+   "label": "南亚",
+   "score": 48.7,
+   "delta": -7.4,
+   "excluded": false,
+   "drivers": [
+    [
+     "physical",
+     -0.45
+    ],
+    [
+     "military",
+     0.31
+    ]
+   ]
+  },
+  {
+   "code": "OCEANIA",
+   "label": "大洋洲",
+   "score": 48.4,
+   "delta": -2.4,
    "excluded": false,
    "drivers": [
     [
      "economy",
-     0.72
+     0.29
     ],
     [
      "military",
-     -0.68
+     -0.23
     ]
    ]
   },
   {
    "code": "LATAM",
    "label": "拉美",
-   "score": 44.6,
-   "delta": -10.9,
+   "score": 46.0,
+   "delta": 1.4,
    "excluded": false,
    "drivers": [
     [
-     "economy",
-     -0.52
+     "military",
+     -0.27
     ],
     [
-     "diplomacy",
-     -0.43
+     "internal",
+     -0.24
+    ]
+   ]
+  },
+  {
+   "code": "AFRICA",
+   "label": "非洲",
+   "score": 44.7,
+   "delta": -4.1,
+   "excluded": false,
+   "drivers": [
+    [
+     "internal",
+     0.72
+    ],
+    [
+     "military",
+     -0.63
+    ]
+   ]
+  },
+  {
+   "code": "RUSSIA_CIS",
+   "label": "俄与独联体",
+   "score": 40.6,
+   "delta": -15.9,
+   "excluded": false,
+   "drivers": [
+    [
+     "physical",
+     -0.63
+    ],
+    [
+     "military",
+     -0.34
     ]
    ]
   }
@@ -188,9 +188,9 @@
    "weight": 0.26,
    "effective_weight": 0.333,
    "available": true,
-   "z": 0.7,
-   "score": 70.6,
-   "contrib": 0.396
+   "z": 0.46,
+   "score": 64.0,
+   "contrib": 0.326
   },
   {
    "key": "physical",
@@ -208,9 +208,9 @@
    "weight": 0.18,
    "effective_weight": 0.231,
    "available": true,
-   "z": 0.7,
-   "score": 70.6,
-   "contrib": 0.274
+   "z": 0.95,
+   "score": 76.6,
+   "contrib": 0.463
   },
   {
    "key": "economy",
@@ -218,9 +218,9 @@
    "weight": 0.15,
    "effective_weight": 0.192,
    "available": true,
-   "z": 0.59,
-   "score": 67.5,
-   "contrib": 0.191
+   "z": 0.3,
+   "score": 59.2,
+   "contrib": 0.122
   },
   {
    "key": "internal",
@@ -228,9 +228,9 @@
    "weight": 0.11,
    "effective_weight": 0.141,
    "available": true,
-   "z": 0.52,
-   "score": 65.6,
-   "contrib": 0.123
+   "z": 0.24,
+   "score": 57.5,
+   "contrib": 0.072
   },
   {
    "key": "narrative",
@@ -238,48 +238,65 @@
    "weight": 0.08,
    "effective_weight": 0.103,
    "available": true,
-   "z": 0.09,
-   "score": 52.7,
-   "contrib": 0.015
+   "z": 0.07,
+   "score": 52.3,
+   "contrib": 0.016
   }
  ],
  "events": [
   {
-   "id": "f07ce7248d7d",
-   "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
-   "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+   "id": "71a94ce55bdc",
+   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.82,
+   "confidence": 0.9,
+   "origins": 3,
+   "sources": [
+    "bbc",
+    "scmp",
+    "aljazeera"
+   ],
+   "published": "2026-12-18T23:54:54+00:00",
+   "note": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+   "region": "OTHER"
+  },
+  {
+   "id": "d510b79dc749",
+   "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+   "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.74,
    "origins": 2,
    "sources": [
-    "guardian",
-    "guardian",
+    "aljazeera",
+    "bbc"
+   ],
+   "published": "2026-12-19T00:43:17+00:00",
+   "note": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
+   "region": "OTHER"
+  },
+  {
+   "id": "ee999624eea1",
+   "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.74,
+   "origins": 2,
+   "sources": [
+    "aljazeera",
     "france24"
    ],
-   "published": "2026-12-18T21:45:18+00:00",
-   "note": "Prosecutors asked for life sentence after Mangione pleaded guilty to fatally shooting Brian Thompson Luigi Mangione sentencing – live Luigi Mangione has been sentenced to 35 years ",
+   "published": "2026-12-19T00:22:17+00:00",
+   "note": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
    "region": "OTHER"
   },
   {
-   "id": "d5ead1e756a1",
-   "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-18T21:45:52+00:00",
-   "note": "Luigi Mangione was sentenced to more than 35 years in federal ⁠prison on Friday for stalking and fatally shooting a health insurance executive on a Manhattan pavement, a deeply pol",
-   "region": "OTHER"
-  },
-  {
-   "id": "6c3707e4a7e8",
-   "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
-   "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+   "id": "efe3532c8b82",
+   "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+   "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -287,29 +304,14 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-18T21:38:49+00:00",
-   "note": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+   "published": "2026-12-19T01:08:07+00:00",
+   "note": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
    "region": "OTHER"
   },
   {
-   "id": "a5d51d843879",
-   "title": "Jacky Liang is laid to rest as family and officials mourn his death",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3378681/jacky-liang-laid-rest-family-and-officials-mourn-his-death",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-18T21:23:04+00:00",
-   "note": "Chinese immigrant chef Jacky Liang Jiecai, who died after being beaten on a Brooklyn subway platform, was laid to rest in New York on Friday, as crowds of mourners, outraged over h",
-   "region": "OTHER"
-  },
-  {
-   "id": "da5d4131ce8b",
-   "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-   "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+   "id": "1a7194f4e10d",
+   "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+   "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -317,44 +319,14 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-18T21:18:24+00:00",
-   "note": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+   "published": "2026-12-19T00:16:22+00:00",
+   "note": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
    "region": "OTHER"
   },
   {
-   "id": "4e2c0c8b83a8",
-   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-   "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-18T19:55:02+00:00",
-   "note": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-   "region": "OTHER"
-  },
-  {
-   "id": "26035962de3c",
-   "title": "Serbia raises death toll from arms factory explosions to 16 people",
-   "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-18T19:47:42+00:00",
-   "note": "Searches continue as European experts assess whether evacuated residents can safely return home.",
-   "region": "EUROPE"
-  },
-  {
-   "id": "0cdd5aed8e47",
-   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "id": "0bce299c170f",
+   "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -362,53 +334,23 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-18T19:23:13+00:00",
-   "note": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced mo",
+   "published": "2026-12-19T00:05:56+00:00",
+   "note": "Mangione was sentenced to 35 years in prison for killing the UnitedHealthcare CEO, apologizing in court as Brian Thompson’s family spoke about the impact of his death When Luigi Ma",
    "region": "OTHER"
   },
   {
-   "id": "99bd4d89bf11",
-   "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-18T18:46:43+00:00",
-   "note": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "6fcba58cfef8",
-   "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-   "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-18T16:34:30+00:00",
-   "note": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
-   "region": "OTHER"
-  },
-  {
-   "id": "d063d39b486d",
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "id": "dc7efa7291cf",
+   "title": "Man who killed Olivia Kim Quinn made emergency call only after firing gun, police now say",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378686/man-who-killed-olivia-kim-quinn-made-emergency-call-only-after-firing-gun-police-now-say",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "bbc"
+    "scmp"
    ],
-   "published": "2026-12-18T16:25:48+00:00",
-   "note": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "published": "2026-12-18T23:57:03+00:00",
+   "note": "The off-duty federal officer who fatally shot a woman last week as she threatened him while hitting his car with an umbrella made an emergency call only after he fired his gun, San",
    "region": "OTHER"
   },
   {
@@ -427,9 +369,9 @@
    "region": "OTHER"
   },
   {
-   "id": "4a2115d112ff",
-   "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-   "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+   "id": "d8619f01b2f1",
+   "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
@@ -437,24 +379,54 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-18T15:33:47+00:00",
-   "note": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
-   "region": "AFRICA"
+   "published": "2026-12-18T22:59:22+00:00",
+   "note": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
+   "region": "OTHER"
   },
   {
-   "id": "4c15b56fdb10",
-   "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
-   "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+   "id": "a5d51d843879",
+   "title": "Jacky Liang is laid to rest as family and officials mourn his death",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378681/jacky-liang-laid-rest-family-and-officials-mourn-his-death",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "scmp"
    ],
-   "published": "2026-12-18T14:55:45+00:00",
-   "note": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.",
-   "region": "AFRICA"
+   "published": "2026-12-18T21:23:04+00:00",
+   "note": "Chinese immigrant chef Jacky Liang Jiecai, who died after being beaten on a Brooklyn subway platform, was laid to rest in New York on Friday, as crowds of mourners, outraged over h",
+   "region": "OTHER"
+  },
+  {
+   "id": "4e2c0c8b83a8",
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-18T19:55:02+00:00",
+   "note": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+   "region": "OTHER"
+  },
+  {
+   "id": "0cdd5aed8e47",
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-18T19:23:13+00:00",
+   "note": "Separate flooding also killed 11 in Ecuador and displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more ",
+   "region": "OTHER"
   },
   {
    "id": "febff89f793e",
@@ -470,51 +442,6 @@
    "published": "2026-12-18T14:16:54+00:00",
    "note": "In Ukraine, despite the war, techno parties still go on. On the dance floor, civilians and soldiers dance to stay alive, in a country where every night could be their last. FRANCE ",
    "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "93f6d908c1c7",
-   "title": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-18T07:30:08+00:00",
-   "note": "China is stepping up its fight against rampant online scams by mobilising its mobile carriers and internet giants – and turning to artificial intelligence to combat the very techno",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "22751ac59374",
-   "title": "Nepalis demand Israel ‘answer for the attack’ after UN peacekeepers killed in Syria",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-18T07:07:05+00:00",
-   "note": "Dozens of Nepalis protested outside the ⁠embassy of Israel ⁠in Kathmandu on Friday, two ⁠days after an Israeli artillery strike killed four nationals of the Himalayan nation who we",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "dd5fc349dad1",
-   "title": "Peruvian rescuers battle unstable ground in race to find survivors after mudslide",
-   "url": "https://www.scmp.com/news/world/americas/article/3378581/peruvian-rescuers-battle-unstable-ground-race-find-survivors-after-mudslide",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-18T06:06:41+00:00",
-   "note": "A mudslide in the Peruvian Andes buried several hillside homes, killing at least 19 people and displacing dozens of families, authorities said. More than a dozen people were missin",
-   "region": "OTHER"
   },
   {
    "id": "ab5eedca40a8",
@@ -577,67 +504,93 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "41cde30d7392",
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "id": "0194aa08807c",
+   "title": "From missile subs to Pacific defence: how Japan’s military overhaul could challenge China",
+   "url": "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china",
    "component": "military",
    "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-18T21:45:15+00:00",
-   "note": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "9eed751646a0",
-   "title": "Russian strike sets wooden Ukrainian church ablaze",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-18T16:17:39+00:00",
-   "note": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
-   "region": "RUSSIA_CIS"
-  }
- ],
- "breaking": [
-  {
-   "id": "d5ead1e756a1",
-   "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
-   "component": "narrative",
-   "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-18T21:45:52+00:00",
-   "note": "Luigi Mangione was sentenced to more than 35 years in federal ⁠prison on Friday for stalking and fatally shooting a health insurance executive on a Manhattan pavement, a deeply pol",
+   "published": "2026-12-19T02:00:16+00:00",
+   "note": "Japan has overhauled its security and defence strategies a year ahead of schedule in a shift set to further escalate tensions with China. The revision of the 2022 blueprint – not e",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "96f63a551aaf",
+   "title": "France deploys 70,000 police to prevent repeat of October riots",
+   "url": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots",
+   "component": "internal",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-19T01:47:26+00:00",
+   "note": "France is deploying heavy security on Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the ",
+   "region": "EUROPE"
+  },
+  {
+   "id": "79cf186186b3",
+   "title": "【世界进行时】2026年12月18日",
+   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143388",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.43,
+   "origins": 1,
+   "sources": [
+    "un_news_zh"
+   ],
+   "published": "2026-12-18T12:00:00+00:00",
+   "note": "本期要点：联大和安理会向即将离任的秘书长古特雷斯致敬；安理会通过决议：维和部队将于年底结束任务并开始撤离黎巴嫩；安理会呼吁加强追究侵害维和人员罪行责任；也门：人权高专警告塔伊兹被围困平民面临灾难性困境；古巴面临数十年来“最艰难的一年”；独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪；禁化武组织：叙利亚又发现两枚疑似化学炸弹；儿基会：拉",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "2d23c1cebe99",
+   "title": "安理会通过黎巴嫩问题决议 联黎部队将于年底结束任务并启动撤离",
+   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143387",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.43,
+   "origins": 1,
+   "sources": [
+    "un_news_zh"
+   ],
+   "published": "2026-12-18T12:00:00+00:00",
+   "note": "安理会周五通过决议，决定联合国驻黎巴嫩临时部队的任务授权于2026年12月31日终止，并从当天起启动有序、安全的缩编和撤离。决议同时规定，联黎部队在撤离期间将在安全条件允许的情况下继续执行部分任务，并要求国际社会加强对黎巴嫩武装部队的支持。",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "e101fc837f94",
+   "title": "原子能机构：扎波罗热核电站增加柴油储备 呼吁保障燃料运输安全",
+   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143384",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.43,
+   "origins": 1,
+   "sources": [
+    "un_news_zh"
+   ],
+   "published": "2026-12-18T12:00:00+00:00",
+   "note": "国际原子能机构总干事格罗西周五表示，扎波罗热核电站过去十天内大幅增加了应急发电机及其他关键设备的柴油储备，但针对柴油运输车的袭击威胁仍令人担忧。",
    "region": "OTHER"
   },
   {
-   "id": "f07ce7248d7d",
-   "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
-   "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.82,
-   "origins": 2,
+   "id": "de8518dcf64b",
+   "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.34,
+   "origins": 1,
    "sources": [
-    "guardian",
-    "guardian",
-    "france24"
+    "aljazeera"
    ],
-   "published": "2026-12-18T21:45:18+00:00",
-   "note": "Prosecutors asked for life sentence after Mangione pleaded guilty to fatally shooting Brian Thompson Luigi Mangione sentencing – live Luigi Mangione has been sentenced to 35 years ",
+   "published": "2026-12-18T22:43:57+00:00",
+   "note": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
    "region": "OTHER"
   },
   {
@@ -646,7 +599,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 4,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "bbc"
@@ -654,11 +607,43 @@
    "published": "2026-12-18T21:45:15+00:00",
    "note": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
    "region": "RUSSIA_CIS"
+  }
+ ],
+ "breaking": [
+  {
+   "id": "0194aa08807c",
+   "title": "From missile subs to Pacific defence: how Japan’s military overhaul could challenge China",
+   "url": "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-19T02:00:16+00:00",
+   "note": "Japan has overhauled its security and defence strategies a year ahead of schedule in a shift set to further escalate tensions with China. The revision of the 2022 blueprint – not e",
+   "region": "EAST_ASIA"
   },
   {
-   "id": "6c3707e4a7e8",
-   "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
-   "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+   "id": "96f63a551aaf",
+   "title": "France deploys 70,000 police to prevent repeat of October riots",
+   "url": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots",
+   "component": "internal",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-19T01:47:26+00:00",
+   "note": "France is deploying heavy security on Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the ",
+   "region": "EUROPE"
+  },
+  {
+   "id": "efe3532c8b82",
+   "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+   "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -666,20 +651,36 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-18T21:38:49+00:00",
-   "note": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+   "published": "2026-12-19T01:08:07+00:00",
+   "note": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
+   "region": "OTHER"
+  },
+  {
+   "id": "d510b79dc749",
+   "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+   "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.74,
+   "origins": 2,
+   "sources": [
+    "aljazeera",
+    "bbc"
+   ],
+   "published": "2026-12-19T00:43:17+00:00",
+   "note": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
    "region": "OTHER"
   }
  ],
  "coverage": {
-  "sources_ok": 21,
-  "sources_failed": 1,
-  "items": 44122,
-  "gdelt_events": 43872,
+  "sources_ok": 11,
+  "sources_failed": 11,
+  "items": 41723,
+  "gdelt_events": 41469,
   "mode": "live",
-  "data_through": "2026-12-17",
-  "clusters": 245,
-  "origins": 247,
+  "data_through": "2026-12-18",
+  "clusters": 247,
+  "origins": 252,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -697,11 +698,11 @@
   "history_days": 90,
   "components": {
    "military": {
-    "now": 2.49,
-    "p50": 0.92,
+    "now": 2.51,
+    "p50": 1.44,
     "p90": 3.42,
-    "ratio": 2.71,
-    "z": 0.7
+    "ratio": 1.75,
+    "z": 0.46
    },
    "physical": {
     "now": 0.0,
@@ -711,40 +712,36 @@
     "z": null
    },
    "diplomacy": {
-    "now": 1.83,
-    "p50": 0.75,
+    "now": 2.9,
+    "p50": 1.0,
     "p90": 2.55,
-    "ratio": 2.45,
-    "z": 0.7
+    "ratio": 2.9,
+    "z": 0.95
    },
    "economy": {
-    "now": 2.07,
-    "p50": 1.06,
+    "now": 1.88,
+    "p50": 1.35,
     "p90": 2.52,
-    "ratio": 1.95,
-    "z": 0.59
+    "ratio": 1.39,
+    "z": 0.3
    },
    "internal": {
-    "now": 0.93,
-    "p50": 0.48,
+    "now": 0.7,
+    "p50": 0.51,
     "p90": 1.24,
-    "ratio": 1.92,
-    "z": 0.52
+    "ratio": 1.38,
+    "z": 0.24
    },
    "narrative": {
-    "now": 0.11,
+    "now": 0.1,
     "p50": 0.06,
     "p90": 0.11,
     "ratio": null,
-    "z": 0.09
+    "z": 0.07
    }
   }
  },
  "series": [
-  {
-   "date": "2026-08-20",
-   "geti": 50.0
-  },
   {
    "date": "2026-08-21",
    "geti": 50.0
@@ -799,39 +796,39 @@
   },
   {
    "date": "2026-09-03",
-   "geti": 47.8
+   "geti": 50.0
   },
   {
    "date": "2026-09-04",
-   "geti": 48.4
+   "geti": 50.1
   },
   {
    "date": "2026-09-05",
-   "geti": 50.8
+   "geti": 51.2
   },
   {
    "date": "2026-09-06",
-   "geti": 51.0
+   "geti": 51.3
   },
   {
    "date": "2026-09-07",
-   "geti": 46.7
+   "geti": 46.8
   },
   {
    "date": "2026-09-08",
-   "geti": 47.2
+   "geti": 47.5
   },
   {
    "date": "2026-09-09",
-   "geti": 45.7
+   "geti": 46.1
   },
   {
    "date": "2026-09-10",
-   "geti": 43.7
+   "geti": 44.1
   },
   {
    "date": "2026-09-11",
-   "geti": 42.6
+   "geti": 42.9
   },
   {
    "date": "2026-09-12",
@@ -839,107 +836,107 @@
   },
   {
    "date": "2026-09-13",
-   "geti": 48.6
-  },
-  {
-   "date": "2026-09-14",
-   "geti": 47.8
-  },
-  {
-   "date": "2026-09-15",
-   "geti": 47.0
-  },
-  {
-   "date": "2026-09-16",
-   "geti": 47.9
-  },
-  {
-   "date": "2026-09-17",
-   "geti": 48.8
-  },
-  {
-   "date": "2026-09-18",
-   "geti": 46.0
-  },
-  {
-   "date": "2026-09-19",
-   "geti": 49.0
-  },
-  {
-   "date": "2026-09-20",
-   "geti": 54.7
-  },
-  {
-   "date": "2026-09-21",
-   "geti": 51.6
-  },
-  {
-   "date": "2026-09-22",
-   "geti": 49.6
-  },
-  {
-   "date": "2026-09-23",
-   "geti": 51.4
-  },
-  {
-   "date": "2026-09-24",
    "geti": 48.4
   },
   {
-   "date": "2026-09-25",
-   "geti": 46.8
+   "date": "2026-09-14",
+   "geti": 47.9
   },
   {
-   "date": "2026-09-26",
-   "geti": 51.7
+   "date": "2026-09-15",
+   "geti": 47.2
   },
   {
-   "date": "2026-09-27",
-   "geti": 51.3
+   "date": "2026-09-16",
+   "geti": 47.8
   },
   {
-   "date": "2026-09-28",
-   "geti": 49.1
+   "date": "2026-09-17",
+   "geti": 48.7
   },
   {
-   "date": "2026-09-29",
-   "geti": 46.5
+   "date": "2026-09-18",
+   "geti": 45.9
   },
   {
-   "date": "2026-09-30",
-   "geti": 42.5
-  },
-  {
-   "date": "2026-10-01",
-   "geti": 38.9
-  },
-  {
-   "date": "2026-10-02",
-   "geti": 43.5
-  },
-  {
-   "date": "2026-10-03",
-   "geti": 45.0
-  },
-  {
-   "date": "2026-10-04",
-   "geti": 43.9
-  },
-  {
-   "date": "2026-10-05",
-   "geti": 48.1
-  },
-  {
-   "date": "2026-10-06",
-   "geti": 50.2
-  },
-  {
-   "date": "2026-10-07",
+   "date": "2026-09-19",
    "geti": 48.8
   },
   {
+   "date": "2026-09-20",
+   "geti": 54.5
+  },
+  {
+   "date": "2026-09-21",
+   "geti": 51.5
+  },
+  {
+   "date": "2026-09-22",
+   "geti": 49.5
+  },
+  {
+   "date": "2026-09-23",
+   "geti": 51.3
+  },
+  {
+   "date": "2026-09-24",
+   "geti": 48.2
+  },
+  {
+   "date": "2026-09-25",
+   "geti": 46.7
+  },
+  {
+   "date": "2026-09-26",
+   "geti": 51.4
+  },
+  {
+   "date": "2026-09-27",
+   "geti": 50.8
+  },
+  {
+   "date": "2026-09-28",
+   "geti": 48.6
+  },
+  {
+   "date": "2026-09-29",
+   "geti": 46.1
+  },
+  {
+   "date": "2026-09-30",
+   "geti": 42.1
+  },
+  {
+   "date": "2026-10-01",
+   "geti": 38.4
+  },
+  {
+   "date": "2026-10-02",
+   "geti": 43.0
+  },
+  {
+   "date": "2026-10-03",
+   "geti": 44.5
+  },
+  {
+   "date": "2026-10-04",
+   "geti": 43.6
+  },
+  {
+   "date": "2026-10-05",
+   "geti": 47.9
+  },
+  {
+   "date": "2026-10-06",
+   "geti": 50.1
+  },
+  {
+   "date": "2026-10-07",
+   "geti": 48.6
+  },
+  {
    "date": "2026-10-08",
-   "geti": 47.6
+   "geti": 47.5
   },
   {
    "date": "2026-10-09",
@@ -947,127 +944,127 @@
   },
   {
    "date": "2026-10-10",
-   "geti": 56.4
-  },
-  {
-   "date": "2026-10-11",
-   "geti": 61.0
-  },
-  {
-   "date": "2026-10-12",
-   "geti": 56.2
-  },
-  {
-   "date": "2026-10-13",
-   "geti": 55.7
-  },
-  {
-   "date": "2026-10-14",
    "geti": 56.3
   },
   {
-   "date": "2026-10-15",
-   "geti": 60.1
+   "date": "2026-10-11",
+   "geti": 60.9
   },
   {
-   "date": "2026-10-16",
-   "geti": 60.3
+   "date": "2026-10-12",
+   "geti": 56.0
   },
   {
-   "date": "2026-10-17",
-   "geti": 59.9
-  },
-  {
-   "date": "2026-10-18",
-   "geti": 61.1
-  },
-  {
-   "date": "2026-10-19",
-   "geti": 62.0
-  },
-  {
-   "date": "2026-10-20",
-   "geti": 58.3
-  },
-  {
-   "date": "2026-10-21",
-   "geti": 53.8
-  },
-  {
-   "date": "2026-10-22",
-   "geti": 52.9
-  },
-  {
-   "date": "2026-10-23",
-   "geti": 56.6
-  },
-  {
-   "date": "2026-10-24",
-   "geti": 59.6
-  },
-  {
-   "date": "2026-10-25",
-   "geti": 65.0
-  },
-  {
-   "date": "2026-10-26",
-   "geti": 47.7
-  },
-  {
-   "date": "2026-10-27",
-   "geti": 50.7
-  },
-  {
-   "date": "2026-10-28",
-   "geti": 50.6
-  },
-  {
-   "date": "2026-10-29",
+   "date": "2026-10-13",
    "geti": 55.6
   },
   {
+   "date": "2026-10-14",
+   "geti": 56.1
+  },
+  {
+   "date": "2026-10-15",
+   "geti": 60.0
+  },
+  {
+   "date": "2026-10-16",
+   "geti": 60.2
+  },
+  {
+   "date": "2026-10-17",
+   "geti": 59.8
+  },
+  {
+   "date": "2026-10-18",
+   "geti": 61.2
+  },
+  {
+   "date": "2026-10-19",
+   "geti": 62.1
+  },
+  {
+   "date": "2026-10-20",
+   "geti": 58.4
+  },
+  {
+   "date": "2026-10-21",
+   "geti": 54.1
+  },
+  {
+   "date": "2026-10-22",
+   "geti": 53.2
+  },
+  {
+   "date": "2026-10-23",
+   "geti": 57.0
+  },
+  {
+   "date": "2026-10-24",
+   "geti": 60.1
+  },
+  {
+   "date": "2026-10-25",
+   "geti": 65.4
+  },
+  {
+   "date": "2026-10-26",
+   "geti": 48.0
+  },
+  {
+   "date": "2026-10-27",
+   "geti": 51.0
+  },
+  {
+   "date": "2026-10-28",
+   "geti": 51.0
+  },
+  {
+   "date": "2026-10-29",
+   "geti": 56.0
+  },
+  {
    "date": "2026-10-30",
-   "geti": 41.6
+   "geti": 41.9
   },
   {
    "date": "2026-10-31",
-   "geti": 51.3
+   "geti": 51.6
   },
   {
    "date": "2026-11-01",
-   "geti": 38.9
+   "geti": 39.1
   },
   {
    "date": "2026-11-02",
-   "geti": 38.6
+   "geti": 38.9
   },
   {
    "date": "2026-11-03",
-   "geti": 53.6
+   "geti": 53.8
   },
   {
    "date": "2026-11-04",
-   "geti": 62.5
+   "geti": 62.7
   },
   {
    "date": "2026-11-05",
-   "geti": 65.9
+   "geti": 66.2
   },
   {
    "date": "2026-11-06",
-   "geti": 69.3
+   "geti": 69.5
   },
   {
    "date": "2026-11-07",
-   "geti": 67.7
+   "geti": 67.9
   },
   {
    "date": "2026-11-08",
-   "geti": 70.2
+   "geti": 70.3
   },
   {
    "date": "2026-11-09",
-   "geti": 70.3
+   "geti": 70.4
   },
   {
    "date": "2026-11-10",
@@ -1087,23 +1084,23 @@
   },
   {
    "date": "2026-11-14",
-   "geti": 75.1
+   "geti": 75.2
   },
   {
    "date": "2026-11-15",
-   "geti": 74.5
+   "geti": 74.7
   },
   {
    "date": "2026-11-16",
-   "geti": 73.5
+   "geti": 73.7
   },
   {
    "date": "2026-11-17",
-   "geti": 75.6
+   "geti": 75.7
   },
   {
    "date": "2026-11-18",
-   "geti": 75.9
+   "geti": 76.0
   },
   {
    "date": "2026-11-19",
@@ -1119,63 +1116,63 @@
   },
   {
    "date": "2026-11-22",
-   "geti": 72.6
+   "geti": 72.7
   },
   {
    "date": "2026-11-23",
-   "geti": 68.1
+   "geti": 68.2
   },
   {
    "date": "2026-11-24",
-   "geti": 66.2
+   "geti": 66.3
   },
   {
    "date": "2026-11-25",
-   "geti": 63.4
+   "geti": 63.6
   },
   {
    "date": "2026-11-26",
-   "geti": 64.1
+   "geti": 64.3
   },
   {
    "date": "2026-11-27",
-   "geti": 62.1
+   "geti": 62.4
   },
   {
    "date": "2026-11-28",
-   "geti": 63.9
+   "geti": 64.3
   },
   {
    "date": "2026-11-29",
-   "geti": 66.7
+   "geti": 67.2
   },
   {
    "date": "2026-11-30",
-   "geti": 62.0
+   "geti": 62.5
   },
   {
    "date": "2026-12-01",
-   "geti": 66.8
+   "geti": 67.3
   },
   {
    "date": "2026-12-02",
-   "geti": 69.5
+   "geti": 70.0
   },
   {
    "date": "2026-12-03",
-   "geti": 69.3
+   "geti": 69.5
   },
   {
    "date": "2026-12-04",
-   "geti": 69.0
+   "geti": 69.2
   },
   {
    "date": "2026-12-05",
-   "geti": 65.2
+   "geti": 65.3
   },
   {
    "date": "2026-12-06",
-   "geti": 61.2
+   "geti": 61.3
   },
   {
    "date": "2026-12-07",
@@ -1183,7 +1180,7 @@
   },
   {
    "date": "2026-12-08",
-   "geti": 55.5
+   "geti": 55.6
   },
   {
    "date": "2026-12-09",
@@ -1220,6 +1217,10 @@
   {
    "date": "2026-12-17",
    "geti": 49.4
+  },
+  {
+   "date": "2026-12-18",
+   "geti": 41.2
   }
  ],
  "policy": {
@@ -1227,50 +1228,42 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
-    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
-    "country": "",
-    "source": "scmp",
-    "when": "2026-12-18"
-   },
-   {
-    "kind": "judicial",
-    "title": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
-    "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
-    "country": "",
-    "source": "guardian",
-    "when": "2026-12-18"
-   },
-   {
-    "kind": "judicial",
-    "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
-    "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+    "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
     "country": "",
     "source": "aljazeera",
-    "when": "2026-12-18"
+    "when": "2026-12-19"
    },
    {
     "kind": "judicial",
-    "title": "US man who faced nine execution dates told by judge he can walk free from court",
-    "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+    "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+    "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+    "country": "",
+    "source": "bbc",
+    "when": "2026-12-19"
+   },
+   {
+    "kind": "judicial",
+    "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+    "country": "",
+    "source": "guardian",
+    "when": "2026-12-19"
+   },
+   {
+    "kind": "judicial",
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
     "country": "",
     "source": "bbc",
     "when": "2026-12-18"
    },
    {
     "kind": "judicial",
-    "title": "中国官方连打“虎”：张灼华被开除公职、梁潮平被开除党籍",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751324.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
-    "when": "2026-12-18"
-   },
-   {
-    "kind": "judicial",
-    "title": "纽约地铁两名青少年涉持刀抢劫被起诉 特朗普称纽约、芝加哥和洛杉矶面临“犯罪浪潮”",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751165.shtml",
-    "country": "US",
-    "source": "chinanews",
+    "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+    "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+    "country": "",
+    "source": "aljazeera",
     "when": "2026-12-18"
    },
    {
@@ -1282,954 +1275,213 @@
     "when": "2026-12-18"
    }
   ],
-  "notable_total": 7,
+  "notable_total": 6,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 7
+   "notable": 6
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
  "market": {
-  "index": 59.8,
-  "z": 0.238,
+  "index": 50.0,
+  "z": 0.0,
   "rows": [
    {
     "id": "vix",
     "label": "VIX 波动率",
-    "last": 20.38,
-    "chg5": -22.3,
-    "z": 0.725,
-    "ok": true,
-    "asof": "2026-12-17"
+    "last": null,
+    "chg5": null,
+    "z": 0.0,
+    "ok": false
    },
    {
     "id": "oil",
     "label": "WTI 原油",
-    "last": 77.73,
-    "chg5": -7.7,
-    "z": -0.612,
-    "ok": true,
-    "asof": "2026-12-15"
+    "last": null,
+    "chg5": null,
+    "z": 0.0,
+    "ok": false
    },
    {
     "id": "hy",
     "label": "高收益债利差",
-    "last": 3.71,
-    "chg5": -1.33,
-    "z": 0.6,
-    "ok": true,
-    "asof": "2026-12-17"
+    "last": null,
+    "chg5": null,
+    "z": 0.0,
+    "ok": false
    },
    {
     "id": "usd",
     "label": "广义美元",
-    "last": 125.16,
-    "chg5": 0.46,
-    "z": -0.127,
-    "ok": true,
-    "asof": "2026-12-11"
+    "last": null,
+    "chg5": null,
+    "z": 0.0,
+    "ok": false
    },
    {
     "id": "ust",
     "label": "美十年期",
-    "last": 4.99,
-    "chg5": 1.22,
-    "z": -0.024,
-    "ok": true,
-    "asof": "2026-12-17"
+    "last": null,
+    "chg5": null,
+    "z": 0.0,
+    "ok": false
    }
   ],
-  "asof": "2026-12-17",
+  "asof": null,
   "source": "FRED (fredgraph.csv, 无需 key)",
   "health": [
    {
     "source": "fred:VIXCLS",
-    "ok": true,
-    "items": 108,
-    "error": ""
+    "ok": false,
+    "items": 0,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
    },
    {
     "source": "fred:DCOILWTICO",
-    "ok": true,
-    "items": 104,
-    "error": ""
+    "ok": false,
+    "items": 0,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
    },
    {
     "source": "fred:BAMLH0A0HYM2",
-    "ok": true,
-    "items": 108,
-    "error": ""
+    "ok": false,
+    "items": 0,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
    },
    {
     "source": "fred:DTWEXBGS",
-    "ok": true,
-    "items": 100,
-    "error": ""
+    "ok": false,
+    "items": 0,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
    },
    {
     "source": "fred:DGS10",
-    "ok": true,
-    "items": 104,
-    "error": ""
+    "ok": false,
+    "items": 0,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
    }
   ],
-  "mode": "live"
+  "mode": "empty"
  },
  "food": {
-  "index": 60.7,
-  "z": 0.26,
+  "index": 50.0,
+  "z": 0.0,
   "rows": [
    {
     "id": "wheat",
     "label": "小麦",
-    "last": 196.35,
-    "mom": -9.72,
-    "z": 0.18,
-    "ok": true,
-    "asof": "2026-11"
+    "last": null,
+    "mom": null,
+    "z": 0.0,
+    "ok": false
    },
    {
     "id": "corn",
     "label": "玉米",
-    "last": 210.29,
-    "mom": -3.06,
-    "z": 0.02,
-    "ok": true,
-    "asof": "2026-11"
+    "last": null,
+    "mom": null,
+    "z": 0.0,
+    "ok": false
    },
    {
     "id": "rice",
     "label": "大米",
-    "last": 438.52,
-    "mom": -4.7,
-    "z": 0.38,
-    "ok": true,
-    "asof": "2026-11"
+    "last": null,
+    "mom": null,
+    "z": 0.0,
+    "ok": false
    },
    {
     "id": "sugar",
     "label": "糖",
-    "last": 18.19,
-    "mom": -10.04,
-    "z": 0.46,
-    "ok": true,
-    "asof": "2026-11"
+    "last": null,
+    "mom": null,
+    "z": 0.0,
+    "ok": false
    },
    {
     "id": "food",
     "label": "食品价格指数",
-    "last": 130.04,
-    "mom": -3.51,
-    "z": -0.0,
-    "ok": true,
-    "asof": "2026-11"
+    "last": null,
+    "mom": null,
+    "z": 0.0,
+    "ok": false
    }
   ],
-  "series": {
-   "wheat": [
-    [
-     "2023-12",
-     229.633
-    ],
-    [
-     "2024-01",
-     226.079
-    ],
-    [
-     "2024-02",
-     219.238
-    ],
-    [
-     "2024-03",
-     211.841
-    ],
-    [
-     "2024-04",
-     208.382
-    ],
-    [
-     "2024-05",
-     227.431
-    ],
-    [
-     "2024-06",
-     205.226
-    ],
-    [
-     "2024-07",
-     183.226
-    ],
-    [
-     "2024-08",
-     175.51
-    ],
-    [
-     "2024-09",
-     188.505
-    ],
-    [
-     "2024-10",
-     197.372
-    ],
-    [
-     "2024-11",
-     185.735
-    ],
-    [
-     "2024-12",
-     185.794
-    ],
-    [
-     "2025-01",
-     190.63
-    ],
-    [
-     "2025-02",
-     190.103
-    ],
-    [
-     "2025-03",
-     179.607
-    ],
-    [
-     "2025-04",
-     174.817
-    ],
-    [
-     "2025-05",
-     196.841
-    ],
-    [
-     "2025-06",
-     173.195
-    ],
-    [
-     "2025-07",
-     165.267
-    ],
-    [
-     "2025-08",
-     159.308
-    ],
-    [
-     "2025-09",
-     155.115
-    ],
-    [
-     "2025-10",
-     157.392
-    ],
-    [
-     "2025-11",
-     169.203
-    ],
-    [
-     "2025-12",
-     165.627
-    ],
-    [
-     "2026-01",
-     169.251
-    ],
-    [
-     "2026-02",
-     174.752
-    ],
-    [
-     "2026-03",
-     193.877
-    ],
-    [
-     "2026-04",
-     202.641
-    ],
-    [
-     "2026-05",
-     220.885
-    ],
-    [
-     "2026-06",
-     199.648
-    ],
-    [
-     "2026-07",
-     228.739
-    ],
-    [
-     "2026-08",
-     237.855
-    ],
-    [
-     "2026-09",
-     246.852
-    ],
-    [
-     "2026-10",
-     217.491
-    ],
-    [
-     "2026-11",
-     196.351
-    ]
-   ],
-   "corn": [
-    [
-     "2023-12",
-     207.398
-    ],
-    [
-     "2024-01",
-     198.758
-    ],
-    [
-     "2024-02",
-     188.948
-    ],
-    [
-     "2024-03",
-     190.227
-    ],
-    [
-     "2024-04",
-     190.9
-    ],
-    [
-     "2024-05",
-     201.019
-    ],
-    [
-     "2024-06",
-     191.241
-    ],
-    [
-     "2024-07",
-     177.768
-    ],
-    [
-     "2024-08",
-     169.297
-    ],
-    [
-     "2024-09",
-     183.656
-    ],
-    [
-     "2024-10",
-     189.588
-    ],
-    [
-     "2024-11",
-     201.308
-    ],
-    [
-     "2024-12",
-     202.83
-    ],
-    [
-     "2025-01",
-     214.36
-    ],
-    [
-     "2025-02",
-     221.255
-    ],
-    [
-     "2025-03",
-     207.752
-    ],
-    [
-     "2025-04",
-     215.569
-    ],
-    [
-     "2025-05",
-     204.808
-    ],
-    [
-     "2025-06",
-     195.719
-    ],
-    [
-     "2025-07",
-     192.453
-    ],
-    [
-     "2025-08",
-     183.025
-    ],
-    [
-     "2025-09",
-     196.146
-    ],
-    [
-     "2025-10",
-     198.018
-    ],
-    [
-     "2025-11",
-     201.658
-    ],
-    [
-     "2025-12",
-     205.315
-    ],
-    [
-     "2026-01",
-     203.898
-    ],
-    [
-     "2026-02",
-     210.635
-    ],
-    [
-     "2026-03",
-     213.304
-    ],
-    [
-     "2026-04",
-     214.524
-    ],
-    [
-     "2026-05",
-     215.621
-    ],
-    [
-     "2026-06",
-     195.782
-    ],
-    [
-     "2026-07",
-     213.19
-    ],
-    [
-     "2026-08",
-     221.303
-    ],
-    [
-     "2026-09",
-     236.916
-    ],
-    [
-     "2026-10",
-     216.923
-    ],
-    [
-     "2026-11",
-     210.292
-    ]
-   ],
-   "rice": [
-    [
-     "2023-12",
-     603.238
-    ],
-    [
-     "2024-01",
-     629.087
-    ],
-    [
-     "2024-02",
-     609.524
-    ],
-    [
-     "2024-03",
-     601.714
-    ],
-    [
-     "2024-04",
-     570.136
-    ],
-    [
-     "2024-05",
-     600.522
-    ],
-    [
-     "2024-06",
-     605.5
-    ],
-    [
-     "2024-07",
-     567.043
-    ],
-    [
-     "2024-08",
-     563.773
-    ],
-    [
-     "2024-09",
-     555.095
-    ],
-    [
-     "2024-10",
-     496.609
-    ],
-    [
-     "2024-11",
-     487.429
-    ],
-    [
-     "2024-12",
-     495.682
-    ],
-    [
-     "2025-01",
-     459.783
-    ],
-    [
-     "2025-02",
-     423.5
-    ],
-    [
-     "2025-03",
-     417.0
-    ],
-    [
-     "2025-04",
-     403.909
-    ],
-    [
-     "2025-05",
-     396.455
-    ],
-    [
-     "2025-06",
-     385.714
-    ],
-    [
-     "2025-07",
-     367.565
-    ],
-    [
-     "2025-08",
-     351.238
-    ],
-    [
-     "2025-09",
-     349.136
-    ],
-    [
-     "2025-10",
-     330.609
-    ],
-    [
-     "2025-11",
-     336.0
-    ],
-    [
-     "2025-12",
-     388.696
-    ],
-    [
-     "2026-01",
-     384.545
-    ],
-    [
-     "2026-02",
-     388.5
-    ],
-    [
-     "2026-03",
-     383.273
-    ],
-    [
-     "2026-04",
-     385.955
-    ],
-    [
-     "2026-05",
-     405.571
-    ],
-    [
-     "2026-06",
-     443.364
-    ],
-    [
-     "2026-07",
-     445.043
-    ],
-    [
-     "2026-08",
-     440.429
-    ],
-    [
-     "2026-09",
-     464.0
-    ],
-    [
-     "2026-10",
-     460.136
-    ],
-    [
-     "2026-11",
-     438.524
-    ]
-   ],
-   "sugar": [
-    [
-     "2023-12",
-     22.146
-    ],
-    [
-     "2024-01",
-     22.475
-    ],
-    [
-     "2024-02",
-     23.342
-    ],
-    [
-     "2024-03",
-     21.769
-    ],
-    [
-     "2024-04",
-     20.647
-    ],
-    [
-     "2024-05",
-     18.8
-    ],
-    [
-     "2024-06",
-     19.169
-    ],
-    [
-     "2024-07",
-     19.352
-    ],
-    [
-     "2024-08",
-     18.42
-    ],
-    [
-     "2024-09",
-     20.625
-    ],
-    [
-     "2024-10",
-     22.355
-    ],
-    [
-     "2024-11",
-     21.655
-    ],
-    [
-     "2024-12",
-     20.312
-    ],
-    [
-     "2025-01",
-     18.93
-    ],
-    [
-     "2025-02",
-     20.186
-    ],
-    [
-     "2025-03",
-     19.056
-    ],
-    [
-     "2025-04",
-     18.172
-    ],
-    [
-     "2025-05",
-     17.431
-    ],
-    [
-     "2025-06",
-     16.226
-    ],
-    [
-     "2025-07",
-     16.365
-    ],
-    [
-     "2025-08",
-     16.39
-    ],
-    [
-     "2025-09",
-     15.79
-    ],
-    [
-     "2025-10",
-     15.559
-    ],
-    [
-     "2025-11",
-     14.623
-    ],
-    [
-     "2025-12",
-     14.935
-    ],
-    [
-     "2026-01",
-     14.786
-    ],
-    [
-     "2026-02",
-     14.201
-    ],
-    [
-     "2026-03",
-     14.796
-    ],
-    [
-     "2026-04",
-     14.09
-    ],
-    [
-     "2026-05",
-     14.77
-    ],
-    [
-     "2026-06",
-     13.908
-    ],
-    [
-     "2026-07",
-     14.812
-    ],
-    [
-     "2026-08",
-     16.826
-    ],
-    [
-     "2026-09",
-     17.923
-    ],
-    [
-     "2026-10",
-     20.219
-    ],
-    [
-     "2026-11",
-     18.189
-    ]
-   ],
-   "food": [
-    [
-     "2023-12",
-     133.879
-    ],
-    [
-     "2024-01",
-     135.599
-    ],
-    [
-     "2024-02",
-     134.39
-    ],
-    [
-     "2024-03",
-     135.651
-    ],
-    [
-     "2024-04",
-     137.86
-    ],
-    [
-     "2024-05",
-     137.781
-    ],
-    [
-     "2024-06",
-     130.299
-    ],
-    [
-     "2024-07",
-     128.76
-    ],
-    [
-     "2024-08",
-     128.27
-    ],
-    [
-     "2024-09",
-     130.695
-    ],
-    [
-     "2024-10",
-     132.735
-    ],
-    [
-     "2024-11",
-     133.402
-    ],
-    [
-     "2024-12",
-     132.204
-    ],
-    [
-     "2025-01",
-     135.631
-    ],
-    [
-     "2025-02",
-     132.019
-    ],
-    [
-     "2025-03",
-     128.975
-    ],
-    [
-     "2025-04",
-     129.213
-    ],
-    [
-     "2025-05",
-     126.197
-    ],
-    [
-     "2025-06",
-     124.839
-    ],
-    [
-     "2025-07",
-     125.771
-    ],
-    [
-     "2025-08",
-     124.078
-    ],
-    [
-     "2025-09",
-     126.657
-    ],
-    [
-     "2025-10",
-     122.681
-    ],
-    [
-     "2025-11",
-     122.376
-    ],
-    [
-     "2025-12",
-     126.474
-    ],
-    [
-     "2026-01",
-     129.957
-    ],
-    [
-     "2026-02",
-     132.035
-    ],
-    [
-     "2026-03",
-     136.54
-    ],
-    [
-     "2026-04",
-     139.287
-    ],
-    [
-     "2026-05",
-     136.154
-    ],
-    [
-     "2026-06",
-     130.308
-    ],
-    [
-     "2026-07",
-     132.7
-    ],
-    [
-     "2026-08",
-     136.019
-    ],
-    [
-     "2026-09",
-     140.835
-    ],
-    [
-     "2026-10",
-     134.774
-    ],
-    [
-     "2026-11",
-     130.039
-    ]
-   ]
-  },
-  "asof": "2026-11-01",
-  "lag_months": 1,
+  "series": {},
+  "asof": null,
+  "lag_months": null,
   "source": "FRED / IMF 商品价格（月度）",
   "health": [
    {
     "source": "fred:PWHEAMTUSDM",
-    "ok": true,
-    "items": 37,
-    "error": ""
+    "ok": false,
+    "items": 0,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
    },
    {
     "source": "fred:PMAIZMTUSDM",
-    "ok": true,
-    "items": 37,
-    "error": ""
+    "ok": false,
+    "items": 0,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
    },
    {
     "source": "fred:PRICENPQUSDM",
-    "ok": true,
-    "items": 37,
-    "error": ""
+    "ok": false,
+    "items": 0,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
    },
    {
     "source": "fred:PSUGAISAUSDM",
-    "ok": true,
-    "items": 37,
-    "error": ""
+    "ok": false,
+    "items": 0,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
    },
    {
     "source": "fred:PFOODINDEXM",
-    "ok": true,
-    "items": 37,
-    "error": ""
+    "ok": false,
+    "items": 0,
+    "error": "HTTPError: HTTP Error 403: Forbidden"
    }
   ],
-  "mode": "live"
+  "mode": "empty"
  },
  "hazard": {
-  "index": 39.4,
-  "z": -0.34,
+  "index": 39.8,
+  "z": -0.33,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 8.15,
-    "carry": 8.13,
-    "z": -0.44,
-    "score": 36.7,
+    "value": 10.66,
+    "carry": 8.38,
+    "z": -0.33,
+    "score": 39.9,
     "available": true
    },
    {
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 7.0,
-    "carry": 13.45,
-    "z": -0.23,
-    "score": 42.8,
+    "value": 21.0,
+    "carry": 14.2,
+    "z": -0.01,
+    "score": 49.6,
     "available": true
    },
    {
     "key": "storm_events",
     "label": "灾害事件",
     "weight": 0.2,
-    "value": 1.0,
-    "carry": 1.54,
-    "z": -0.59,
-    "score": 32.4,
+    "value": 0.0,
+    "carry": 1.37,
+    "z": -0.87,
+    "score": 25.2,
     "available": true
    },
    {
@@ -2246,132 +1498,161 @@
     "key": "space_weather",
     "label": "地磁扰动",
     "weight": 0.1,
-    "value": 2.33,
-    "carry": 2.51,
-    "z": -0.27,
-    "score": 41.6,
+    "value": 1.67,
+    "carry": 2.41,
+    "z": -0.39,
+    "score": 38.0,
     "available": true
    }
   ],
-  "history_days": 44,
+  "history_days": 45,
   "components_ok": 5,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 13,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "ongoing": true
   },
   "evidence": {
    "quake": [
     {
-     "t": "80 km N of Ruteng, Indonesia",
+     "t": "East of Hokkaido, Japan",
+     "v": 7.1,
+     "ts": "2026-12-18T12:54+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+    },
+    {
+     "t": "76 km SSW of Ende, Indonesia",
+     "v": 5.9,
+     "ts": "2026-12-18T07:06+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx"
+    },
+    {
+     "t": "244 km N of Saipan, Northern Mariana Islands",
+     "v": 5.6,
+     "ts": "2026-12-18T22:28+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p"
+    },
+    {
+     "t": "central Mid-Atlantic Ridge",
+     "v": 5.5,
+     "ts": "2026-12-18T19:42+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e"
+    },
+    {
+     "t": "52 km ENE of Ossora, Russia",
+     "v": 5.2,
+     "ts": "2026-12-18T03:45+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ya"
+    },
+    {
+     "t": "59 km ENE of Ossora, Russia",
+     "v": 5.2,
+     "ts": "2026-12-18T03:11+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6y7"
+    },
+    {
+     "t": "100 km W of El Aguilar, Argentina",
      "v": 5.1,
-     "ts": "2026-12-17T14:36+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1"
+     "ts": "2026-12-18T22:38+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t"
     },
     {
-     "t": "south of Africa",
+     "t": "central Mid-Atlantic Ridge",
      "v": 5.0,
-     "ts": "2026-12-17T08:18+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk"
+     "ts": "2026-12-18T23:00+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775"
     },
     {
-     "t": "South Sandwich Islands region",
-     "v": 4.8,
-     "ts": "2026-12-17T18:57+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m"
+     "t": "57 km WSW of Puerto Madero, Mexico",
+     "v": 5.0,
+     "ts": "2026-12-18T22:11+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d"
     },
     {
-     "t": "94 km N of Ruteng, Indonesia",
-     "v": 4.8,
-     "ts": "2026-12-17T15:42+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6td"
-    },
-    {
-     "t": "167 km SSE of King Cove, Alaska",
-     "v": 4.8,
-     "ts": "2026-12-17T10:25+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6s0"
-    },
-    {
-     "t": "174 km SSE of Alo, Wallis and Futuna",
-     "v": 4.7,
-     "ts": "2026-12-17T09:27+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rt"
-    },
-    {
-     "t": "Bonin Islands, Japan region",
-     "v": 4.5,
-     "ts": "2026-12-17T16:53+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6uf"
+     "t": "17 km WSW of Charikar, Afghanistan",
+     "v": 4.9,
+     "ts": "2026-12-18T23:21+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a"
     }
    ],
-   "eonet": [
-    {
-     "t": "Tropical Cyclone Yani",
-     "v": "severe storms",
-     "ts": "",
-     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088"
-    }
-   ],
+   "eonet": [],
    "gdacs": [
     {
-     "t": "Green forest fire notification in Ethiopia",
+     "t": "Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026",
      "v": "green",
-     "ts": "2026-12-17 16:03",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034610"
+     "ts": "2026-12-18 22:44",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583272"
     },
     {
-     "t": "Green forest fire notification in Senegal, Gambia",
+     "t": "Green earthquake (Magnitude 5.5M, Depth:10km) in Central Mid-Atlantic Ridge 18/1",
      "v": "green",
-     "ts": "2026-12-17 16:03",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034588"
+     "ts": "2026-12-18 20:04",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583247"
     },
     {
-     "t": "Green forest fire notification in Senegal, Gambia",
+     "t": "Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC",
      "v": "green",
-     "ts": "2026-12-17 16:03",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034560"
+     "ts": "2026-12-18 13:07",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198"
     },
     {
-     "t": "Green forest fire notification in Ethiopia",
+     "t": "Green earthquake (Magnitude 5.9M, Depth:104.467km) in Indonesia 18/12/2026 07:06",
      "v": "green",
-     "ts": "2026-12-17 16:03",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034575"
+     "ts": "2026-12-18 07:26",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583169"
     },
     {
-     "t": "Green forest fire notification in Benin, Nigeria",
+     "t": "Green flood alert in Ecuador, Indonesia",
      "v": "green",
-     "ts": "2026-12-17 04:02",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034536"
+     "ts": "2026-12-18 11:35",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104325"
     },
     {
-     "t": "Green forest fire notification in Chad",
+     "t": "Green flood alert in Peru",
      "v": "green",
-     "ts": "2026-12-17 04:03",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034539"
+     "ts": "2026-12-18 11:36",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104326"
     },
     {
-     "t": "Green forest fire notification in Central African Republic, Chad",
+     "t": "Green flood alert in Israel",
      "v": "green",
-     "ts": "2026-12-17 12:22",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034545"
+     "ts": "2026-12-18 15:23",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104327"
+    },
+    {
+     "t": "Green flood alert in Bolivia",
+     "v": "green",
+     "ts": "2026-12-18 11:34",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
+    },
+    {
+     "t": "Green forest fire notification in South Sudan, Sudan",
+     "v": "green",
+     "ts": "2026-12-18 22:01",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034535"
+    },
+    {
+     "t": "Green forest fire notification in South Sudan, Sudan",
+     "v": "green",
+     "ts": "2026-12-18 22:01",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034585"
     }
    ],
    "kp": [
     {
-     "t": "Kp 2.33 峰值（当日 8 个时段）",
-     "v": 2.33,
-     "ts": "2026-12-17",
+     "t": "Kp 1.67 峰值（当日 8 个时段）",
+     "v": 1.67,
+     "ts": "2026-12-18",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
     }
    ]
   }
  },
  "epidemic": {
-  "index": 43.7,
-  "z": -0.2,
+  "index": 43.1,
+  "z": -0.22,
   "components": [
    {
     "key": "who_don",
@@ -2390,27 +1671,27 @@
     "value": 0.0,
     "carry": 0.07,
     "z": -0.51,
-    "score": 34.5,
+    "score": 34.7,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.4,
-    "carry": 0.81,
-    "z": -0.13,
-    "score": 45.9,
+    "value": 0.39,
+    "carry": 0.78,
+    "z": -0.21,
+    "score": 43.6,
     "available": true
    }
   ],
-  "history_days": 44,
+  "history_days": 45,
   "components_ok": 3,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 12,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "ongoing": true
   },
   "evidence": {
@@ -2418,12 +1699,12 @@
   }
  },
  "doom": {
-  "index": 47.5,
-  "z": -0.06,
+  "index": 42.2,
+  "z": -0.19,
   "parts": {
-   "military": -0.01,
-   "hazard": -0.26,
-   "epidemic": -0.15
+   "military": -0.21,
+   "hazard": -0.25,
+   "epidemic": -0.17
   },
   "resonance": 0,
   "partial": false,
@@ -2435,21 +1716,22 @@
  },
  "manual": {
   "items": [],
-  "note": "读取人工线索失败：HTTPError: HTTP Error 403: rate limit exceeded（不影响指数）",
-  "mode": "failed"
+  "unseen": 0,
+  "note": "人工提交 0 条，其中 0 条抓取器没有收录——这类条目也可能是我们的盲区。本层不计分。",
+  "mode": "shadow"
  },
  "adapters": [
   {
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 43872,
+   "items": 41469,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 20,
+   "items": 21,
    "error": "",
    "undated": 0
   },
@@ -2470,7 +1752,7 @@
   {
    "source": "dw",
    "ok": true,
-   "items": 13,
+   "items": 12,
    "error": "",
    "undated": 0
   },
@@ -2498,7 +1780,7 @@
   {
    "source": "un_news_zh",
    "ok": true,
-   "items": 6,
+   "items": 12,
    "error": "",
    "undated": 0
   },
@@ -2519,86 +1801,86 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 13,
+   "items": 11,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
-   "ok": true,
-   "items": 108,
-   "error": ""
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "fred:DCOILWTICO",
-   "ok": true,
-   "items": 104,
-   "error": ""
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "fred:BAMLH0A0HYM2",
-   "ok": true,
-   "items": 108,
-   "error": ""
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "fred:DTWEXBGS",
-   "ok": true,
-   "items": 100,
-   "error": ""
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "fred:DGS10",
-   "ok": true,
-   "items": 104,
-   "error": ""
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "fred:PWHEAMTUSDM",
-   "ok": true,
-   "items": 37,
-   "error": ""
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "fred:PMAIZMTUSDM",
-   "ok": true,
-   "items": 37,
-   "error": ""
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "fred:PRICENPQUSDM",
-   "ok": true,
-   "items": 37,
-   "error": ""
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "fred:PSUGAISAUSDM",
-   "ok": true,
-   "items": 37,
-   "error": ""
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "fred:PFOODINDEXM",
-   "ok": true,
-   "items": 37,
-   "error": ""
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 7,
+   "items": 21,
    "error": ""
   },
   {
    "source": "nasa:eonet",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "error": ""
   },
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 7,
+   "items": 10,
    "error": ""
   },
   {
@@ -2616,14 +1898,13 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 12182,
+   "items": 6502,
    "error": ""
   },
   {
    "source": "manual:intel",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+   "ok": true,
+   "items": 0
   }
  ]
 }
