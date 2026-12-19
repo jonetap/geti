@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-19T05:07:22+00:00",
+ "generated_at": "2026-12-19T12:00:17+00:00",
  "date": "2026-12-18",
  "geti": 41.2,
  "delta_z": -0.63,
@@ -250,53 +250,51 @@
    "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.9,
+   "confidence": 0.8,
    "origins": 3,
    "sources": [
     "bbc",
     "scmp",
-    "aljazeera"
+    "france24"
    ],
    "published": "2026-12-18T23:54:54+00:00",
    "note": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
    "region": "OTHER"
   },
   {
-   "id": "d510b79dc749",
-   "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-   "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-   "component": "narrative",
+   "id": "04014b8ffcc4",
+   "title": "China issues first rules for joint military training with foreign forces",
+   "url": "https://www.scmp.com/news/china/military/article/3378715/china-issues-first-rules-joint-military-training-foreign-forces",
+   "component": "military",
    "severity": 5,
-   "confidence": 0.74,
-   "origins": 2,
+   "confidence": 0.56,
+   "origins": 1,
    "sources": [
-    "aljazeera",
-    "bbc"
+    "scmp"
    ],
-   "published": "2026-12-19T00:43:17+00:00",
-   "note": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
-   "region": "OTHER"
+   "published": "2026-12-19T10:29:56+00:00",
+   "note": "China has issued its first rules governing joint military training with foreign forces, aiming to deepen the People’s Liberation Army’s international cooperation and boost its comb",
+   "region": "EAST_ASIA"
   },
   {
-   "id": "ee999624eea1",
-   "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-   "component": "narrative",
+   "id": "b896b57434eb",
+   "title": "Russia drones turn Ukraine city into killing zone for last few citizens",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378709/russia-drones-turn-ukraine-city-killing-zone-last-few-citizens",
+   "component": "military",
    "severity": 5,
-   "confidence": 0.74,
-   "origins": 2,
+   "confidence": 0.56,
+   "origins": 1,
    "sources": [
-    "aljazeera",
-    "france24"
+    "scmp"
    ],
-   "published": "2026-12-19T00:22:17+00:00",
-   "note": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
-   "region": "OTHER"
+   "published": "2026-12-19T10:03:36+00:00",
+   "note": "Military robots drive beneath a canopy of drone netting on the road heading in. In the city centre, the windows of the mostly abandoned buildings have been blown out, and the stree",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "efe3532c8b82",
-   "title": "Death toll from mudslide in Peruvian Andes rises to 21",
-   "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+   "id": "b4180cebec91",
+   "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+   "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -304,44 +302,29 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-19T01:08:07+00:00",
-   "note": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
-   "region": "OTHER"
+   "published": "2026-12-19T08:53:59+00:00",
+   "note": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "1a7194f4e10d",
-   "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-   "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
+   "id": "3e4e09653664",
+   "title": "'You have to keep dancing': In Ukraine, raving in the face of war",
+   "url": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "bbc"
+    "france24"
    ],
-   "published": "2026-12-19T00:16:22+00:00",
-   "note": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-   "region": "OTHER"
+   "published": "2026-12-19T08:33:13+00:00",
+   "note": "In many cities across Ukraine – including Kyiv and Kharkiv – techno parties are still attracting full houses despite Russian bombings, constant air raid alerts and a curfew that ha",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "0bce299c170f",
-   "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
-   "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-19T00:05:56+00:00",
-   "note": "Mangione was sentenced to 35 years in prison for killing the UnitedHealthcare CEO, apologizing in court as Brian Thompson’s family spoke about the impact of his death When Luigi Ma",
-   "region": "OTHER"
-  },
-  {
-   "id": "dc7efa7291cf",
-   "title": "Man who killed Olivia Kim Quinn made emergency call only after firing gun, police now say",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378686/man-who-killed-olivia-kim-quinn-made-emergency-call-only-after-firing-gun-police-now-say",
+   "id": "77b3990011ca",
+   "title": "Hopes fade for missing Indian miners after blast kills 42",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3378700/hopes-fade-missing-indian-miners-after-blast-kills-42",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -349,8 +332,38 @@
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-18T23:57:03+00:00",
-   "note": "The off-duty federal officer who fatally shot a woman last week as she threatened him while hitting his car with an umbrella made an emergency call only after he fired his gun, San",
+   "published": "2026-12-19T07:27:06+00:00",
+   "note": "Hopes of finding survivors at a coal mine in eastern India were fading on Saturday, as waterlogging, toxic gases and damaged infrastructure hampered rescue efforts nearly a week af",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "c14125f934aa",
+   "title": "‘I just want my son’: Families of Indian miners reject compensation offer",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-19T07:07:34+00:00",
+   "note": "The loved ones of Indian miners who are still missing after an explosion last Sunday have rejected compensation.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "0cdd5aed8e47",
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-19T06:49:56+00:00",
+   "note": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more t",
    "region": "OTHER"
   },
   {
@@ -369,18 +382,48 @@
    "region": "OTHER"
   },
   {
-   "id": "d8619f01b2f1",
-   "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+   "id": "1a7194f4e10d",
+   "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+   "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "bbc"
    ],
-   "published": "2026-12-18T22:59:22+00:00",
-   "note": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
+   "published": "2026-12-19T00:16:22+00:00",
+   "note": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+   "region": "OTHER"
+  },
+  {
+   "id": "0bce299c170f",
+   "title": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-19T00:05:56+00:00",
+   "note": "Mangione was sentenced to 35 years in prison for killing the UnitedHealthcare CEO, apologizing in court as Brian Thompson’s family spoke about the impact of his death When Luigi Ma",
+   "region": "OTHER"
+  },
+  {
+   "id": "dc7efa7291cf",
+   "title": "Man who killed Olivia Kim Quinn made emergency call only after firing gun, police now say",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378686/man-who-killed-olivia-kim-quinn-made-emergency-call-only-after-firing-gun-police-now-say",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-18T23:57:03+00:00",
+   "note": "The off-duty federal officer who fatally shot a woman last week as she threatened him while hitting his car with an umbrella made an emergency call only after he fired his gun, San",
    "region": "OTHER"
   },
   {
@@ -399,6 +442,21 @@
    "region": "OTHER"
   },
   {
+   "id": "da5d4131ce8b",
+   "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+   "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-18T21:18:24+00:00",
+   "note": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+   "region": "OTHER"
+  },
+  {
    "id": "4e2c0c8b83a8",
    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
    "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
@@ -414,42 +472,12 @@
    "region": "OTHER"
   },
   {
-   "id": "0cdd5aed8e47",
-   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-18T19:23:13+00:00",
-   "note": "Separate flooding also killed 11 in Ecuador and displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more ",
-   "region": "OTHER"
-  },
-  {
-   "id": "febff89f793e",
-   "title": "\"Music heals, explosions kill\": Raving in a warzone",
-   "url": "https://www.france24.com/en/video/20261218-music-heals-explosions-kill-raving-in-a-warzone",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-18T14:16:54+00:00",
-   "note": "In Ukraine, despite the war, techno parties still go on. On the dance floor, civilians and soldiers dance to stay alive, in a country where every night could be their last. FRANCE ",
-   "region": "RUSSIA_CIS"
-  },
-  {
    "id": "ab5eedca40a8",
    "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
    "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "guardian"
@@ -457,21 +485,6 @@
    "published": "2026-12-18T05:33:27+00:00",
    "note": "Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading Rescuers battled toxic gases on the sixth day of operations ⁠at an unde",
    "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "3864401df243",
-   "title": "戈兰联合国阵地遭炮击致四名尼泊尔维和人员遇难 安理会及秘书长要求彻查",
-   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143376",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.22,
-   "origins": 1,
-   "sources": [
-    "un_news_zh"
-   ],
-   "published": "2026-12-17T12:00:00+00:00",
-   "note": "联合国秘书长古特雷斯周四强烈谴责前一天发生在戈兰分离区的一起袭击事件。联合国脱离接触观察员部队一处阵地遭到炮击，造成四名尼泊尔维和人员遇难、另有十一人受伤。",
-   "region": "OTHER"
   },
   {
    "id": "5d27d566a09e",
@@ -489,109 +502,34 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "4e5afb87e13d",
-   "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
-   "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-17T10:00:10+00:00",
-   "note": "UK and US leaders learned of military action only after bombing began, newly declassified papers show The leaders of the UK and the US only learned their forces were involved in st",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "0194aa08807c",
-   "title": "From missile subs to Pacific defence: how Japan’s military overhaul could challenge China",
-   "url": "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-19T02:00:16+00:00",
-   "note": "Japan has overhauled its security and defence strategies a year ahead of schedule in a shift set to further escalate tensions with China. The revision of the 2022 blueprint – not e",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "96f63a551aaf",
-   "title": "France deploys 70,000 police to prevent repeat of October riots",
-   "url": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots",
+   "id": "4d2af4c6b5ea",
+   "title": "France faces a new day of protests amid Christmas shopping rush",
+   "url": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
    "component": "internal",
    "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "scmp"
+    "france24"
    ],
-   "published": "2026-12-19T01:47:26+00:00",
-   "note": "France is deploying heavy security on Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the ",
+   "published": "2026-12-19T10:18:49+00:00",
+   "note": "France is deploying heavy security Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the cou",
    "region": "EUROPE"
   },
   {
-   "id": "79cf186186b3",
-   "title": "【世界进行时】2026年12月18日",
-   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143388",
-   "component": "military",
+   "id": "85b0fbe318b0",
+   "title": "Live: France deploys 70,000 police officers amid fears of repeat of October 17 unrest",
+   "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+   "component": "internal",
    "severity": 4,
-   "confidence": 0.43,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "un_news_zh"
+    "france24"
    ],
-   "published": "2026-12-18T12:00:00+00:00",
-   "note": "本期要点：联大和安理会向即将离任的秘书长古特雷斯致敬；安理会通过决议：维和部队将于年底结束任务并开始撤离黎巴嫩；安理会呼吁加强追究侵害维和人员罪行责任；也门：人权高专警告塔伊兹被围困平民面临灾难性困境；古巴面临数十年来“最艰难的一年”；独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪；禁化武组织：叙利亚又发现两枚疑似化学炸弹；儿基会：拉",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "2d23c1cebe99",
-   "title": "安理会通过黎巴嫩问题决议 联黎部队将于年底结束任务并启动撤离",
-   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143387",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.43,
-   "origins": 1,
-   "sources": [
-    "un_news_zh"
-   ],
-   "published": "2026-12-18T12:00:00+00:00",
-   "note": "安理会周五通过决议，决定联合国驻黎巴嫩临时部队的任务授权于2026年12月31日终止，并从当天起启动有序、安全的缩编和撤离。决议同时规定，联黎部队在撤离期间将在安全条件允许的情况下继续执行部分任务，并要求国际社会加强对黎巴嫩武装部队的支持。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "e101fc837f94",
-   "title": "原子能机构：扎波罗热核电站增加柴油储备 呼吁保障燃料运输安全",
-   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143384",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.43,
-   "origins": 1,
-   "sources": [
-    "un_news_zh"
-   ],
-   "published": "2026-12-18T12:00:00+00:00",
-   "note": "国际原子能机构总干事格罗西周五表示，扎波罗热核电站过去十天内大幅增加了应急发电机及其他关键设备的柴油储备，但针对柴油运输车的袭击威胁仍令人担忧。",
-   "region": "OTHER"
-  },
-  {
-   "id": "de8518dcf64b",
-   "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-18T22:43:57+00:00",
-   "note": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
-   "region": "OTHER"
+   "published": "2026-12-19T07:29:50+00:00",
+   "note": "France was braced for a fresh wave of protests on Saturday, with 70,000 police officers set to be deployed across the country amid fears of a repeat of the violence that marred dem",
+   "region": "EUROPE"
   },
   {
    "id": "41cde30d7392",
@@ -604,19 +542,17 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-18T21:45:15+00:00",
+   "published": "2026-12-19T05:13:33+00:00",
    "note": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
    "region": "RUSSIA_CIS"
-  }
- ],
- "breaking": [
+  },
   {
    "id": "0194aa08807c",
    "title": "From missile subs to Pacific defence: how Japan’s military overhaul could challenge China",
    "url": "https://www.scmp.com/news/china/military/article/3378665/missile-subs-pacific-defence-how-japans-military-overhaul-could-challenge-china",
    "component": "military",
    "severity": 4,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -631,19 +567,96 @@
    "url": "https://www.scmp.com/news/world/europe/article/3378688/france-deploys-70000-police-prevent-repeat-october-riots",
    "component": "internal",
    "severity": 4,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
    ],
    "published": "2026-12-19T01:47:26+00:00",
-   "note": "France is deploying heavy security on Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the ",
+   "note": "France deployed heavy security on Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the coun",
    "region": "EUROPE"
   },
   {
-   "id": "efe3532c8b82",
-   "title": "Death toll from mudslide in Peruvian Andes rises to 21",
-   "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+   "id": "4bf2f0036cb2",
+   "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+   "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-18T13:22:23+00:00",
+   "note": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the ann",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "79cf186186b3",
+   "title": "【世界进行时】2026年12月18日",
+   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143388",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.22,
+   "origins": 1,
+   "sources": [
+    "un_news_zh"
+   ],
+   "published": "2026-12-18T12:00:00+00:00",
+   "note": "本期要点：联大和安理会向即将离任的秘书长古特雷斯致敬；安理会通过决议：维和部队将于年底结束任务并开始撤离黎巴嫩；安理会呼吁加强追究侵害维和人员罪行责任；也门：人权高专警告塔伊兹被围困平民面临灾难性困境；古巴面临数十年来“最艰难的一年”；独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪；禁化武组织：叙利亚又发现两枚疑似化学炸弹；儿基会：拉",
+   "region": "MIDDLE_EAST"
+  }
+ ],
+ "breaking": [
+  {
+   "id": "04014b8ffcc4",
+   "title": "China issues first rules for joint military training with foreign forces",
+   "url": "https://www.scmp.com/news/china/military/article/3378715/china-issues-first-rules-joint-military-training-foreign-forces",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-19T10:29:56+00:00",
+   "note": "China has issued its first rules governing joint military training with foreign forces, aiming to deepen the People’s Liberation Army’s international cooperation and boost its comb",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "4d2af4c6b5ea",
+   "title": "France faces a new day of protests amid Christmas shopping rush",
+   "url": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+   "component": "internal",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-19T10:18:49+00:00",
+   "note": "France is deploying heavy security Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the cou",
+   "region": "EUROPE"
+  },
+  {
+   "id": "b896b57434eb",
+   "title": "Russia drones turn Ukraine city into killing zone for last few citizens",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378709/russia-drones-turn-ukraine-city-killing-zone-last-few-citizens",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-19T10:03:36+00:00",
+   "note": "Military robots drive beneath a canopy of drone netting on the road heading in. In the city centre, the windows of the mostly abandoned buildings have been blown out, and the stree",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "b4180cebec91",
+   "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+   "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -651,36 +664,20 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-19T01:08:07+00:00",
-   "note": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
-   "region": "OTHER"
-  },
-  {
-   "id": "d510b79dc749",
-   "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-   "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.74,
-   "origins": 2,
-   "sources": [
-    "aljazeera",
-    "bbc"
-   ],
-   "published": "2026-12-19T00:43:17+00:00",
-   "note": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
-   "region": "OTHER"
+   "published": "2026-12-19T08:53:59+00:00",
+   "note": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+   "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
   "sources_ok": 11,
   "sources_failed": 11,
-  "items": 41723,
-  "gdelt_events": 41469,
+  "items": 37074,
+  "gdelt_events": 36830,
   "mode": "live",
   "data_through": "2026-12-18",
-  "clusters": 247,
-  "origins": 252,
+  "clusters": 240,
+  "origins": 243,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1228,10 +1225,18 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+    "title": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
+    "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster",
+    "country": "VE",
+    "source": "france24",
+    "when": "2026-12-19"
+   },
+   {
+    "kind": "judicial",
+    "title": "前三季度检察机关起诉医保骗保犯罪3200余人",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751546.shtml",
     "country": "",
-    "source": "aljazeera",
+    "source": "chinanews_cn",
     "when": "2026-12-19"
    },
    {
@@ -1256,14 +1261,6 @@
     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
     "country": "",
     "source": "bbc",
-    "when": "2026-12-18"
-   },
-   {
-    "kind": "judicial",
-    "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
-    "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
-    "country": "",
-    "source": "aljazeera",
     "when": "2026-12-18"
    },
    {
@@ -1622,12 +1619,6 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104327"
     },
     {
-     "t": "Green flood alert in Bolivia",
-     "v": "green",
-     "ts": "2026-12-18 11:34",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
-    },
-    {
      "t": "Green forest fire notification in South Sudan, Sudan",
      "v": "green",
      "ts": "2026-12-18 22:01",
@@ -1678,10 +1669,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.39,
+    "value": 0.41,
     "carry": 0.78,
-    "z": -0.21,
-    "score": 43.6,
+    "z": -0.2,
+    "score": 43.7,
     "available": true
    }
   ],
@@ -1725,13 +1716,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 41469,
+   "items": 36830,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 21,
+   "items": 20,
    "error": "",
    "undated": 0
   },
@@ -1745,14 +1736,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 39,
+   "items": 37,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 12,
+   "items": 11,
    "error": "",
    "undated": 0
   },
@@ -1780,7 +1771,7 @@
   {
    "source": "un_news_zh",
    "ok": true,
-   "items": 12,
+   "items": 7,
    "error": "",
    "undated": 0
   },
@@ -1801,7 +1792,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 11,
+   "items": 10,
    "error": "",
    "undated": 0
   },
@@ -1880,7 +1871,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 10,
+   "items": 9,
    "error": ""
   },
   {
@@ -1898,7 +1889,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6502,
+   "items": 7967,
    "error": ""
   },
   {
