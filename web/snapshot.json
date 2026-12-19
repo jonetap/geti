@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-19T17:01:11+00:00",
+ "generated_at": "2026-12-19T21:14:51+00:00",
  "date": "2026-12-18",
  "geti": 41.2,
  "delta_z": -0.63,
@@ -245,20 +245,124 @@
  ],
  "events": [
   {
-   "id": "213dbf5ef2e3",
-   "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-   "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
+   "id": "f6fb1e75f9fd",
+   "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+   "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-19T20:47:00+00:00",
+   "note": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spendi",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "e9cd2e788ca7",
+   "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+   "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-19T20:19:05+00:00",
+   "note": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "f115a2f3befa",
+   "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+   "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-19T18:57:38+00:00",
+   "note": "Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into the Israeli strike that killed four Nepalese peacekeepers in Syri",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "926cdfb717f4",
+   "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.74,
-   "origins": 2,
+   "confidence": 0.56,
+   "origins": 1,
    "sources": [
-    "france24",
-    "bbc"
+    "guardian"
    ],
-   "published": "2026-12-19T13:52:17+00:00",
-   "note": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tappe",
+   "published": "2026-12-19T18:33:53+00:00",
+   "note": "‘I have prayed for this case,’ Judge Javier Bailey II said, as he vacated conviction of Andrew Hayes for 2007 killing A Memphis judge has gone viral for delivering an emotional spe",
    "region": "OTHER"
+  },
+  {
+   "id": "a46a811698d5",
+   "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+   "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-19T18:33:48+00:00",
+   "note": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a b",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "41dc16fd91b6",
+   "title": "Gas station explosion injures several and destroys cars in Nigeria",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-19T17:22:24+00:00",
+   "note": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
+   "region": "AFRICA"
+  },
+  {
+   "id": "41e22372fd9c",
+   "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-19T17:20:20+00:00",
+   "note": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "f79df5eb4521",
+   "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-19T17:19:35+00:00",
+   "note": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "0361a4ca3ae9",
@@ -306,12 +410,27 @@
    "region": "MIDDLE_EAST"
   },
   {
+   "id": "213dbf5ef2e3",
+   "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+   "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-19T13:52:17+00:00",
+   "note": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tappe",
+   "region": "OTHER"
+  },
+  {
    "id": "5614a006f4e8",
    "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "aljazeera"
@@ -326,7 +445,7 @@
    "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "aljazeera"
@@ -336,27 +455,12 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "d98d5e2d0be9",
-   "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-   "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-19T12:27:30+00:00",
-   "note": "Nepal's FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.",
-   "region": "MIDDLE_EAST"
-  },
-  {
    "id": "f41c42b81e04",
    "title": "Italy death toll in migrant shipwreck rises to 17, all women and children",
    "url": "https://www.scmp.com/news/world/europe/article/3378721/italy-death-toll-migrant-shipwreck-rises-17-all-women-and-children",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -408,21 +512,6 @@
    ],
    "published": "2026-12-19T10:03:36+00:00",
    "note": "Military robots drive beneath a canopy of drone netting on the road heading in. In the city centre, the windows of the mostly abandoned buildings have been blown out, and the stree",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "3e4e09653664",
-   "title": "'You have to keep dancing': In Ukraine, raving in the face of war",
-   "url": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-19T08:33:13+00:00",
-   "note": "In many cities across Ukraine – including Kyiv and Kharkiv – techno parties are still attracting full houses despite Russian bombings, constant air raid alerts and a curfew that ha",
    "region": "RUSSIA_CIS"
   },
   {
@@ -486,36 +575,6 @@
    "region": "OTHER"
   },
   {
-   "id": "da5d4131ce8b",
-   "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-   "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-18T21:18:24+00:00",
-   "note": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-   "region": "OTHER"
-  },
-  {
-   "id": "4e2c0c8b83a8",
-   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-   "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-18T19:55:02+00:00",
-   "note": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-   "region": "OTHER"
-  },
-  {
    "id": "ab5eedca40a8",
    "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
    "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
@@ -531,69 +590,9 @@
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "5d27d566a09e",
-   "title": "Israel-Syria security deal in high demand, but details still unclear",
-   "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-17T19:32:00+00:00",
-   "note": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even th",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "37638a4ef257",
-   "title": "In Cuba, solar power drive accelerates in face of US oil blockade",
-   "url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-19T14:20:32+00:00",
-   "note": "The sun has become a lifeline in Cuba, where the transition to solar energy has been jumpstarted as the crisis-wracked Communist-run island tries to cope with the oil blockade impo",
-   "region": "OTHER"
-  },
-  {
-   "id": "395554cc369f",
-   "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
-   "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-19T14:15:42+00:00",
-   "note": "A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces would remain deployed there ",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "b75dcfdb3178",
-   "title": "France deploys police and imposes restrictions ahead of cost of living protests",
-   "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
-   "component": "internal",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-19T14:08:11+00:00",
-   "note": "Joseph Downing, Senior Lecturer in Politics and International Relations, is our guest.",
-   "region": "EUROPE"
-  },
-  {
-   "id": "61bce49484ae",
-   "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+   "id": "89a3025ef849",
+   "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
    "component": "military",
    "severity": 4,
    "confidence": 0.56,
@@ -601,82 +600,82 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-19T14:07:34+00:00",
-   "note": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-   "region": "RUSSIA_CIS"
+   "published": "2026-12-19T20:02:06+00:00",
+   "note": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+   "region": "MIDDLE_EAST"
   }
  ],
  "breaking": [
   {
-   "id": "0361a4ca3ae9",
-   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+   "id": "f6fb1e75f9fd",
+   "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+   "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "bbc"
+    "dw"
    ],
-   "published": "2026-12-19T15:59:59+00:00",
-   "note": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+   "published": "2026-12-19T20:47:00+00:00",
+   "note": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spendi",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "111cbbca0e00",
-   "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-   "component": "narrative",
+   "id": "e9cd2e788ca7",
+   "title": "US believes Russia was behind Serbia explosives factory blast, report says",
+   "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "scmp"
    ],
-   "published": "2026-12-19T15:55:16+00:00",
-   "note": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Isra",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-19T20:19:05+00:00",
+   "note": "US intelligence believes that Russia’s military spy agency, known as the GRU, was responsible for last weekend’s blast at an explosives factory in Serbia that killed 16 people, The",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "fff85996c853",
-   "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-   "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+   "id": "89a3025ef849",
+   "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
    "component": "military",
-   "severity": 5,
+   "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-19T15:45:05+00:00",
-   "note": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+   "published": "2026-12-19T20:02:06+00:00",
+   "note": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "37638a4ef257",
-   "title": "In Cuba, solar power drive accelerates in face of US oil blockade",
-   "url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade",
-   "component": "narrative",
-   "severity": 4,
+   "id": "f115a2f3befa",
+   "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+   "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+   "component": "military",
+   "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "france24"
    ],
-   "published": "2026-12-19T14:20:32+00:00",
-   "note": "The sun has become a lifeline in Cuba, where the transition to solar energy has been jumpstarted as the crisis-wracked Communist-run island tries to cope with the oil blockade impo",
-   "region": "OTHER"
+   "published": "2026-12-19T18:57:38+00:00",
+   "note": "Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into the Israeli strike that killed four Nepalese peacekeepers in Syri",
+   "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
   "sources_ok": 10,
   "sources_failed": 12,
-  "items": 34423,
-  "gdelt_events": 34182,
+  "items": 33470,
+  "gdelt_events": 33234,
   "mode": "live",
   "data_through": "2026-12-18",
-  "clusters": 240,
-  "origins": 241,
+  "clusters": 234,
+  "origins": 235,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1224,6 +1223,22 @@
   "notable": [
    {
     "kind": "judicial",
+    "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+    "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
+    "country": "",
+    "source": "guardian",
+    "when": "2026-12-19"
+   },
+   {
+    "kind": "judicial",
+    "title": "Ukrainian journalists risk conscription as tensions with government mount",
+    "url": "https://www.france24.com/en/tv-shows/spotlight/20261219-ukrainian-journalists-risk-conscription-as-tensions-with-government-mount",
+    "country": "FR",
+    "source": "france24",
+    "when": "2026-12-19"
+   },
+   {
+    "kind": "judicial",
     "title": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
     "url": "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
     "country": "",
@@ -1264,14 +1279,6 @@
    },
    {
     "kind": "judicial",
-    "title": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
-    "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster",
-    "country": "VE",
-    "source": "france24",
-    "when": "2026-12-19"
-   },
-   {
-    "kind": "judicial",
     "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
     "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
     "country": "",
@@ -1287,12 +1294,12 @@
     "when": "2026-12-18"
    }
   ],
-  "notable_total": 8,
+  "notable_total": 9,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 8
+   "notable": 9
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -1463,8 +1470,8 @@
   "mode": "empty"
  },
  "hazard": {
-  "index": 40.0,
-  "z": -0.33,
+  "index": 45.8,
+  "z": -0.14,
   "components": [
    {
     "key": "quake_energy",
@@ -1490,10 +1497,10 @@
     "key": "storm_events",
     "label": "灾害事件",
     "weight": 0.2,
-    "value": 0.0,
-    "carry": 1.37,
-    "z": -0.87,
-    "score": 25.2,
+    "value": 5.0,
+    "carry": 1.87,
+    "z": 0.08,
+    "score": 52.4,
     "available": true
    },
    {
@@ -1589,7 +1596,38 @@
      "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a"
     }
    ],
-   "eonet": [],
+   "eonet": [
+    {
+     "t": "Iceberg B22A",
+     "v": "sea and lake ice",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_2736"
+    },
+    {
+     "t": "Iceberg A76C",
+     "v": "sea and lake ice",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_5359"
+    },
+    {
+     "t": "Iceberg D32",
+     "v": "sea and lake ice",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6288"
+    },
+    {
+     "t": "Iceberg A81",
+     "v": "sea and lake ice",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6320"
+    },
+    {
+     "t": "Iceberg D35",
+     "v": "sea and lake ice",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_6474"
+    }
+   ],
    "gdacs": [
     {
      "t": "Green earthquake (Magnitude 5.6M, Depth:112.588km) in Mariana Islands 18/12/2026",
@@ -1684,10 +1722,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.83,
+    "value": 0.85,
     "carry": 0.82,
-    "z": -0.12,
-    "score": 46.3,
+    "z": -0.11,
+    "score": 46.4,
     "available": true
    }
   ],
@@ -1705,11 +1743,11 @@
   }
  },
  "doom": {
-  "index": 42.8,
-  "z": -0.18,
+  "index": 44.6,
+  "z": -0.13,
   "parts": {
    "military": -0.21,
-   "hazard": -0.24,
+   "hazard": -0.1,
    "epidemic": -0.15
   },
   "resonance": 0,
@@ -1731,13 +1769,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 34182,
+   "items": 33234,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 24,
+   "items": 20,
    "error": "",
    "undated": 0
   },
@@ -1758,7 +1796,7 @@
   {
    "source": "dw",
    "ok": true,
-   "items": 12,
+   "items": 11,
    "error": "",
    "undated": 0
   },
@@ -1880,7 +1918,7 @@
   {
    "source": "nasa:eonet",
    "ok": true,
-   "items": 0,
+   "items": 5,
    "error": ""
   },
   {
@@ -1904,7 +1942,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 12471,
+   "items": 11087,
    "error": ""
   },
   {
