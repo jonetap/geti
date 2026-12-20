@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-20T17:19:06+00:00",
+ "generated_at": "2026-12-20T21:34:28+00:00",
  "date": "2026-12-19",
  "geti": 38.0,
  "delta_z": -0.45,
@@ -245,19 +245,79 @@
  ],
  "events": [
   {
-   "id": "84ca1fb27de5",
-   "title": "伊朗德黑兰省发生两辆汽车爆炸事件",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml",
-   "component": "narrative",
+   "id": "4985eec29459",
+   "title": "2026 has exposed America as a giant with feet of clay",
+   "url": "https://www.scmp.com/opinion/world-opinion/article/3378517/2026-has-exposed-america-giant-feet-clay",
+   "component": "military",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "scmp"
    ],
-   "published": "2026-12-20T11:54:32+00:00",
-   "note": "中新网12月20日电 据伊朗媒体当地时间20日报道，伊朗德黑兰省马拉德地区发生两辆汽车爆炸事件，爆炸造成人员伤亡。",
+   "published": "2026-12-20T21:30:05+00:00",
+   "note": "The US-Israeli war against Iran, launched in February, has turned into a disaster. That much is obvious. Now, the Trump administration is said to be touting a plan to topple the re",
    "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "3b5bb30e62d2",
+   "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with drones and missiles",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-20T20:36:16+00:00",
+   "note": "Russian attacks killed several people in Ukraine’s southeast, officials said on Sunday, as Kyiv struck Russia’s landmark Kerch Bridge to occupied Crimea for the second time in thre",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "3aec03a3699e",
+   "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+   "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-20T19:05:00+00:00",
+   "note": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "839c15a35ef1",
+   "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+   "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-20T17:53:47+00:00",
+   "note": "Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, the United Nations said on Sunday. Nyala, the c",
+   "region": "AFRICA"
+  },
+  {
+   "id": "b04979299c04",
+   "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-20T17:23:26+00:00",
+   "note": "Charges include providing false information but none have been charged directly with causing death of Carey Vinson Florida authorities have arrested four young men after the fatal ",
+   "region": "OTHER"
   },
   {
    "id": "b9f722f39620",
@@ -275,12 +335,27 @@
    "region": "MIDDLE_EAST"
   },
   {
+   "id": "84ca1fb27de5",
+   "title": "伊朗德黑兰省发生两辆汽车爆炸事件",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-20T11:54:32+00:00",
+   "note": "中新网12月20日电 据伊朗媒体当地时间20日报道，伊朗德黑兰省马拉德地区发生两辆汽车爆炸事件，爆炸造成人员伤亡。",
+   "region": "MIDDLE_EAST"
+  },
+  {
    "id": "d6e9cf98dd15",
    "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
    "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "aljazeera"
@@ -290,27 +365,12 @@
    "region": "OTHER"
   },
   {
-   "id": "42ed409138bc",
-   "title": "Vance calls out hecklers as he's booed at conservative conference",
-   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-20T15:29:13+00:00",
-   "note": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-   "region": "OTHER"
-  },
-  {
    "id": "447579481677",
    "title": "Bangladesh tensions mount as Hasina’s Awami League rally for ousted PM",
    "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -325,7 +385,7 @@
    "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "aljazeera"
@@ -336,17 +396,17 @@
   },
   {
    "id": "f8e965c621d3",
-   "title": "2 killed after Hezbollah stages largest anti-government rally yet in Lebanon",
+   "title": "One killed after Hezbollah stages largest anti-government rally yet in Lebanon",
    "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
    "component": "internal",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
    ],
    "published": "2026-12-20T12:44:28+00:00",
-   "note": "Two people were killed and several others wounded in unidentified gunfire in the Lebanese capital on Sunday, soon after a major anti-government rally organised by armed group Hezbo",
+   "note": "One person was killed and several others wounded in unidentified gunfire in the Lebanese capital on Sunday, soon after a major anti-government rally organised by armed group Hezbol",
    "region": "MIDDLE_EAST"
   },
   {
@@ -400,7 +460,7 @@
    "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf",
    "component": "military",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "dw"
@@ -415,7 +475,7 @@
    "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
    "component": "military",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "guardian"
@@ -470,6 +530,36 @@
    "region": "OTHER"
   },
   {
+   "id": "d71ece1f553b",
+   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-20T20:19:08+00:00",
+   "note": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "dfe91e26f83f",
+   "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+   "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-20T19:04:00+00:00",
+   "note": "Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.",
+   "region": "RUSSIA_CIS"
+  },
+  {
    "id": "a30565a8ee9a",
    "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
    "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
@@ -498,21 +588,6 @@
    "published": "2026-12-20T15:50:30+00:00",
    "note": "Services across the bridge have been suspended as officials inspect the structure for damage.",
    "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "5b3cd310afae",
-   "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-20T11:22:57+00:00",
-   "note": "Hezbollah Secretary-General Naim Qassem strikes defiant tone in address as 75,000 supporters flood central Beirut.",
-   "region": "MIDDLE_EAST"
   },
   {
    "id": "91ae52b55f25",
@@ -528,154 +603,79 @@
    "published": "2026-12-20T11:16:03+00:00",
    "note": "中新网12月20日电 据美国有线电视新闻网(CNN)当地时间19日报道，多份情报显示，伊朗可能正在制定计划，考虑使用化学武器、生物武器甚至“脏弹”袭击华盛顿特区的高级官员。",
    "region": "NORTH_AMERICA"
-  },
-  {
-   "id": "8d4533bffa58",
-   "title": "也门胡塞武装称将袭击沙特所有红海港口",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751866.shtml",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-20T04:05:42+00:00",
-   "note": "中新社北京12月20日电 也门胡塞武装军事发言人叶海亚·萨雷亚当地时间19日发表声明称，包括吉达港在内的沙特阿拉伯所有红海沿岸港口将成为胡塞武装部队的打击目标。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "0d4113dc7d4f",
-   "title": "73,000 people rallied across France amid heavy police presence",
-   "url": "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence",
-   "component": "internal",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-20T11:11:09+00:00",
-   "note": "French authorities deployed 70,000 police officers, banned demonstrations and dispersed small crowds that gathered in city centers on Saturday after labor unions, students and othe",
-   "region": "EUROPE"
-  },
-  {
-   "id": "4448eed5bd4d",
-   "title": "Hiker, 68, rescued in Hong Kong after 10-hour search amid plunge in temperatures",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3378747/hiker-68-rescued-hong-kong-after-10-hour-search-amid-plunge-temperatures",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-20T08:03:46+00:00",
-   "note": "A 68-year-old hiker was rescued from Kowloon Peak in the early hours of Sunday after a nearly 10-hour search operation, as temperatures in Hong Kong plunged to their lowest level t",
-   "region": "OTHER"
-  },
-  {
-   "id": "1173e94751bd",
-   "title": "China’s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile",
-   "url": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-19T14:00:10+00:00",
-   "note": "China appears to have begun arming its carrier-based fighters with a new supersonic anti-ship missile, marking another step in the expansion of its naval aviation strike capabiliti",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "de89d839d38b",
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "component": "internal",
-   "severity": 3,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-20T15:59:49+00:00",
-   "note": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-   "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "a30565a8ee9a",
-   "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
-   "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-   "component": "internal",
-   "severity": 4,
+   "id": "4985eec29459",
+   "title": "2026 has exposed America as a giant with feet of clay",
+   "url": "https://www.scmp.com/opinion/world-opinion/article/3378517/2026-has-exposed-america-giant-feet-clay",
+   "component": "military",
+   "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "scmp"
    ],
-   "published": "2026-12-20T15:52:00+00:00",
-   "note": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wound",
+   "published": "2026-12-20T21:30:05+00:00",
+   "note": "The US-Israeli war against Iran, launched in February, has turned into a disaster. That much is obvious. Now, the Trump administration is said to be touting a plan to topple the re",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "a95bf0e81483",
-   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "id": "3b5bb30e62d2",
+   "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with drones and missiles",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
    "component": "military",
-   "severity": 4,
+   "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "bbc"
+    "scmp"
    ],
-   "published": "2026-12-20T15:50:30+00:00",
-   "note": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+   "published": "2026-12-20T20:36:16+00:00",
+   "note": "Russian attacks killed several people in Ukraine’s southeast, officials said on Sunday, as Kyiv struck Russia’s landmark Kerch Bridge to occupied Crimea for the second time in thre",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "b9f722f39620",
-   "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
-   "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-20T15:37:00+00:00",
-   "note": "Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "d6e9cf98dd15",
-   "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
+   "id": "d71ece1f553b",
+   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+   "component": "diplomacy",
+   "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-20T15:29:28+00:00",
-   "note": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
-   "region": "OTHER"
+   "published": "2026-12-20T20:19:08+00:00",
+   "note": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "3aec03a3699e",
+   "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+   "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-20T19:05:00+00:00",
+   "note": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his",
+   "region": "RUSSIA_CIS"
   }
  ],
  "coverage": {
   "sources_ok": 10,
   "sources_failed": 12,
-  "items": 22528,
-  "gdelt_events": 22299,
+  "items": 23120,
+  "gdelt_events": 22895,
   "mode": "live",
   "data_through": "2026-12-19",
-  "clusters": 226,
-  "origins": 228,
+  "clusters": 222,
+  "origins": 224,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1283,14 +1283,6 @@
    },
    {
     "kind": "judicial",
-    "title": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
-    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
-    "country": "VE",
-    "source": "scmp",
-    "when": "2026-12-19"
-   },
-   {
-    "kind": "judicial",
     "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
     "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
     "country": "",
@@ -1298,12 +1290,12 @@
     "when": "2026-12-19"
    }
   ],
-  "notable_total": 8,
+  "notable_total": 7,
   "counts": {
    "extractive": 1,
    "control": 0,
    "redistributive": 0,
-   "notable": 8
+   "notable": 7
   },
   "pressure": {
    "JP": 0.3
@@ -1602,57 +1594,6 @@
      "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bu"
     }
    ],
-   "eonet": [],
-   "gdacs": [
-    {
-     "t": "Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 5",
-     "v": "orange",
-     "ts": "2026-12-19 21:57",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419"
-    },
-    {
-     "t": "Green earthquake (Magnitude 5.7M, Depth:10km) in Indonesia 19/12/2026 06:03 UTC,",
-     "v": "green",
-     "ts": "2026-12-19 06:19",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583318"
-    },
-    {
-     "t": "Green earthquake (Magnitude 5.5M, Depth:35km) in Guatemala 19/12/2026 04:56 UTC,",
-     "v": "green",
-     "ts": "2026-12-19 05:16",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583313"
-    },
-    {
-     "t": "Green forest fire notification in Benin",
-     "v": "green",
-     "ts": "2026-12-19 04:03",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034627"
-    },
-    {
-     "t": "Green forest fire notification in Benin, Nigeria",
-     "v": "green",
-     "ts": "2026-12-19 17:54",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034536"
-    },
-    {
-     "t": "Green forest fire notification in Benin, Nigeria",
-     "v": "green",
-     "ts": "2026-12-19 17:54",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034662"
-    },
-    {
-     "t": "Green forest fire notification in Côte d'Ivoire, Burkina Faso",
-     "v": "green",
-     "ts": "2026-12-19 17:16",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034569"
-    },
-    {
-     "t": "Green forest fire notification in Benin, Nigeria",
-     "v": "green",
-     "ts": "2026-12-19 17:54",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034639"
-    }
-   ],
    "kp": [
     {
      "t": "Kp 2.67 峰值（当日 8 个时段）",
@@ -1691,10 +1632,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.87,
+    "value": 0.89,
     "carry": 0.79,
     "z": -0.18,
-    "score": 44.3,
+    "score": 44.4,
     "available": true
    }
   ],
@@ -1729,22 +1670,21 @@
  },
  "manual": {
   "items": [],
-  "unseen": 0,
-  "note": "人工提交 0 条，其中 0 条抓取器没有收录——这类条目也可能是我们的盲区。本层不计分。",
-  "mode": "shadow"
+  "note": "读取人工线索失败：HTTPError: HTTP Error 403: rate limit exceeded（不影响指数）",
+  "mode": "failed"
  },
  "adapters": [
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 141,
-   "items": 22299,
+   "files": 144,
+   "items": 22895,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 19,
+   "items": 20,
    "error": "",
    "undated": 0
   },
@@ -1758,7 +1698,7 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 35,
+   "items": 30,
    "error": "",
    "undated": 0
   },
@@ -1886,15 +1826,15 @@
   },
   {
    "source": "nasa:eonet",
-   "ok": true,
+   "ok": false,
    "items": 0,
-   "error": ""
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "source": "gdacs:rss",
-   "ok": true,
-   "items": 8,
-   "error": ""
+   "ok": false,
+   "items": 0,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "source": "noaa:swpc",
@@ -1911,13 +1851,14 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 12391,
+   "items": 11306,
    "error": ""
   },
   {
    "source": "manual:intel",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   }
  ]
 }
