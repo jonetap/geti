@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-21T05:35:52+00:00",
+ "generated_at": "2026-12-21T15:11:56+00:00",
  "date": "2026-12-20",
  "geti": 36.1,
  "delta_z": -0.44,
@@ -245,12 +245,237 @@
  ],
  "events": [
   {
+   "id": "c8323d659cfc",
+   "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+   "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-21T14:34:22+00:00",
+   "note": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "ebf7492ef867",
+   "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+   "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+   "component": "diplomacy",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-21T14:31:15+00:00",
+   "note": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "4c88d2dcb40e",
+   "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+   "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-21T13:40:58+00:00",
+   "note": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "3897d63518ee",
+   "title": "Iranian teen becomes symbol of defiance after pitch invasion",
+   "url": "https://www.france24.com/en/iranian-teen-becomes-symbol-of-defiance-after-pitch-invasion",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-21T13:31:00+00:00",
+   "note": "A 13-year-old Iranian girl has been hailed as a symbol of women's rights after running onto a football pitch to hug her favourite player. Arefeh Azimi stormed onto the pitch withou",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "8c303fc35130",
+   "title": "European investigators to help Serbia establish cause of deadly explosion",
+   "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-21T13:08:30+00:00",
+   "note": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+   "region": "EUROPE"
+  },
+  {
+   "id": "d44b7c28a422",
+   "title": "Deadly flooding in Ecuador",
+   "url": "https://www.france24.com/en/deadly-flooding-in-ecuador",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-21T13:06:11+00:00",
+   "note": "The death toll from flooding in Ecuador linked to the El Niño weather phenomenon has more than doubled, reaching 19. One person remains missing in the western coastal town of San V",
+   "region": "OTHER"
+  },
+  {
+   "id": "5c07f52c926c",
+   "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+   "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-21T12:49:50+00:00",
+   "note": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16 EU investigators are due to arrive in Serbia to assist the inve",
+   "region": "EUROPE"
+  },
+  {
+   "id": "442f3b310fae",
+   "title": "Christmas Day truce set for Ukraine war but will both sides play ball?",
+   "url": "https://www.scmp.com/opinion/world-opinion/article/3378674/christmas-day-truce-set-ukraine-war-will-both-sides-play-ball",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-21T12:30:08+00:00",
+   "note": "The story of the Christmas Day truce in 1914 is one of the most enduring of the first world war, a brief but powerful display of humanity amid the horror of combat and carnage. Mor",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "b65ebd175ecf",
+   "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+   "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-21T11:59:08+00:00",
+   "note": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "4b970b400c11",
+   "title": "Japan jails man for 18 months over hamster killing",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3378878/japan-jails-man-18-months-over-hamster-killing",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-21T11:39:23+00:00",
+   "note": "A Japanese court on Monday sentenced a high school employee to 18 months in prison for having his acquaintances kill a total of 55 hamsters by stomping on them, in violation of the",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "86fd9a7b8560",
+   "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+   "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-21T10:43:28+00:00",
+   "note": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
+   "region": "OTHER"
+  },
+  {
+   "id": "af504100c2c2",
+   "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
+   "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-21T10:11:01+00:00",
+   "note": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
+   "region": "OTHER"
+  },
+  {
+   "id": "01918d8781c3",
+   "title": "Lebanon's ex-president Aoun among officials targeted in 2020 Beirut port blast indictment",
+   "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-21T09:50:55+00:00",
+   "note": "Four senior officials, including former army chief General Jean Kahwaji, were arrested on Monday by Lebanese authorities over the deadly 2020 Beirut port explosion that killed more",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "afcdd7ce8845",
+   "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-21T09:47:43+00:00",
+   "note": "Iranian media have called it an assassination but authorities have yet to confirm the identity of the victims.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "9ff86eb73d53",
+   "title": "Emmanuel Macron to visit soldiers in Lebanon",
+   "url": "https://www.france24.com/en/emmanuel-macron-to-visit-soldiers-in-lebanon",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-21T09:21:16+00:00",
+   "note": "French President Emmanuel Macron is due to arrive in Lebanon to visit French peacekeepers, around 700 of whom are serving with the UN peacekeeping force. His visit comes after a we",
+   "region": "MIDDLE_EAST"
+  },
+  {
    "id": "89750023342f",
    "title": "黎真主党支持者集会抗议政府 其间发生枪击致1死多人伤",
    "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752228.shtml",
    "component": "internal",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -260,34 +485,49 @@
    "region": "EAST_ASIA"
   },
   {
-   "id": "ccf951e971c8",
-   "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
-   "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+   "id": "fc2582bc3618",
+   "title": "Jordan executes nine convicted of terrorism offences",
+   "url": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-21T05:00:26+00:00",
-   "note": "Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn Scientists who have worked in Britain for years have had",
-   "region": "OTHER"
-  },
-  {
-   "id": "1e4f73968b24",
-   "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
-   "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24"
    ],
-   "published": "2026-12-21T03:25:56+00:00",
-   "note": "Ecuador’s death toll from severe flooding linked to the El Niño weather pattern has risen to 19, with rescuers continuing to search for a missing person after torrential rains deva",
+   "published": "2026-12-21T07:41:45+00:00",
+   "note": "Jordan on Sunday hanged nine people charged with terrorism offences, including three found responsible for an attack in October on a Greek Orthodox church that killed 10 people and",
    "region": "OTHER"
+  },
+  {
+   "id": "e86f6e1b300b",
+   "title": "'Here, you live in the moment': Oleh, wounded soldier, on raving in Kyiv",
+   "url": "https://www.france24.com/en/europe/20261221-here-you-live-in-the-moment-oleh-wounded-soldier-on-raving-in-kyiv",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-21T06:11:38+00:00",
+   "note": "Oleh, 28, serves as an officer in a combat brigade in Pavlograd, less than 90 kilometers from the front line with Russia. Seriously wounded in the leg by drone shrapnel and a morta",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "d84163e795b4",
+   "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+   "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-21T06:00:26+00:00",
+   "note": "Despite a Russian airstrike damaging the National Opera of Ukraine, rehearsals are under way for a new ballet, Shchedryk: One Song, Millions of Lives Somehow, despite nearly five y",
+   "region": "RUSSIA_CIS"
   },
   {
    "id": "aec13305d7bb",
@@ -295,73 +535,13 @@
    "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
    "component": "internal",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
    ],
    "published": "2026-12-21T02:00:16+00:00",
    "note": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limit",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "764a9eefd982",
-   "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-21T00:51:23+00:00",
-   "note": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "84ca1fb27de5",
-   "title": "伊朗德黑兰省发生两辆汽车爆炸事件",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-20T11:54:32+00:00",
-   "note": "中新网12月20日电 据伊朗媒体当地时间20日报道，伊朗德黑兰省马拉德地区发生两辆汽车爆炸事件，爆炸造成人员伤亡。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "27a1f2c3207c",
-   "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-   "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-20T22:28:58+00:00",
-   "note": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "4985eec29459",
-   "title": "2026 has exposed America as a giant with feet of clay",
-   "url": "https://www.scmp.com/opinion/world-opinion/article/3378517/2026-has-exposed-america-giant-feet-clay",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-20T21:30:05+00:00",
-   "note": "The US-Israeli war against Iran, launched in February, has turned into a disaster. That much is obvious. Now, the Trump administration is said to be touting a plan to topple the re",
    "region": "MIDDLE_EAST"
   },
   {
@@ -380,111 +560,6 @@
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "839c15a35ef1",
-   "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-   "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-20T17:53:47+00:00",
-   "note": "Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, the United Nations said on Sunday. Nyala, the c",
-   "region": "AFRICA"
-  },
-  {
-   "id": "b04979299c04",
-   "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-20T17:23:26+00:00",
-   "note": "Charges include providing false information but none have been charged directly with causing death of Carey Vinson Florida authorities have arrested four young men after the fatal ",
-   "region": "OTHER"
-  },
-  {
-   "id": "b9f722f39620",
-   "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
-   "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-20T15:37:00+00:00",
-   "note": "Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "447579481677",
-   "title": "Bangladesh tensions mount as Hasina’s Awami League rally for ousted PM",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-20T15:07:48+00:00",
-   "note": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her pos",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "f8e965c621d3",
-   "title": "Deadly shooting after Hezbollah stages largest anti-government rally in Beirut",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-20T12:44:28+00:00",
-   "note": "One person was killed and several others wounded by an unidentified shooter in the Lebanese capital on Sunday, shortly after a major anti-government rally organised by armed group ",
-   "region": "OTHER"
-  },
-  {
-   "id": "7982c128e1f8",
-   "title": "Families wait for worst as India mine rescue enters final push",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3378759/families-wait-worst-india-mine-rescue-enters-final-push",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-20T10:46:05+00:00",
-   "note": "Indian authorities urged families of miners missing after an explosion at an eastern Indian coal mine to prepare for the worst on Sunday, as army divers joined the final push to re",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "25934c17cedc",
-   "title": "Bangladesh deploys thousands of security personnel after protest deaths",
-   "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-20T10:28:20+00:00",
-   "note": "Bangladesh deployed thousands of security personnel Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possib",
-   "region": "SOUTH_ASIA"
-  },
-  {
    "id": "f6fb1e75f9fd",
    "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
    "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf",
@@ -500,84 +575,24 @@
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "a46a811698d5",
-   "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-   "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-19T18:33:48+00:00",
-   "note": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a b",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "111cbbca0e00",
-   "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-   "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-19T15:55:16+00:00",
-   "note": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Isra",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "85eeba5d6eed",
-   "title": "哥伦比亚中西部发生武装袭击已致8人死亡 包括2名未成年人",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752231.shtml",
-   "component": "narrative",
+   "id": "1ab63c10000e",
+   "title": "韩国国防部：韩美双方从未讨论驻韩美军撤离或裁员",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752488.shtml",
+   "component": "diplomacy",
    "severity": 4,
    "confidence": 0.64,
    "origins": 1,
    "sources": [
     "chinanews"
    ],
-   "published": "2026-12-21T02:36:01+00:00",
-   "note": "中新网北京12月21日电 波哥大消息：哥伦比亚中西部里萨拉尔达省金恰市当地时间20日发生一起武装袭击事件，已造成8人死亡，其中包括2名未成年人。",
+   "published": "2026-12-21T10:48:50+00:00",
+   "note": "中新网首尔12月21日电 (记者 金旭)韩国国防部当地时间21日表示，在近期韩国和美国防务部门举行的定期和非定期磋商中，均未讨论驻韩美军撤离或裁员等事宜。",
    "region": "EAST_ASIA"
   },
   {
-   "id": "93bbf606095d",
-   "title": "一艘油轮在伊拉克领海遭不明来源无人机袭击",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752194.shtml",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-21T02:18:18+00:00",
-   "note": "中新社北京12月21日电 综合消息：伊拉克武装部队总司令办公室当地时间20日发表声明说，一艘油轮在伊拉克领海遭来源不明的无人机袭击。",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "0bb5e3c03bd0",
-   "title": "Stanford student charged with rape is back in class - many on campus want to know why",
-   "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-21T02:48:47+00:00",
-   "note": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-   "region": "OTHER"
-  },
-  {
-   "id": "53604c290adf",
-   "title": "Time to act: can Singapore get Asean trading with itself?",
-   "url": "https://www.scmp.com/week-asia/politics/article/3378630/time-act-can-singapore-get-asean-trading-itself",
+   "id": "2aae410a9601",
+   "title": "Japan eyes deterrence and nuclear submarines, but its defence overhaul faces limits",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378852/japan-eyes-deterrence-and-nuclear-submarines-its-defence-overhaul-faces-limits",
    "component": "military",
    "severity": 4,
    "confidence": 0.56,
@@ -585,97 +600,82 @@
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-21T00:00:14+00:00",
-   "note": "Southeast Asia’s economies closed the year by signing a digital pact and concluding talks on a Canadian trade deal, proving the bloc can still strike agreements even as global comm",
-   "region": "OTHER"
-  },
+   "published": "2026-12-21T14:00:08+00:00",
+   "note": "Japan’s cabinet approved sweeping revisions to its three core security documents on Friday, greenlighting a surge in defence spending, long-range strike capabilities and a target y",
+   "region": "EAST_ASIA"
+  }
+ ],
+ "breaking": [
   {
-   "id": "76baf1b99f93",
-   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-   "component": "military",
-   "severity": 4,
+   "id": "c8323d659cfc",
+   "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+   "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-21T00:00:00+00:00",
-   "note": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
-   "region": "MIDDLE_EAST"
-  }
- ],
- "breaking": [
+   "published": "2026-12-21T14:34:22+00:00",
+   "note": "US intelligence has suggested Moscow was behind the deadly explosions at the factory in Baric.",
+   "region": "RUSSIA_CIS"
+  },
   {
-   "id": "ccf951e971c8",
-   "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
-   "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
-   "component": "narrative",
+   "id": "ebf7492ef867",
+   "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+   "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+   "component": "diplomacy",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-21T05:00:26+00:00",
-   "note": "Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn Scientists who have worked in Britain for years have had",
-   "region": "OTHER"
+   "published": "2026-12-21T14:31:15+00:00",
+   "note": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "1e4f73968b24",
-   "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
-   "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
-   "component": "narrative",
+   "id": "2aae410a9601",
+   "title": "Japan eyes deterrence and nuclear submarines, but its defence overhaul faces limits",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3378852/japan-eyes-deterrence-and-nuclear-submarines-its-defence-overhaul-faces-limits",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-21T14:00:08+00:00",
+   "note": "Japan’s cabinet approved sweeping revisions to its three core security documents on Friday, greenlighting a surge in defence spending, long-range strike capabilities and a target y",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "4c88d2dcb40e",
+   "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+   "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "france24"
+    "aljazeera"
    ],
-   "published": "2026-12-21T03:25:56+00:00",
-   "note": "Ecuador’s death toll from severe flooding linked to the El Niño weather pattern has risen to 19, with rescuers continuing to search for a missing person after torrential rains deva",
-   "region": "OTHER"
-  },
-  {
-   "id": "0bb5e3c03bd0",
-   "title": "Stanford student charged with rape is back in class - many on campus want to know why",
-   "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-21T02:48:47+00:00",
-   "note": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-   "region": "OTHER"
-  },
-  {
-   "id": "85eeba5d6eed",
-   "title": "哥伦比亚中西部发生武装袭击已致8人死亡 包括2名未成年人",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752231.shtml",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-21T02:36:01+00:00",
-   "note": "中新网北京12月21日电 波哥大消息：哥伦比亚中西部里萨拉尔达省金恰市当地时间20日发生一起武装袭击事件，已造成8人死亡，其中包括2名未成年人。",
-   "region": "EAST_ASIA"
+   "published": "2026-12-21T13:40:58+00:00",
+   "note": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
+   "region": "SOUTH_ASIA"
   }
  ],
  "coverage": {
   "sources_ok": 10,
   "sources_failed": 12,
-  "items": 21874,
-  "gdelt_events": 21647,
+  "items": 25552,
+  "gdelt_events": 25307,
   "mode": "live",
   "data_through": "2026-12-20",
-  "clusters": 219,
-  "origins": 223,
+  "clusters": 228,
+  "origins": 231,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1219,103 +1219,89 @@
   }
  ],
  "policy": {
-  "items": [
-   {
-    "type": "extractive",
-    "country": "JP",
-    "source": "chinanews",
-    "score": 0.3,
-    "signed": 0.3,
-    "title": "日本新版“安保三文件”引争议：民众抗议扩军，忧增税挤压民生",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751867.shtml",
-    "origins": 1,
-    "when": "2026-12-20"
-   }
-  ],
+  "items": [],
   "notable": [
    {
     "kind": "judicial",
-    "title": "山西省人大常委会原副主任岳普煜被提起公诉",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752220.shtml",
+    "title": "Philip Young given life sentence for drugging and raping his wife Joanne – latest updates",
+    "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
     "country": "",
-    "source": "chinanews_cn",
+    "source": "guardian",
     "when": "2026-12-21"
    },
    {
     "kind": "judicial",
-    "title": "中国农业发展银行总行专家委员会原委员杜晓力被“双开”",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752181.shtml",
+    "title": "十四届全国人大财政经济委员会原副主任委员易炼红被“双开”",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752525.shtml",
     "country": "CN",
     "source": "chinanews_cn",
     "when": "2026-12-21"
    },
    {
     "kind": "judicial",
-    "title": "内蒙古银行股份有限公司原党委书记洪少平被“双开”",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752162.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-21"
-   },
-   {
-    "kind": "judicial",
-    "title": "西南证券公司原二级专务彭世斌被“双开”",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752161.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-21"
-   },
-   {
-    "kind": "judicial",
-    "title": "安徽省委巡视组原副厅级巡视专员刘云接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752160.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-21"
-   },
-   {
-    "kind": "judicial",
-    "title": "守护群众“看病钱” 整治医保基金管理领域多发问题",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752154.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-20"
-   },
-   {
-    "kind": "judicial",
-    "title": "集中整治以来全国查处群众身边不正之风和腐败问题257万起",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752140.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-20"
-   },
-   {
-    "kind": "judicial",
-    "title": "Bangladesh tensions mount as Hasina’s Awami League rally for ousted PM",
-    "url": "https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm",
-    "country": "IN",
+    "title": "Japan jails man for 18 months over hamster killing",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3378878/japan-jails-man-18-months-over-hamster-killing",
+    "country": "JP",
     "source": "scmp",
-    "when": "2026-12-20"
+    "when": "2026-12-21"
    },
    {
     "kind": "judicial",
-    "title": "法国总统安全组车辆涉嫌撞死行人，检方展开调查",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751857.shtml",
-    "country": "FR",
+    "title": "合肥市政协党组成员单虎接受纪律审查和监察调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752478.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-21"
+   },
+   {
+    "kind": "judicial",
+    "title": "河北省政协原副主席姜德果一审被判无期徒刑",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752461.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-21"
+   },
+   {
+    "kind": "judicial",
+    "title": "外媒：塞尔维亚前总理武切维奇被捕",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752442.shtml",
+    "country": "",
     "source": "chinanews",
-    "when": "2026-12-20"
+    "when": "2026-12-21"
+   },
+   {
+    "kind": "judicial",
+    "title": "辽宁省沈阳市人力资源和社会保障局原二级巡视员张剑光被查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752440.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-21"
+   },
+   {
+    "kind": "judicial",
+    "title": "Jordan executes nine convicted of terrorism offences",
+    "url": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences",
+    "country": "",
+    "source": "france24",
+    "when": "2026-12-21"
+   },
+   {
+    "kind": "judicial",
+    "title": "美国纽约一医院被曝给46名孕妇开风险药物：未经患者同意，涉事医生遭解雇",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752357.shtml",
+    "country": "US",
+    "source": "chinanews",
+    "when": "2026-12-21"
    }
   ],
   "notable_total": 9,
   "counts": {
-   "extractive": 1,
+   "extractive": 0,
    "control": 0,
    "redistributive": 0,
    "notable": 9
   },
-  "pressure": {
-   "JP": 0.3
-  },
+  "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
@@ -1619,18 +1605,6 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583448"
     },
     {
-     "t": "Green forest fire notification in Ethiopia, South Sudan",
-     "v": "green",
-     "ts": "2026-12-20 21:54",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034609"
-    },
-    {
-     "t": "Green flood alert in Italy",
-     "v": "green",
-     "ts": "2026-12-20 10:06",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328"
-    },
-    {
      "t": "Green forest fire notification in Senegal",
      "v": "green",
      "ts": "2026-12-20 16:20",
@@ -1649,6 +1623,12 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034598"
     },
     {
+     "t": "Green forest fire notification in Chad",
+     "v": "green",
+     "ts": "2026-12-20 16:43",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034677"
+    },
+    {
      "t": "Green forest fire notification in Senegal",
      "v": "green",
      "ts": "2026-12-20 16:20",
@@ -1661,6 +1641,24 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034618"
     },
     {
+     "t": "Green forest fire notification in Chad",
+     "v": "green",
+     "ts": "2026-12-20 16:43",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034539"
+    },
+    {
+     "t": "Green forest fire notification in Chad",
+     "v": "green",
+     "ts": "2026-12-20 16:43",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034637"
+    },
+    {
+     "t": "Green forest fire notification in Chad",
+     "v": "green",
+     "ts": "2026-12-20 16:43",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034659"
+    },
+    {
      "t": "Green forest fire notification in Ethiopia, South Sudan",
      "v": "green",
      "ts": "2026-12-20 21:54",
@@ -1671,18 +1669,6 @@
      "v": "green",
      "ts": "2026-12-20 21:54",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034430"
-    },
-    {
-     "t": "Green forest fire notification in Ethiopia, South Sudan",
-     "v": "green",
-     "ts": "2026-12-20 21:54",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034398"
-    },
-    {
-     "t": "Green forest fire notification in Ethiopia, South Sudan",
-     "v": "green",
-     "ts": "2026-12-20 21:54",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034606"
     }
    ],
    "kp": [
@@ -1697,7 +1683,7 @@
  },
  "epidemic": {
   "index": 42.7,
-  "z": -0.23,
+  "z": -0.24,
   "components": [
    {
     "key": "who_don",
@@ -1723,10 +1709,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.44,
+    "value": 0.41,
     "carry": 0.75,
     "z": -0.26,
-    "score": 42.1,
+    "score": 41.9,
     "available": true
    }
   ],
@@ -1769,14 +1755,14 @@
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 140,
-   "items": 21647,
+   "files": 143,
+   "items": 25307,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 18,
+   "items": 30,
    "error": "",
    "undated": 0
   },
@@ -1790,7 +1776,7 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 32,
+   "items": 35,
    "error": "",
    "undated": 0
   },
@@ -1846,7 +1832,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 10,
+   "items": 13,
    "error": "",
    "undated": 0
   },
@@ -1925,7 +1911,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 12,
+   "items": 14,
    "error": ""
   },
   {
@@ -1943,7 +1929,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 5953,
+   "items": 11263,
    "error": ""
   },
   {
