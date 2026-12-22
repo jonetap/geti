@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-22T06:42:01+00:00",
+ "generated_at": "2026-12-22T16:43:35+00:00",
  "date": "2026-12-21",
  "geti": 34.7,
  "delta_z": -0.45,
@@ -245,12 +245,208 @@
  ],
  "events": [
   {
+   "id": "696eeec7d422",
+   "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+   "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.82,
+   "origins": 2,
+   "sources": [
+    "aljazeera",
+    "bbc"
+   ],
+   "published": "2026-12-22T12:58:29+00:00",
+   "note": "Kremlin firmly denies Russian involvement in the incident outside Serbia’s capital earlier this month.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "51c0d94502f0",
+   "title": "塞尔维亚军工厂爆炸事故遇难人数升至20人",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753048.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-22T11:23:39+00:00",
+   "note": "当地时间12月22日，塞尔维亚看守政府内务部长达契奇表示，该国军工厂爆炸事故已造成20人死亡。",
+   "region": "OTHER"
+  },
+  {
+   "id": "ef45827bb70e",
+   "title": "India’s coal mine disaster: Families clash with government over delays",
+   "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-22T15:55:13+00:00",
+   "note": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "fc8274a2200b",
+   "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
+   "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-22T15:48:05+00:00",
+   "note": "On December 13, a Russian drone attack destroyed three historic vessels at a maritime museum on Khortytsia Island in southeastern Ukraine. As the country’s cultural institutions ra",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "9e5b06c7b86e",
+   "title": "Grieving families receive bodies of miners killed in India blast",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-22T14:58:17+00:00",
+   "note": "Families have been receiving the bodies of coal miners killed in an explosion at India’s Chinakuri mine on December 13.",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "61c8705c85b7",
+   "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
+   "url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
+   "component": "diplomacy",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-22T14:37:56+00:00",
+   "note": "New research into Israeli parliamentary debates reveals the domestic politics behind Eisenkot’s diplomatic offensive.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "95d141b6c15e",
+   "title": "Israeli drone strike kills three in central Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-22T13:36:01+00:00",
+   "note": "Israeli attacks have killed five people in Gaza since dawn on Tuesday.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "66d04da1b94c",
+   "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+   "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-22T13:00:55+00:00",
+   "note": "Israel's new prime minister refuses to halt Gaza attacks before Florida talks as daily killings rise.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "edfab477c1d2",
+   "title": "Iran blames US for deadly drone strike in Iraq",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-22T12:47:13+00:00",
+   "note": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "77244ca82188",
+   "title": "Bodies of Iranians killed in drone strike arrive in Iran",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-22T12:12:33+00:00",
+   "note": "The bodies of three Iranian nationals killed in a drone strike in southern Iraq have arrived in Iran",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "e8471edf9bd5",
+   "title": "Better than nothing? India’s high-stakes bet on imperfect Tejas Mk1A jets",
+   "url": "https://www.scmp.com/week-asia/politics/article/3379020/better-nothing-indias-high-stakes-bet-imperfect-tejas-mk1a-jets",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-22T12:00:13+00:00",
+   "note": "India’s decision to accept its long-delayed, home-grown Tejas fighter jets before all technical issues are resolved could help ease a critical shortage of combat aircraft, although",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "77328da5f7e3",
+   "title": "Prominent arrests over 2020 Beirut blast",
+   "url": "https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-22T09:26:53+00:00",
+   "note": "Lebanese authorities have arrested nine former military and security officials in connection with the devastating 2020 Beirut port explosion. One of the world's largest non-nuclear",
+   "region": "OTHER"
+  },
+  {
+   "id": "65fcfeb3b6fd",
+   "title": "Deadly drone strike in Iraq sparks calls for revenge in Iran",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-22T07:52:38+00:00",
+   "note": "Iraqi Prime Minister ⁠Ali al-Zaidi said a drone attacked a vehicle in southern Iraq on Monday, after Axios reported the United States carried out a strike targeting Iranian element",
+   "region": "MIDDLE_EAST"
+  },
+  {
    "id": "7ade2740627a",
    "title": "‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
    "url": "https://www.france24.com/en/europe/20261222-kyiv-techno-scene-dancing-war-daryna",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24"
@@ -258,126 +454,6 @@
    "published": "2026-12-22T06:16:48+00:00",
    "note": "Daryna, 25, is a cybersecurity journalist. A music lover, she discovered techno after Russia's full-scale invasion of Ukraine. Music helps her process her emotions and feel part of",
    "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "e190af85414d",
-   "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
-   "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T05:30:27+00:00",
-   "note": "In its first full week, Israel's new government pledged restraint. But arrests, settlement approvals, killings carry on.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "38fbcaa7e8f4",
-   "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T05:05:02+00:00",
-   "note": "The death toll from flash floods in Ecuador has more than doubled to 19.",
-   "region": "OTHER"
-  },
-  {
-   "id": "7c7ec3eb8c90",
-   "title": "New York mass shooter convicted of hate crimes, may face death penalty",
-   "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T03:40:06+00:00",
-   "note": "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
-   "region": "OTHER"
-  },
-  {
-   "id": "6965739e6582",
-   "title": "Driver killed after car flips over and bursts into flames in Hong Kong’s Mid-Levels",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3378923/driver-killed-after-car-flips-over-and-bursts-flames-hong-kongs-mid-levels",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-22T02:23:16+00:00",
-   "note": "A driver has died after he lost control of his car, which flipped over and burst into flames in Hong Kong’s upscale Mid-Levels neighbourhood. Police said the driver of the car lost",
-   "region": "OTHER"
-  },
-  {
-   "id": "1851b7d3c1d3",
-   "title": "Six-storey building collapses in Konya, Turkiye",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T01:31:01+00:00",
-   "note": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
-   "region": "OTHER"
-  },
-  {
-   "id": "1b539bd5dae8",
-   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T00:00:00+00:00",
-   "note": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "72b9cd868244",
-   "title": "Guilty verdict in 2022 hate crime killing at New York supermarket may lead to execution",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378911/guilty-verdict-2022-hate-crime-killing-new-york-supermarket-may-lead-execution",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-21T23:45:39+00:00",
-   "note": "A white man who killed 10 people at an upstate New York supermarket because they were black was convicted of racial hate crimes on Monday, a verdict that could lead to the federal ",
-   "region": "OTHER"
-  },
-  {
-   "id": "57ba0a778ca3",
-   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-21T22:44:35+00:00",
-   "note": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-   "region": "MIDDLE_EAST"
   },
   {
    "id": "b9d00c3baef1",
@@ -395,111 +471,6 @@
    "region": "OTHER"
   },
   {
-   "id": "2ab9f083f031",
-   "title": "Lebanon arrests former top officials over deadly 2020 Beirut port blast",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-21T17:38:11+00:00",
-   "note": "Lebanon’s authorities on Monday took into custody several former top officials and launched proceedings against an ex-president over Beirut’s deadly 2020 port explosion – unprecede",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "ebf7492ef867",
-   "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
-   "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
-   "component": "diplomacy",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-21T14:31:15+00:00",
-   "note": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "3897d63518ee",
-   "title": "Iranian teen becomes symbol of defiance after pitch invasion",
-   "url": "https://www.france24.com/en/iranian-teen-becomes-symbol-of-defiance-after-pitch-invasion",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-21T13:31:00+00:00",
-   "note": "A 13-year-old Iranian girl has been hailed as a symbol of women's rights after running onto a football pitch to hug her favourite player. Arefeh Azimi stormed onto the pitch withou",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "8c303fc35130",
-   "title": "European investigators to help Serbia establish cause of deadly explosion",
-   "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-21T13:08:30+00:00",
-   "note": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-   "region": "EUROPE"
-  },
-  {
-   "id": "5c07f52c926c",
-   "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
-   "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-21T12:49:50+00:00",
-   "note": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16 EU investigators are due to arrive in Serbia to assist the inve",
-   "region": "EUROPE"
-  },
-  {
-   "id": "86fd9a7b8560",
-   "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-   "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-21T10:43:28+00:00",
-   "note": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
-   "region": "OTHER"
-  },
-  {
-   "id": "aec13305d7bb",
-   "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-   "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-21T02:00:16+00:00",
-   "note": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limit",
-   "region": "MIDDLE_EAST"
-  },
-  {
    "id": "3aec03a3699e",
    "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
    "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
@@ -515,24 +486,40 @@
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "31bdab0aaf88",
-   "title": "苏丹西南部无人机袭击已致43人死亡",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752720.shtml",
+   "id": "c0d5e072bdac",
+   "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+   "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
    "component": "military",
    "severity": 4,
-   "confidence": 0.64,
-   "origins": 1,
+   "confidence": 0.74,
+   "origins": 2,
    "sources": [
-    "chinanews"
+    "aljazeera",
+    "bbc"
    ],
-   "published": "2026-12-22T02:19:57+00:00",
-   "note": "中新社北京12月22日电 喀土穆消息：当地时间21日，无国界医生组织表示，苏丹西南部南达尔富尔州首府尼亚拉市19日遭无人机袭击，死亡人数已升至43人，其中包括10名儿童，另有150多人受伤。",
-   "region": "EAST_ASIA"
+   "published": "2026-12-22T11:52:13+00:00",
+   "note": "People holding Overseas Citizen of India cards and foreign nationals barred from participating in strikes and protests.",
+   "region": "SOUTH_ASIA"
   },
   {
-   "id": "af932bbe776a",
-   "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
+   "id": "a5482bebb05e",
+   "title": "Knesset to probe claims of Iran strike",
+   "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-22T16:10:32+00:00",
+   "note": "Israeli Prime Minister Gadi Eisenkot has instructed a Knesset committee to investigate claims that former Prime Minister Benjamin Netanyahu was planning to launch a strike on Iran ",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "ae7c63d516f8",
+   "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
+   "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
    "component": "military",
    "severity": 4,
    "confidence": 0.56,
@@ -540,142 +527,157 @@
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-22T03:13:26+00:00",
-   "note": "Kuwait said on Tuesday it was targeted by a missile and drone attack as Iran’s Revolutionary Guards claimed a strike on a US Patriot missile defence system at a base in the Gulf na",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-22T16:03:45+00:00",
+   "note": "Ukraine scored its first successful strike with its home-made FP-7 ballistic missile, hitting a Russian military target, Ukrainian President Volodymyr Zelensky said on Tuesday, in ",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "24e12ff6b238",
-   "title": "China appears to test giant naval supply ship as Liaoning carrier ends record run",
-   "url": "https://www.scmp.com/news/china/military/article/3378877/china-appears-test-giant-naval-supply-ship-liaoning-carrier-ends-record-run",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-22T02:00:12+00:00",
-   "note": "China’s newest naval replenishment ship – potentially the world’s largest – appears to have begun sea trials as Beijing seeks to keep its growing aircraft carrier fleet deployed fo",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "e4e6300206d3",
-   "title": "联合国维和事务主管：联黎部队明年逐步撤离 未来多边支持安排尚未确定",
-   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143396",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.43,
-   "origins": 1,
-   "sources": [
-    "un_news_zh"
-   ],
-   "published": "2026-12-21T12:00:00+00:00",
-   "note": "联合国负责维和行动的副秘书长拉克鲁瓦周一确认，根据安理会第2844号决议，联合国驻黎巴嫩临时部队的任务授权将于2026年12月31日结束，随后将启动有序、安全的缩编和撤离，并在一年内完成。撤离期间，联黎部队将在能力范围内继续执行若干授权任务。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "9af80f0a20d4",
-   "title": "国际海事组织谴责针对商船袭击 推进无人船舶安全规则制定",
-   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143393",
+   "id": "f8800f7f9c43",
+   "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+   "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
    "component": "narrative",
    "severity": 4,
-   "confidence": 0.43,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "un_news_zh"
+    "guardian"
    ],
-   "published": "2026-12-21T12:00:00+00:00",
-   "note": "刚刚结束的国际海事组织海事安全委员会会议谴责了针对国际航运的袭击，并批准了无人船舶安全规则经验积累阶段的实施框架。此外，委员会还审议了打击海盗的区域合作，并通过了多项海事安全和航运监管修正案。",
+   "published": "2026-12-22T15:47:35+00:00",
+   "note": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’ conviction for sexual assault ",
    "region": "OTHER"
   },
   {
-   "id": "7f9835b90eac",
-   "title": "安理会审议苏丹局势 联合国警告战事升级和人道主义危机加深",
-   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143391",
+   "id": "0f786feb768b",
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 4,
-   "confidence": 0.43,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "un_news_zh"
+    "bbc"
    ],
-   "published": "2026-12-21T12:00:00+00:00",
-   "note": "联合国官员周一向安理会通报苏丹局势时表示，苏丹战事持续，无人机袭击不断扩大对平民和关键基础设施的破坏，冲突外溢风险上升，数百万民众面临饥饿和流离失所。联合国呼吁冲突各方停止敌对行动，通过谈判寻求政治解决。",
-   "region": "AFRICA"
+   "published": "2026-12-22T15:18:27+00:00",
+   "note": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "d9d450dbbed6",
+   "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
+   "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-22T14:54:23+00:00",
+   "note": "Luis Rubiales was convicted of sexual assault for kissing Jenni Hermoso on the mouth without consent at 2023 World Cup.",
+   "region": "OTHER"
+  },
+  {
+   "id": "65548b327ccf",
+   "title": "Iran-US conflict: Will tensions escalate again in 2027?",
+   "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-22T14:39:00+00:00",
+   "note": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round ",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "3336eb5ed5df",
+   "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+   "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-22T13:45:41+00:00",
+   "note": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
+   "region": "MIDDLE_EAST"
   }
  ],
  "breaking": [
   {
-   "id": "7ade2740627a",
-   "title": "‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
-   "url": "https://www.france24.com/en/europe/20261222-kyiv-techno-scene-dancing-war-daryna",
+   "id": "a5482bebb05e",
+   "title": "Knesset to probe claims of Iran strike",
+   "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-22T16:10:32+00:00",
+   "note": "Israeli Prime Minister Gadi Eisenkot has instructed a Knesset committee to investigate claims that former Prime Minister Benjamin Netanyahu was planning to launch a strike on Iran ",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "ae7c63d516f8",
+   "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
+   "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-22T16:03:45+00:00",
+   "note": "Ukraine scored its first successful strike with its home-made FP-7 ballistic missile, hitting a Russian military target, Ukrainian President Volodymyr Zelensky said on Tuesday, in ",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "ef45827bb70e",
+   "title": "India’s coal mine disaster: Families clash with government over delays",
+   "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
    "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-22T15:55:13+00:00",
+   "note": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "fc8274a2200b",
+   "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
+   "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "france24"
    ],
-   "published": "2026-12-22T06:16:48+00:00",
-   "note": "Daryna, 25, is a cybersecurity journalist. A music lover, she discovered techno after Russia's full-scale invasion of Ukraine. Music helps her process her emotions and feel part of",
+   "published": "2026-12-22T15:48:05+00:00",
+   "note": "On December 13, a Russian drone attack destroyed three historic vessels at a maritime museum on Khortytsia Island in southeastern Ukraine. As the country’s cultural institutions ra",
    "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "e190af85414d",
-   "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
-   "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T05:30:27+00:00",
-   "note": "In its first full week, Israel's new government pledged restraint. But arrests, settlement approvals, killings carry on.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "38fbcaa7e8f4",
-   "title": "Death toll rises to 19 as search for Ecuador flood victims continues",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T05:05:02+00:00",
-   "note": "The death toll from flash floods in Ecuador has more than doubled to 19.",
-   "region": "OTHER"
-  },
-  {
-   "id": "7c7ec3eb8c90",
-   "title": "New York mass shooter convicted of hate crimes, may face death penalty",
-   "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T03:40:06+00:00",
-   "note": "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
-   "region": "OTHER"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 33675,
-  "gdelt_events": 33422,
+  "items": 38349,
+  "gdelt_events": 38100,
   "mode": "live",
   "data_through": "2026-12-21",
-  "clusters": 248,
-  "origins": 249,
+  "clusters": 244,
+  "origins": 247,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1223,100 +1225,108 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "贵州省2名县处级干部被开除党籍和公职",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752862.shtml",
+    "title": "Maradona doctors given prison terms of up to 10 years over football legend’s death",
+    "url": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
     "country": "",
-    "source": "chinanews_cn",
+    "source": "scmp",
     "when": "2026-12-22"
    },
    {
     "kind": "judicial",
-    "title": "新疆生产建设兵团原副司令员李旭被公诉",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752827.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
+    "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+    "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+    "country": "AR",
+    "source": "guardian",
     "when": "2026-12-22"
    },
    {
     "kind": "judicial",
-    "title": "New York mass shooter convicted of hate crimes, may face death penalty",
-    "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
+    "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
+    "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
     "country": "",
     "source": "aljazeera",
     "when": "2026-12-22"
    },
    {
     "kind": "judicial",
-    "title": "中国河南国际合作集团有限公司国际协作中心原主任郭志坚被“双开”",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752757.shtml",
+    "title": "UK jails sixth man in Pelicot-like rape case",
+    "url": "https://www.scmp.com/news/world/europe/article/3379029/uk-jails-sixth-man-pelicot-rape-case",
+    "country": "GB",
+    "source": "scmp",
+    "when": "2026-12-22"
+   },
+   {
+    "kind": "judicial",
+    "title": "华盛烟花公司特别重大生产安全责任事故相关责任人被严肃查处 公安机关对37名涉案人员立案侦查 纪检监察机关严肃问责73名公职人员",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753003.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-22"
+   },
+   {
+    "kind": "judicial",
+    "title": "Ex-husband of Joanne Young guilty of drugging, raping wife",
+    "url": "https://www.france24.com/en/ex-husband-of-joanne-young-guilty-of-drugging-raping-wife",
+    "country": "",
+    "source": "france24",
+    "when": "2026-12-22"
+   },
+   {
+    "kind": "judicial",
+    "title": "3名中管干部因华盛烟花公司特别重大生产安全责任事故被问责",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752997.shtml",
     "country": "CN",
     "source": "chinanews_cn",
     "when": "2026-12-22"
    },
    {
     "kind": "judicial",
-    "title": "陕西检察机关依法对李旭涉嫌受贿案提起公诉",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752739.shtml",
+    "title": "江苏凤凰出版传媒股份有限公司原副总经理刘健屏接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752958.shtml",
     "country": "",
     "source": "chinanews_cn",
     "when": "2026-12-22"
    },
    {
     "kind": "judicial",
-    "title": "Malaysian man jailed for repeatedly filming women at Singapore mall toilet",
-    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378918/malaysian-man-jailed-repeatedly-filming-women-singapore-mall-toilet",
-    "country": "MY",
-    "source": "scmp",
+    "title": "天津市蓟州区政协原副主席卢桂凤接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752954.shtml",
+    "country": "",
+    "source": "chinanews_cn",
     "when": "2026-12-22"
    },
    {
     "kind": "judicial",
-    "title": "Guilty verdict in 2022 hate crime killing at New York supermarket may lead to execution",
-    "url": "https://www.scmp.com/news/world/united-states-canada/article/3378911/guilty-verdict-2022-hate-crime-killing-new-york-supermarket-may-lead-execution",
-    "country": "",
+    "title": "Singapore jails Indian man who punched Scoot flier in eye over reclined seat",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378985/singapore-jails-indian-man-who-punched-scoot-flier-eye-over-reclined-seat",
+    "country": "IN",
     "source": "scmp",
-    "when": "2026-12-21"
-   },
-   {
-    "kind": "judicial",
-    "title": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
-    "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
-    "country": "FR",
-    "source": "guardian",
-    "when": "2026-12-21"
-   },
-   {
-    "kind": "judicial",
-    "title": "UK man who raped wife in Pelicot-like case given life sentence",
-    "url": "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence",
-    "country": "GB",
-    "source": "france24",
-    "when": "2026-12-21"
+    "when": "2026-12-22"
    }
   ],
-  "notable_total": 9,
+  "notable_total": 10,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 9
+   "notable": 10
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
  "market": {
-  "index": 49.2,
-  "z": -0.019,
+  "index": 46.5,
+  "z": -0.083,
   "rows": [
    {
     "id": "vix",
     "label": "VIX 波动率",
-    "last": 17.39,
-    "chg5": -25.2,
-    "z": 0.044,
+    "last": 17.0,
+    "chg5": -30.92,
+    "z": -0.047,
     "ok": true,
-    "asof": "2026-12-18"
+    "asof": "2026-12-21"
    },
    {
     "id": "oil",
@@ -1330,11 +1340,11 @@
    {
     "id": "hy",
     "label": "高收益债利差",
-    "last": 3.65,
-    "chg5": -3.95,
-    "z": 0.511,
+    "last": 3.57,
+    "chg5": -7.27,
+    "z": 0.409,
     "ok": true,
-    "asof": "2026-12-18"
+    "asof": "2026-12-21"
    },
    {
     "id": "usd",
@@ -1355,13 +1365,13 @@
     "asof": "2026-12-18"
    }
   ],
-  "asof": "2026-12-18",
+  "asof": "2026-12-21",
   "source": "FRED (fredgraph.csv, 无需 key)",
   "health": [
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 105,
+    "items": 106,
     "error": ""
    },
    {
@@ -1373,7 +1383,7 @@
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 105,
+    "items": 106,
     "error": ""
    },
    {
@@ -2211,8 +2221,8 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 40.8,
-  "z": -0.3,
+  "index": 41.8,
+  "z": -0.26,
   "components": [
    {
     "key": "quake_energy",
@@ -2238,10 +2248,10 @@
     "key": "storm_events",
     "label": "灾害事件",
     "weight": 0.2,
-    "value": 0.0,
-    "carry": 1.33,
-    "z": -0.94,
-    "score": 23.7,
+    "value": 1.0,
+    "carry": 1.43,
+    "z": -0.77,
+    "score": 27.7,
     "available": true
    },
    {
@@ -2337,25 +2347,20 @@
      "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lr"
     }
    ],
-   "eonet": [],
+   "eonet": [
+    {
+     "t": "Tropical Cyclone 08P",
+     "v": "severe storms",
+     "ts": "",
+     "u": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27376"
+    }
+   ],
    "gdacs": [
     {
      "t": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 2",
      "v": "green",
      "ts": "2026-12-21 20:53",
      "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583745"
-    },
-    {
-     "t": "Green flood alert in Italy",
-     "v": "green",
-     "ts": "2026-12-21 23:31",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328"
-    },
-    {
-     "t": "Green flood alert in Bolivia",
-     "v": "green",
-     "ts": "2026-12-21 23:30",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
     }
    ],
    "kp": [
@@ -2369,8 +2374,8 @@
   }
  },
  "epidemic": {
-  "index": 44.4,
-  "z": -0.18,
+  "index": 46.7,
+  "z": -0.11,
   "components": [
    {
     "key": "who_don",
@@ -2396,10 +2401,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.79,
-    "carry": 0.75,
-    "z": -0.25,
-    "score": 42.3,
+    "value": 2.01,
+    "carry": 0.87,
+    "z": -0.01,
+    "score": 49.8,
     "available": true
    }
   ],
@@ -2417,12 +2422,12 @@
   }
  },
  "doom": {
-  "index": 41.7,
-  "z": -0.2,
+  "index": 43.3,
+  "z": -0.16,
   "parts": {
    "military": -0.38,
-   "hazard": -0.22,
-   "epidemic": -0.13
+   "hazard": -0.2,
+   "epidemic": -0.08
   },
   "resonance": 0,
   "partial": false,
@@ -2434,21 +2439,22 @@
  },
  "manual": {
   "items": [],
-  "note": "读取人工线索失败：HTTPError: HTTP Error 403: rate limit exceeded（不影响指数）",
-  "mode": "failed"
+  "unseen": 0,
+  "note": "人工提交 0 条，其中 0 条抓取器没有收录——这类条目也可能是我们的盲区。本层不计分。",
+  "mode": "shadow"
  },
  "adapters": [
   {
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 33422,
+   "items": 38100,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 34,
+   "items": 25,
    "error": "",
    "undated": 0
   },
@@ -2462,14 +2468,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 34,
+   "items": 37,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 6,
+   "items": 7,
    "error": "",
    "undated": 0
   },
@@ -2518,14 +2524,14 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 12,
+   "items": 13,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 105,
+   "items": 106,
    "error": ""
   },
   {
@@ -2537,7 +2543,7 @@
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 105,
+   "items": 106,
    "error": ""
   },
   {
@@ -2591,13 +2597,13 @@
   {
    "source": "nasa:eonet",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "error": ""
   },
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 3,
+   "items": 1,
    "error": ""
   },
   {
@@ -2615,14 +2621,13 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6253,
+   "items": 11912,
    "error": ""
   },
   {
    "source": "manual:intel",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+   "ok": true,
+   "items": 0
   }
  ]
 }
