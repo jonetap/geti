@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-22T16:43:35+00:00",
+ "generated_at": "2026-12-22T23:03:22+00:00",
  "date": "2026-12-21",
  "geti": 34.7,
  "delta_z": -0.45,
@@ -245,20 +245,109 @@
  ],
  "events": [
   {
-   "id": "696eeec7d422",
-   "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-   "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
+   "id": "7ff35515e469",
+   "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-22T21:33:45+00:00",
+   "note": "City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at l",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "ac85e7edff06",
+   "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.82,
-   "origins": 2,
+   "confidence": 0.56,
+   "origins": 1,
    "sources": [
-    "aljazeera",
+    "aljazeera"
+   ],
+   "published": "2026-12-22T21:31:52+00:00",
+   "note": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "9cbf2b2539ab",
+   "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+   "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-22T19:57:51+00:00",
+   "note": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.",
+   "region": "OTHER"
+  },
+  {
+   "id": "c14de48b1194",
+   "title": "At least 23 killed in new El Nino-fuelled landslide in Peru",
+   "url": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-22T19:52:41+00:00",
+   "note": "A landslide killed at least 23 people in the southern Peruvian department of Puno on Monday night, the second major landslide in as many weeks ‌to strike the Andean nation, which h",
+   "region": "OTHER"
+  },
+  {
+   "id": "957c3ee292b9",
+   "title": "Former military officer loses challenge against Afghanistan killings inquiry",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-22T18:17:04+00:00",
+   "note": "Soldier fails in high court legal case against decision to refuse him access to restricted evidence A former senior military officer who served in Afghanistan has lost a legal chal",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "34fcd36b84df",
+   "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
+   "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-22T18:01:51+00:00",
+   "note": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied The cold has killed a 12-day-old boy in Gaza, the fifth child to d",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "aac991a54da1",
+   "title": "Houthis and Yemen government trade blame after strike kills 17",
+   "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
     "bbc"
    ],
-   "published": "2026-12-22T12:58:29+00:00",
-   "note": "Kremlin firmly denies Russian involvement in the incident outside Serbia’s capital earlier this month.",
-   "region": "RUSSIA_CIS"
+   "published": "2026-12-22T17:11:51+00:00",
+   "note": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "51c0d94502f0",
@@ -266,7 +355,7 @@
    "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753048.shtml",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -276,27 +365,12 @@
    "region": "OTHER"
   },
   {
-   "id": "ef45827bb70e",
-   "title": "India’s coal mine disaster: Families clash with government over delays",
-   "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T15:55:13+00:00",
-   "note": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
-   "region": "SOUTH_ASIA"
-  },
-  {
    "id": "fc8274a2200b",
    "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
    "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24"
@@ -306,64 +380,19 @@
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "9e5b06c7b86e",
-   "title": "Grieving families receive bodies of miners killed in India blast",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+   "id": "a6cc02a8a60c",
+   "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "bbc"
    ],
-   "published": "2026-12-22T14:58:17+00:00",
-   "note": "Families have been receiving the bodies of coal miners killed in an explosion at India’s Chinakuri mine on December 13.",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "61c8705c85b7",
-   "title": "Eisenkot inherits a consensus on Israel’s enemies, not its friends",
-   "url": "https://www.aljazeera.com/opinions/2026/12/22/eisenkot-inherits-a-consensus-on-israels-enemies-not-its-friends?traffic_source=rss",
-   "component": "diplomacy",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T14:37:56+00:00",
-   "note": "New research into Israeli parliamentary debates reveals the domestic politics behind Eisenkot’s diplomatic offensive.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "95d141b6c15e",
-   "title": "Israeli drone strike kills three in central Gaza",
-   "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T13:36:01+00:00",
-   "note": "Israeli attacks have killed five people in Gaza since dawn on Tuesday.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "66d04da1b94c",
-   "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-   "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T13:00:55+00:00",
-   "note": "Israel's new prime minister refuses to halt Gaza attacks before Florida talks as daily killings rise.",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-22T12:57:35+00:00",
+   "note": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+   "region": "RUSSIA_CIS"
   },
   {
    "id": "edfab477c1d2",
@@ -371,7 +400,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "bbc"
@@ -381,27 +410,12 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "77244ca82188",
-   "title": "Bodies of Iranians killed in drone strike arrive in Iran",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T12:12:33+00:00",
-   "note": "The bodies of three Iranian nationals killed in a drone strike in southern Iraq have arrived in Iran",
-   "region": "MIDDLE_EAST"
-  },
-  {
    "id": "e8471edf9bd5",
    "title": "Better than nothing? India’s high-stakes bet on imperfect Tejas Mk1A jets",
    "url": "https://www.scmp.com/week-asia/politics/article/3379020/better-nothing-indias-high-stakes-bet-imperfect-tejas-mk1a-jets",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -409,21 +423,6 @@
    "published": "2026-12-22T12:00:13+00:00",
    "note": "India’s decision to accept its long-delayed, home-grown Tejas fighter jets before all technical issues are resolved could help ease a critical shortage of combat aircraft, although",
    "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "77328da5f7e3",
-   "title": "Prominent arrests over 2020 Beirut blast",
-   "url": "https://www.france24.com/en/prominent-arrests-over-2020-beirut-blast",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-22T09:26:53+00:00",
-   "note": "Lebanese authorities have arrested nine former military and security officials in connection with the devastating 2020 Beirut port explosion. One of the world's largest non-nuclear",
-   "region": "OTHER"
   },
   {
    "id": "65fcfeb3b6fd",
@@ -441,65 +440,109 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "7ade2740627a",
-   "title": "‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
-   "url": "https://www.france24.com/en/europe/20261222-kyiv-techno-scene-dancing-war-daryna",
+   "id": "898e73a214be",
+   "title": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
    "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-22T22:00:13+00:00",
+   "note": "Every second, Hong Kong is targeted by 17 cyberattacks. That estimate, based on data supplied by US cybersecurity firm Fortinet, underscores an alarming surge in assaults in recent",
+   "region": "OTHER"
+  },
+  {
+   "id": "0f786feb768b",
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-22T21:32:03+00:00",
+   "note": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "b063b4c23126",
+   "title": "Jerusalem Daily: French FM visits Gaza crossing",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-22T19:39:23+00:00",
+   "note": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "402d3d344ba7",
+   "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+   "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-22T19:15:10+00:00",
+   "note": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work.",
+   "region": "OTHER"
+  },
+  {
+   "id": "3c45f84c4ea3",
+   "title": "Lebanon: French president has vowed to support government",
+   "url": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
     "france24"
    ],
-   "published": "2026-12-22T06:16:48+00:00",
-   "note": "Daryna, 25, is a cybersecurity journalist. A music lover, she discovered techno after Russia's full-scale invasion of Ukraine. Music helps her process her emotions and feel part of",
-   "region": "RUSSIA_CIS"
+   "published": "2026-12-22T17:12:37+00:00",
+   "note": "French President Emmanuel Macron on Monday suggested deploying ​a new multinational mission in Lebanon and called for Israel to withdraw from its occupation in the south of the cou",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "b9d00c3baef1",
-   "title": "Two polar bears killed in Iceland after rare sighting in country",
-   "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-21T18:58:37+00:00",
-   "note": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-   "region": "OTHER"
-  },
-  {
-   "id": "3aec03a3699e",
-   "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-   "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-20T19:05:00+00:00",
-   "note": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "c0d5e072bdac",
-   "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
-   "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
+   "id": "8598b421f602",
+   "title": "联合国警告乌克兰平民和儿童面临日益严重的袭击威胁",
+   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143402",
    "component": "military",
    "severity": 4,
-   "confidence": 0.74,
-   "origins": 2,
+   "confidence": 0.43,
+   "origins": 1,
    "sources": [
-    "aljazeera",
-    "bbc"
+    "un_news_zh"
    ],
-   "published": "2026-12-22T11:52:13+00:00",
-   "note": "People holding Overseas Citizen of India cards and foreign nationals barred from participating in strikes and protests.",
-   "region": "SOUTH_ASIA"
+   "published": "2026-12-22T12:00:00+00:00",
+   "note": "联合国乌克兰人权监测团和联合国儿童基金会周二警告称，俄罗斯武装部队持续加剧对乌克兰的袭击，导致平民和儿童伤亡增加。在前线城市扎波罗热，居民日常出行受到严重影响，数万名儿童被迫在地下避难所学习和生活。",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "31bdab0aaf88",
+   "title": "苏丹西南部无人机袭击已致43人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752720.shtml",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-22T02:19:57+00:00",
+   "note": "中新社北京12月22日电 喀土穆消息：当地时间21日，无国界医生组织表示，苏丹西南部南达尔富尔州首府尼亚拉市19日遭无人机袭击，死亡人数已升至43人，其中包括10名儿童，另有150多人受伤。",
+   "region": "EAST_ASIA"
   },
   {
    "id": "a5482bebb05e",
@@ -507,7 +550,7 @@
    "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
    "component": "military",
    "severity": 4,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24"
@@ -522,7 +565,7 @@
    "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
    "component": "military",
    "severity": 4,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -537,14 +580,61 @@
    "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
    "component": "narrative",
    "severity": 4,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
    ],
    "published": "2026-12-22T15:47:35+00:00",
-   "note": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’ conviction for sexual assault ",
+   "note": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault",
    "region": "OTHER"
+  },
+  {
+   "id": "65548b327ccf",
+   "title": "Iran-US conflict: Will tensions escalate again in 2027?",
+   "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-22T14:39:00+00:00",
+   "note": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round ",
+   "region": "MIDDLE_EAST"
+  }
+ ],
+ "breaking": [
+  {
+   "id": "898e73a214be",
+   "title": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-22T22:00:13+00:00",
+   "note": "Every second, Hong Kong is targeted by 17 cyberattacks. That estimate, based on data supplied by US cybersecurity firm Fortinet, underscores an alarming surge in assaults in recent",
+   "region": "OTHER"
+  },
+  {
+   "id": "7ff35515e469",
+   "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-22T21:33:45+00:00",
+   "note": "City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at l",
+   "region": "RUSSIA_CIS"
   },
   {
    "id": "0f786feb768b",
@@ -557,91 +647,14 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-22T15:18:27+00:00",
+   "published": "2026-12-22T21:32:03+00:00",
    "note": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "d9d450dbbed6",
-   "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
-   "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T14:54:23+00:00",
-   "note": "Luis Rubiales was convicted of sexual assault for kissing Jenni Hermoso on the mouth without consent at 2023 World Cup.",
-   "region": "OTHER"
-  },
-  {
-   "id": "65548b327ccf",
-   "title": "Iran-US conflict: Will tensions escalate again in 2027?",
-   "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-22T14:39:00+00:00",
-   "note": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round ",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "3336eb5ed5df",
-   "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
-   "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T13:45:41+00:00",
-   "note": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
-   "region": "MIDDLE_EAST"
-  }
- ],
- "breaking": [
-  {
-   "id": "a5482bebb05e",
-   "title": "Knesset to probe claims of Iran strike",
-   "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-22T16:10:32+00:00",
-   "note": "Israeli Prime Minister Gadi Eisenkot has instructed a Knesset committee to investigate claims that former Prime Minister Benjamin Netanyahu was planning to launch a strike on Iran ",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "ae7c63d516f8",
-   "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
-   "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-22T16:03:45+00:00",
-   "note": "Ukraine scored its first successful strike with its home-made FP-7 ballistic missile, hitting a Russian military target, Ukrainian President Volodymyr Zelensky said on Tuesday, in ",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "ef45827bb70e",
-   "title": "India’s coal mine disaster: Families clash with government over delays",
-   "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
+   "id": "ac85e7edff06",
+   "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -649,35 +662,20 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-22T15:55:13+00:00",
-   "note": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "fc8274a2200b",
-   "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-   "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-22T15:48:05+00:00",
-   "note": "On December 13, a Russian drone attack destroyed three historic vessels at a maritime museum on Khortytsia Island in southeastern Ukraine. As the country’s cultural institutions ra",
-   "region": "RUSSIA_CIS"
+   "published": "2026-12-22T21:31:52+00:00",
+   "note": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
+   "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 38349,
-  "gdelt_events": 38100,
+  "items": 39793,
+  "gdelt_events": 39534,
   "mode": "live",
   "data_through": "2026-12-21",
-  "clusters": 244,
-  "origins": 247,
+  "clusters": 256,
+  "origins": 257,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1225,6 +1223,30 @@
   "notable": [
    {
     "kind": "judicial",
+    "title": "Maradona’s medical team sentenced over football legend’s death",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+    "country": "AR",
+    "source": "aljazeera",
+    "when": "2026-12-22"
+   },
+   {
+    "kind": "judicial",
+    "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+    "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
+    "country": "",
+    "source": "aljazeera",
+    "when": "2026-12-22"
+   },
+   {
+    "kind": "judicial",
+    "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+    "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+    "country": "ES",
+    "source": "bbc",
+    "when": "2026-12-22"
+   },
+   {
+    "kind": "judicial",
     "title": "Maradona doctors given prison terms of up to 10 years over football legend’s death",
     "url": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
     "country": "",
@@ -1237,14 +1259,6 @@
     "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
     "country": "AR",
     "source": "guardian",
-    "when": "2026-12-22"
-   },
-   {
-    "kind": "judicial",
-    "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
-    "url": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
-    "country": "",
-    "source": "aljazeera",
     "when": "2026-12-22"
    },
    {
@@ -1304,12 +1318,12 @@
     "when": "2026-12-22"
    }
   ],
-  "notable_total": 10,
+  "notable_total": 12,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 10
+   "notable": 12
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -1358,11 +1372,11 @@
    {
     "id": "ust",
     "label": "美十年期",
-    "last": 4.98,
-    "chg5": 2.05,
-    "z": -0.016,
+    "last": 5.02,
+    "chg5": 3.29,
+    "z": -0.044,
     "ok": true,
-    "asof": "2026-12-18"
+    "asof": "2026-12-21"
    }
   ],
   "asof": "2026-12-21",
@@ -1395,7 +1409,7 @@
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 101,
+    "items": 102,
     "error": ""
    }
   ],
@@ -2374,8 +2388,8 @@
   }
  },
  "epidemic": {
-  "index": 46.7,
-  "z": -0.11,
+  "index": 48.4,
+  "z": -0.05,
   "components": [
    {
     "key": "who_don",
@@ -2391,20 +2405,20 @@
     "key": "policy",
     "label": "政策信号",
     "weight": 0.3,
-    "value": 0.0,
-    "carry": 0.14,
-    "z": -0.32,
-    "score": 40.0,
+    "value": 1.0,
+    "carry": 0.24,
+    "z": -0.13,
+    "score": 46.1,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 2.01,
+    "value": 1.93,
     "carry": 0.87,
-    "z": -0.01,
-    "score": 49.8,
+    "z": -0.02,
+    "score": 49.3,
     "available": true
    }
   ],
@@ -2418,16 +2432,23 @@
    "ongoing": true
   },
   "evidence": {
-   "who": []
+   "who": [
+    {
+     "t": "More than 70 quarantined in Swiss border city after measles outbreak",
+     "v": "政策",
+     "ts": "",
+     "u": ""
+    }
+   ]
   }
  },
  "doom": {
-  "index": 43.3,
-  "z": -0.16,
+  "index": 44.3,
+  "z": -0.14,
   "parts": {
    "military": -0.38,
    "hazard": -0.2,
-   "epidemic": -0.08
+   "epidemic": -0.04
   },
   "resonance": 0,
   "partial": false,
@@ -2439,22 +2460,21 @@
  },
  "manual": {
   "items": [],
-  "unseen": 0,
-  "note": "人工提交 0 条，其中 0 条抓取器没有收录——这类条目也可能是我们的盲区。本层不计分。",
-  "mode": "shadow"
+  "note": "读取人工线索失败：HTTPError: HTTP Error 403: rate limit exceeded（不影响指数）",
+  "mode": "failed"
  },
  "adapters": [
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 144,
-   "items": 38100,
+   "files": 141,
+   "items": 39534,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 25,
+   "items": 27,
    "error": "",
    "undated": 0
   },
@@ -2468,14 +2488,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 37,
+   "items": 38,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 7,
+   "items": 9,
    "error": "",
    "undated": 0
   },
@@ -2503,7 +2523,7 @@
   {
    "source": "un_news_zh",
    "ok": true,
-   "items": 8,
+   "items": 13,
    "error": "",
    "undated": 0
   },
@@ -2555,7 +2575,7 @@
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 101,
+   "items": 102,
    "error": ""
   },
   {
@@ -2621,13 +2641,14 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 11912,
+   "items": 9645,
    "error": ""
   },
   {
    "source": "manual:intel",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   }
  ]
 }
