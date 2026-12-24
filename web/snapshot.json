@@ -1,10 +1,10 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-22T23:03:22+00:00",
- "date": "2026-12-21",
- "geti": 34.7,
- "delta_z": -0.45,
- "delta_pts": -1.4,
+ "generated_at": "2026-12-24T10:17:35+00:00",
+ "date": "2026-12-23",
+ "geti": 43.8,
+ "delta_z": -0.18,
+ "delta_pts": -0.7,
  "confidence": 0.98,
  "history_days": 120,
  "driver_region": "SOUTH_ASIA",
@@ -13,170 +13,170 @@
   {
    "code": "SOUTH_ASIA",
    "label": "南亚",
-   "score": 61.9,
-   "delta": 2.0,
+   "score": 68.1,
+   "delta": -4.8,
    "excluded": false,
    "drivers": [
     [
      "military",
-     0.94
+     1.15
     ],
     [
      "diplomacy",
-     0.71
+     0.91
     ]
    ]
   },
   {
    "code": "MIDDLE_EAST",
    "label": "中东",
-   "score": 58.2,
-   "delta": -2.3,
+   "score": 62.0,
+   "delta": -11.5,
    "excluded": false,
    "drivers": [
     [
      "military",
-     0.71
+     0.9
     ],
     [
      "diplomacy",
-     0.4
+     0.76
     ]
    ]
   },
   {
    "code": "OTHER",
    "label": "其他",
-   "score": 57.1,
-   "delta": -0.2,
+   "score": 60.3,
+   "delta": 2.3,
    "excluded": true,
    "drivers": [
     [
      "diplomacy",
-     0.41
+     0.56
     ],
     [
      "economy",
-     0.37
+     0.56
     ]
    ]
   },
   {
    "code": "EUROPE",
    "label": "欧洲",
-   "score": 54.6,
-   "delta": 0.7,
+   "score": 59.7,
+   "delta": -7.8,
    "excluded": false,
    "drivers": [
     [
      "diplomacy",
+     0.76
+    ],
+    [
+     "military",
      0.68
-    ],
-    [
-     "physical",
-     -0.44
-    ]
-   ]
-  },
-  {
-   "code": "EAST_ASIA",
-   "label": "东亚",
-   "score": 54.0,
-   "delta": 5.3,
-   "excluded": false,
-   "drivers": [
-    [
-     "diplomacy",
-     0.47
-    ],
-    [
-     "economy",
-     0.22
     ]
    ]
   },
   {
    "code": "NORTH_AMERICA",
    "label": "北美",
-   "score": 53.9,
-   "delta": -0.5,
+   "score": 58.8,
+   "delta": -0.3,
    "excluded": false,
    "drivers": [
     [
      "internal",
-     0.24
+     0.54
     ],
     [
      "diplomacy",
-     0.22
-    ]
-   ]
-  },
-  {
-   "code": "OCEANIA",
-   "label": "大洋洲",
-   "score": 53.7,
-   "delta": 4.9,
-   "excluded": false,
-   "drivers": [
-    [
-     "diplomacy",
-     0.26
-    ],
-    [
-     "military",
-     0.18
+     0.43
     ]
    ]
   },
   {
    "code": "AFRICA",
    "label": "非洲",
-   "score": 52.6,
-   "delta": 0.3,
+   "score": 58.0,
+   "delta": -12.6,
    "excluded": false,
    "drivers": [
     [
-     "diplomacy",
-     0.5
+     "physical",
+     -0.92
     ],
     [
      "military",
-     0.35
+     0.88
     ]
    ]
   },
   {
    "code": "RUSSIA_CIS",
    "label": "俄与独联体",
-   "score": 52.1,
-   "delta": 0.3,
+   "score": 57.3,
+   "delta": -3.9,
    "excluded": false,
    "drivers": [
     [
      "military",
-     0.49
+     0.9
     ],
     [
      "physical",
-     -0.46
+     -0.65
+    ]
+   ]
+  },
+  {
+   "code": "EAST_ASIA",
+   "label": "东亚",
+   "score": 55.8,
+   "delta": -13.6,
+   "excluded": false,
+   "drivers": [
+    [
+     "diplomacy",
+     0.44
+    ],
+    [
+     "military",
+     0.31
     ]
    ]
   },
   {
    "code": "LATAM",
    "label": "拉美",
-   "score": 49.6,
-   "delta": 1.7,
+   "score": 55.2,
+   "delta": 7.7,
    "excluded": false,
    "drivers": [
     [
-     "economy",
-     -0.21
+     "diplomacy",
+     0.34
     ],
     [
      "military",
-     0.19
+     0.27
+    ]
+   ]
+  },
+  {
+   "code": "OCEANIA",
+   "label": "大洋洲",
+   "score": 50.6,
+   "delta": -1.1,
+   "excluded": false,
+   "drivers": [
+    [
+     "diplomacy",
+     0.07
+    ],
+    [
+     "narrative",
+     -0.04
     ]
    ]
   }
@@ -188,9 +188,9 @@
    "weight": 0.26,
    "effective_weight": 0.26,
    "available": true,
-   "z": 0.94,
-   "score": 76.5,
-   "contrib": 0.58
+   "z": 1.15,
+   "score": 80.8,
+   "contrib": 0.488
   },
   {
    "key": "physical",
@@ -198,9 +198,9 @@
    "weight": 0.22,
    "effective_weight": 0.22,
    "available": true,
-   "z": -0.08,
-   "score": 47.5,
-   "contrib": -0.041
+   "z": 0.08,
+   "score": 52.5,
+   "contrib": 0.029
   },
   {
    "key": "diplomacy",
@@ -208,9 +208,9 @@
    "weight": 0.18,
    "effective_weight": 0.18,
    "available": true,
-   "z": 0.71,
-   "score": 70.9,
-   "contrib": 0.304
+   "z": 0.91,
+   "score": 75.8,
+   "contrib": 0.267
   },
   {
    "key": "economy",
@@ -218,9 +218,9 @@
    "weight": 0.15,
    "effective_weight": 0.15,
    "available": true,
-   "z": 0.08,
-   "score": 52.4,
-   "contrib": 0.028
+   "z": 0.59,
+   "score": 67.6,
+   "contrib": 0.143
   },
   {
    "key": "internal",
@@ -228,9 +228,9 @@
    "weight": 0.11,
    "effective_weight": 0.11,
    "available": true,
-   "z": 0.17,
-   "score": 55.2,
-   "contrib": 0.044
+   "z": 0.37,
+   "score": 61.4,
+   "contrib": 0.067
   },
   {
    "key": "narrative",
@@ -238,61 +238,76 @@
    "weight": 0.08,
    "effective_weight": 0.08,
    "available": true,
-   "z": 0.02,
-   "score": 50.7,
-   "contrib": 0.004
+   "z": -0.05,
+   "score": 48.4,
+   "contrib": -0.007
   }
  ],
  "events": [
   {
-   "id": "7ff35515e469",
-   "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "id": "ce23e8ccf61c",
+   "title": "菲律宾棉兰老岛爆炸致海军陆战队员1死1伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754239.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-24T10:09:54+00:00",
+   "note": "中新网马尼拉12月24日电 据菲律宾媒体24日报道，菲南部棉兰老岛哥打巴托市22日晚发生爆炸，造成正在执行安保任务的菲海军陆战队员1死1伤。",
+   "region": "OTHER"
+  },
+  {
+   "id": "42f42e94cae5",
+   "title": "巴基斯坦西北部一村庄发生爆炸 至少10人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754137.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-24T08:15:29+00:00",
+   "note": "中新网12月24日电 综合外媒报道，当地时间24日，巴基斯坦西北部一村庄发生爆炸，造成至少10人死亡、多人受伤。",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "44927b295c34",
+   "title": "阿富汗称对巴基斯坦发动报复性空袭",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754014.shtml",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-24T05:16:05+00:00",
+   "note": "中新社北京12月24日电 综合消息：阿富汗军方当地时间23日晚对巴基斯坦开伯尔—普什图省北瓦济里斯坦地区发动报复性空袭，摧毁一处联合情报设施。",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "7d7b4bb9f6b6",
+   "title": "Christmas truce takes effect in war-weary Ukraine",
+   "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "france24"
    ],
-   "published": "2026-12-22T21:33:45+00:00",
-   "note": "City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at l",
+   "published": "2026-12-24T09:53:20+00:00",
+   "note": "The first of ​three US-brokered holiday ceasefires in Ukraine's war with Russia appeared to be holding on Thursday, ​a day after Russian air strikes killed at least 20 people. Our ",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "ac85e7edff06",
-   "title": "Father tries to build a life in Spain after Israel killed his wife and son",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T21:31:52+00:00",
-   "note": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "9cbf2b2539ab",
-   "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-   "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T19:57:51+00:00",
-   "note": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.",
-   "region": "OTHER"
-  },
-  {
-   "id": "c14de48b1194",
-   "title": "At least 23 killed in new El Nino-fuelled landslide in Peru",
-   "url": "https://www.scmp.com/news/world/americas/article/3379043/least-23-killed-new-el-nino-fuelled-landslide-peru",
+   "id": "2b741f48777a",
+   "title": "Suicide bomber kills 14, wounds 32 at funeral in northwestern Pakistan",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -300,44 +315,59 @@
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-22T19:52:41+00:00",
-   "note": "A landslide killed at least 23 people in the southern Peruvian department of Puno on Monday night, the second major landslide in as many weeks ‌to strike the Andean nation, which h",
-   "region": "OTHER"
-  },
-  {
-   "id": "957c3ee292b9",
-   "title": "Former military officer loses challenge against Afghanistan killings inquiry",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-22T18:17:04+00:00",
-   "note": "Soldier fails in high court legal case against decision to refuse him access to restricted evidence A former senior military officer who served in Afghanistan has lost a legal chal",
+   "published": "2026-12-24T09:50:30+00:00",
+   "note": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan on Thursday, killing at least 14 people and wounding 32 other",
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "34fcd36b84df",
-   "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
-   "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+   "id": "1a7bd457aa7d",
+   "title": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
+   "url": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "france24"
    ],
-   "published": "2026-12-22T18:01:51+00:00",
-   "note": "Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied The cold has killed a 12-day-old boy in Gaza, the fifth child to d",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-24T09:34:10+00:00",
+   "note": "The United Nations on Wednesday warned that about 340,000 people in Haiti need \"urgent assistance\" in the wake of a massive offensive launched against gangs three weeks ago, sparki",
+   "region": "LATAM"
   },
   {
-   "id": "aac991a54da1",
-   "title": "Houthis and Yemen government trade blame after strike kills 17",
-   "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+   "id": "b63ed0131d44",
+   "title": "Death toll from Nepal flood disaster rises to 4,568",
+   "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-24T08:57:40+00:00",
+   "note": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
+   "region": "OTHER"
+  },
+  {
+   "id": "650193a9379a",
+   "title": "Suicide attack kills several at funeral in Pakistan",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-24T08:46:50+00:00",
+   "note": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "c1fbe1e0e199",
+   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -345,337 +375,307 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-22T17:11:51+00:00",
-   "note": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-24T08:44:03+00:00",
+   "note": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "51c0d94502f0",
-   "title": "塞尔维亚军工厂爆炸事故遇难人数升至20人",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753048.shtml",
-   "component": "narrative",
+   "id": "640431159067",
+   "title": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
+   "url": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
+   "component": "military",
    "severity": 5,
-   "confidence": 0.38,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "scmp"
    ],
-   "published": "2026-12-22T11:23:39+00:00",
-   "note": "当地时间12月22日，塞尔维亚看守政府内务部长达契奇表示，该国军工厂爆炸事故已造成20人死亡。",
+   "published": "2026-12-24T08:02:33+00:00",
+   "note": "Bangladesh is set to join Pakistan and Uzbekistan in operating China’s J-10CE multi-role fighters after signing an agreement to acquire what local media reported would be 20 of the",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "f8211b54350b",
+   "title": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
+   "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-24T07:41:07+00:00",
+   "note": "At least 52 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "8751575318d3",
+   "title": "Dozens missing in Peru as mountain mudslide death toll passes 60",
+   "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-24T05:46:50+00:00",
+   "note": "The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 61 on Wednesday, following the disaster triggered by rains linked to the El Nino weather phenome",
    "region": "OTHER"
   },
   {
-   "id": "fc8274a2200b",
-   "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-   "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
+   "id": "927fc1569c40",
+   "title": "Choking haze, deadly floods and failed talks: how 2026 pushed Asia to the brink",
+   "url": "https://www.scmp.com/week-asia/health-environment/article/3379189/choking-haze-deadly-floods-and-failed-talks-how-2026-pushed-asia-brink",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-24T05:00:09+00:00",
+   "note": "Asia marked another unwelcome year of climate milestones in 2026: the heaviest three-day rainfall on record in Bangkok, the longest wet streak in Tokyo since records began and the ",
+   "region": "OTHER"
+  },
+  {
+   "id": "aef09a0dc11f",
+   "title": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
+   "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
    "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-24T04:19:44+00:00",
+   "note": "Pakistani air strikes killed at least eight civilians in eastern Afghanistan on Wednesday, according to the United Nations, prompting Afghan forces to claim retaliatory strikes aga",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "5bc6f15402e9",
+   "title": "Peru landslide death toll jumps as rescue efforts continue",
+   "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-24T03:38:18+00:00",
+   "note": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+   "region": "OTHER"
+  },
+  {
+   "id": "cae26246c4f8",
+   "title": "Dozens killed by El Niño-fueled heavy rain in Peru",
+   "url": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24"
    ],
-   "published": "2026-12-22T15:48:05+00:00",
-   "note": "On December 13, a Russian drone attack destroyed three historic vessels at a maritime museum on Khortytsia Island in southeastern Ukraine. As the country’s cultural institutions ra",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "a6cc02a8a60c",
-   "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-   "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-22T12:57:35+00:00",
-   "note": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "edfab477c1d2",
-   "title": "Iran blames US for deadly drone strike in Iraq",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-22T12:47:13+00:00",
-   "note": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "e8471edf9bd5",
-   "title": "Better than nothing? India’s high-stakes bet on imperfect Tejas Mk1A jets",
-   "url": "https://www.scmp.com/week-asia/politics/article/3379020/better-nothing-indias-high-stakes-bet-imperfect-tejas-mk1a-jets",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-22T12:00:13+00:00",
-   "note": "India’s decision to accept its long-delayed, home-grown Tejas fighter jets before all technical issues are resolved could help ease a critical shortage of combat aircraft, although",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "65fcfeb3b6fd",
-   "title": "Deadly drone strike in Iraq sparks calls for revenge in Iran",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-22T07:52:38+00:00",
-   "note": "Iraqi Prime Minister ⁠Ali al-Zaidi said a drone attacked a vehicle in southern Iraq on Monday, after Axios reported the United States carried out a strike targeting Iranian element",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "898e73a214be",
-   "title": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-22T22:00:13+00:00",
-   "note": "Every second, Hong Kong is targeted by 17 cyberattacks. That estimate, based on data supplied by US cybersecurity firm Fortinet, underscores an alarming surge in assaults in recent",
+   "published": "2026-12-24T03:31:05+00:00",
+   "note": "At least 54 people were killed and 60 remain missing after a mud-and-rock avalanche swept across a highway in southeastern Peru, burying vehicles and destroying homes amid heavy ra",
    "region": "OTHER"
   },
   {
-   "id": "0f786feb768b",
-   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
+   "id": "a2f931f39e50",
+   "title": "Secondary explosions risk after at least 2 killed in chemical plant blast in Shanxi, China",
+   "url": "https://www.scmp.com/news/china/politics/article/3379195/secondary-explosions-risk-after-least-2-killed-chemical-plant-blast-shanxi-china",
+   "component": "physical",
+   "severity": 5,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "bbc"
+    "scmp"
    ],
-   "published": "2026-12-22T21:32:03+00:00",
-   "note": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "b063b4c23126",
-   "title": "Jerusalem Daily: French FM visits Gaza crossing",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
-   "component": "narrative",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T19:39:23+00:00",
-   "note": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "402d3d344ba7",
-   "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
-   "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-22T19:15:10+00:00",
-   "note": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work.",
-   "region": "OTHER"
-  },
-  {
-   "id": "3c45f84c4ea3",
-   "title": "Lebanon: French president has vowed to support government",
-   "url": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-22T17:12:37+00:00",
-   "note": "French President Emmanuel Macron on Monday suggested deploying ​a new multinational mission in Lebanon and called for Israel to withdraw from its occupation in the south of the cou",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "8598b421f602",
-   "title": "联合国警告乌克兰平民和儿童面临日益严重的袭击威胁",
-   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143402",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.43,
-   "origins": 1,
-   "sources": [
-    "un_news_zh"
-   ],
-   "published": "2026-12-22T12:00:00+00:00",
-   "note": "联合国乌克兰人权监测团和联合国儿童基金会周二警告称，俄罗斯武装部队持续加剧对乌克兰的袭击，导致平民和儿童伤亡增加。在前线城市扎波罗热，居民日常出行受到严重影响，数万名儿童被迫在地下避难所学习和生活。",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "31bdab0aaf88",
-   "title": "苏丹西南部无人机袭击已致43人死亡",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752720.shtml",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-22T02:19:57+00:00",
-   "note": "中新社北京12月22日电 喀土穆消息：当地时间21日，无国界医生组织表示，苏丹西南部南达尔富尔州首府尼亚拉市19日遭无人机袭击，死亡人数已升至43人，其中包括10名儿童，另有150多人受伤。",
+   "published": "2026-12-24T03:10:30+00:00",
+   "note": "An explosion at a chemical plant in central China has killed at least two people, shattering windows in nearby homes and prompting the evacuation of more than 1,000 residents. The ",
    "region": "EAST_ASIA"
   },
   {
-   "id": "a5482bebb05e",
-   "title": "Knesset to probe claims of Iran strike",
-   "url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-22T16:10:32+00:00",
-   "note": "Israeli Prime Minister Gadi Eisenkot has instructed a Knesset committee to investigate claims that former Prime Minister Benjamin Netanyahu was planning to launch a strike on Iran ",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "ae7c63d516f8",
-   "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
-   "url": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-22T16:03:45+00:00",
-   "note": "Ukraine scored its first successful strike with its home-made FP-7 ballistic missile, hitting a Russian military target, Ukrainian President Volodymyr Zelensky said on Tuesday, in ",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "f8800f7f9c43",
-   "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-   "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+   "id": "448a45117e5e",
+   "title": "Three people killed after warehouse under construction in Texas collapses",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
    "component": "narrative",
-   "severity": 4,
+   "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-22T15:47:35+00:00",
-   "note": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault",
-   "region": "OTHER"
+   "published": "2026-12-23T23:56:22+00:00",
+   "note": "Collapse happened near Laredo, on the border with Mexico, and three additional people were injured A warehouse under construction in Texas collapsed on Wednesday, killing three peo",
+   "region": "LATAM"
   },
   {
-   "id": "65548b327ccf",
-   "title": "Iran-US conflict: Will tensions escalate again in 2027?",
-   "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
-   "severity": 4,
+   "id": "b582f932dda2",
+   "title": "Death toll from Peru mudslide linked to El Nino rises to 61",
+   "url": "https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino",
+   "component": "narrative",
+   "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "dw"
+    "france24"
    ],
-   "published": "2026-12-22T14:39:00+00:00",
-   "note": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round ",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-23T21:29:40+00:00",
+   "note": "The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 61 on Wednesday, after the disaster triggered by rains linked to the El Nino weather phenomenon.",
+   "region": "OTHER"
+  },
+  {
+   "id": "a26b4161340d",
+   "title": "Spain's conservatives take control of new parliament with support from far right",
+   "url": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-23T19:00:10+00:00",
+   "note": "Spain's conservative Popular Party took control of both chambers in Spain's newly elected parliament on Wednesday thanks to support from far-right Vox lawmakers, cementing its cont",
+   "region": "OTHER"
+  },
+  {
+   "id": "a49f9836cd0d",
+   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-23T16:54:36+00:00",
+   "note": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "80b26aa65fd7",
+   "title": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+   "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-23T14:13:34+00:00",
+   "note": "Allegations of Russian involvement in the blast that killed at least 20 people at a Serbian explosives factory earlier this month have cast a spotlight on souring relations between",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "301ffee9a7bc",
+   "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+   "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-23T13:35:13+00:00",
+   "note": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 The US military said it killed two people in a strike on Tuesda",
+   "region": "OTHER"
+  },
+  {
+   "id": "1352cad7c121",
+   "title": "聖誕節放假期間，飲食和健身習慣會受多大影響？",
+   "url": "https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/trad?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.17,
+   "origins": 1,
+   "sources": [
+    "bbc_zh"
+   ],
+   "published": "2026-12-23T00:21:36+00:00",
+   "note": "糖分與脂肪大舉入侵，膳食纖維卻缺席——營養師與私人教練解析，這幾週的放縱飲食會對我們的身體造成什麼影響。",
+   "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "898e73a214be",
-   "title": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
-   "url": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
+   "id": "ce23e8ccf61c",
+   "title": "菲律宾棉兰老岛爆炸致海军陆战队员1死1伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754239.shtml",
    "component": "narrative",
-   "severity": 4,
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-24T10:09:54+00:00",
+   "note": "中新网马尼拉12月24日电 据菲律宾媒体24日报道，菲南部棉兰老岛哥打巴托市22日晚发生爆炸，造成正在执行安保任务的菲海军陆战队员1死1伤。",
+   "region": "OTHER"
+  },
+  {
+   "id": "7d7b4bb9f6b6",
+   "title": "Christmas truce takes effect in war-weary Ukraine",
+   "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-24T09:53:20+00:00",
+   "note": "The first of ​three US-brokered holiday ceasefires in Ukraine's war with Russia appeared to be holding on Thursday, ​a day after Russian air strikes killed at least 20 people. Our ",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "2b741f48777a",
+   "title": "Suicide bomber kills 14, wounds 32 at funeral in northwestern Pakistan",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+   "component": "military",
+   "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-22T22:00:13+00:00",
-   "note": "Every second, Hong Kong is targeted by 17 cyberattacks. That estimate, based on data supplied by US cybersecurity firm Fortinet, underscores an alarming surge in assaults in recent",
-   "region": "OTHER"
+   "published": "2026-12-24T09:50:30+00:00",
+   "note": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan on Thursday, killing at least 14 people and wounding 32 other",
+   "region": "SOUTH_ASIA"
   },
   {
-   "id": "7ff35515e469",
-   "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-22T21:33:45+00:00",
-   "note": "City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at l",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "0f786feb768b",
-   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-22T21:32:03+00:00",
-   "note": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "ac85e7edff06",
-   "title": "Father tries to build a life in Spain after Israel killed his wife and son",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+   "id": "1a7bd457aa7d",
+   "title": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
+   "url": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "france24"
    ],
-   "published": "2026-12-22T21:31:52+00:00",
-   "note": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-24T09:34:10+00:00",
+   "note": "The United Nations on Wednesday warned that about 340,000 people in Haiti need \"urgent assistance\" in the wake of a massive offensive launched against gangs three weeks ago, sparki",
+   "region": "LATAM"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 39793,
-  "gdelt_events": 39534,
+  "items": 36192,
+  "gdelt_events": 35927,
   "mode": "live",
-  "data_through": "2026-12-21",
-  "clusters": 256,
-  "origins": 257,
+  "data_through": "2026-12-23",
+  "clusters": 255,
+  "origins": 263,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -693,58 +693,50 @@
   "history_days": 90,
   "components": {
    "military": {
-    "now": 1.31,
-    "p50": 0.39,
+    "now": 1.86,
+    "p50": 0.51,
     "p90": 1.45,
-    "ratio": 3.32,
-    "z": 0.94
+    "ratio": 3.66,
+    "z": 1.15
    },
    "physical": {
-    "now": -4.82,
+    "now": -4.37,
     "p50": -4.59,
-    "p90": -2.18,
-    "ratio": 1.05,
-    "z": -0.08
-   },
-   "diplomacy": {
-    "now": 0.91,
-    "p50": 0.32,
-    "p90": 1.22,
-    "ratio": 2.86,
-    "z": 0.71
-   },
-   "economy": {
-    "now": 0.48,
-    "p50": 0.43,
-    "p90": 1.52,
-    "ratio": 1.13,
+    "p90": -2.13,
+    "ratio": 0.95,
     "z": 0.08
    },
+   "diplomacy": {
+    "now": 1.26,
+    "p50": 0.39,
+    "p90": 1.22,
+    "ratio": 3.2,
+    "z": 0.91
+   },
+   "economy": {
+    "now": 0.97,
+    "p50": 0.46,
+    "p90": 1.52,
+    "ratio": 2.12,
+    "z": 0.59
+   },
    "internal": {
-    "now": 0.47,
-    "p50": 0.35,
-    "p90": 1.93,
-    "ratio": 1.34,
-    "z": 0.17
+    "now": 0.65,
+    "p50": 0.37,
+    "p90": 1.91,
+    "ratio": 1.77,
+    "z": 0.37
    },
    "narrative": {
-    "now": 0.06,
+    "now": 0.03,
     "p50": 0.05,
     "p90": 0.11,
     "ratio": null,
-    "z": 0.02
+    "z": -0.05
    }
   }
  },
  "series": [
-  {
-   "date": "2026-08-24",
-   "geti": 50.0
-  },
-  {
-   "date": "2026-08-25",
-   "geti": 50.0
-  },
   {
    "date": "2026-08-26",
    "geti": 50.0
@@ -795,247 +787,247 @@
   },
   {
    "date": "2026-09-07",
-   "geti": 46.2
+   "geti": 50.0
   },
   {
    "date": "2026-09-08",
-   "geti": 47.6
+   "geti": 50.0
   },
   {
    "date": "2026-09-09",
-   "geti": 46.7
+   "geti": 47.8
   },
   {
    "date": "2026-09-10",
-   "geti": 44.7
+   "geti": 45.4
   },
   {
    "date": "2026-09-11",
-   "geti": 43.5
+   "geti": 43.2
   },
   {
    "date": "2026-09-12",
-   "geti": 47.2
+   "geti": 46.8
   },
   {
    "date": "2026-09-13",
-   "geti": 48.8
+   "geti": 48.7
   },
   {
    "date": "2026-09-14",
-   "geti": 48.1
+   "geti": 47.5
   },
   {
    "date": "2026-09-15",
-   "geti": 47.3
+   "geti": 46.7
   },
   {
    "date": "2026-09-16",
-   "geti": 48.1
+   "geti": 48.2
   },
   {
    "date": "2026-09-17",
-   "geti": 49.1
+   "geti": 49.4
   },
   {
    "date": "2026-09-18",
-   "geti": 46.3
+   "geti": 46.5
   },
   {
    "date": "2026-09-19",
-   "geti": 49.5
+   "geti": 50.2
   },
   {
    "date": "2026-09-20",
-   "geti": 55.3
+   "geti": 55.9
   },
   {
    "date": "2026-09-21",
-   "geti": 52.3
+   "geti": 52.9
   },
   {
    "date": "2026-09-22",
-   "geti": 50.4
+   "geti": 50.9
   },
   {
    "date": "2026-09-23",
-   "geti": 52.3
+   "geti": 52.8
   },
   {
    "date": "2026-09-24",
-   "geti": 49.0
+   "geti": 49.6
   },
   {
    "date": "2026-09-25",
-   "geti": 47.6
+   "geti": 48.2
   },
   {
    "date": "2026-09-26",
-   "geti": 52.6
+   "geti": 53.3
   },
   {
    "date": "2026-09-27",
-   "geti": 52.0
+   "geti": 52.6
   },
   {
    "date": "2026-09-28",
-   "geti": 48.9
+   "geti": 48.6
   },
   {
    "date": "2026-09-29",
-   "geti": 46.6
+   "geti": 46.7
   },
   {
    "date": "2026-09-30",
-   "geti": 42.5
+   "geti": 42.9
   },
   {
    "date": "2026-10-01",
-   "geti": 38.8
+   "geti": 38.2
   },
   {
    "date": "2026-10-02",
-   "geti": 43.8
+   "geti": 43.7
   },
   {
    "date": "2026-10-03",
-   "geti": 45.5
+   "geti": 45.2
   },
   {
    "date": "2026-10-04",
-   "geti": 44.7
+   "geti": 44.9
   },
   {
    "date": "2026-10-05",
-   "geti": 49.2
+   "geti": 49.5
   },
   {
    "date": "2026-10-06",
-   "geti": 51.5
-  },
-  {
-   "date": "2026-10-07",
-   "geti": 50.1
-  },
-  {
-   "date": "2026-10-08",
-   "geti": 49.1
-  },
-  {
-   "date": "2026-10-09",
-   "geti": 52.5
-  },
-  {
-   "date": "2026-10-10",
-   "geti": 58.0
-  },
-  {
-   "date": "2026-10-11",
-   "geti": 62.5
-  },
-  {
-   "date": "2026-10-12",
-   "geti": 57.4
-  },
-  {
-   "date": "2026-10-13",
-   "geti": 57.0
-  },
-  {
-   "date": "2026-10-14",
-   "geti": 57.5
-  },
-  {
-   "date": "2026-10-15",
-   "geti": 61.2
-  },
-  {
-   "date": "2026-10-16",
-   "geti": 61.3
-  },
-  {
-   "date": "2026-10-17",
-   "geti": 60.8
-  },
-  {
-   "date": "2026-10-18",
-   "geti": 61.9
-  },
-  {
-   "date": "2026-10-19",
-   "geti": 62.7
-  },
-  {
-   "date": "2026-10-20",
-   "geti": 59.0
-  },
-  {
-   "date": "2026-10-21",
-   "geti": 54.6
-  },
-  {
-   "date": "2026-10-22",
-   "geti": 53.6
-  },
-  {
-   "date": "2026-10-23",
-   "geti": 57.4
-  },
-  {
-   "date": "2026-10-24",
-   "geti": 60.6
-  },
-  {
-   "date": "2026-10-25",
-   "geti": 66.0
-  },
-  {
-   "date": "2026-10-26",
-   "geti": 48.4
-  },
-  {
-   "date": "2026-10-27",
-   "geti": 51.6
-  },
-  {
-   "date": "2026-10-28",
-   "geti": 51.7
-  },
-  {
-   "date": "2026-10-29",
-   "geti": 56.6
-  },
-  {
-   "date": "2026-10-30",
-   "geti": 42.3
-  },
-  {
-   "date": "2026-10-31",
    "geti": 52.0
   },
   {
-   "date": "2026-11-01",
-   "geti": 39.4
+   "date": "2026-10-07",
+   "geti": 50.7
   },
   {
-   "date": "2026-11-02",
-   "geti": 39.2
+   "date": "2026-10-08",
+   "geti": 49.9
   },
   {
-   "date": "2026-11-03",
-   "geti": 54.2
+   "date": "2026-10-09",
+   "geti": 53.2
   },
   {
-   "date": "2026-11-04",
+   "date": "2026-10-10",
+   "geti": 58.8
+  },
+  {
+   "date": "2026-10-11",
+   "geti": 63.3
+  },
+  {
+   "date": "2026-10-12",
+   "geti": 58.4
+  },
+  {
+   "date": "2026-10-13",
+   "geti": 58.0
+  },
+  {
+   "date": "2026-10-14",
+   "geti": 58.5
+  },
+  {
+   "date": "2026-10-15",
+   "geti": 62.1
+  },
+  {
+   "date": "2026-10-16",
+   "geti": 62.0
+  },
+  {
+   "date": "2026-10-17",
+   "geti": 61.4
+  },
+  {
+   "date": "2026-10-18",
+   "geti": 62.4
+  },
+  {
+   "date": "2026-10-19",
    "geti": 63.1
   },
   {
+   "date": "2026-10-20",
+   "geti": 59.3
+  },
+  {
+   "date": "2026-10-21",
+   "geti": 54.8
+  },
+  {
+   "date": "2026-10-22",
+   "geti": 53.8
+  },
+  {
+   "date": "2026-10-23",
+   "geti": 57.5
+  },
+  {
+   "date": "2026-10-24",
+   "geti": 60.5
+  },
+  {
+   "date": "2026-10-25",
+   "geti": 65.8
+  },
+  {
+   "date": "2026-10-26",
+   "geti": 48.2
+  },
+  {
+   "date": "2026-10-27",
+   "geti": 51.3
+  },
+  {
+   "date": "2026-10-28",
+   "geti": 51.3
+  },
+  {
+   "date": "2026-10-29",
+   "geti": 56.2
+  },
+  {
+   "date": "2026-10-30",
+   "geti": 42.1
+  },
+  {
+   "date": "2026-10-31",
+   "geti": 51.8
+  },
+  {
+   "date": "2026-11-01",
+   "geti": 39.2
+  },
+  {
+   "date": "2026-11-02",
+   "geti": 39.0
+  },
+  {
+   "date": "2026-11-03",
+   "geti": 53.9
+  },
+  {
+   "date": "2026-11-04",
+   "geti": 62.8
+  },
+  {
    "date": "2026-11-05",
-   "geti": 66.5
+   "geti": 66.3
   },
   {
    "date": "2026-11-06",
-   "geti": 69.8
+   "geti": 69.7
   },
   {
    "date": "2026-11-07",
@@ -1043,43 +1035,43 @@
   },
   {
    "date": "2026-11-08",
-   "geti": 70.5
-  },
-  {
-   "date": "2026-11-09",
    "geti": 70.6
   },
   {
+   "date": "2026-11-09",
+   "geti": 70.7
+  },
+  {
    "date": "2026-11-10",
-   "geti": 73.0
+   "geti": 73.1
   },
   {
    "date": "2026-11-11",
-   "geti": 74.7
+   "geti": 74.8
   },
   {
    "date": "2026-11-12",
-   "geti": 75.1
+   "geti": 75.2
   },
   {
    "date": "2026-11-13",
-   "geti": 75.1
-  },
-  {
-   "date": "2026-11-14",
    "geti": 75.3
   },
   {
+   "date": "2026-11-14",
+   "geti": 75.5
+  },
+  {
    "date": "2026-11-15",
-   "geti": 74.9
+   "geti": 75.0
   },
   {
    "date": "2026-11-16",
-   "geti": 74.0
+   "geti": 74.2
   },
   {
    "date": "2026-11-17",
-   "geti": 76.1
+   "geti": 76.2
   },
   {
    "date": "2026-11-18",
@@ -1091,59 +1083,59 @@
   },
   {
    "date": "2026-11-20",
-   "geti": 76.6
+   "geti": 76.5
   },
   {
    "date": "2026-11-21",
-   "geti": 76.2
+   "geti": 76.0
   },
   {
    "date": "2026-11-22",
-   "geti": 73.1
+   "geti": 72.8
   },
   {
    "date": "2026-11-23",
-   "geti": 68.5
+   "geti": 68.2
   },
   {
    "date": "2026-11-24",
-   "geti": 66.6
+   "geti": 66.3
   },
   {
    "date": "2026-11-25",
-   "geti": 63.7
+   "geti": 63.6
   },
   {
    "date": "2026-11-26",
-   "geti": 64.4
+   "geti": 64.3
   },
   {
    "date": "2026-11-27",
-   "geti": 62.6
+   "geti": 62.4
   },
   {
    "date": "2026-11-28",
-   "geti": 64.4
+   "geti": 64.3
   },
   {
    "date": "2026-11-29",
-   "geti": 67.3
+   "geti": 67.2
   },
   {
    "date": "2026-11-30",
-   "geti": 62.6
+   "geti": 62.5
   },
   {
    "date": "2026-12-01",
-   "geti": 67.4
+   "geti": 67.3
   },
   {
    "date": "2026-12-02",
-   "geti": 70.0
+   "geti": 69.9
   },
   {
    "date": "2026-12-03",
-   "geti": 69.6
+   "geti": 69.5
   },
   {
    "date": "2026-12-04",
@@ -1163,7 +1155,7 @@
   },
   {
    "date": "2026-12-08",
-   "geti": 55.5
+   "geti": 55.6
   },
   {
    "date": "2026-12-09",
@@ -1216,6 +1208,14 @@
   {
    "date": "2026-12-21",
    "geti": 34.7
+  },
+  {
+   "date": "2026-12-22",
+   "geti": 44.6
+  },
+  {
+   "date": "2026-12-23",
+   "geti": 43.8
   }
  ],
  "policy": {
@@ -1223,142 +1223,118 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "Maradona’s medical team sentenced over football legend’s death",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
-    "country": "AR",
-    "source": "aljazeera",
-    "when": "2026-12-22"
-   },
-   {
-    "kind": "judicial",
-    "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
-    "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
-    "country": "",
-    "source": "aljazeera",
-    "when": "2026-12-22"
-   },
-   {
-    "kind": "judicial",
-    "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-    "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-    "country": "ES",
-    "source": "bbc",
-    "when": "2026-12-22"
-   },
-   {
-    "kind": "judicial",
-    "title": "Maradona doctors given prison terms of up to 10 years over football legend’s death",
-    "url": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
-    "country": "",
-    "source": "scmp",
-    "when": "2026-12-22"
-   },
-   {
-    "kind": "judicial",
-    "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-    "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-    "country": "AR",
-    "source": "guardian",
-    "when": "2026-12-22"
-   },
-   {
-    "kind": "judicial",
-    "title": "UK jails sixth man in Pelicot-like rape case",
-    "url": "https://www.scmp.com/news/world/europe/article/3379029/uk-jails-sixth-man-pelicot-rape-case",
-    "country": "GB",
-    "source": "scmp",
-    "when": "2026-12-22"
-   },
-   {
-    "kind": "judicial",
-    "title": "华盛烟花公司特别重大生产安全责任事故相关责任人被严肃查处 公安机关对37名涉案人员立案侦查 纪检监察机关严肃问责73名公职人员",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753003.shtml",
+    "title": "青海省人大常委会原党组成员、副主任鸟成云被查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754256.shtml",
     "country": "",
     "source": "chinanews_cn",
-    "when": "2026-12-22"
+    "when": "2026-12-24"
    },
    {
     "kind": "judicial",
-    "title": "Ex-husband of Joanne Young guilty of drugging, raping wife",
-    "url": "https://www.france24.com/en/ex-husband-of-joanne-young-guilty-of-drugging-raping-wife",
-    "country": "",
-    "source": "france24",
-    "when": "2026-12-22"
-   },
-   {
-    "kind": "judicial",
-    "title": "3名中管干部因华盛烟花公司特别重大生产安全责任事故被问责",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752997.shtml",
+    "title": "中国驻日使馆：就村田晃大判决结果向日方提出强烈抗议",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754213.shtml",
     "country": "CN",
     "source": "chinanews_cn",
-    "when": "2026-12-22"
+    "when": "2026-12-24"
    },
    {
     "kind": "judicial",
-    "title": "江苏凤凰出版传媒股份有限公司原副总经理刘健屏接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752958.shtml",
+    "title": "中央纪委国家监委公开通报六起违反中央八项规定精神典型问题",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754202.shtml",
     "country": "",
     "source": "chinanews_cn",
-    "when": "2026-12-22"
+    "when": "2026-12-24"
    },
    {
     "kind": "judicial",
-    "title": "天津市蓟州区政协原副主席卢桂凤接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752954.shtml",
+    "title": "检察机关依法分别对刘升勤、高尚、段庆、张爱红提起公诉",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754156.shtml",
     "country": "",
     "source": "chinanews_cn",
-    "when": "2026-12-22"
+    "when": "2026-12-24"
    },
    {
     "kind": "judicial",
-    "title": "Singapore jails Indian man who punched Scoot flier in eye over reclined seat",
-    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378985/singapore-jails-indian-man-who-punched-scoot-flier-eye-over-reclined-seat",
-    "country": "IN",
+    "title": "尹锡悦涉嫌违法接受民调服务案终审被判无罪",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754076.shtml",
+    "country": "KR",
+    "source": "chinanews",
+    "when": "2026-12-24"
+   },
+   {
+    "kind": "judicial",
+    "title": "Philippines doubles down on Sabah claim after 7 Filipinos jailed in Malaysia",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379211/philippines-doubles-down-sabah-claim-after-7-filipinos-jailed-malaysia",
+    "country": "PH",
     "source": "scmp",
-    "when": "2026-12-22"
+    "when": "2026-12-24"
+   },
+   {
+    "kind": "judicial",
+    "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
+    "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+    "country": "IN",
+    "source": "guardian",
+    "when": "2026-12-24"
+   },
+   {
+    "kind": "judicial",
+    "title": "日媒：持刀侵闯中国驻日使馆凶犯被判18个月监禁",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753908.shtml",
+    "country": "CN",
+    "source": "chinanews",
+    "when": "2026-12-24"
+   },
+   {
+    "kind": "judicial",
+    "title": "联合国调查团：伊朗镇压抗议活动持续升级",
+    "url": "https://news.un.org/feed/view/zh/story/2026/12/1143407",
+    "country": "US",
+    "source": "un_news_zh",
+    "when": "2026-12-23"
    }
   ],
-  "notable_total": 12,
+  "notable_total": 9,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 12
+   "notable": 9
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
  "market": {
-  "index": 46.5,
-  "z": -0.083,
+  "index": 52.6,
+  "z": 0.063,
   "rows": [
    {
     "id": "vix",
     "label": "VIX 波动率",
-    "last": 17.0,
-    "chg5": -30.92,
-    "z": -0.047,
+    "last": 17.35,
+    "chg5": -31.69,
+    "z": 0.022,
     "ok": true,
-    "asof": "2026-12-21"
+    "asof": "2026-12-22"
    },
    {
     "id": "oil",
     "label": "WTI 原油",
-    "last": 77.73,
-    "chg5": -7.7,
-    "z": -0.612,
+    "last": 86.64,
+    "chg5": 11.46,
+    "z": -0.241,
     "ok": true,
-    "asof": "2026-12-15"
+    "asof": "2026-12-22"
    },
    {
     "id": "hy",
     "label": "高收益债利差",
-    "last": 3.57,
-    "chg5": -7.27,
-    "z": 0.409,
+    "last": 3.58,
+    "chg5": -8.44,
+    "z": 0.408,
     "ok": true,
-    "asof": "2026-12-21"
+    "asof": "2026-12-22"
    },
    {
     "id": "usd",
@@ -1373,31 +1349,31 @@
     "id": "ust",
     "label": "美十年期",
     "last": 5.02,
-    "chg5": 3.29,
-    "z": -0.044,
+    "chg5": 3.72,
+    "z": -0.036,
     "ok": true,
-    "asof": "2026-12-21"
+    "asof": "2026-12-22"
    }
   ],
-  "asof": "2026-12-21",
+  "asof": "2026-12-22",
   "source": "FRED (fredgraph.csv, 无需 key)",
   "health": [
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 106,
+    "items": 107,
     "error": ""
    },
    {
     "source": "fred:DCOILWTICO",
     "ok": true,
-    "items": 100,
+    "items": 105,
     "error": ""
    },
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 106,
+    "items": 107,
     "error": ""
    },
    {
@@ -1409,7 +1385,7 @@
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 102,
+    "items": 103,
     "error": ""
    }
   ],
@@ -2235,27 +2211,27 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 41.8,
-  "z": -0.26,
+  "index": 34.8,
+  "z": -0.5,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 8.63,
-    "carry": 8.5,
-    "z": -0.27,
-    "score": 41.6,
+    "value": 8.52,
+    "carry": 7.72,
+    "z": -0.6,
+    "score": 32.1,
     "available": true
    },
    {
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 11.0,
-    "carry": 14.03,
-    "z": -0.07,
-    "score": 47.8,
+    "value": 13.0,
+    "carry": 12.66,
+    "z": -0.45,
+    "score": 36.4,
     "available": true
    },
    {
@@ -2263,9 +2239,9 @@
     "label": "灾害事件",
     "weight": 0.2,
     "value": 1.0,
-    "carry": 1.43,
-    "z": -0.77,
-    "score": 27.7,
+    "carry": 1.27,
+    "z": -1.02,
+    "score": 21.9,
     "available": true
    },
    {
@@ -2273,92 +2249,92 @@
     "label": "红色预警",
     "weight": 0.16,
     "value": 0.0,
-    "carry": 0.08,
-    "z": 0.14,
-    "score": 54.4,
+    "carry": 0.07,
+    "z": 0.11,
+    "score": 53.4,
     "available": true
    },
    {
     "key": "space_weather",
     "label": "地磁扰动",
     "weight": 0.1,
-    "value": 2.33,
+    "value": 4.67,
     "carry": 2.48,
-    "z": -0.26,
-    "score": 41.9,
+    "z": -0.25,
+    "score": 42.2,
     "available": true
    }
   ],
-  "history_days": 48,
+  "history_days": 49,
   "components_ok": 5,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 13,
-   "last_seen": "2026-12-21",
+   "active_days": 12,
+   "last_seen": "2026-12-23",
    "ongoing": true
   },
   "evidence": {
    "quake": [
     {
-     "t": "54 km W of Atka, Alaska",
-     "v": 5.5,
-     "ts": "2026-12-21T20:47+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu"
-    },
-    {
-     "t": "32 km ESE of Erciş, Turkey",
+     "t": "South Sandwich Islands region",
      "v": 5.3,
-     "ts": "2026-12-21T12:40+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg"
+     "ts": "2026-12-23T16:21+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r"
     },
     {
-     "t": "Izu Islands, Japan region",
+     "t": "124 km S of Kokopo, Papua New Guinea",
      "v": 5.1,
-     "ts": "2026-12-21T18:55+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn"
+     "ts": "2026-12-23T20:12+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85u"
     },
     {
-     "t": "8 km NE of La Cocha, Argentina",
+     "t": "31 km N of Port-Olry, Vanuatu",
      "v": 5.0,
-     "ts": "2026-12-21T07:23+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb"
+     "ts": "2026-12-23T22:20+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87h"
     },
     {
-     "t": "28 km W of Liuli, Tanzania",
+     "t": "Southwest Indian Ridge",
+     "v": 5.0,
+     "ts": "2026-12-23T14:38+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837"
+    },
+    {
+     "t": "north of Svalbard",
+     "v": 5.0,
+     "ts": "2026-12-23T13:06+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82u"
+    },
+    {
+     "t": "71 km SSE of Copiapó, Chile",
      "v": 4.9,
-     "ts": "2026-12-21T16:53+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7n8"
+     "ts": "2026-12-23T15:57+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i"
     },
     {
-     "t": "132 km NW of Neiafu, Tonga",
+     "t": "south of the Fiji Islands",
      "v": 4.9,
-     "ts": "2026-12-21T01:48+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ir"
+     "ts": "2026-12-23T07:10+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e"
     },
     {
-     "t": "150 km NW of Puerto Villamil, Ecuador",
+     "t": "Kermadec Islands, New Zealand",
      "v": 4.8,
-     "ts": "2026-12-21T00:06+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic"
+     "ts": "2026-12-23T21:58+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87a"
     },
     {
-     "t": "136 km S of Dampit, Indonesia",
-     "v": 4.6,
-     "ts": "2026-12-21T16:56+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf"
+     "t": "7 km SE of El Cacao, Panama",
+     "v": 4.7,
+     "ts": "2026-12-23T00:45+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804"
     },
     {
-     "t": "15 km S of Ōarai, Japan",
-     "v": 4.6,
-     "ts": "2026-12-21T06:54+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7k7"
-    },
-    {
-     "t": "20 km SE of Ōfunato, Japan",
-     "v": 4.5,
-     "ts": "2026-12-21T13:15+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lr"
+     "t": "62 km NW of Abra Pampa, Argentina",
+     "v": 4.7,
+     "ts": "2026-12-23T00:05+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv"
     }
    ],
    "eonet": [
@@ -2371,25 +2347,31 @@
    ],
    "gdacs": [
     {
-     "t": "Green earthquake (Magnitude 5.5M, Depth:118.503km) in United States 21/12/2026 2",
+     "t": "Green forest fire notification in Argentina",
      "v": "green",
-     "ts": "2026-12-21 20:53",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583745"
+     "ts": "2026-12-23 00:00",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034721"
+    },
+    {
+     "t": "Drought is on going in Algeria",
+     "v": "green",
+     "ts": "2026-12-23 14:18",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1028333"
     }
    ],
    "kp": [
     {
-     "t": "Kp 2.33 峰值（当日 8 个时段）",
-     "v": 2.33,
-     "ts": "2026-12-21",
+     "t": "Kp 4.67 峰值（当日 7 个时段）",
+     "v": 4.67,
+     "ts": "2026-12-23",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
     }
    ]
   }
  },
  "epidemic": {
-  "index": 48.4,
-  "z": -0.05,
+  "index": 47.9,
+  "z": -0.07,
   "components": [
    {
     "key": "who_don",
@@ -2398,57 +2380,50 @@
     "value": 0.0,
     "carry": 0.0,
     "z": -0.02,
-    "score": 49.4,
+    "score": 49.5,
     "available": true
    },
    {
     "key": "policy",
     "label": "政策信号",
     "weight": 0.3,
-    "value": 1.0,
-    "carry": 0.24,
-    "z": -0.13,
-    "score": 46.1,
+    "value": 0.0,
+    "carry": 0.2,
+    "z": -0.17,
+    "score": 44.6,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 1.93,
-    "carry": 0.87,
-    "z": -0.02,
-    "score": 49.3,
+    "value": 1.51,
+    "carry": 0.85,
+    "z": -0.03,
+    "score": 49.0,
     "available": true
    }
   ],
-  "history_days": 48,
+  "history_days": 49,
   "components_ok": 3,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 12,
-   "last_seen": "2026-12-21",
+   "active_days": 11,
+   "last_seen": "2026-12-23",
    "ongoing": true
   },
   "evidence": {
-   "who": [
-    {
-     "t": "More than 70 quarantined in Swiss border city after measles outbreak",
-     "v": "政策",
-     "ts": "",
-     "u": ""
-    }
-   ]
+   "who": []
   }
  },
  "doom": {
-  "index": 44.3,
-  "z": -0.14,
+  "index": 45.1,
+  "z": -0.12,
   "parts": {
-   "military": -0.38,
-   "hazard": -0.2,
-   "epidemic": -0.04
+   "military": -0.15,
+   "hazard": -0.38,
+   "epidemic": -0.05
   },
   "resonance": 0,
   "partial": false,
@@ -2460,21 +2435,22 @@
  },
  "manual": {
   "items": [],
-  "note": "读取人工线索失败：HTTPError: HTTP Error 403: rate limit exceeded（不影响指数）",
-  "mode": "failed"
+  "unseen": 0,
+  "note": "人工提交 0 条，其中 0 条抓取器没有收录——这类条目也可能是我们的盲区。本层不计分。",
+  "mode": "shadow"
  },
  "adapters": [
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 141,
-   "items": 39534,
+   "files": 143,
+   "items": 35927,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 27,
+   "items": 29,
    "error": "",
    "undated": 0
   },
@@ -2488,14 +2464,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 38,
+   "items": 40,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 9,
+   "items": 12,
    "error": "",
    "undated": 0
   },
@@ -2523,7 +2499,7 @@
   {
    "source": "un_news_zh",
    "ok": true,
-   "items": 13,
+   "items": 10,
    "error": "",
    "undated": 0
   },
@@ -2544,26 +2520,26 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 13,
+   "items": 15,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 106,
+   "items": 107,
    "error": ""
   },
   {
    "source": "fred:DCOILWTICO",
    "ok": true,
-   "items": 100,
+   "items": 105,
    "error": ""
   },
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 106,
+   "items": 107,
    "error": ""
   },
   {
@@ -2575,7 +2551,7 @@
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 102,
+   "items": 103,
    "error": ""
   },
   {
@@ -2611,7 +2587,7 @@
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 11,
+   "items": 13,
    "error": ""
   },
   {
@@ -2623,13 +2599,13 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "error": ""
   },
   {
    "source": "noaa:swpc",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "error": ""
   },
   {
@@ -2641,14 +2617,13 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 9645,
+   "items": 6485,
    "error": ""
   },
   {
    "source": "manual:intel",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
+   "ok": true,
+   "items": 0
   }
  ]
 }
