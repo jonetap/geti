@@ -1,182 +1,182 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-24T18:42:45+00:00",
- "date": "2026-12-23",
- "geti": 43.8,
- "delta_z": -0.18,
- "delta_pts": -0.7,
+ "generated_at": "2026-12-25T01:18:28+00:00",
+ "date": "2026-12-24",
+ "geti": 44.6,
+ "delta_z": -0.1,
+ "delta_pts": 0.7,
  "confidence": 0.98,
  "history_days": 120,
- "driver_region": "SOUTH_ASIA",
- "driver_label": "南亚",
+ "driver_region": "EAST_ASIA",
+ "driver_label": "东亚",
  "regions": [
   {
-   "code": "SOUTH_ASIA",
-   "label": "南亚",
-   "score": 68.1,
-   "delta": -4.8,
-   "excluded": false,
-   "drivers": [
-    [
-     "military",
-     1.15
-    ],
-    [
-     "diplomacy",
-     0.91
-    ]
-   ]
-  },
-  {
-   "code": "MIDDLE_EAST",
-   "label": "中东",
-   "score": 62.0,
-   "delta": -11.5,
-   "excluded": false,
-   "drivers": [
-    [
-     "military",
-     0.9
-    ],
-    [
-     "diplomacy",
-     0.76
-    ]
-   ]
-  },
-  {
-   "code": "OTHER",
-   "label": "其他",
-   "score": 60.3,
-   "delta": 2.3,
-   "excluded": true,
-   "drivers": [
-    [
-     "diplomacy",
-     0.56
-    ],
-    [
-     "economy",
-     0.56
-    ]
-   ]
-  },
-  {
-   "code": "EUROPE",
-   "label": "欧洲",
-   "score": 59.7,
-   "delta": -7.8,
-   "excluded": false,
-   "drivers": [
-    [
-     "diplomacy",
-     0.76
-    ],
-    [
-     "military",
-     0.68
-    ]
-   ]
-  },
-  {
-   "code": "NORTH_AMERICA",
-   "label": "北美",
-   "score": 58.8,
-   "delta": -0.3,
-   "excluded": false,
-   "drivers": [
-    [
-     "internal",
-     0.54
-    ],
-    [
-     "diplomacy",
-     0.43
-    ]
-   ]
-  },
-  {
-   "code": "AFRICA",
-   "label": "非洲",
-   "score": 58.0,
-   "delta": -12.6,
+   "code": "EAST_ASIA",
+   "label": "东亚",
+   "score": 67.9,
+   "delta": 12.0,
    "excluded": false,
    "drivers": [
     [
      "physical",
-     -0.92
+     2.13
     ],
     [
+     "diplomacy",
+     0.33
+    ]
+   ]
+  },
+  {
+   "code": "SOUTH_ASIA",
+   "label": "南亚",
+   "score": 65.1,
+   "delta": -3.0,
+   "excluded": false,
+   "drivers": [
+    [
      "military",
-     0.88
+     1.01
+    ],
+    [
+     "diplomacy",
+     0.78
     ]
    ]
   },
   {
    "code": "RUSSIA_CIS",
    "label": "俄与独联体",
-   "score": 57.3,
-   "delta": -3.9,
+   "score": 63.3,
+   "delta": 6.0,
    "excluded": false,
    "drivers": [
     [
      "military",
-     0.9
+     0.72
     ],
     [
      "physical",
-     -0.65
+     0.63
     ]
    ]
   },
   {
-   "code": "EAST_ASIA",
-   "label": "东亚",
-   "score": 55.8,
-   "delta": -13.6,
+   "code": "EUROPE",
+   "label": "欧洲",
+   "score": 63.3,
+   "delta": 3.6,
    "excluded": false,
    "drivers": [
     [
+     "physical",
+     1.02
+    ],
+    [
      "diplomacy",
+     0.38
+    ]
+   ]
+  },
+  {
+   "code": "AFRICA",
+   "label": "非洲",
+   "score": 62.9,
+   "delta": 4.8,
+   "excluded": false,
+   "drivers": [
+    [
+     "military",
+     0.67
+    ],
+    [
+     "diplomacy",
+     0.6
+    ]
+   ]
+  },
+  {
+   "code": "OTHER",
+   "label": "其他",
+   "score": 60.5,
+   "delta": 0.2,
+   "excluded": true,
+   "drivers": [
+    [
+     "economy",
+     0.56
+    ],
+    [
+     "diplomacy",
+     0.55
+    ]
+   ]
+  },
+  {
+   "code": "MIDDLE_EAST",
+   "label": "中东",
+   "score": 56.1,
+   "delta": -5.9,
+   "excluded": false,
+   "drivers": [
+    [
+     "military",
      0.44
     ],
     [
-     "military",
-     0.31
+     "diplomacy",
+     0.36
+    ]
+   ]
+  },
+  {
+   "code": "NORTH_AMERICA",
+   "label": "北美",
+   "score": 55.2,
+   "delta": -3.6,
+   "excluded": false,
+   "drivers": [
+    [
+     "internal",
+     0.33
+    ],
+    [
+     "diplomacy",
+     0.25
     ]
    ]
   },
   {
    "code": "LATAM",
    "label": "拉美",
-   "score": 55.2,
-   "delta": 7.7,
+   "score": 54.1,
+   "delta": -1.1,
    "excluded": false,
    "drivers": [
     [
-     "diplomacy",
-     0.34
+     "military",
+     0.28
     ],
     [
-     "military",
-     0.27
+     "diplomacy",
+     0.25
     ]
    ]
   },
   {
    "code": "OCEANIA",
    "label": "大洋洲",
-   "score": 50.6,
-   "delta": -1.1,
+   "score": 51.7,
+   "delta": 1.1,
    "excluded": false,
    "drivers": [
     [
-     "diplomacy",
-     0.07
+     "military",
+     0.16
     ],
     [
-     "narrative",
-     -0.04
+     "diplomacy",
+     0.1
     ]
    ]
   }
@@ -188,9 +188,9 @@
    "weight": 0.26,
    "effective_weight": 0.26,
    "available": true,
-   "z": 1.15,
-   "score": 80.8,
-   "contrib": 0.488
+   "z": 0.16,
+   "score": 55.0,
+   "contrib": 0.07
   },
   {
    "key": "physical",
@@ -198,9 +198,9 @@
    "weight": 0.22,
    "effective_weight": 0.22,
    "available": true,
-   "z": 0.08,
-   "score": 52.5,
-   "contrib": 0.029
+   "z": 2.13,
+   "score": 93.5,
+   "contrib": 0.782
   },
   {
    "key": "diplomacy",
@@ -208,9 +208,9 @@
    "weight": 0.18,
    "effective_weight": 0.18,
    "available": true,
-   "z": 0.91,
-   "score": 75.8,
-   "contrib": 0.267
+   "z": 0.33,
+   "score": 60.2,
+   "contrib": 0.1
   },
   {
    "key": "economy",
@@ -218,9 +218,9 @@
    "weight": 0.15,
    "effective_weight": 0.15,
    "available": true,
-   "z": 0.59,
-   "score": 67.6,
-   "contrib": 0.143
+   "z": 0.18,
+   "score": 55.6,
+   "contrib": 0.045
   },
   {
    "key": "internal",
@@ -228,9 +228,9 @@
    "weight": 0.11,
    "effective_weight": 0.11,
    "available": true,
-   "z": 0.37,
-   "score": 61.4,
-   "contrib": 0.067
+   "z": 0.01,
+   "score": 50.3,
+   "contrib": 0.002
   },
   {
    "key": "narrative",
@@ -238,16 +238,16 @@
    "weight": 0.08,
    "effective_weight": 0.08,
    "available": true,
-   "z": -0.05,
-   "score": 48.4,
-   "contrib": -0.007
+   "z": -0.01,
+   "score": 49.6,
+   "contrib": -0.002
   }
  ],
  "events": [
   {
-   "id": "c1867b08215a",
-   "title": "伊朗称已摧毁、缴获美军4艘无人艇 击落60架MQ-9型“死神”无人机",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754355.shtml",
+   "id": "11b06dd1d4f2",
+   "title": "俄乌节日停火首日互指违规 监督机制与停火安排仍存分歧",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754514.shtml",
    "component": "military",
    "severity": 5,
    "confidence": 0.64,
@@ -255,14 +255,14 @@
    "sources": [
     "chinanews"
    ],
-   "published": "2026-12-24T12:53:04+00:00",
-   "note": "中新社北京12月24日电 综合消息：伊朗伊斯兰革命卫队24日通报称，当天在霍尔木兹海峡摧毁一艘美军无人艇，在该海峡已摧毁、缴获4艘美军无人艇，共击落60架美军MQ-9型“死神”无人机。",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-25T00:59:00+00:00",
+   "note": "当地时间12月24日，俄乌进入新一轮短期节日停火。乌方称前线多数方向局势平静，但仍有炮击、无人机袭击等违规事件；俄国防部则通报记录到数百起乌方违反停火的行为。",
+   "region": "OTHER"
   },
   {
-   "id": "8a11e19f4358",
-   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+   "id": "fbc7f9f980f8",
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -270,29 +270,14 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-24T15:31:12+00:00",
-   "note": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "78dcfac78a6a",
-   "title": "Ukraine: The Christmas truce takes effect after days of intense strikes",
-   "url": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-24T15:27:23+00:00",
-   "note": "No sirens, no explosions… The 48-hour Christmas truce upon between Ukraine and Russia appears to be holding despite hundreds of violations reported by both sides.",
+   "published": "2026-12-24T20:56:02+00:00",
+   "note": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "d0b9cc3d6d83",
-   "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-   "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+   "id": "ee0ca096043c",
+   "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+   "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -300,39 +285,39 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-24T15:00:34+00:00",
-   "note": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
+   "published": "2026-12-24T19:36:19+00:00",
+   "note": "Iraqi army reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "1d4fe29f305d",
-   "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-   "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-24T14:06:53+00:00",
-   "note": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "5bc6f15402e9",
-   "title": "Peru landslide death toll jumps as rescue efforts continue",
-   "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+   "id": "b83a6d0a2b4f",
+   "title": "Three killed, several injured in Damascus taxi explosion",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "bbc"
+    "aljazeera"
    ],
-   "published": "2026-12-24T13:07:54+00:00",
-   "note": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+   "published": "2026-12-24T19:28:18+00:00",
+   "note": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.",
    "region": "OTHER"
+  },
+  {
+   "id": "c1867b08215a",
+   "title": "伊朗称已摧毁、缴获美军4艘无人艇 击落60架MQ-9型“死神”无人机",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754355.shtml",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-24T12:53:04+00:00",
+   "note": "中新社北京12月24日电 综合消息：伊朗伊斯兰革命卫队24日通报称，当天在霍尔木兹海峡摧毁一艘美军无人艇，在该海峡已摧毁、缴获4艘美军无人艇，共击落60架美军MQ-9型“死神”无人机。",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "ce23e8ccf61c",
@@ -365,19 +350,64 @@
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "44927b295c34",
-   "title": "阿富汗称对巴基斯坦发动报复性空袭",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754014.shtml",
+   "id": "8a11e19f4358",
+   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
-   "confidence": 0.38,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "bbc"
    ],
-   "published": "2026-12-24T05:16:05+00:00",
-   "note": "中新社北京12月24日电 综合消息：阿富汗军方当地时间23日晚对巴基斯坦开伯尔—普什图省北瓦济里斯坦地区发动报复性空袭，摧毁一处联合情报设施。",
+   "published": "2026-12-24T15:31:12+00:00",
+   "note": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
    "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "78dcfac78a6a",
+   "title": "Ukraine: The Christmas truce takes effect after days of intense strikes",
+   "url": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-24T15:27:23+00:00",
+   "note": "No sirens, no explosions… The 48-hour Christmas truce upon between Ukraine and Russia appears to be holding despite hundreds of violations reported by both sides.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "1d4fe29f305d",
+   "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+   "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-24T14:06:53+00:00",
+   "note": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "5bc6f15402e9",
+   "title": "Peru landslide death toll jumps as rescue efforts continue",
+   "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-24T13:07:54+00:00",
+   "note": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+   "region": "OTHER"
   },
   {
    "id": "6ebca8c7ff3f",
@@ -470,21 +500,6 @@
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "7d7b4bb9f6b6",
-   "title": "Christmas truce takes effect in war-weary Ukraine",
-   "url": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-24T09:53:20+00:00",
-   "note": "The first of ​three US-brokered holiday ceasefires in Ukraine's war with Russia appeared to be holding on Thursday, ​a day after Russian air strikes killed at least 20 people. Our ",
-   "region": "RUSSIA_CIS"
-  },
-  {
    "id": "2b741f48777a",
    "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
    "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
@@ -498,21 +513,6 @@
    "published": "2026-12-24T09:50:30+00:00",
    "note": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan on Thursday, killing at least 27 people and wounding about 20",
    "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "1a7bd457aa7d",
-   "title": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
-   "url": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-24T09:34:10+00:00",
-   "note": "The United Nations on Wednesday warned that about 340,000 people in Haiti need \"urgent assistance\" in the wake of a massive offensive launched against gangs three weeks ago, sparki",
-   "region": "LATAM"
   },
   {
    "id": "640431159067",
@@ -560,36 +560,6 @@
    "region": "OTHER"
   },
   {
-   "id": "a2f931f39e50",
-   "title": "Secondary explosions risk after at least 2 killed in chemical plant blast in Shanxi, China",
-   "url": "https://www.scmp.com/news/china/politics/article/3379195/secondary-explosions-risk-after-least-2-killed-chemical-plant-blast-shanxi-china",
-   "component": "physical",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-24T03:10:30+00:00",
-   "note": "An explosion at a chemical plant in central China has killed at least two people, shattering windows in nearby homes and prompting the evacuation of more than 1,000 residents. The ",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "a49f9836cd0d",
-   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-23T16:54:36+00:00",
-   "note": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-   "region": "RUSSIA_CIS"
-  },
-  {
    "id": "301ffee9a7bc",
    "title": "US military kills two people in strike on alleged drug boat in Caribbean",
    "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
@@ -603,13 +573,90 @@
    "published": "2026-12-23T13:35:13+00:00",
    "note": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 The US military said it killed two people in a strike on Tuesda",
    "region": "OTHER"
+  },
+  {
+   "id": "24f896cb277c",
+   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.74,
+   "origins": 2,
+   "sources": [
+    "scmp",
+    "france24"
+   ],
+   "published": "2026-12-24T21:52:08+00:00",
+   "note": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuff",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "dc23529d334a",
+   "title": "俄罗斯回应日本制裁 宣布禁止16人入境",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754512.shtml",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-25T00:33:40+00:00",
+   "note": "中新网12月25日电 综合俄媒报道，俄罗斯外交部24日宣布，俄方无限期禁止15名日企日籍高管和1名日企英国籍高管进入俄罗斯联邦境内，作为对日方对俄制裁的回应。",
+   "region": "EAST_ASIA"
   }
  ],
  "breaking": [
   {
-   "id": "8a11e19f4358",
-   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+   "id": "11b06dd1d4f2",
+   "title": "俄乌节日停火首日互指违规 监督机制与停火安排仍存分歧",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754514.shtml",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-25T00:59:00+00:00",
+   "note": "当地时间12月24日，俄乌进入新一轮短期节日停火。乌方称前线多数方向局势平静，但仍有炮击、无人机袭击等违规事件；俄国防部则通报记录到数百起乌方违反停火的行为。",
+   "region": "OTHER"
+  },
+  {
+   "id": "dc23529d334a",
+   "title": "俄罗斯回应日本制裁 宣布禁止16人入境",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754512.shtml",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-25T00:33:40+00:00",
+   "note": "中新网12月25日电 综合俄媒报道，俄罗斯外交部24日宣布，俄方无限期禁止15名日企日籍高管和1名日企英国籍高管进入俄罗斯联邦境内，作为对日方对俄制裁的回应。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "24f896cb277c",
+   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.74,
+   "origins": 2,
+   "sources": [
+    "scmp",
+    "france24"
+   ],
+   "published": "2026-12-24T21:52:08+00:00",
+   "note": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuff",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "fbc7f9f980f8",
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -617,65 +664,20 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-24T15:31:12+00:00",
-   "note": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "78dcfac78a6a",
-   "title": "Ukraine: The Christmas truce takes effect after days of intense strikes",
-   "url": "https://www.france24.com/en/video/20261224-ukraine-the-christmas-truce-takes-effect-after-days-of-intense-strikes",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-24T15:27:23+00:00",
-   "note": "No sirens, no explosions… The 48-hour Christmas truce upon between Ukraine and Russia appears to be holding despite hundreds of violations reported by both sides.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "d0b9cc3d6d83",
-   "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-   "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-24T15:00:34+00:00",
-   "note": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "1d4fe29f305d",
-   "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
-   "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-24T14:06:53+00:00",
-   "note": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire",
+   "published": "2026-12-24T20:56:02+00:00",
+   "note": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
    "region": "RUSSIA_CIS"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 35363,
-  "gdelt_events": 35111,
+  "items": 33338,
+  "gdelt_events": 33090,
   "mode": "live",
-  "data_through": "2026-12-23",
-  "clusters": 245,
-  "origins": 247,
+  "data_through": "2026-12-24",
+  "clusters": 242,
+  "origins": 245,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -684,63 +686,59 @@
   ],
   "components_covered": 58,
   "components_required": 66,
-  "components_saturated": 0,
-  "saturated_ratio": 0.0,
+  "components_saturated": 1,
+  "saturated_ratio": 0.017,
   "note": "覆盖不足时请看置信度，不要看指数"
  },
  "diagnostics": {
-  "region": "SOUTH_ASIA",
+  "region": "EAST_ASIA",
   "history_days": 90,
   "components": {
    "military": {
-    "now": 1.86,
-    "p50": 0.51,
-    "p90": 1.45,
-    "ratio": 3.66,
-    "z": 1.15
+    "now": 0.74,
+    "p50": 0.6,
+    "p90": 1.74,
+    "ratio": 1.22,
+    "z": 0.16
    },
    "physical": {
-    "now": -4.37,
-    "p50": -4.59,
-    "p90": -2.13,
-    "ratio": 0.95,
-    "z": 0.08
+    "now": 0.49,
+    "p50": -14.55,
+    "p90": -3.61,
+    "ratio": -0.03,
+    "z": 2.13
    },
    "diplomacy": {
-    "now": 1.26,
-    "p50": 0.39,
-    "p90": 1.22,
-    "ratio": 3.2,
-    "z": 0.91
+    "now": 0.74,
+    "p50": 0.47,
+    "p90": 0.81,
+    "ratio": 1.57,
+    "z": 0.33
    },
    "economy": {
-    "now": 0.97,
-    "p50": 0.46,
-    "p90": 1.52,
-    "ratio": 2.12,
-    "z": 0.59
+    "now": 0.62,
+    "p50": 0.48,
+    "p90": 1.34,
+    "ratio": 1.29,
+    "z": 0.18
    },
    "internal": {
-    "now": 0.65,
-    "p50": 0.37,
-    "p90": 1.91,
-    "ratio": 1.77,
-    "z": 0.37
+    "now": 0.36,
+    "p50": 0.35,
+    "p90": 0.96,
+    "ratio": 1.02,
+    "z": 0.01
    },
    "narrative": {
-    "now": 0.03,
-    "p50": 0.05,
-    "p90": 0.11,
+    "now": 0.04,
+    "p50": 0.04,
+    "p90": 0.1,
     "ratio": null,
-    "z": -0.05
+    "z": -0.01
    }
   }
  },
  "series": [
-  {
-   "date": "2026-08-26",
-   "geti": 50.0
-  },
   {
    "date": "2026-08-27",
    "geti": 50.0
@@ -795,59 +793,59 @@
   },
   {
    "date": "2026-09-09",
-   "geti": 47.8
+   "geti": 50.0
   },
   {
    "date": "2026-09-10",
-   "geti": 45.4
+   "geti": 47.1
   },
   {
    "date": "2026-09-11",
-   "geti": 43.2
+   "geti": 45.5
   },
   {
    "date": "2026-09-12",
-   "geti": 46.8
+   "geti": 47.3
   },
   {
    "date": "2026-09-13",
-   "geti": 48.7
+   "geti": 49.1
   },
   {
    "date": "2026-09-14",
-   "geti": 47.5
+   "geti": 49.5
   },
   {
    "date": "2026-09-15",
-   "geti": 46.7
+   "geti": 47.7
   },
   {
    "date": "2026-09-16",
-   "geti": 48.2
+   "geti": 48.3
   },
   {
    "date": "2026-09-17",
-   "geti": 49.4
+   "geti": 49.0
   },
   {
    "date": "2026-09-18",
-   "geti": 46.5
+   "geti": 46.2
   },
   {
    "date": "2026-09-19",
-   "geti": 50.2
+   "geti": 49.8
   },
   {
    "date": "2026-09-20",
-   "geti": 55.9
+   "geti": 55.7
   },
   {
    "date": "2026-09-21",
-   "geti": 52.9
+   "geti": 53.0
   },
   {
    "date": "2026-09-22",
-   "geti": 50.9
+   "geti": 51.0
   },
   {
    "date": "2026-09-23",
@@ -855,23 +853,23 @@
   },
   {
    "date": "2026-09-24",
-   "geti": 49.6
+   "geti": 49.7
   },
   {
    "date": "2026-09-25",
-   "geti": 48.2
+   "geti": 48.3
   },
   {
    "date": "2026-09-26",
-   "geti": 53.3
+   "geti": 53.2
   },
   {
    "date": "2026-09-27",
-   "geti": 52.6
+   "geti": 52.5
   },
   {
    "date": "2026-09-28",
-   "geti": 48.6
+   "geti": 48.7
   },
   {
    "date": "2026-09-29",
@@ -879,179 +877,179 @@
   },
   {
    "date": "2026-09-30",
-   "geti": 42.9
+   "geti": 42.7
   },
   {
    "date": "2026-10-01",
-   "geti": 38.2
+   "geti": 37.9
   },
   {
    "date": "2026-10-02",
-   "geti": 43.7
+   "geti": 43.4
   },
   {
    "date": "2026-10-03",
-   "geti": 45.2
+   "geti": 43.9
   },
   {
    "date": "2026-10-04",
-   "geti": 44.9
+   "geti": 43.9
   },
   {
    "date": "2026-10-05",
-   "geti": 49.5
+   "geti": 48.6
   },
   {
    "date": "2026-10-06",
-   "geti": 52.0
+   "geti": 51.3
   },
   {
    "date": "2026-10-07",
-   "geti": 50.7
+   "geti": 50.1
   },
   {
    "date": "2026-10-08",
-   "geti": 49.9
+   "geti": 49.4
   },
   {
    "date": "2026-10-09",
-   "geti": 53.2
+   "geti": 52.9
   },
   {
    "date": "2026-10-10",
-   "geti": 58.8
-  },
-  {
-   "date": "2026-10-11",
-   "geti": 63.3
-  },
-  {
-   "date": "2026-10-12",
-   "geti": 58.4
-  },
-  {
-   "date": "2026-10-13",
-   "geti": 58.0
-  },
-  {
-   "date": "2026-10-14",
    "geti": 58.5
   },
   {
+   "date": "2026-10-11",
+   "geti": 62.9
+  },
+  {
+   "date": "2026-10-12",
+   "geti": 58.0
+  },
+  {
+   "date": "2026-10-13",
+   "geti": 57.6
+  },
+  {
+   "date": "2026-10-14",
+   "geti": 57.8
+  },
+  {
    "date": "2026-10-15",
-   "geti": 62.1
+   "geti": 61.6
   },
   {
    "date": "2026-10-16",
-   "geti": 62.0
+   "geti": 61.9
   },
   {
    "date": "2026-10-17",
-   "geti": 61.4
+   "geti": 61.5
   },
   {
    "date": "2026-10-18",
-   "geti": 62.4
-  },
-  {
-   "date": "2026-10-19",
-   "geti": 63.1
-  },
-  {
-   "date": "2026-10-20",
-   "geti": 59.3
-  },
-  {
-   "date": "2026-10-21",
-   "geti": 54.8
-  },
-  {
-   "date": "2026-10-22",
-   "geti": 53.8
-  },
-  {
-   "date": "2026-10-23",
-   "geti": 57.5
-  },
-  {
-   "date": "2026-10-24",
-   "geti": 60.5
-  },
-  {
-   "date": "2026-10-25",
-   "geti": 65.8
-  },
-  {
-   "date": "2026-10-26",
-   "geti": 48.2
-  },
-  {
-   "date": "2026-10-27",
-   "geti": 51.3
-  },
-  {
-   "date": "2026-10-28",
-   "geti": 51.3
-  },
-  {
-   "date": "2026-10-29",
-   "geti": 56.2
-  },
-  {
-   "date": "2026-10-30",
-   "geti": 42.1
-  },
-  {
-   "date": "2026-10-31",
-   "geti": 51.8
-  },
-  {
-   "date": "2026-11-01",
-   "geti": 39.2
-  },
-  {
-   "date": "2026-11-02",
-   "geti": 39.0
-  },
-  {
-   "date": "2026-11-03",
-   "geti": 53.9
-  },
-  {
-   "date": "2026-11-04",
    "geti": 62.8
   },
   {
+   "date": "2026-10-19",
+   "geti": 63.8
+  },
+  {
+   "date": "2026-10-20",
+   "geti": 60.1
+  },
+  {
+   "date": "2026-10-21",
+   "geti": 55.8
+  },
+  {
+   "date": "2026-10-22",
+   "geti": 54.8
+  },
+  {
+   "date": "2026-10-23",
+   "geti": 58.6
+  },
+  {
+   "date": "2026-10-24",
+   "geti": 61.6
+  },
+  {
+   "date": "2026-10-25",
+   "geti": 66.8
+  },
+  {
+   "date": "2026-10-26",
+   "geti": 49.0
+  },
+  {
+   "date": "2026-10-27",
+   "geti": 52.2
+  },
+  {
+   "date": "2026-10-28",
+   "geti": 52.2
+  },
+  {
+   "date": "2026-10-29",
+   "geti": 56.9
+  },
+  {
+   "date": "2026-10-30",
+   "geti": 42.6
+  },
+  {
+   "date": "2026-10-31",
+   "geti": 52.2
+  },
+  {
+   "date": "2026-11-01",
+   "geti": 39.5
+  },
+  {
+   "date": "2026-11-02",
+   "geti": 39.3
+  },
+  {
+   "date": "2026-11-03",
+   "geti": 54.3
+  },
+  {
+   "date": "2026-11-04",
+   "geti": 63.2
+  },
+  {
    "date": "2026-11-05",
-   "geti": 66.3
+   "geti": 66.6
   },
   {
    "date": "2026-11-06",
-   "geti": 69.7
+   "geti": 70.0
   },
   {
    "date": "2026-11-07",
-   "geti": 68.1
+   "geti": 68.4
   },
   {
    "date": "2026-11-08",
-   "geti": 70.6
+   "geti": 70.9
   },
   {
    "date": "2026-11-09",
-   "geti": 70.7
+   "geti": 71.0
   },
   {
    "date": "2026-11-10",
-   "geti": 73.1
+   "geti": 73.4
   },
   {
    "date": "2026-11-11",
-   "geti": 74.8
+   "geti": 75.0
   },
   {
    "date": "2026-11-12",
-   "geti": 75.2
+   "geti": 75.4
   },
   {
    "date": "2026-11-13",
@@ -1067,91 +1065,91 @@
   },
   {
    "date": "2026-11-16",
-   "geti": 74.2
+   "geti": 74.1
   },
   {
    "date": "2026-11-17",
-   "geti": 76.2
-  },
-  {
-   "date": "2026-11-18",
-   "geti": 76.4
-  },
-  {
-   "date": "2026-11-19",
-   "geti": 76.6
-  },
-  {
-   "date": "2026-11-20",
-   "geti": 76.5
-  },
-  {
-   "date": "2026-11-21",
    "geti": 76.0
   },
   {
+   "date": "2026-11-18",
+   "geti": 76.2
+  },
+  {
+   "date": "2026-11-19",
+   "geti": 76.4
+  },
+  {
+   "date": "2026-11-20",
+   "geti": 76.4
+  },
+  {
+   "date": "2026-11-21",
+   "geti": 75.9
+  },
+  {
    "date": "2026-11-22",
-   "geti": 72.8
+   "geti": 72.7
   },
   {
    "date": "2026-11-23",
-   "geti": 68.2
+   "geti": 68.3
   },
   {
    "date": "2026-11-24",
-   "geti": 66.3
+   "geti": 66.4
   },
   {
    "date": "2026-11-25",
-   "geti": 63.6
+   "geti": 63.7
   },
   {
    "date": "2026-11-26",
-   "geti": 64.3
+   "geti": 64.4
   },
   {
    "date": "2026-11-27",
-   "geti": 62.4
+   "geti": 62.6
   },
   {
    "date": "2026-11-28",
-   "geti": 64.3
+   "geti": 64.5
   },
   {
    "date": "2026-11-29",
-   "geti": 67.2
+   "geti": 67.4
   },
   {
    "date": "2026-11-30",
-   "geti": 62.5
+   "geti": 62.7
   },
   {
    "date": "2026-12-01",
-   "geti": 67.3
+   "geti": 67.5
   },
   {
    "date": "2026-12-02",
-   "geti": 69.9
+   "geti": 70.2
   },
   {
    "date": "2026-12-03",
-   "geti": 69.5
+   "geti": 69.8
   },
   {
    "date": "2026-12-04",
-   "geti": 69.2
+   "geti": 69.4
   },
   {
    "date": "2026-12-05",
-   "geti": 65.3
+   "geti": 65.4
   },
   {
    "date": "2026-12-06",
-   "geti": 61.3
+   "geti": 61.4
   },
   {
    "date": "2026-12-07",
-   "geti": 59.2
+   "geti": 59.3
   },
   {
    "date": "2026-12-08",
@@ -1163,7 +1161,7 @@
   },
   {
    "date": "2026-12-10",
-   "geti": 56.9
+   "geti": 57.0
   },
   {
    "date": "2026-12-11",
@@ -1191,15 +1189,15 @@
   },
   {
    "date": "2026-12-17",
-   "geti": 49.4
+   "geti": 49.5
   },
   {
    "date": "2026-12-18",
-   "geti": 41.2
+   "geti": 41.3
   },
   {
    "date": "2026-12-19",
-   "geti": 38.0
+   "geti": 38.1
   },
   {
    "date": "2026-12-20",
@@ -1215,7 +1213,11 @@
   },
   {
    "date": "2026-12-23",
-   "geti": 43.8
+   "geti": 43.9
+  },
+  {
+   "date": "2026-12-24",
+   "geti": 44.6
   }
  ],
  "policy": {
@@ -1235,14 +1237,6 @@
     "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
     "country": "IN",
     "source": "france24",
-    "when": "2026-12-24"
-   },
-   {
-    "kind": "judicial",
-    "title": "尹锡悦涉嫌违法接受民调服务案终审被判无罪",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754076.shtml",
-    "country": "KR",
-    "source": "chinanews",
     "when": "2026-12-24"
    },
    {
@@ -1270,12 +1264,12 @@
     "when": "2026-12-23"
    }
   ],
-  "notable_total": 6,
+  "notable_total": 5,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 6
+   "notable": 5
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -1337,31 +1331,31 @@
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 108,
+    "items": 107,
     "error": ""
    },
    {
     "source": "fred:DCOILWTICO",
     "ok": true,
-    "items": 105,
+    "items": 104,
     "error": ""
    },
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 108,
+    "items": 107,
     "error": ""
    },
    {
     "source": "fred:DTWEXBGS",
     "ok": true,
-    "items": 101,
+    "items": 100,
     "error": ""
    },
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 103,
+    "items": 102,
     "error": ""
    }
   ],
@@ -2187,27 +2181,27 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 34.9,
-  "z": -0.5,
+  "index": 37.0,
+  "z": -0.43,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 8.53,
-    "carry": 7.72,
-    "z": -0.6,
-    "score": 32.1,
+    "value": 8.73,
+    "carry": 7.81,
+    "z": -0.56,
+    "score": 33.2,
     "available": true
    },
    {
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 14.0,
-    "carry": 12.76,
-    "z": -0.42,
-    "score": 37.2,
+    "value": 16.0,
+    "carry": 13.12,
+    "z": -0.32,
+    "score": 40.2,
     "available": true
    },
    {
@@ -2215,9 +2209,9 @@
     "label": "灾害事件",
     "weight": 0.2,
     "value": 1.0,
-    "carry": 1.27,
-    "z": -1.02,
-    "score": 21.9,
+    "carry": 1.25,
+    "z": -1.05,
+    "score": 21.3,
     "available": true
    },
    {
@@ -2225,92 +2219,92 @@
     "label": "红色预警",
     "weight": 0.16,
     "value": 0.0,
-    "carry": 0.07,
-    "z": 0.11,
-    "score": 53.4,
+    "carry": 0.06,
+    "z": 0.1,
+    "score": 53.0,
     "available": true
    },
    {
     "key": "space_weather",
     "label": "地磁扰动",
     "weight": 0.1,
-    "value": 4.67,
-    "carry": 2.48,
-    "z": -0.25,
-    "score": 42.2,
+    "value": 5.67,
+    "carry": 2.8,
+    "z": 0.22,
+    "score": 56.9,
     "available": true
    }
   ],
-  "history_days": 49,
+  "history_days": 50,
   "components_ok": 5,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 12,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "ongoing": true
   },
   "evidence": {
    "quake": [
     {
-     "t": "South Sandwich Islands region",
+     "t": "Pacific-Antarctic Ridge",
+     "v": 5.4,
+     "ts": "2026-12-24T05:55+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89z"
+    },
+    {
+     "t": "76 km SSE of Pondaguitan, Philippines",
      "v": 5.3,
-     "ts": "2026-12-23T16:21+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83r"
+     "ts": "2026-12-24T14:37+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk"
     },
     {
-     "t": "124 km S of Kokopo, Papua New Guinea",
+     "t": "78 km WSW of Tuapejat, Indonesia",
+     "v": 5.2,
+     "ts": "2026-12-24T14:22+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bi"
+    },
+    {
+     "t": "130 km S of Kokopo, Papua New Guinea",
      "v": 5.1,
-     "ts": "2026-12-23T20:12+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u85u"
+     "ts": "2026-12-24T16:59+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb"
     },
     {
-     "t": "31 km N of Port-Olry, Vanuatu",
-     "v": 5.0,
-     "ts": "2026-12-23T22:20+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87h"
+     "t": "88 km SE of Shinmachi, Japan",
+     "v": 5.1,
+     "ts": "2026-12-24T04:06+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89g"
     },
     {
      "t": "Southwest Indian Ridge",
      "v": 5.0,
-     "ts": "2026-12-23T14:38+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u837"
+     "ts": "2026-12-24T17:35+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cg"
     },
     {
-     "t": "north of Svalbard",
+     "t": "17 km NNE of Dharamsala, India",
      "v": 5.0,
-     "ts": "2026-12-23T13:06+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82u"
-    },
-    {
-     "t": "71 km SSE of Copiapó, Chile",
-     "v": 4.9,
-     "ts": "2026-12-23T15:57+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i"
+     "ts": "2026-12-24T16:23+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8c3"
     },
     {
      "t": "south of the Fiji Islands",
-     "v": 4.9,
-     "ts": "2026-12-23T07:10+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u81e"
+     "v": 5.0,
+     "ts": "2026-12-24T12:47+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8b6"
     },
     {
-     "t": "Kermadec Islands, New Zealand",
+     "t": "2 km S of Yamato, Japan",
      "v": 4.8,
-     "ts": "2026-12-23T21:58+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u87a"
+     "ts": "2026-12-24T23:00+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl"
     },
     {
-     "t": "7 km SE of El Cacao, Panama",
-     "v": 4.7,
-     "ts": "2026-12-23T00:45+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804"
-    },
-    {
-     "t": "62 km NW of Abra Pampa, Argentina",
-     "v": 4.7,
-     "ts": "2026-12-23T00:05+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv"
+     "t": "15 km NNE of Netrakona, Bangladesh",
+     "v": 4.8,
+     "ts": "2026-12-24T05:23+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89s"
     }
    ],
    "eonet": [
@@ -2323,31 +2317,37 @@
    ],
    "gdacs": [
     {
-     "t": "Green forest fire notification in Argentina",
+     "t": "Green flood alert in South Africa",
      "v": "green",
-     "ts": "2026-12-23 00:00",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034721"
+     "ts": "2026-12-24 08:28",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104330"
     },
     {
-     "t": "Drought is on going in Algeria",
+     "t": "Green flood alert in Italy",
      "v": "green",
-     "ts": "2026-12-23 14:18",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=DR&eventid=1028333"
+     "ts": "2026-12-24 23:29",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328"
+    },
+    {
+     "t": "Green flood alert in Bolivia",
+     "v": "green",
+     "ts": "2026-12-24 23:27",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
     }
    ],
    "kp": [
     {
-     "t": "Kp 4.67 峰值（当日 8 个时段）",
-     "v": 4.67,
-     "ts": "2026-12-23",
+     "t": "Kp 5.67 峰值（当日 8 个时段）",
+     "v": 5.67,
+     "ts": "2026-12-24",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
     }
    ]
   }
  },
  "epidemic": {
-  "index": 47.3,
-  "z": -0.09,
+  "index": 47.0,
+  "z": -0.1,
   "components": [
    {
     "key": "who_don",
@@ -2364,29 +2364,29 @@
     "label": "政策信号",
     "weight": 0.3,
     "value": 0.0,
-    "carry": 0.2,
-    "z": -0.17,
-    "score": 44.6,
+    "carry": 0.18,
+    "z": -0.21,
+    "score": 43.6,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 1.19,
+    "value": 0.81,
     "carry": 0.82,
-    "z": -0.09,
-    "score": 47.1,
+    "z": -0.1,
+    "score": 47.0,
     "available": true
    }
   ],
-  "history_days": 49,
+  "history_days": 50,
   "components_ok": 3,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 11,
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "ongoing": true
   },
   "evidence": {
@@ -2394,12 +2394,12 @@
   }
  },
  "doom": {
-  "index": 44.8,
-  "z": -0.13,
+  "index": 45.1,
+  "z": -0.12,
   "parts": {
-   "military": -0.15,
-   "hazard": -0.37,
-   "epidemic": -0.06
+   "military": -0.13,
+   "hazard": -0.32,
+   "epidemic": -0.07
   },
   "resonance": 0,
   "partial": false,
@@ -2419,14 +2419,14 @@
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 143,
-   "items": 35111,
+   "files": 144,
+   "items": 33090,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 25,
+   "items": 24,
    "error": "",
    "undated": 0
   },
@@ -2440,14 +2440,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 38,
+   "items": 36,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 11,
+   "items": 10,
    "error": "",
    "undated": 0
   },
@@ -2503,31 +2503,31 @@
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 108,
+   "items": 107,
    "error": ""
   },
   {
    "source": "fred:DCOILWTICO",
    "ok": true,
-   "items": 105,
+   "items": 104,
    "error": ""
   },
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 108,
+   "items": 107,
    "error": ""
   },
   {
    "source": "fred:DTWEXBGS",
    "ok": true,
-   "items": 101,
+   "items": 100,
    "error": ""
   },
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 103,
+   "items": 102,
    "error": ""
   },
   {
@@ -2563,7 +2563,7 @@
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 14,
+   "items": 16,
    "error": ""
   },
   {
@@ -2575,7 +2575,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 2,
+   "items": 3,
    "error": ""
   },
   {
@@ -2593,7 +2593,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 8482,
+   "items": 6127,
    "error": ""
   },
   {
