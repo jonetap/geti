@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-25T01:18:28+00:00",
+ "generated_at": "2026-12-25T10:27:05+00:00",
  "date": "2026-12-24",
  "geti": 44.6,
  "delta_z": -0.1,
@@ -245,12 +245,57 @@
  ],
  "events": [
   {
+   "id": "00c571dfe62a",
+   "title": "Israeli army probe finds it killed its own soldier in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-25T09:54:06+00:00",
+   "note": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "193d128560a4",
+   "title": "From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week",
+   "url": "https://www.scmp.com/business/banking-finance/article/3379324/citadel-ceos-donation-cyberattacks-5-figures-investors-are-watching-week",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-25T07:00:11+00:00",
+   "note": "This week, Citadel Securities CEO Peng Zhao joined prominent finance and technology titans of Chinese descent to back a US$25 million safety fund following the killing of Jacky Lia",
+   "region": "OTHER"
+  },
+  {
+   "id": "fbddf4227da0",
+   "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+   "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-25T06:55:02+00:00",
+   "note": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+   "region": "OTHER"
+  },
+  {
    "id": "11b06dd1d4f2",
    "title": "俄乌节日停火首日互指违规 监督机制与停火安排仍存分歧",
    "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754514.shtml",
    "component": "military",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -260,12 +305,27 @@
    "region": "OTHER"
   },
   {
+   "id": "40bdf9de0e5b",
+   "title": "Study estimates Venezuela twin quakes killed 5 times more than official toll",
+   "url": "https://www.scmp.com/news/world/americas/article/3379300/study-estimates-venezuela-twin-quakes-killed-5-times-more-official-toll",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-25T02:58:01+00:00",
+   "note": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, five times more than the official toll, consulting firm Anova, which examined 1,000 stricke",
+   "region": "LATAM"
+  },
+  {
    "id": "fbc7f9f980f8",
    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
    "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "bbc"
@@ -273,81 +333,6 @@
    "published": "2026-12-24T20:56:02+00:00",
    "note": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
    "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "ee0ca096043c",
-   "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
-   "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-24T19:36:19+00:00",
-   "note": "Iraqi army reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "b83a6d0a2b4f",
-   "title": "Three killed, several injured in Damascus taxi explosion",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-24T19:28:18+00:00",
-   "note": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint.",
-   "region": "OTHER"
-  },
-  {
-   "id": "c1867b08215a",
-   "title": "伊朗称已摧毁、缴获美军4艘无人艇 击落60架MQ-9型“死神”无人机",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754355.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-24T12:53:04+00:00",
-   "note": "中新社北京12月24日电 综合消息：伊朗伊斯兰革命卫队24日通报称，当天在霍尔木兹海峡摧毁一艘美军无人艇，在该海峡已摧毁、缴获4艘美军无人艇，共击落60架美军MQ-9型“死神”无人机。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "ce23e8ccf61c",
-   "title": "菲律宾棉兰老岛爆炸致海军陆战队员1死1伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754239.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-24T10:09:54+00:00",
-   "note": "中新网马尼拉12月24日电 据菲律宾媒体24日报道，菲南部棉兰老岛哥打巴托市22日晚发生爆炸，造成正在执行安保任务的菲海军陆战队员1死1伤。",
-   "region": "OTHER"
-  },
-  {
-   "id": "42f42e94cae5",
-   "title": "巴基斯坦西北部一村庄发生爆炸 至少10人死亡",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754137.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-24T08:15:29+00:00",
-   "note": "中新网12月24日电 综合外媒报道，当地时间24日，巴基斯坦西北部一村庄发生爆炸，造成至少10人死亡、多人受伤。",
-   "region": "SOUTH_ASIA"
   },
   {
    "id": "8a11e19f4358",
@@ -440,126 +425,6 @@
    "region": "AFRICA"
   },
   {
-   "id": "9cf31d8a1dfb",
-   "title": "Bangladesh: Hasina plans return despite death sentence",
-   "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-24T11:37:09+00:00",
-   "note": "Ousted Bangladeshi prime minister Sheikh Hasina reportedly plans to return to the country on Saturday, after more than two years in exile in India. Sentenced to death for crimes ag",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "418663e1fadd",
-   "title": "Ukraine: Christmas ceasefire begins after deadly Russian attacks",
-   "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-24T11:03:44+00:00",
-   "note": "A fragile 48-hour ceasefire between Russia and Ukraine has come into effect, following a wave of Russian missile and drone attacks that killed at least a dozen people across Ukrain",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "393f1bc9aebd",
-   "title": "Is Israel bluffing over Gaza as it returns to a ‘shadow war’ with Iran?",
-   "url": "https://www.scmp.com/week-asia/politics/article/3379228/israel-bluffing-over-gaza-it-returns-shadow-war-iran",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-24T11:00:09+00:00",
-   "note": "A flurry of hawkish moves by Israel and the United States – including a 90-day ultimatum to Hamas, targeted killings and a massive proposed arms package – could actually signal a t",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "ae4d13ace78a",
-   "title": "At least 27 killed in suicide bombing in northwest Pakistan",
-   "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-24T10:07:41+00:00",
-   "note": "At least 27 people were killed and dozens more wounded in an attack by a suicide bomber on a funeral in Pakistan's northwest Khyber Pakhtunkhwa province on Thursday, regional autho",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "2b741f48777a",
-   "title": "Suicide bomber kills at least 27 at funeral in northwestern Pakistan",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-24T09:50:30+00:00",
-   "note": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan on Thursday, killing at least 27 people and wounding about 20",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "640431159067",
-   "title": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
-   "url": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-24T08:02:33+00:00",
-   "note": "Bangladesh is set to join Pakistan and Uzbekistan in operating China’s J-10CE multi-role fighters after signing an agreement to acquire what local media reported would be 20 of the",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "8751575318d3",
-   "title": "Dozens missing in Peru as mountain mudslide death toll passes 60",
-   "url": "https://www.scmp.com/news/world/americas/article/3379224/dozens-missing-peru-mountain-mudslide-death-toll-passes-60",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-24T05:46:50+00:00",
-   "note": "The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose to 61 on Wednesday, following the disaster triggered by rains linked to the El Nino weather phenome",
-   "region": "OTHER"
-  },
-  {
-   "id": "927fc1569c40",
-   "title": "Choking haze, deadly floods and failed talks: how 2026 pushed Asia to the brink",
-   "url": "https://www.scmp.com/week-asia/health-environment/article/3379189/choking-haze-deadly-floods-and-failed-talks-how-2026-pushed-asia-brink",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-24T05:00:09+00:00",
-   "note": "Asia marked another unwelcome year of climate milestones in 2026: the heaviest three-day rainfall on record in Bangkok, the longest wet streak in Tokyo since records began and the ",
-   "region": "OTHER"
-  },
-  {
    "id": "301ffee9a7bc",
    "title": "US military kills two people in strike on alleged drug boat in Caribbean",
    "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
@@ -575,19 +440,63 @@
    "region": "OTHER"
   },
   {
-   "id": "24f896cb277c",
-   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
+   "id": "bbdad055ceeb",
+   "title": "中方：美方应正视国际社会呼声，立即停止对古巴的武力威胁和封锁制裁",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754781.shtml",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews_cn"
+   ],
+   "published": "2026-12-25T07:42:32+00:00",
+   "note": "中新网北京12月25日电 (记者 李京泽)中国外交部发言人郭嘉昆25日主持例行记者会。有记者就美国武力威胁古巴提问。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "738c61c0b52b",
+   "title": "外交部：美方应立即停止对古巴的武力威胁",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754768.shtml",
    "component": "military",
    "severity": 4,
-   "confidence": 0.74,
-   "origins": 2,
+   "confidence": 0.64,
+   "origins": 1,
    "sources": [
-    "scmp",
+    "chinanews_cn"
+   ],
+   "published": "2026-12-25T07:26:31+00:00",
+   "note": "新华社北京12月25日电(记者万倩仪、吴梦桐)针对美方威胁对古巴采取军事行动，外交部发言人郭嘉昆25日在例行记者会上答问时表示，在国际关系中使用武力或以武力相威胁，严重违反联合国宪章，严重危及世界和地区和平与安全，中方坚决反对。有关事态已经引起国际社会普遍关注和担忧，不少国家均明确表示反对针对古巴的武力威胁。美国国内也有观点认为，对古巴滥用武力将对美国自身带",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "caf4cf8796eb",
+   "title": "Iraq’s prime minister says army to be deployed across country",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-25T06:40:04+00:00",
+   "note": "Al-Zaidi gov't working to bring all weapons under state control within six months amid efforts to uphold rule of law.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "49b0a1663af7",
+   "title": "Ukraine war live: Four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+   "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
     "france24"
    ],
-   "published": "2026-12-24T21:52:08+00:00",
-   "note": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuff",
+   "published": "2026-12-25T06:18:22+00:00",
+   "note": "Russia rejected a call from Ukraine to extend their Christmas ceasefire, due to end on Friday, as both sides accused each other of violations. In Ukraine’s southern Zaporizhzhia re",
    "region": "RUSSIA_CIS"
   },
   {
@@ -596,7 +505,7 @@
    "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754512.shtml",
    "component": "diplomacy",
    "severity": 4,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -604,80 +513,169 @@
    "published": "2026-12-25T00:33:40+00:00",
    "note": "中新网12月25日电 综合俄媒报道，俄罗斯外交部24日宣布，俄方无限期禁止15名日企日籍高管和1名日企英国籍高管进入俄罗斯联邦境内，作为对日方对俄制裁的回应。",
    "region": "EAST_ASIA"
+  },
+  {
+   "id": "24f896cb277c",
+   "title": "Fragile Christmas truce largely holds in Ukraine as Kyiv and Moscow trade blame",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-24T21:52:08+00:00",
+   "note": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuff",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "4d0d29d4df6f",
+   "title": "Christmas: What do Ukrainians and Russians think about the truce?",
+   "url": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-24T17:15:11+00:00",
+   "note": "The Christmas ceasefire between Russia and Ukraine appears to be largely holding, despite reports of violations from both sides. Ukraine's air force says it detected Russian drones",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "de050f8af043",
+   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+   "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-24T15:54:34+00:00",
+   "note": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv report",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "acfba913a3d2",
+   "title": "Bethlehem marks Christmas with hopes for a better future in the occupied West Bank",
+   "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-24T13:07:40+00:00",
+   "note": "Bethlehem kicked off its Christmas celebrations Thursday with hopes for better days ahead, following a year marked by a resurgence of violence in the West Bank, ongoing Israeli str",
+   "region": "OTHER"
+  },
+  {
+   "id": "51853d355812",
+   "title": "Unitree deploys humanoid robots in car parts factory amid pivot to industrial applications",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications",
+   "component": "narrative",
+   "severity": 4,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-24T13:00:08+00:00",
+   "note": "Chinese robotics leader Unitree Robotics said on Wednesday it had deployed humanoid robots in an automotive parts factory, in the latest example of the technology being applied to ",
+   "region": "OTHER"
+  },
+  {
+   "id": "8976d9359cf9",
+   "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+   "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-24T12:35:23+00:00",
+   "note": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+   "region": "AFRICA"
   }
  ],
  "breaking": [
   {
-   "id": "11b06dd1d4f2",
-   "title": "俄乌节日停火首日互指违规 监督机制与停火安排仍存分歧",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754514.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-25T00:59:00+00:00",
-   "note": "当地时间12月24日，俄乌进入新一轮短期节日停火。乌方称前线多数方向局势平静，但仍有炮击、无人机袭击等违规事件；俄国防部则通报记录到数百起乌方违反停火的行为。",
-   "region": "OTHER"
-  },
-  {
-   "id": "dc23529d334a",
-   "title": "俄罗斯回应日本制裁 宣布禁止16人入境",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754512.shtml",
-   "component": "diplomacy",
-   "severity": 4,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-25T00:33:40+00:00",
-   "note": "中新网12月25日电 综合俄媒报道，俄罗斯外交部24日宣布，俄方无限期禁止15名日企日籍高管和1名日企英国籍高管进入俄罗斯联邦境内，作为对日方对俄制裁的回应。",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "24f896cb277c",
-   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.74,
-   "origins": 2,
-   "sources": [
-    "scmp",
-    "france24"
-   ],
-   "published": "2026-12-24T21:52:08+00:00",
-   "note": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations and Moscow rebuff",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "fbc7f9f980f8",
-   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "id": "00c571dfe62a",
+   "title": "Israeli army probe finds it killed its own soldier in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "bbc"
+    "aljazeera"
    ],
-   "published": "2026-12-24T20:56:02+00:00",
-   "note": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-   "region": "RUSSIA_CIS"
+   "published": "2026-12-25T09:54:06+00:00",
+   "note": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "bbdad055ceeb",
+   "title": "中方：美方应正视国际社会呼声，立即停止对古巴的武力威胁和封锁制裁",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754781.shtml",
+   "component": "diplomacy",
+   "severity": 4,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews_cn"
+   ],
+   "published": "2026-12-25T07:42:32+00:00",
+   "note": "中新网北京12月25日电 (记者 李京泽)中国外交部发言人郭嘉昆25日主持例行记者会。有记者就美国武力威胁古巴提问。",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "738c61c0b52b",
+   "title": "外交部：美方应立即停止对古巴的武力威胁",
+   "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754768.shtml",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews_cn"
+   ],
+   "published": "2026-12-25T07:26:31+00:00",
+   "note": "新华社北京12月25日电(记者万倩仪、吴梦桐)针对美方威胁对古巴采取军事行动，外交部发言人郭嘉昆25日在例行记者会上答问时表示，在国际关系中使用武力或以武力相威胁，严重违反联合国宪章，严重危及世界和地区和平与安全，中方坚决反对。有关事态已经引起国际社会普遍关注和担忧，不少国家均明确表示反对针对古巴的武力威胁。美国国内也有观点认为，对古巴滥用武力将对美国自身带",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "193d128560a4",
+   "title": "From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week",
+   "url": "https://www.scmp.com/business/banking-finance/article/3379324/citadel-ceos-donation-cyberattacks-5-figures-investors-are-watching-week",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-25T07:00:11+00:00",
+   "note": "This week, Citadel Securities CEO Peng Zhao joined prominent finance and technology titans of Chinese descent to back a US$25 million safety fund following the killing of Jacky Lia",
+   "region": "OTHER"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 33338,
-  "gdelt_events": 33090,
+  "items": 27823,
+  "gdelt_events": 27567,
   "mode": "live",
   "data_through": "2026-12-24",
-  "clusters": 242,
-  "origins": 245,
+  "clusters": 252,
+  "origins": 253,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1221,31 +1219,94 @@
   }
  ],
  "policy": {
-  "items": [],
+  "items": [
+   {
+    "type": "control",
+    "country": "",
+    "source": "chinanews_cn",
+    "score": 0.55,
+    "signed": 0.55,
+    "title": "各地展开2027年春季征兵工作 一文带你了解应征入伍流程清单",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754703.shtml",
+    "origins": 1,
+    "when": "2026-12-25"
+   },
+   {
+    "type": "extractive",
+    "country": "AR",
+    "source": "aljazeera",
+    "score": 0.3,
+    "signed": 0.3,
+    "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+    "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+    "origins": 1,
+    "when": "2026-12-25"
+   }
+  ],
   "notable": [
    {
     "kind": "judicial",
-    "title": "青海省人大常委会原副主任鸟成云被查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754332.shtml",
+    "title": "国务院国资委中国大连高级经理学院原党委书记王文权被开除党籍",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754895.shtml",
     "country": "CN",
     "source": "chinanews_cn",
-    "when": "2026-12-24"
+    "when": "2026-12-25"
    },
    {
     "kind": "judicial",
-    "title": "Bangladesh: Hasina plans return despite death sentence",
-    "url": "https://www.france24.com/en/video/20261224-bangladesh-hasina-plans-return-despite-death-sentence",
-    "country": "IN",
-    "source": "france24",
-    "when": "2026-12-24"
+    "title": "北京市通州区政协原党组副书记倪德才接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754898.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-25"
    },
    {
     "kind": "judicial",
-    "title": "Philippines doubles down on Sabah claim after 7 Filipinos jailed in Malaysia",
-    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379211/philippines-doubles-down-sabah-claim-after-7-filipinos-jailed-malaysia",
-    "country": "PH",
+    "title": "中国工商银行河北分行原副行长李明海接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754892.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-25"
+   },
+   {
+    "kind": "judicial",
+    "title": "How China’s military spent the past year gearing up for its key 2027 target",
+    "url": "https://www.scmp.com/news/china/military/article/3379340/how-chinas-military-spent-past-year-gearing-its-key-2027-target",
+    "country": "CN",
     "source": "scmp",
-    "when": "2026-12-24"
+    "when": "2026-12-25"
+   },
+   {
+    "kind": "judicial",
+    "title": "天津市河西区政协原党组成员、副主席陈丁接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754842.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-25"
+   },
+   {
+    "kind": "judicial",
+    "title": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
+    "url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
+    "country": "SG",
+    "source": "scmp",
+    "when": "2026-12-25"
+   },
+   {
+    "kind": "judicial",
+    "title": "印尼总统普拉博沃：我就任总统的第一个月就拒绝了10亿美元贿赂",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754684.shtml",
+    "country": "IN",
+    "source": "chinanews",
+    "when": "2026-12-25"
+   },
+   {
+    "kind": "judicial",
+    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+    "country": "BD",
+    "source": "bbc",
+    "when": "2026-12-25"
    },
    {
     "kind": "judicial",
@@ -1264,14 +1325,16 @@
     "when": "2026-12-23"
    }
   ],
-  "notable_total": 5,
+  "notable_total": 10,
   "counts": {
-   "extractive": 0,
-   "control": 0,
+   "extractive": 1,
+   "control": 1,
    "redistributive": 0,
-   "notable": 5
+   "notable": 10
   },
-  "pressure": {},
+  "pressure": {
+   "AR": 0.3
+  },
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
@@ -2321,18 +2384,6 @@
      "v": "green",
      "ts": "2026-12-24 08:28",
      "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104330"
-    },
-    {
-     "t": "Green flood alert in Italy",
-     "v": "green",
-     "ts": "2026-12-24 23:29",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328"
-    },
-    {
-     "t": "Green flood alert in Bolivia",
-     "v": "green",
-     "ts": "2026-12-24 23:27",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
     }
    ],
    "kp": [
@@ -2346,8 +2397,8 @@
   }
  },
  "epidemic": {
-  "index": 47.0,
-  "z": -0.1,
+  "index": 48.8,
+  "z": -0.04,
   "components": [
    {
     "key": "who_don",
@@ -2363,20 +2414,20 @@
     "key": "policy",
     "label": "政策信号",
     "weight": 0.3,
-    "value": 0.0,
-    "carry": 0.18,
-    "z": -0.21,
-    "score": 43.6,
+    "value": 1.0,
+    "carry": 0.28,
+    "z": -0.01,
+    "score": 49.8,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.81,
+    "value": 0.78,
     "carry": 0.82,
     "z": -0.1,
-    "score": 47.0,
+    "score": 46.8,
     "available": true
    }
   ],
@@ -2390,16 +2441,23 @@
    "ongoing": true
   },
   "evidence": {
-   "who": []
+   "who": [
+    {
+     "t": "中方：美方应正视国际社会呼声，立即停止对古巴的武力威胁和封锁制裁",
+     "v": "政策",
+     "ts": "",
+     "u": ""
+    }
+   ]
   }
  },
  "doom": {
-  "index": 45.1,
-  "z": -0.12,
+  "index": 46.2,
+  "z": -0.09,
   "parts": {
    "military": -0.13,
    "hazard": -0.32,
-   "epidemic": -0.07
+   "epidemic": -0.03
   },
   "resonance": 0,
   "partial": false,
@@ -2419,14 +2477,14 @@
   {
    "source": "gdelt_recent",
    "ok": true,
-   "files": 144,
-   "items": 33090,
+   "files": 143,
+   "items": 27567,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 24,
+   "items": 25,
    "error": "",
    "undated": 0
   },
@@ -2447,7 +2505,7 @@
   {
    "source": "dw",
    "ok": true,
-   "items": 10,
+   "items": 8,
    "error": "",
    "undated": 0
   },
@@ -2475,7 +2533,7 @@
   {
    "source": "un_news_zh",
    "ok": true,
-   "items": 5,
+   "items": 11,
    "error": "",
    "undated": 0
   },
@@ -2496,7 +2554,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 14,
+   "items": 17,
    "error": "",
    "undated": 0
   },
@@ -2575,7 +2633,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 3,
+   "items": 1,
    "error": ""
   },
   {
@@ -2593,7 +2651,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6127,
+   "items": 4916,
    "error": ""
   },
   {
