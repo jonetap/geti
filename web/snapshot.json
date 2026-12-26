@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-26T01:09:12+00:00",
+ "generated_at": "2026-12-26T09:54:24+00:00",
  "date": "2026-12-25",
  "geti": 38.9,
  "delta_z": -0.56,
@@ -245,39 +245,88 @@
  ],
  "events": [
   {
-   "id": "1d96770b1fb2",
-   "title": "Ex-PM Hasina plans to enter Bangladesh",
-   "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
+   "id": "e54542d22c75",
+   "title": "At least 14 people killed in retirement home fire in southern Brazil",
+   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.6,
+   "confidence": 0.97,
+   "origins": 3,
+   "sources": [
+    "aljazeera",
+    "guardian",
+    "bbc"
+   ],
+   "published": "2026-12-26T07:30:35+00:00",
+   "note": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
+   "region": "LATAM"
+  },
+  {
+   "id": "bc1687af5eb3",
+   "title": "Ex PM Hasina to return to Bangladesh on Monday",
+   "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.74,
    "origins": 2,
    "sources": [
     "france24",
     "scmp"
    ],
-   "published": "2026-12-25T16:42:59+00:00",
-   "note": "Sheikh Hasina’s ousted party says the former Bangladeshi prime minister plans to return to the country on Monday, despite having been sentenced to death for crimes against humanity",
+   "published": "2026-12-26T09:36:30+00:00",
+   "note": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktai",
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "2b869fe706a7",
-   "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-   "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
+   "id": "d86795a886c0",
+   "title": "El Nino-linked landslides kill at least 17 in Ecuador",
+   "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.74,
+   "origins": 2,
+   "sources": [
+    "france24",
+    "aljazeera"
+   ],
+   "published": "2026-12-26T08:25:23+00:00",
+   "note": "Floods and landslides have killed at least 17 people in Ecuador’s northwestern Esmeraldas region after torrential rains linked to the El Nino weather phenomenon, government officia",
+   "region": "OTHER"
+  },
+  {
+   "id": "7daf0181149c",
+   "title": "胡塞武装旗下媒体称也门两港口遭沙特空袭",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755196.shtml",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-26T05:22:44+00:00",
+   "note": "中新社北京12月26日电 据胡塞武装控制的马西拉电视台报道，当地时间26日凌晨，也门西部荷台达省拉斯伊萨港和萨利夫港遭沙特阿拉伯空袭。此前一天，一艘试图在拉斯伊萨港卸载燃料的船只遇袭致2人死亡。",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "76939e90e50b",
+   "title": "Peru mudslide death toll rises to 73",
+   "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "scmp"
+    "france24",
+    "france24"
    ],
-   "published": "2026-12-25T23:26:01+00:00",
-   "note": "A stampede in southern Nigeria killed at least 19 people on Friday, as crowds gathered to collect food and other items at a Christmas charity event, police said. Another 12 people ",
-   "region": "AFRICA"
+   "published": "2026-12-26T09:37:55+00:00",
+   "note": "The death toll from a mudslide linked to the El Niño weather phenomenon in southeastern Peru has risen to 73, with dozens still missing. The disaster struck on Monday night, crushi",
+   "region": "OTHER"
   },
   {
    "id": "02016a8bfc7c",
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
@@ -286,29 +335,59 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-25T23:21:36+00:00",
-   "note": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+   "published": "2026-12-26T09:35:19+00:00",
+   "note": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "3dd02d9aa0dd",
-   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-   "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "id": "edc0f8429d8a",
+   "title": "Vucic's SNS boycotting presidential vote",
+   "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-26T09:34:27+00:00",
+   "note": "Around 6.4 million Serbians are heading to the polls this Sunday for a presidential election, just weeks after a deadly explosion at an arms factory. Radomir Saičić, a chemistry pr",
+   "region": "OTHER"
+  },
+  {
+   "id": "c47e398e6b38",
+   "title": "Suspected Russian plane near Porvoo",
+   "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "france24"
    ],
-   "published": "2026-12-25T22:54:57+00:00",
-   "note": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences ",
-   "region": "EUROPE"
+   "published": "2026-12-26T09:31:29+00:00",
+   "note": "Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finl",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "64ab10eca33a",
-   "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
-   "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+   "id": "6fa23fe620f5",
+   "title": "Chad says 56 soldiers killed in Boko Haram attack",
+   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-26T09:08:28+00:00",
+   "note": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
+   "region": "OTHER"
+  },
+  {
+   "id": "b89e3f40623f",
+   "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+   "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -316,9 +395,99 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-25T19:15:56+00:00",
-   "note": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26 The family of a 26-year-old woman who was shot and killed by Oregon pol",
+   "published": "2026-12-26T07:27:33+00:00",
+   "note": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a ",
    "region": "OTHER"
+  },
+  {
+   "id": "15ca9e88ee5d",
+   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-26T07:15:27+00:00",
+   "note": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and woun",
+   "region": "OTHER"
+  },
+  {
+   "id": "75bb8e04c16c",
+   "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+   "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-26T07:15:13+00:00",
+   "note": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the army said on Friday. Army spokesman General Chanane Issakha Acheikh",
+   "region": "OTHER"
+  },
+  {
+   "id": "b1f916732b20",
+   "title": "17 people killed in landslides and floods in Ecuador",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-26T06:13:54+00:00",
+   "note": "At least 17 people have been killed in northern Ecuador amid a national emergency over El Nino.",
+   "region": "OTHER"
+  },
+  {
+   "id": "2f40d1fe0ff0",
+   "title": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
+   "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-26T06:05:34+00:00",
+   "note": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian cap",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "c4a036e9f513",
+   "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
+   "url": "https://www.scmp.com/news/world/americas/article/3379379/least-17-dead-ecuador-landslides-triggered-heavy-rains",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-26T04:15:07+00:00",
+   "note": "At ‌least 17 people were killed in landslides triggered by heavy rains in northern Ecuador as the country grappled with the El Nino weather phenomenon, Infrastructure Minister Robe",
+   "region": "OTHER"
+  },
+  {
+   "id": "4da1a555f760",
+   "title": "Call of duty, cost of living: Taiwan’s reservist overhaul hits a nerve",
+   "url": "https://www.scmp.com/news/china/military/article/3379378/call-duty-cost-living-taiwans-reservist-overhaul-hits-nerve",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-26T04:00:08+00:00",
+   "note": "Taiwan’s plan to nearly double the number of reservists undergoing military training next year has run into public resistance over concerns about lost income and disruptions to fam",
+   "region": "EAST_ASIA"
   },
   {
    "id": "8c61cffd1588",
@@ -352,276 +521,49 @@
    "region": "OTHER"
   },
   {
-   "id": "77e23890c930",
-   "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
-   "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+   "id": "723e36005cd9",
+   "title": "Rescuers search for survivors after deadly Ecuador landslides",
+   "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-25T18:45:39+00:00",
-   "note": "The death toll from a mudslide linked to the El Nino weather phenomenon in southeastern Peru rose again Friday to 73, a local official said, with dozens still missing.",
-   "region": "OTHER"
-  },
-  {
-   "id": "4a29618ec9eb",
-   "title": "Finland says it likely shot down an armed Russian cruise missile",
-   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-25T15:10:00+00:00",
-   "note": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "67c7b0b40cba",
-   "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-   "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-25T14:42:36+00:00",
-   "note": "Finland's foreign ministry on Friday summoned Russia's ambassador over the \"serious and exceptional\" violation of the country's airspace earlier this week in which a Finnish fighte",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "494b66354949",
-   "title": "Ndjili River overflows banks, causing landslides",
-   "url": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-25T13:54:41+00:00",
-   "note": "At least 115 people have been killed by severe flooding in the Democratic Republic of Congo’s capital, Kinshasa, this week, according to authorities. Torrential rain began on Monda",
-   "region": "AFRICA"
-  },
-  {
-   "id": "810c3b31d390",
-   "title": "Finland says downed unmanned object likely Russian missile, unlikely deliberate",
-   "url": "https://www.scmp.com/news/world/europe/article/3379361/finland-says-downed-unmanned-object-likely-russian-missile-unlikely-deliberate",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-25T12:10:54+00:00",
-   "note": "Finland’s President Alexander Stubb said on Friday that an unmanned flying object that was shot down by its air force was likely a Russian missile, adding it did not appear to be a",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "faae7d721810",
-   "title": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
-   "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-25T12:00:54+00:00",
-   "note": "Political and legal experts say voters will want concrete results after passage of Epstein Files Transparency Act II The Jeffrey Epstein controversy is set to continue in 2027 with",
-   "region": "OTHER"
-  },
-  {
-   "id": "72048c2a95a8",
-   "title": "Georgia's surrogacy industry is booming, but at what cost?",
-   "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-25T10:51:00+00:00",
-   "note": "Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidde",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "193d128560a4",
-   "title": "From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week",
-   "url": "https://www.scmp.com/business/banking-finance/article/3379324/citadel-ceos-donation-cyberattacks-5-figures-investors-are-watching-week",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-25T07:00:11+00:00",
-   "note": "This week, Citadel Securities CEO Peng Zhao joined prominent finance and technology titans of Chinese descent to back a US$25 million safety fund following the killing of Jacky Lia",
-   "region": "OTHER"
-  },
-  {
-   "id": "40bdf9de0e5b",
-   "title": "Study estimates Venezuela twin quakes killed 5 times more than official toll",
-   "url": "https://www.scmp.com/news/world/americas/article/3379300/study-estimates-venezuela-twin-quakes-killed-5-times-more-official-toll",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-25T02:58:01+00:00",
-   "note": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, five times more than the official toll, consulting firm Anova, which examined 1,000 stricke",
-   "region": "LATAM"
-  },
-  {
-   "id": "8a11e19f4358",
-   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-24T15:31:12+00:00",
-   "note": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-   "region": "SOUTH_ASIA"
+   "published": "2026-12-26T03:50:18+00:00",
+   "note": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+   "region": "OTHER"
   },
   {
-   "id": "af686b0669f1",
-   "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-26T00:00:00+00:00",
-   "note": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "3b7773b04aa9",
-   "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-   "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-25T21:54:32+00:00",
-   "note": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major s",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "cc5c0f0d463b",
-   "title": "Israeli strikes leave widespread destruction across Gaza",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-25T19:15:44+00:00",
-   "note": "Israeli strikes leave widespread destruction across Gaza",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "63cb0cbb599a",
-   "title": "【世界进行时】2026年12月25日",
-   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143416",
+   "id": "e23d1611578d",
+   "title": "Driver killed, pedestrian injured in 2 separate accidents on Christmas, Boxing Day",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3379377/driver-killed-pedestrian-injured-2-separate-accidents-christmas-boxing-day",
    "component": "narrative",
-   "severity": 4,
-   "confidence": 0.43,
-   "origins": 1,
-   "sources": [
-    "un_news_zh"
-   ],
-   "published": "2026-12-25T12:00:00+00:00",
-   "note": "本期要点：联合国大会任命凯瑟琳·波拉德为代理秘书长；强厄尔尼诺现象预计明年1月达到峰值；联合国警告乌克兰平民和儿童面临日益严重的袭击威胁；世卫组织审议新疆三例中东呼吸综合征病例；国际海事组织谴责袭击商船；肯尼亚埃博拉疫情结束；人权高专呼吁美国停止驱逐索马里难民计划。",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "df350d4e30e4",
-   "title": "探访“天山”发动机研制团队：多专业多学科多地域人才集结攻坚",
-   "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754990.shtml",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews_cn"
-   ],
-   "published": "2026-12-25T14:24:47+00:00",
-   "note": "中新网北京12月25日电 (记者 孙自法)在12月上中旬举办的第十六届中国国际航空航天博览会(中国航展)上，中国自主研制的新一代大推力军用涡扇发动机“天山”首次公开亮相，备受瞩目。",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "c35d947ebae5",
-   "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
-   "component": "narrative",
-   "severity": 4,
+   "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "scmp"
    ],
-   "published": "2026-12-25T18:45:31+00:00",
-   "note": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-26T03:12:11+00:00",
+   "note": "A driver was killed and a pedestrian injured in two separate road accidents that took place within 12 hours over Christmas Day and Boxing Day. In the first accident, a private car ",
+   "region": "OTHER"
   },
   {
-   "id": "a8ff38b0dc21",
-   "title": "How is Iran exporting oil despite the US naval blockade?",
-   "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-   "component": "narrative",
-   "severity": 4,
+   "id": "ce3acd99fad5",
+   "title": "Ukraine’s Kyiv ‘under ballistic missile attack’ after Christmas truce ends",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379375/ukraines-kyiv-hit-missiles-after-christmas-ceasefire-ends-mayor-says",
+   "component": "military",
+   "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "scmp"
    ],
-   "published": "2026-12-25T18:18:20+00:00",
-   "note": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
-   "region": "MIDDLE_EAST"
-  }
- ],
- "breaking": [
-  {
-   "id": "af686b0669f1",
-   "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-   "component": "military",
-   "severity": 4,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-26T00:00:00+00:00",
-   "note": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-26T02:00:36+00:00",
+   "note": "Russia struck Kyiv with ballistic missiles overnight, authorities said on Saturday, ignoring calls to extend a Christmas truce that had led to a major decrease in fighting. At leas",
+   "region": "RUSSIA_CIS"
   },
   {
    "id": "2b869fe706a7",
@@ -629,7 +571,7 @@
    "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -639,8 +581,72 @@
    "region": "AFRICA"
   },
   {
+   "id": "3dd02d9aa0dd",
+   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-25T22:54:57+00:00",
+   "note": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences ",
+   "region": "EUROPE"
+  },
+  {
+   "id": "64ab10eca33a",
+   "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+   "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-25T19:15:56+00:00",
+   "note": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26 The family of a 26-year-old woman who was shot and killed by Oregon pol",
+   "region": "OTHER"
+  }
+ ],
+ "breaking": [
+  {
+   "id": "76939e90e50b",
+   "title": "Peru mudslide death toll rises to 73",
+   "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24",
+    "france24"
+   ],
+   "published": "2026-12-26T09:37:55+00:00",
+   "note": "The death toll from a mudslide linked to the El Niño weather phenomenon in southeastern Peru has risen to 73, with dozens still missing. The disaster struck on Monday night, crushi",
+   "region": "OTHER"
+  },
+  {
+   "id": "bc1687af5eb3",
+   "title": "Ex PM Hasina to return to Bangladesh on Monday",
+   "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.74,
+   "origins": 2,
+   "sources": [
+    "france24",
+    "scmp"
+   ],
+   "published": "2026-12-26T09:36:30+00:00",
+   "note": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktai",
+   "region": "SOUTH_ASIA"
+  },
+  {
    "id": "02016a8bfc7c",
-   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
@@ -649,35 +655,35 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-25T23:21:36+00:00",
-   "note": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+   "published": "2026-12-26T09:35:19+00:00",
+   "note": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "3dd02d9aa0dd",
-   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
-   "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-   "component": "military",
+   "id": "edc0f8429d8a",
+   "title": "Vucic's SNS boycotting presidential vote",
+   "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
+   "component": "internal",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "france24"
    ],
-   "published": "2026-12-25T22:54:57+00:00",
-   "note": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences ",
-   "region": "EUROPE"
+   "published": "2026-12-26T09:34:27+00:00",
+   "note": "Around 6.4 million Serbians are heading to the polls this Sunday for a presidential election, just weeks after a deadly explosion at an arms factory. Radomir Saičić, a chemistry pr",
+   "region": "OTHER"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 23495,
-  "gdelt_events": 23258,
+  "items": 20307,
+  "gdelt_events": 20066,
   "mode": "live",
   "data_through": "2026-12-25",
-  "clusters": 232,
-  "origins": 235,
+  "clusters": 233,
+  "origins": 239,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1225,42 +1231,34 @@
   "notable": [
    {
     "kind": "judicial",
+    "title": "Ex PM Hasina to return to Bangladesh on Monday",
+    "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+    "country": "IN",
+    "source": "france24",
+    "when": "2026-12-26"
+   },
+   {
+    "kind": "judicial",
+    "title": "做好元旦春节期间正风肃纪工作 中纪委印发通知",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755298.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-26"
+   },
+   {
+    "kind": "judicial",
+    "title": "青海省海东市政协原一级巡视员赵宁军被查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755140.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-26"
+   },
+   {
+    "kind": "judicial",
     "title": "Ex-PM Hasina plans to enter Bangladesh",
     "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
     "country": "IN",
     "source": "france24",
-    "when": "2026-12-25"
-   },
-   {
-    "kind": "judicial",
-    "title": "广东省纪委监委通报六起违反中央八项规定精神典型问题",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-25/10755039.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-25"
-   },
-   {
-    "kind": "judicial",
-    "title": "国务院国资委中国大连高级经理学院原党委书记王文权被开除党籍",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754895.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
-    "when": "2026-12-25"
-   },
-   {
-    "kind": "judicial",
-    "title": "北京市通州区政协原党组副书记倪德才接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754898.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
-    "when": "2026-12-25"
-   },
-   {
-    "kind": "judicial",
-    "title": "中国工商银行河北分行原副行长李明海接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754892.shtml",
-    "country": "CN",
-    "source": "chinanews_cn",
     "when": "2026-12-25"
    },
    {
@@ -1273,43 +1271,19 @@
    },
    {
     "kind": "judicial",
-    "title": "Singapore files charges against Megaspeed, deepening firm’s woes amid Jensen Huang affair",
-    "url": "https://www.scmp.com/tech/tech-war/article/3379312/singapore-files-charges-against-megaspeed-deepening-firms-woes-amid-jensen-huang-affair",
-    "country": "SG",
-    "source": "scmp",
-    "when": "2026-12-25"
-   },
-   {
-    "kind": "judicial",
-    "title": "印尼总统普拉博沃：我就任总统的第一个月就拒绝了10亿美元贿赂",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754684.shtml",
-    "country": "IN",
-    "source": "chinanews",
-    "when": "2026-12-25"
-   },
-   {
-    "kind": "judicial",
     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
     "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
     "country": "BD",
     "source": "bbc",
     "when": "2026-12-25"
-   },
-   {
-    "kind": "judicial",
-    "title": "Ousted Bangladesh PM Sheikh Hasina plans to return home on Saturday, her aide says",
-    "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-    "country": "IN",
-    "source": "guardian",
-    "when": "2026-12-24"
    }
   ],
-  "notable_total": 10,
+  "notable_total": 6,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 10
+   "notable": 6
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2343,18 +2317,6 @@
      "v": "green",
      "ts": "2026-12-25 22:06",
      "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584383"
-    },
-    {
-     "t": "Green flood alert in Italy",
-     "v": "green",
-     "ts": "2026-12-25 23:29",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104328"
-    },
-    {
-     "t": "Green flood alert in Bolivia",
-     "v": "green",
-     "ts": "2026-12-25 23:27",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
     }
    ],
    "kp": [
@@ -2368,8 +2330,8 @@
   }
  },
  "epidemic": {
-  "index": 44.7,
-  "z": -0.17,
+  "index": 43.9,
+  "z": -0.2,
   "components": [
    {
     "key": "who_don",
@@ -2395,10 +2357,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.42,
-    "carry": 0.71,
-    "z": -0.31,
-    "score": 40.3,
+    "value": 0.0,
+    "carry": 0.67,
+    "z": -0.4,
+    "score": 37.9,
     "available": true
    }
   ],
@@ -2407,8 +2369,8 @@
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 11,
-   "last_seen": "2026-12-25",
+   "active_days": 10,
+   "last_seen": "2026-12-23",
    "ongoing": true
   },
   "evidence": {
@@ -2416,12 +2378,12 @@
   }
  },
  "doom": {
-  "index": 42.2,
-  "z": -0.19,
+  "index": 41.7,
+  "z": -0.2,
   "parts": {
    "military": -0.27,
    "hazard": -0.33,
-   "epidemic": -0.13
+   "epidemic": -0.15
   },
   "resonance": 0,
   "partial": false,
@@ -2442,13 +2404,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 23258,
+   "items": 20066,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 21,
+   "items": 24,
    "error": "",
    "undated": 0
   },
@@ -2462,7 +2424,7 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 26,
+   "items": 28,
    "error": "",
    "undated": 0
   },
@@ -2518,7 +2480,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 15,
+   "items": 14,
    "error": "",
    "undated": 0
   },
@@ -2597,7 +2559,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 3,
+   "items": 1,
    "error": ""
   },
   {
@@ -2615,7 +2577,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6208,
+   "items": 6116,
    "error": ""
   },
   {
