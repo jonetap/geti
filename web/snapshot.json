@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-26T17:39:29+00:00",
+ "generated_at": "2026-12-26T21:47:15+00:00",
  "date": "2026-12-25",
  "geti": 38.9,
  "delta_z": -0.56,
@@ -245,12 +245,28 @@
  ],
  "events": [
   {
+   "id": "b349a11841bc",
+   "title": "Israeli strikes on Gaza kill at least 11, including child",
+   "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.74,
+   "origins": 2,
+   "sources": [
+    "france24",
+    "aljazeera"
+   ],
+   "published": "2026-12-26T18:17:40+00:00",
+   "note": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government too",
+   "region": "MIDDLE_EAST"
+  },
+  {
    "id": "a860caac3301",
    "title": "Serbia to hold presidential election",
    "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
    "component": "internal",
    "severity": 5,
-   "confidence": 0.82,
+   "confidence": 0.74,
    "origins": 2,
    "sources": [
     "france24",
@@ -261,44 +277,12 @@
    "region": "OTHER"
   },
   {
-   "id": "03cdfd3cf34e",
-   "title": "Russia restarts strikes across Ukraine",
-   "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.82,
-   "origins": 2,
-   "sources": [
-    "france24",
-    "bbc"
-   ],
-   "published": "2026-12-26T14:18:37+00:00",
-   "note": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been kil",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "c3d17ee5ce2e",
-   "title": "Boko Haram attacks kill 56 in Chad",
-   "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.74,
-   "origins": 2,
-   "sources": [
-    "france24",
-    "aljazeera"
-   ],
-   "published": "2026-12-26T16:56:53+00:00",
-   "note": "Chad says 56 of its soldiers have been killed and another 145 wounded in an assault blamed on Boko Haram. Hundreds of attackers were also reportedly killed. The latest violence und",
-   "region": "OTHER"
-  },
-  {
    "id": "23990705525c",
    "title": "At least 14 elderly people killed in retirement home fire in Brazil",
    "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.74,
+   "confidence": 0.6,
    "origins": 2,
    "sources": [
     "bbc",
@@ -307,6 +291,51 @@
    "published": "2026-12-26T12:10:29+00:00",
    "note": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
    "region": "LATAM"
+  },
+  {
+   "id": "27df348af18d",
+   "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+   "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-26T21:11:33+00:00",
+   "note": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truce",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "3c0e0ef6924c",
+   "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+   "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-26T19:56:06+00:00",
+   "note": "A new stampede in the northeastern Nigerian state of Bauchi left at least 20 women dead, the state governor and police said on Saturday. The incident happened at the state house of",
+   "region": "AFRICA"
+  },
+  {
+   "id": "b9f7cf988bed",
+   "title": "Judge formally charges man accused of throwing baby twins out of window in a Paris suburb",
+   "url": "https://www.scmp.com/news/world/europe/article/3379417/judge-formally-charges-man-accused-throwing-baby-twins-out-window-paris-suburb",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-26T17:46:58+00:00",
+   "note": "An investigating judge on Saturday formally charged a man accused of throwing baby twins out of a third-floor window in a Paris suburb, killing one and critically injuring the othe",
+   "region": "OTHER"
   },
   {
    "id": "d8e1c239af2f",
@@ -337,6 +366,21 @@
    "published": "2026-12-26T16:58:49+00:00",
    "note": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian cap",
    "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "c3d17ee5ce2e",
+   "title": "Boko Haram attacks kill 56 in Chad",
+   "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-26T16:56:53+00:00",
+   "note": "Chad says 56 of its soldiers have been killed and another 145 wounded in an assault blamed on Boko Haram. Hundreds of attackers were also reportedly killed. The latest violence und",
+   "region": "OTHER"
   },
   {
    "id": "03bf28a2805b",
@@ -369,157 +413,6 @@
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "f1853bd26958",
-   "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-26T15:43:43+00:00",
-   "note": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
-   "region": "AFRICA"
-  },
-  {
-   "id": "2ffaa2252f60",
-   "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-26T15:32:26+00:00",
-   "note": "A ⁠Houthi drone strike killed seven civilians ⁠and wounded 60 others on Saturday at a school sheltering displaced people in the central Yemeni city of Taiz, the military spokespers",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "b7fb38e0c628",
-   "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
-   "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-26T15:25:56+00:00",
-   "note": "A fire at a retirement ⁠home killed at least 14 people on Christmas Day in Porto Belo, a coastal city in southern Brazil’s Santa Catarina state, the local authorities said. The fir",
-   "region": "LATAM"
-  },
-  {
-   "id": "caea5c8d7e70",
-   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-   "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-26T14:39:23+00:00",
-   "note": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injur",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "fb1210d88b27",
-   "title": "South America is grappling with El Niño weather phenomenon",
-   "url": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-26T14:17:16+00:00",
-   "note": "Ecuadorian officials say at least 17 people have been killed in landslides triggered by torrential rain linked to the El Niño weather phenomenon. The disaster comes as a mudslide i",
-   "region": "OTHER"
-  },
-  {
-   "id": "77a08c6f44f6",
-   "title": "Police investigate nine new allegations against rapist and murderer Simon Levy",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
-   "component": "economy",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-26T14:03:37+00:00",
-   "note": "Allegations of sexual assaults and indecent exposure said to have taken place on London’s rail and bus networks Police are investigating nine new claims against the sexual predator",
-   "region": "OTHER"
-  },
-  {
-   "id": "aa57bec3f5fe",
-   "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
-   "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-26T13:45:26+00:00",
-   "note": "Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight Al Jazeera has said the Pakistani govern",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "cb59f628f6a2",
-   "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-   "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-26T13:13:59+00:00",
-   "note": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "2b6e467ef489",
-   "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
-   "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-26T12:55:31+00:00",
-   "note": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian cap",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "bc1687af5eb3",
-   "title": "Ex PM Hasina to return to Bangladesh on Monday",
-   "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.49,
-   "origins": 2,
-   "sources": [
-    "france24",
-    "scmp"
-   ],
-   "published": "2026-12-26T09:36:30+00:00",
-   "note": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktai",
-   "region": "SOUTH_ASIA"
-  },
-  {
    "id": "7daf0181149c",
    "title": "胡塞武装旗下媒体称也门两港口遭沙特空袭",
    "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755196.shtml",
@@ -535,9 +428,9 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "bf2f7a7bf08d",
-   "title": "Ebola death toll surpasses 7,000 in DR Congo",
-   "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+   "id": "f1853bd26958",
+   "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
@@ -545,9 +438,144 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-26T11:35:49+00:00",
-   "note": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
+   "published": "2026-12-26T15:43:43+00:00",
+   "note": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
    "region": "AFRICA"
+  },
+  {
+   "id": "2ffaa2252f60",
+   "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-26T15:32:26+00:00",
+   "note": "A ⁠Houthi drone strike killed seven civilians ⁠and wounded 60 others on Saturday at a school sheltering displaced people in the central Yemeni city of Taiz, the military spokespers",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "b7fb38e0c628",
+   "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
+   "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-26T15:25:56+00:00",
+   "note": "A fire at a retirement ⁠home killed at least 14 people on Christmas Day in Porto Belo, a coastal city in southern Brazil’s Santa Catarina state, the local authorities said. The fir",
+   "region": "LATAM"
+  },
+  {
+   "id": "caea5c8d7e70",
+   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+   "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-26T14:39:23+00:00",
+   "note": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injur",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "03cdfd3cf34e",
+   "title": "Russia restarts strikes across Ukraine",
+   "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-26T14:18:37+00:00",
+   "note": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been kil",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "fb1210d88b27",
+   "title": "South America is grappling with El Niño weather phenomenon",
+   "url": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-26T14:17:16+00:00",
+   "note": "Ecuadorian officials say at least 17 people have been killed in landslides triggered by torrential rain linked to the El Niño weather phenomenon. The disaster comes as a mudslide i",
+   "region": "OTHER"
+  },
+  {
+   "id": "77a08c6f44f6",
+   "title": "Police investigate nine new allegations against rapist and murderer Simon Levy",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
+   "component": "economy",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-26T14:03:37+00:00",
+   "note": "Allegations of sexual assaults and indecent exposure said to have taken place on London’s rail and bus networks Police are investigating nine new claims against the sexual predator",
+   "region": "OTHER"
+  },
+  {
+   "id": "aa57bec3f5fe",
+   "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+   "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-26T13:45:26+00:00",
+   "note": "Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight Al Jazeera has said the Pakistani govern",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "02016a8bfc7c",
+   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-26T13:05:14+00:00",
+   "note": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "2b6e467ef489",
+   "title": "Ukraine: Several Russian strikes reported after Christmas truce ends",
+   "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-26T12:55:31+00:00",
+   "note": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian cap",
+   "region": "RUSSIA_CIS"
   },
   {
    "id": "21e423d33c8a",
@@ -578,75 +606,13 @@
    "published": "2026-12-26T10:12:49+00:00",
    "note": "Ebola has killed more than 7,000 people in DR Congo according to government data released on Saturday, despite containment efforts. Congo's 17th outbreak, the worst so far, was dec",
    "region": "AFRICA"
-  },
-  {
-   "id": "76939e90e50b",
-   "title": "Peru mudslide death toll rises to 73",
-   "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24",
-    "france24"
-   ],
-   "published": "2026-12-26T09:37:55+00:00",
-   "note": "The death toll from a mudslide linked to the El Niño weather phenomenon in southeastern Peru has risen to 73, with dozens still missing. The disaster struck on Monday night, crushi",
-   "region": "OTHER"
-  },
-  {
-   "id": "edc0f8429d8a",
-   "title": "Vucic's SNS boycotting presidential vote",
-   "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-26T09:34:27+00:00",
-   "note": "Around 6.4 million Serbians are heading to the polls this Sunday for a presidential election, just weeks after a deadly explosion at an arms factory. Radomir Saičić, a chemistry pr",
-   "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "a860caac3301",
-   "title": "Serbia to hold presidential election",
-   "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.82,
-   "origins": 2,
-   "sources": [
-    "france24",
-    "aljazeera"
-   ],
-   "published": "2026-12-26T17:00:48+00:00",
-   "note": "More than six million Serbians are expected to head to the polls this Sunday for a presidential election overshadowed by a deadly explosion at an arms factory just weeks ago, which",
-   "region": "OTHER"
-  },
-  {
-   "id": "d8e1c239af2f",
-   "title": "Days may be numbered for Britain’s contentious post-Christmas fox hunts",
-   "url": "https://www.scmp.com/news/world/europe/article/3379415/days-may-be-numbered-britains-contentious-post-christmas-fox-hunts",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-26T16:59:03+00:00",
-   "note": "Scarlet-clad riders on horseback pursued packs of hounds cross-country at fox hunts across the UK on Saturday, a time-honoured Boxing Day tradition whose days may be numbered. Part",
-   "region": "EUROPE"
-  },
-  {
-   "id": "70bb4f004d04",
-   "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-   "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+   "id": "27df348af18d",
+   "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+   "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -654,14 +620,29 @@
    "sources": [
     "france24"
    ],
-   "published": "2026-12-26T16:58:49+00:00",
-   "note": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian cap",
+   "published": "2026-12-26T21:11:33+00:00",
+   "note": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truce",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "c3d17ee5ce2e",
-   "title": "Boko Haram attacks kill 56 in Chad",
-   "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+   "id": "3c0e0ef6924c",
+   "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
+   "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-26T19:56:06+00:00",
+   "note": "A new stampede in the northeastern Nigerian state of Bauchi left at least 20 women dead, the state governor and police said on Saturday. The incident happened at the state house of",
+   "region": "AFRICA"
+  },
+  {
+   "id": "b349a11841bc",
+   "title": "Israeli strikes on Gaza kill at least 11, including child",
+   "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
    "component": "military",
    "severity": 5,
    "confidence": 0.74,
@@ -670,20 +651,35 @@
     "france24",
     "aljazeera"
    ],
-   "published": "2026-12-26T16:56:53+00:00",
-   "note": "Chad says 56 of its soldiers have been killed and another 145 wounded in an assault blamed on Boko Haram. Hundreds of attackers were also reportedly killed. The latest violence und",
+   "published": "2026-12-26T18:17:40+00:00",
+   "note": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government too",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "b9f7cf988bed",
+   "title": "Judge formally charges man accused of throwing baby twins out of window in a Paris suburb",
+   "url": "https://www.scmp.com/news/world/europe/article/3379417/judge-formally-charges-man-accused-throwing-baby-twins-out-window-paris-suburb",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-26T17:46:58+00:00",
+   "note": "An investigating judge on Saturday formally charged a man accused of throwing baby twins out of a third-floor window in a Paris suburb, killing one and critically injuring the othe",
    "region": "OTHER"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 21629,
-  "gdelt_events": 21385,
+  "items": 22058,
+  "gdelt_events": 21812,
   "mode": "live",
   "data_through": "2026-12-25",
-  "clusters": 233,
-  "origins": 239,
+  "clusters": 237,
+  "origins": 242,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1255,14 +1251,6 @@
    },
    {
     "kind": "judicial",
-    "title": "Ex-PM Hasina plans to enter Bangladesh",
-    "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-    "country": "IN",
-    "source": "france24",
-    "when": "2026-12-25"
-   },
-   {
-    "kind": "judicial",
     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
     "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
     "country": "BD",
@@ -1270,12 +1258,12 @@
     "when": "2026-12-25"
    }
   ],
-  "notable_total": 5,
+  "notable_total": 4,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 5
+   "notable": 4
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2322,8 +2310,8 @@
   }
  },
  "epidemic": {
-  "index": 46.1,
-  "z": -0.12,
+  "index": 45.4,
+  "z": -0.15,
   "components": [
    {
     "key": "who_don",
@@ -2349,10 +2337,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 1.23,
-    "carry": 0.79,
-    "z": -0.15,
-    "score": 45.2,
+    "value": 0.81,
+    "carry": 0.75,
+    "z": -0.24,
+    "score": 42.6,
     "available": true
    }
   ],
@@ -2370,12 +2358,12 @@
   }
  },
  "doom": {
-  "index": 43.1,
-  "z": -0.17,
+  "index": 42.7,
+  "z": -0.18,
   "parts": {
    "military": -0.27,
    "hazard": -0.33,
-   "epidemic": -0.09
+   "epidemic": -0.11
   },
   "resonance": 0,
   "partial": false,
@@ -2396,13 +2384,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 21385,
+   "items": 21812,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 24,
+   "items": 27,
    "error": "",
    "undated": 0
   },
@@ -2423,7 +2411,7 @@
   {
    "source": "dw",
    "ok": true,
-   "items": 13,
+   "items": 12,
    "error": "",
    "undated": 0
   },
@@ -2569,7 +2557,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 11966,
+   "items": 10432,
    "error": ""
   },
   {
