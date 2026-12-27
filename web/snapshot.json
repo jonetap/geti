@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-27T05:41:10+00:00",
+ "generated_at": "2026-12-27T13:12:10+00:00",
  "date": "2026-12-26",
  "geti": 34.8,
  "delta_z": -0.59,
@@ -245,12 +245,237 @@
  ],
  "events": [
   {
+   "id": "cb52fde4ad00",
+   "title": "China rolls out unified PLA data-sharing system for joint drills to sharpen combat edge",
+   "url": "https://www.scmp.com/news/china/military/article/3379456/china-rolls-out-unified-pla-data-sharing-system-joint-drills-sharpen-combat-edge",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-27T13:00:11+00:00",
+   "note": "China’s military has rolled out a unified data-sharing system for combat training to make joint operations more effective, according to a front-page report in the PLA Daily on Sund",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "055ec220c40d",
+   "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-27T12:53:59+00:00",
+   "note": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "c66a799aa970",
+   "title": "Nepal helicopter crash kills 4",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3379459/nepal-helicopter-crash-kills-4",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-27T12:07:11+00:00",
+   "note": "A helicopter crashed in eastern Nepal on Sunday, killing all four people aboard, including the pilot, police said. Nepal has a woeful track record on aviation safety and the Himala",
+   "region": "OTHER"
+  },
+  {
+   "id": "aef8f0fbada2",
+   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-27T12:01:12+00:00",
+   "note": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "dc499f7bcdc3",
+   "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-27T11:24:35+00:00",
+   "note": "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "40fd832a2542",
+   "title": "El Nino to persist well into 2027",
+   "url": "https://www.france24.com/en/el-nino-to-persist-well-into-2027",
+   "component": "physical",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-27T11:17:39+00:00",
+   "note": "A heatwave in southern Bolivia has killed 13 people over the past three days, according to President Rodrigo Paz, who linked the extreme temperatures to the El Niño climate phenome",
+   "region": "OTHER"
+  },
+  {
+   "id": "803a5f3a32fd",
+   "title": "Serbia to choose a president",
+   "url": "https://www.france24.com/en/serbia-to-choose-a-president",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-27T11:16:30+00:00",
+   "note": "Serbians are heading to the polls this Sunday to elect their next president, as a student-led movement seeks to build on its historic victory over the long-ruling nationalist party",
+   "region": "OTHER"
+  },
+  {
+   "id": "fa135b5e27c9",
+   "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+   "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-27T10:53:00+00:00",
+   "note": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah co",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "98d6d86ebd0f",
+   "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-27T10:33:45+00:00",
+   "note": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+   "region": "LATAM"
+  },
+  {
+   "id": "56c993c70150",
+   "title": "At least nine killed in stadium crush before French rapper's Cameroon concert",
+   "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-27T10:08:35+00:00",
+   "note": "State broadcasters in Cameroon reported that at least nine women were crushed to death on Saturday as crowds entered a stadium in the country's capital, where 27-year-old French ra",
+   "region": "OTHER"
+  },
+  {
+   "id": "818bba88db98",
+   "title": "Hezbollah confirms death of chief of staff in Israeli strike",
+   "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-27T09:31:58+00:00",
+   "note": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief ",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "82cabb31f906",
+   "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-27T09:15:20+00:00",
+   "note": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "693435f69c45",
+   "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-27T08:36:45+00:00",
+   "note": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
+   "region": "AFRICA"
+  },
+  {
+   "id": "6d6a8290df8f",
+   "title": "Serbia votes for new president in wake of deadly arms factory blast",
+   "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-27T07:54:49+00:00",
+   "note": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist p",
+   "region": "OTHER"
+  },
+  {
+   "id": "9203f0fee481",
+   "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-27T07:26:19+00:00",
+   "note": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+   "region": "OTHER"
+  },
+  {
    "id": "25fafbe99e16",
    "title": "沙特拦截胡塞武装巡航导弹 造成2死24伤",
    "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml",
    "component": "military",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -260,49 +485,79 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "90572fdbfa74",
-   "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.6,
-   "origins": 2,
-   "sources": [
-    "scmp",
-    "aljazeera"
-   ],
-   "published": "2026-12-26T22:40:34+00:00",
-   "note": "The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon. Lebanese security sources reported that at least one person",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "9203f0fee481",
-   "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "id": "23990705525c",
+   "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
+   "origins": 2,
+   "sources": [
+    "bbc",
+    "guardian"
+   ],
+   "published": "2026-12-26T12:10:29+00:00",
+   "note": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "region": "LATAM"
+  },
+  {
+   "id": "229bb7ee90dd",
+   "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+   "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "bbc"
+    "guardian"
    ],
-   "published": "2026-12-27T05:20:03+00:00",
-   "note": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+   "published": "2026-12-27T07:00:46+00:00",
+   "note": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks The practice of keeping mother pigs in",
+   "region": "EUROPE"
+  },
+  {
+   "id": "5cac75eecb17",
+   "title": "One killed as two trains collide in northern Egypt",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-27T06:59:13+00:00",
+   "note": "At least one person was killed and another injured after two trains collided in Egypt’s Dakahlia governorate on Saturday",
    "region": "OTHER"
   },
   {
-   "id": "055ec220c40d",
-   "title": "Hezbollah's top military commander killed in Israeli air strike",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "id": "55fa7b74d801",
+   "title": "Live: Lebanese authorities report series of Israeli strikes in east, outside warning area",
+   "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "bbc"
+    "france24"
    ],
-   "published": "2026-12-27T05:17:18+00:00",
-   "note": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "published": "2026-12-27T06:03:18+00:00",
+   "note": "Lebanese authorities reported a series of Israeli strikes in the east of the country on Sunday, outside the area named in an Israeli military evacuation warning issued before an at",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "785510e46733",
+   "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+   "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-27T05:40:00+00:00",
+   "note": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Ira",
    "region": "MIDDLE_EAST"
   },
   {
@@ -311,7 +566,7 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "aljazeera"
@@ -321,20 +576,19 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "23990705525c",
-   "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
+   "id": "90572fdbfa74",
+   "title": "Israel says it killed Hezbollah chief of staff in Lebanon",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon",
+   "component": "military",
    "severity": 5,
-   "confidence": 0.49,
-   "origins": 2,
+   "confidence": 0.34,
+   "origins": 1,
    "sources": [
-    "bbc",
-    "guardian"
+    "scmp"
    ],
-   "published": "2026-12-26T12:10:29+00:00",
-   "note": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-   "region": "LATAM"
+   "published": "2026-12-26T22:40:34+00:00",
+   "note": "The Israeli army said on Saturday it had killed Hezbollah’s chief of staff, Bilal Abu Issa, in an air strike in Lebanon. Lebanese security sources reported that at least one person",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "826551d5679b",
@@ -350,282 +604,27 @@
    "published": "2026-12-26T22:15:27+00:00",
    "note": "A Russian drone breached Polish airspace on Saturday, the Polish army said, amid rising tensions on Nato’s eastern flank after a series of similar incidents. Airspace incursions fr",
    "region": "EUROPE"
-  },
-  {
-   "id": "785510e46733",
-   "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-   "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-26T21:51:28+00:00",
-   "note": "Israeli army radio says head of Hezbollah’s military wing targeted as armed group’s supporters paralyse Lebanon’s capital The Israeli military killed Hezbollah’s military ⁠commande",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "27df348af18d",
-   "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-   "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-26T21:11:33+00:00",
-   "note": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truce",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "3c0e0ef6924c",
-   "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
-   "url": "https://www.scmp.com/news/world/africa/article/3379420/20-women-killed-second-nigeria-stampede-during-christmas-food-distribution-officials",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-26T19:56:06+00:00",
-   "note": "A new stampede in the northeastern Nigerian state of Bauchi left at least 20 women dead, the state governor and police said on Saturday. The incident happened at the state house of",
-   "region": "AFRICA"
-  },
-  {
-   "id": "b349a11841bc",
-   "title": "Israeli strikes on Gaza kill at least 11, including child",
-   "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-26T18:17:40+00:00",
-   "note": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government too",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "b9f7cf988bed",
-   "title": "Judge formally charges man accused of throwing baby twins out of window in a Paris suburb",
-   "url": "https://www.scmp.com/news/world/europe/article/3379417/judge-formally-charges-man-accused-throwing-baby-twins-out-window-paris-suburb",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-26T17:46:58+00:00",
-   "note": "An investigating judge on Saturday formally charged a man accused of throwing baby twins out of a third-floor window in a Paris suburb, killing one and critically injuring the othe",
-   "region": "OTHER"
-  },
-  {
-   "id": "a860caac3301",
-   "title": "Serbia to hold presidential election",
-   "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-26T17:00:48+00:00",
-   "note": "More than six million Serbians are expected to head to the polls this Sunday for a presidential election overshadowed by a deadly explosion at an arms factory just weeks ago, which",
-   "region": "OTHER"
-  },
-  {
-   "id": "d8e1c239af2f",
-   "title": "Days may be numbered for Britain’s contentious post-Christmas fox hunts",
-   "url": "https://www.scmp.com/news/world/europe/article/3379415/days-may-be-numbered-britains-contentious-post-christmas-fox-hunts",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-26T16:59:03+00:00",
-   "note": "Scarlet-clad riders on horseback pursued packs of hounds cross-country at fox hunts across the UK on Saturday, a time-honoured Boxing Day tradition whose days may be numbered. Part",
-   "region": "EUROPE"
-  },
-  {
-   "id": "70bb4f004d04",
-   "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-   "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-26T16:58:49+00:00",
-   "note": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian cap",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "c3d17ee5ce2e",
-   "title": "Boko Haram attacks kill 56 in Chad",
-   "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-26T16:56:53+00:00",
-   "note": "Chad says 56 of its soldiers have been killed and another 145 wounded in an assault blamed on Boko Haram. Hundreds of attackers were also reportedly killed. The latest violence und",
-   "region": "OTHER"
-  },
-  {
-   "id": "03bf28a2805b",
-   "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-   "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-26T16:23:08+00:00",
-   "note": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 othe",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "602a5f425652",
-   "title": "Russians snap up new homes built on Ukraine 'graveyard'",
-   "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-26T16:03:00+00:00",
-   "note": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened t",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "2ffaa2252f60",
-   "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-26T15:32:26+00:00",
-   "note": "A ⁠Houthi drone strike killed seven civilians ⁠and wounded 60 others on Saturday at a school sheltering displaced people in the central Yemeni city of Taiz, the military spokespers",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "b7fb38e0c628",
-   "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
-   "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-26T15:25:56+00:00",
-   "note": "A fire at a retirement ⁠home killed at least 14 people on Christmas Day in Porto Belo, a coastal city in southern Brazil’s Santa Catarina state, the local authorities said. The fir",
-   "region": "LATAM"
-  },
-  {
-   "id": "caea5c8d7e70",
-   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-   "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-26T14:39:23+00:00",
-   "note": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injur",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "03cdfd3cf34e",
-   "title": "Russia restarts strikes across Ukraine",
-   "url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-26T14:18:37+00:00",
-   "note": "The brief Christmas ceasefire between Russia and Ukraine has come to an end, with fresh Russian attacks reported on Kyiv. Ukrainian authorities say at least one person has been kil",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "fb1210d88b27",
-   "title": "South America is grappling with El Niño weather phenomenon",
-   "url": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-26T14:17:16+00:00",
-   "note": "Ecuadorian officials say at least 17 people have been killed in landslides triggered by torrential rain linked to the El Niño weather phenomenon. The disaster comes as a mudslide i",
-   "region": "OTHER"
-  },
-  {
-   "id": "77a08c6f44f6",
-   "title": "Police investigate nine new allegations against rapist and murderer Simon Levy",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
-   "component": "economy",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-26T14:03:37+00:00",
-   "note": "Allegations of sexual assaults and indecent exposure said to have taken place on London’s rail and bus networks Police are investigating nine new claims against the sexual predator",
-   "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "9203f0fee481",
-   "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
+   "id": "cb52fde4ad00",
+   "title": "China rolls out unified PLA data-sharing system for joint drills to sharpen combat edge",
+   "url": "https://www.scmp.com/news/china/military/article/3379456/china-rolls-out-unified-pla-data-sharing-system-joint-drills-sharpen-combat-edge",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "bbc"
+    "scmp"
    ],
-   "published": "2026-12-27T05:20:03+00:00",
-   "note": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
-   "region": "OTHER"
+   "published": "2026-12-27T13:00:11+00:00",
+   "note": "China’s military has rolled out a unified data-sharing system for combat training to make joint operations more effective, according to a front-page report in the PLA Daily on Sund",
+   "region": "EAST_ASIA"
   },
   {
    "id": "055ec220c40d",
-   "title": "Hezbollah's top military commander killed in Israeli air strike",
+   "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
@@ -634,50 +633,50 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-27T05:17:18+00:00",
+   "published": "2026-12-27T12:53:59+00:00",
    "note": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "e08c09f65868",
-   "title": "Israel releases footage of deadly airstrike in southern Syria",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+   "id": "c66a799aa970",
+   "title": "Nepal helicopter crash kills 4",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3379459/nepal-helicopter-crash-kills-4",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-27T12:07:11+00:00",
+   "note": "A helicopter crashed in eastern Nepal on Sunday, killing all four people aboard, including the pilot, police said. Nepal has a woeful track record on aviation safety and the Himala",
+   "region": "OTHER"
+  },
+  {
+   "id": "aef8f0fbada2",
+   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "bbc"
    ],
-   "published": "2026-12-27T04:11:01+00:00",
-   "note": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "25fafbe99e16",
-   "title": "沙特拦截胡塞武装巡航导弹 造成2死24伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-27T03:35:47+00:00",
-   "note": "中新社北京12月27日电 综合消息：沙特阿拉伯民防部门当地时间26日晚通报称，一枚也门胡塞武装向该国首都利雅得发射的巡航导弹被拦截，该事件造成2人死亡、24人受伤。也门胡塞武装27日称，沙特对该国首都萨那发动空袭。",
+   "published": "2026-12-27T12:01:12+00:00",
+   "note": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
    "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
-  "sources_ok": 21,
-  "sources_failed": 1,
-  "items": 21262,
-  "gdelt_events": 21016,
+  "sources_ok": 20,
+  "sources_failed": 2,
+  "items": 22324,
+  "gdelt_events": 22081,
   "mode": "live",
   "data_through": "2026-12-26",
-  "clusters": 237,
-  "origins": 239,
+  "clusters": 236,
+  "origins": 238,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1225,43 +1224,27 @@
   "notable": [
    {
     "kind": "judicial",
+    "title": "江西省委原常委任珠峰接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755664.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-27"
+   },
+   {
+    "kind": "judicial",
     "title": "芬蘭指俄羅斯一周兩度侵犯領空，境內擊落疑似巡航導彈",
     "url": "https://www.bbc.com/zhongwen/articles/cmree7e004lqo/trad?at_medium=RSS&at_campaign=rss",
     "country": "",
     "source": "bbc_zh",
     "when": "2026-12-27"
-   },
-   {
-    "kind": "judicial",
-    "title": "Police investigate nine new allegations against rapist and murderer Simon Levy",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
-    "country": "",
-    "source": "guardian",
-    "when": "2026-12-26"
-   },
-   {
-    "kind": "judicial",
-    "title": "Ex PM Hasina to return to Bangladesh on Monday",
-    "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
-    "country": "IN",
-    "source": "france24",
-    "when": "2026-12-26"
-   },
-   {
-    "kind": "judicial",
-    "title": "做好元旦春节期间正风肃纪工作 中纪委印发通知",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755298.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-26"
    }
   ],
-  "notable_total": 4,
+  "notable_total": 2,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 4
+   "notable": 2
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2319,12 +2302,6 @@
      "v": "green",
      "ts": "2026-12-26 21:18",
      "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584496"
-    },
-    {
-     "t": "Green flood alert in Bolivia",
-     "v": "green",
-     "ts": "2026-12-26 23:24",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
     }
    ],
    "kp": [
@@ -2338,8 +2315,8 @@
   }
  },
  "epidemic": {
-  "index": 45.2,
-  "z": -0.15,
+  "index": 46.0,
+  "z": -0.13,
   "components": [
    {
     "key": "who_don",
@@ -2365,10 +2342,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.81,
-    "carry": 0.75,
-    "z": -0.23,
-    "score": 42.8,
+    "value": 1.23,
+    "carry": 0.79,
+    "z": -0.15,
+    "score": 45.3,
     "available": true
    }
   ],
@@ -2386,12 +2363,12 @@
   }
  },
  "doom": {
-  "index": 41.7,
-  "z": -0.2,
+  "index": 42.2,
+  "z": -0.19,
   "parts": {
    "military": -0.38,
    "hazard": -0.32,
-   "epidemic": -0.12
+   "epidemic": -0.1
   },
   "resonance": 0,
   "partial": false,
@@ -2412,13 +2389,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 21016,
+   "items": 22081,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 27,
+   "items": 29,
    "error": "",
    "undated": 0
   },
@@ -2432,14 +2409,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 33,
+   "items": 34,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 12,
+   "items": 13,
    "error": "",
    "undated": 0
   },
@@ -2466,9 +2443,9 @@
   },
   {
    "source": "un_news_zh",
-   "ok": true,
-   "items": 2,
-   "error": "",
+   "ok": false,
+   "items": 0,
+   "error": "解析到 30 条，全部超过 48 小时",
    "undated": 0
   },
   {
@@ -2488,7 +2465,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 13,
+   "items": 8,
    "error": "",
    "undated": 0
   },
@@ -2567,7 +2544,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "error": ""
   },
   {
@@ -2585,7 +2562,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6154,
+   "items": 9303,
    "error": ""
   },
   {
