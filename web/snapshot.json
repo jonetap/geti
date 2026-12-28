@@ -1,182 +1,182 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-27T19:43:59+00:00",
- "date": "2026-12-26",
- "geti": 34.8,
- "delta_z": -0.59,
- "delta_pts": -4.1,
+ "generated_at": "2026-12-28T01:03:06+00:00",
+ "date": "2026-12-27",
+ "geti": 38.2,
+ "delta_z": -0.13,
+ "delta_pts": 3.4,
  "confidence": 0.98,
  "history_days": 120,
- "driver_region": "RUSSIA_CIS",
- "driver_label": "俄与独联体",
+ "driver_region": "MIDDLE_EAST",
+ "driver_label": "中东",
  "regions": [
   {
-   "code": "RUSSIA_CIS",
-   "label": "俄与独联体",
-   "score": 60.1,
-   "delta": -0.7,
+   "code": "MIDDLE_EAST",
+   "label": "中东",
+   "score": 66.4,
+   "delta": 24.4,
    "excluded": false,
    "drivers": [
     [
      "military",
-     0.99
+     0.97
     ],
     [
      "diplomacy",
-     0.56
-    ]
-   ]
-  },
-  {
-   "code": "AFRICA",
-   "label": "非洲",
-   "score": 55.5,
-   "delta": 6.5,
-   "excluded": false,
-   "drivers": [
-    [
-     "military",
-     0.52
-    ],
-    [
-     "diplomacy",
-     0.44
-    ]
-   ]
-  },
-  {
-   "code": "OTHER",
-   "label": "其他",
-   "score": 53.3,
-   "delta": -1.1,
-   "excluded": true,
-   "drivers": [
-    [
-     "physical",
-     0.79
-    ],
-    [
-     "economy",
-     -0.36
+     0.63
     ]
    ]
   },
   {
    "code": "SOUTH_ASIA",
    "label": "南亚",
-   "score": 50.0,
-   "delta": -6.0,
-   "excluded": false,
-   "drivers": [
-    [
-     "physical",
-     -0.53
-    ],
-    [
-     "military",
-     0.35
-    ]
-   ]
-  },
-  {
-   "code": "EUROPE",
-   "label": "欧洲",
-   "score": 50.0,
-   "delta": -3.8,
+   "score": 65.4,
+   "delta": 15.4,
    "excluded": false,
    "drivers": [
     [
      "military",
-     0.42
-    ],
-    [
-     "internal",
-     -0.4
-    ]
-   ]
-  },
-  {
-   "code": "NORTH_AMERICA",
-   "label": "北美",
-   "score": 46.0,
-   "delta": -3.7,
-   "excluded": false,
-   "drivers": [
-    [
-     "economy",
-     -0.33
-    ],
-    [
-     "military",
-     -0.19
-    ]
-   ]
-  },
-  {
-   "code": "LATAM",
-   "label": "拉美",
-   "score": 42.8,
-   "delta": -0.1,
-   "excluded": false,
-   "drivers": [
-    [
-     "military",
-     -0.53
+     0.82
     ],
     [
      "economy",
-     -0.52
+     0.68
     ]
    ]
   },
   {
    "code": "EAST_ASIA",
    "label": "东亚",
-   "score": 42.3,
-   "delta": -3.6,
+   "score": 63.1,
+   "delta": 20.8,
    "excluded": false,
    "drivers": [
     [
-     "military",
-     -0.34
+     "physical",
+     2.1
     ],
     [
-     "diplomacy",
-     -0.3
+     "internal",
+     -0.15
     ]
    ]
   },
   {
-   "code": "MIDDLE_EAST",
-   "label": "中东",
-   "score": 42.0,
-   "delta": -7.8,
+   "code": "RUSSIA_CIS",
+   "label": "俄与独联体",
+   "score": 62.0,
+   "delta": 1.9,
+   "excluded": false,
+   "drivers": [
+    [
+     "physical",
+     0.89
+    ],
+    [
+     "military",
+     0.55
+    ]
+   ]
+  },
+  {
+   "code": "OTHER",
+   "label": "其他",
+   "score": 59.7,
+   "delta": 6.4,
+   "excluded": true,
+   "drivers": [
+    [
+     "physical",
+     0.98
+    ],
+    [
+     "military",
+     0.22
+    ]
+   ]
+  },
+  {
+   "code": "EUROPE",
+   "label": "欧洲",
+   "score": 58.1,
+   "delta": 8.1,
+   "excluded": false,
+   "drivers": [
+    [
+     "physical",
+     0.87
+    ],
+    [
+     "military",
+     0.27
+    ]
+   ]
+  },
+  {
+   "code": "AFRICA",
+   "label": "非洲",
+   "score": 57.6,
+   "delta": 2.1,
+   "excluded": false,
+   "drivers": [
+    [
+     "physical",
+     0.46
+    ],
+    [
+     "diplomacy",
+     0.39
+    ]
+   ]
+  },
+  {
+   "code": "NORTH_AMERICA",
+   "label": "北美",
+   "score": 49.0,
+   "delta": 3.1,
+   "excluded": false,
+   "drivers": [
+    [
+     "diplomacy",
+     -0.11
+    ],
+    [
+     "economy",
+     -0.11
+    ]
+   ]
+  },
+  {
+   "code": "LATAM",
+   "label": "拉美",
+   "score": 46.8,
+   "delta": 4.0,
    "excluded": false,
    "drivers": [
     [
      "economy",
-     -0.39
+     -0.26
     ],
     [
-     "physical",
-     -0.37
+     "diplomacy",
+     -0.2
     ]
    ]
   },
   {
    "code": "OCEANIA",
    "label": "大洋洲",
-   "score": 39.7,
-   "delta": -4.5,
+   "score": 43.5,
+   "delta": 3.8,
    "excluded": false,
    "drivers": [
     [
      "military",
-     -0.6
+     -0.47
     ],
     [
      "diplomacy",
-     -0.6
+     -0.21
     ]
    ]
   }
@@ -186,104 +186,71 @@
    "key": "military",
    "label": "军事升级",
    "weight": 0.26,
-   "effective_weight": 0.26,
+   "effective_weight": 0.283,
    "available": true,
-   "z": 0.99,
-   "score": 77.4,
-   "contrib": 0.545
+   "z": 0.97,
+   "score": 77.1,
+   "contrib": 0.464
   },
   {
    "key": "physical",
    "label": "物理征兆",
    "weight": 0.22,
-   "effective_weight": 0.22,
+   "effective_weight": 0.239,
    "available": true,
-   "z": -0.3,
-   "score": 40.7,
-   "contrib": -0.141
+   "z": 0.27,
+   "score": 58.3,
+   "contrib": 0.108
   },
   {
    "key": "diplomacy",
    "label": "外交",
    "weight": 0.18,
-   "effective_weight": 0.18,
+   "effective_weight": 0.196,
    "available": true,
-   "z": 0.56,
-   "score": 66.7,
-   "contrib": 0.213
+   "z": 0.63,
+   "score": 68.6,
+   "contrib": 0.207
   },
   {
    "key": "economy",
    "label": "经济",
    "weight": 0.15,
-   "effective_weight": 0.15,
+   "effective_weight": 0.163,
    "available": true,
-   "z": -0.03,
-   "score": 49.0,
-   "contrib": -0.011
+   "z": 0.36,
+   "score": 61.1,
+   "contrib": 0.1
   },
   {
    "key": "internal",
    "label": "内部动荡",
    "weight": 0.11,
-   "effective_weight": 0.11,
+   "effective_weight": 0.12,
    "available": true,
-   "z": 0.31,
-   "score": 59.5,
-   "contrib": 0.072
+   "z": 0.61,
+   "score": 68.1,
+   "contrib": 0.122
   },
   {
    "key": "narrative",
    "label": "信息/叙事",
    "weight": 0.08,
-   "effective_weight": 0.08,
-   "available": true,
-   "z": 0.1,
-   "score": 53.2,
-   "contrib": 0.017
+   "effective_weight": 0.0,
+   "available": false,
+   "z": null,
+   "score": null,
+   "contrib": 0.0
   }
  ],
  "events": [
-  {
-   "id": "055ec220c40d",
-   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.82,
-   "origins": 2,
-   "sources": [
-    "bbc",
-    "aljazeera"
-   ],
-   "published": "2026-12-27T17:51:10+00:00",
-   "note": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "3b2251591294",
-   "title": "At least 21 killed in Cameroon crowd crush before French rapper’s show",
-   "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.82,
-   "origins": 2,
-   "sources": [
-    "scmp",
-    "france24",
-    "france24"
-   ],
-   "published": "2026-12-27T15:52:04+00:00",
-   "note": "At least 21 people were crushed to death and 31 injured as crowds entered a stadium in Cameroon’s capital where a French rapper was set to perform, the office of the country’s prim",
-   "region": "OTHER"
-  },
   {
    "id": "34571da8c6ec",
    "title": "Hezbollah warns commander’s killing will have ‘dangerous consequences’",
    "url": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
    "component": "military",
    "severity": 5,
-   "confidence": 0.74,
+   "confidence": 0.6,
    "origins": 2,
    "sources": [
     "scmp",
@@ -294,19 +261,21 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "336f7a52ccc0",
-   "title": "以军宣布：打死黎巴嫩真主党武装总参谋长阿布·伊萨",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml",
+   "id": "3b2251591294",
+   "title": "At least 21 killed in Cameroon crowd crush before French rapper’s show",
+   "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
    "component": "military",
    "severity": 5,
-   "confidence": 0.64,
-   "origins": 1,
+   "confidence": 0.6,
+   "origins": 2,
    "sources": [
-    "chinanews"
+    "scmp",
+    "france24",
+    "france24"
    ],
-   "published": "2026-12-27T13:58:43+00:00",
-   "note": "中新网12月27日电 据《以色列时报》26日报道，以色列军方26日在黎巴嫩首都贝鲁特以南发动空袭，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。该媒体报道指出，这是本月早些时候以色列新任总理艾森科特领导的政府上台以来“一项重大的军事行动“。",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-27T15:52:04+00:00",
+   "note": "At least 21 people were crushed to death and 31 injured as crowds entered a stadium in Cameroon’s capital where a French rapper was set to perform, the office of the country’s prim",
+   "region": "OTHER"
   },
   {
    "id": "0e578f6f5823",
@@ -325,19 +294,94 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "c1a0839dc585",
-   "title": "Polls close in Serbia's presidential election with student-backed candidate seen as favorite",
-   "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+   "id": "4c0414fcc334",
+   "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-28T00:00:00+00:00",
+   "note": "Iran says it shot down a US drone and that two oil tankers have caught fire after hitting mines in the Strait of Hormuz.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "59d2c5400cc0",
+   "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
    "component": "internal",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-27T23:30:10+00:00",
+   "note": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "5974528a5224",
+   "title": "US family killed in crash driving son home from jail after rape charges dropped",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379475/us-family-killed-crash-driving-son-home-jail-after-rape-charges-dropped",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-27T23:14:36+00:00",
+   "note": "Four members of a New York City family were killed in a car crash while driving their son home from an upstate jail after his rape charges were dropped, according to police and fam",
+   "region": "OTHER"
+  },
+  {
+   "id": "5ff35491bdc5",
+   "title": "US family killed in crash while driving wrongfully accused son home from jail",
+   "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-27T22:50:23+00:00",
+   "note": "Two parents and two brothers in Lopez family died in New York on Wednesday after a box truck struck their car A community in Brooklyn, New York , is mourning the loss of four famil",
+   "region": "OTHER"
+  },
+  {
+   "id": "9203f0fee481",
+   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-27T21:55:31+00:00",
+   "note": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+   "region": "OTHER"
+  },
+  {
+   "id": "a07ceb324a33",
+   "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+   "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "france24"
    ],
-   "published": "2026-12-27T19:33:40+00:00",
-   "note": "Serbia began counting votes Sunday in a presidential election in which Radomir Saicic, a chemistry professor backed by a student-led movement, is widely seen as the front-runner tw",
-   "region": "OTHER"
+   "published": "2026-12-27T21:11:34+00:00",
+   "note": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and ",
+   "region": "RUSSIA_CIS"
   },
   {
    "id": "9577bfce398e",
@@ -355,154 +399,19 @@
    "region": "OTHER"
   },
   {
-   "id": "9f1c1b9e0c05",
-   "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-27T18:46:12+00:00",
-   "note": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her body Colorado authorities investigating the 1970 killing and sexual as",
-   "region": "OTHER"
-  },
-  {
-   "id": "ca8d77772df6",
-   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-   "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+   "id": "336f7a52ccc0",
+   "title": "以军宣布：打死黎巴嫩真主党武装总参谋长阿布·伊萨",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
-    "guardian"
+    "chinanews"
    ],
-   "published": "2026-12-27T18:18:58+00:00",
-   "note": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern B",
+   "published": "2026-12-27T13:58:43+00:00",
+   "note": "中新网12月27日电 据《以色列时报》26日报道，以色列军方26日在黎巴嫩首都贝鲁特以南发动空袭，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。该媒体报道指出，这是本月早些时候以色列新任总理艾森科特领导的政府上台以来“一项重大的军事行动“。",
    "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "67a9e6f1f335",
-   "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-27T16:50:39+00:00",
-   "note": "Russian attacks across Ukraine killed 12 people, officials said on Sunday, as neighbouring countries reported drone incursions and crashes. Four people were killed in Ukraine’s fro",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "19af48022422",
-   "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-   "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-27T16:48:23+00:00",
-   "note": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queu",
-   "region": "OTHER"
-  },
-  {
-   "id": "7e9aa3e4e53c",
-   "title": "Russian attacks kill at least 13 across Ukraine",
-   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-27T16:30:35+00:00",
-   "note": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "9203f0fee481",
-   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-27T15:37:15+00:00",
-   "note": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-   "region": "OTHER"
-  },
-  {
-   "id": "6e35d13a66be",
-   "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-27T15:06:02+00:00",
-   "note": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "5bdabd63a26a",
-   "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-27T15:00:43+00:00",
-   "note": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "82a705c9d5d6",
-   "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-27T14:50:32+00:00",
-   "note": "A crowd crush has killed at least nine concertgoers in Cameroon.",
-   "region": "OTHER"
-  },
-  {
-   "id": "0122815e63de",
-   "title": "Oregon police confirm there is video of officer shooting woman dead in parking lot",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-27T14:30:26+00:00",
-   "note": "Authorities say the police officer who fatally shot Katie Timmerman in a grocery store parking lot was put on leave Oregon authorities have said there is video of the recent deadly",
-   "region": "OTHER"
   },
   {
    "id": "25fafbe99e16",
@@ -520,6 +429,96 @@
    "region": "MIDDLE_EAST"
   },
   {
+   "id": "9f1c1b9e0c05",
+   "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
+   "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-27T18:46:12+00:00",
+   "note": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her body Colorado authorities investigating the 1970 killing and sexual as",
+   "region": "OTHER"
+  },
+  {
+   "id": "ca8d77772df6",
+   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+   "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-27T18:18:58+00:00",
+   "note": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern B",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "055ec220c40d",
+   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-27T17:51:10+00:00",
+   "note": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "67a9e6f1f335",
+   "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-27T16:50:39+00:00",
+   "note": "Russian attacks across Ukraine killed 12 people, officials said on Sunday, as neighbouring countries reported drone incursions and crashes. Four people were killed in Ukraine’s fro",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "19af48022422",
+   "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-27T16:48:23+00:00",
+   "note": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queu",
+   "region": "OTHER"
+  },
+  {
+   "id": "7e9aa3e4e53c",
+   "title": "Russian attacks kill at least 13 across Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-27T16:30:35+00:00",
+   "note": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
+   "region": "RUSSIA_CIS"
+  },
+  {
    "id": "aa6abbf726a5",
    "title": "Voting underway in Serbia",
    "url": "https://www.france24.com/en/voting-underway-in-serbia",
@@ -533,36 +532,6 @@
    "published": "2026-12-27T13:16:36+00:00",
    "note": "Serbians are heading to the polls this Sunday to elect a new president, two months after a student-backed movement swept to victory in parliamentary elections. Its candidate, chemi",
    "region": "OTHER"
-  },
-  {
-   "id": "fb1f8bb54a8e",
-   "title": "Israeli forces bombard several areas of southern Syria",
-   "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-27T13:09:16+00:00",
-   "note": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "72c667a87791",
-   "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-   "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-27T13:03:18+00:00",
-   "note": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
-   "region": "MIDDLE_EAST"
   },
   {
    "id": "cb52fde4ad00",
@@ -608,28 +577,88 @@
    "published": "2026-12-27T11:17:39+00:00",
    "note": "A heatwave in southern Bolivia has killed 13 people over the past three days, according to President Rodrigo Paz, who linked the extreme temperatures to the El Niño climate phenome",
    "region": "OTHER"
+  },
+  {
+   "id": "803a5f3a32fd",
+   "title": "Serbia to choose a president",
+   "url": "https://www.france24.com/en/serbia-to-choose-a-president",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-27T11:16:30+00:00",
+   "note": "Serbians are heading to the polls this Sunday to elect their next president, as a student-led movement seeks to build on its historic victory over the long-ruling nationalist party",
+   "region": "OTHER"
+  },
+  {
+   "id": "fa135b5e27c9",
+   "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+   "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-27T10:53:00+00:00",
+   "note": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah co",
+   "region": "MIDDLE_EAST"
   }
  ],
  "breaking": [
   {
-   "id": "c1a0839dc585",
-   "title": "Polls close in Serbia's presidential election with student-backed candidate seen as favorite",
-   "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+   "id": "4c0414fcc334",
+   "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-28T00:00:00+00:00",
+   "note": "Iran says it shot down a US drone and that two oil tankers have caught fire after hitting mines in the Strait of Hormuz.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "59d2c5400cc0",
+   "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
    "component": "internal",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "france24"
+    "aljazeera"
    ],
-   "published": "2026-12-27T19:33:40+00:00",
-   "note": "Serbia began counting votes Sunday in a presidential election in which Radomir Saicic, a chemistry professor backed by a student-led movement, is widely seen as the front-runner tw",
+   "published": "2026-12-27T23:30:10+00:00",
+   "note": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "5974528a5224",
+   "title": "US family killed in crash driving son home from jail after rape charges dropped",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379475/us-family-killed-crash-driving-son-home-jail-after-rape-charges-dropped",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-27T23:14:36+00:00",
+   "note": "Four members of a New York City family were killed in a car crash while driving their son home from an upstate jail after his rape charges were dropped, according to police and fam",
    "region": "OTHER"
   },
   {
-   "id": "9577bfce398e",
-   "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
+   "id": "5ff35491bdc5",
+   "title": "US family killed in crash while driving wrongfully accused son home from jail",
+   "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -637,51 +666,20 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-27T19:29:13+00:00",
-   "note": "Richard Earl Leary faces second-degree murder charge while mother is accused of illicitly helping him avoid police Minnesota police arrested a 32-year-old man on Saturday accused o",
+   "published": "2026-12-27T22:50:23+00:00",
+   "note": "Two parents and two brothers in Lopez family died in New York on Wednesday after a box truck struck their car A community in Brooklyn, New York , is mourning the loss of four famil",
    "region": "OTHER"
-  },
-  {
-   "id": "9f1c1b9e0c05",
-   "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-27T18:46:12+00:00",
-   "note": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her body Colorado authorities investigating the 1970 killing and sexual as",
-   "region": "OTHER"
-  },
-  {
-   "id": "34571da8c6ec",
-   "title": "Hezbollah warns commander’s killing will have ‘dangerous consequences’",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.74,
-   "origins": 2,
-   "sources": [
-    "scmp",
-    "france24"
-   ],
-   "published": "2026-12-27T18:26:19+00:00",
-   "note": "Hezbollah warned on Sunday that Israel’s killing of the group’s military commander would have “dangerous consequences”, while also vowing to keep up long-running protests against g",
-   "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
   "sources_ok": 20,
   "sources_failed": 2,
-  "items": 23588,
-  "gdelt_events": 23351,
+  "items": 23324,
+  "gdelt_events": 23083,
   "mode": "live",
-  "data_through": "2026-12-26",
-  "clusters": 224,
-  "origins": 231,
+  "data_through": "2026-12-27",
+  "clusters": 227,
+  "origins": 235,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -690,63 +688,59 @@
   ],
   "components_covered": 58,
   "components_required": 66,
-  "components_saturated": 0,
-  "saturated_ratio": 0.0,
+  "components_saturated": 1,
+  "saturated_ratio": 0.017,
   "note": "覆盖不足时请看置信度，不要看指数"
  },
  "diagnostics": {
-  "region": "RUSSIA_CIS",
+  "region": "MIDDLE_EAST",
   "history_days": 90,
   "components": {
    "military": {
-    "now": 1.92,
-    "p50": 0.72,
-    "p90": 1.45,
-    "ratio": 2.67,
-    "z": 0.99
+    "now": 2.84,
+    "p50": 1.26,
+    "p90": 2.04,
+    "ratio": 2.26,
+    "z": 0.97
    },
    "physical": {
-    "now": -2.17,
-    "p50": -1.69,
-    "p90": -0.18,
-    "ratio": 1.28,
-    "z": -0.3
+    "now": -4.36,
+    "p50": -5.13,
+    "p90": -3.55,
+    "ratio": 0.85,
+    "z": 0.27
    },
    "diplomacy": {
-    "now": 0.86,
-    "p50": 0.4,
-    "p90": 0.78,
-    "ratio": 2.15,
-    "z": 0.56
+    "now": 1.45,
+    "p50": 0.78,
+    "p90": 1.23,
+    "ratio": 1.87,
+    "z": 0.63
    },
    "economy": {
-    "now": 0.27,
-    "p50": 0.29,
-    "p90": 1.32,
-    "ratio": 0.93,
-    "z": -0.03
+    "now": 0.76,
+    "p50": 0.46,
+    "p90": 0.82,
+    "ratio": 1.64,
+    "z": 0.36
    },
    "internal": {
-    "now": 0.35,
-    "p50": 0.16,
-    "p90": 0.77,
-    "ratio": 2.25,
-    "z": 0.31
+    "now": 0.8,
+    "p50": 0.32,
+    "p90": 1.16,
+    "ratio": 2.52,
+    "z": 0.61
    },
    "narrative": {
-    "now": 0.11,
-    "p50": 0.05,
+    "now": 0.06,
+    "p50": 0.06,
     "p90": 0.11,
     "ratio": null,
-    "z": 0.1
+    "z": null
    }
   }
  },
  "series": [
-  {
-   "date": "2026-08-29",
-   "geti": 50.0
-  },
   {
    "date": "2026-08-30",
    "geti": 50.0
@@ -801,39 +795,39 @@
   },
   {
    "date": "2026-09-12",
-   "geti": 50.8
+   "geti": 50.0
   },
   {
    "date": "2026-09-13",
-   "geti": 51.9
+   "geti": 51.4
   },
   {
    "date": "2026-09-14",
-   "geti": 50.6
+   "geti": 50.5
   },
   {
    "date": "2026-09-15",
-   "geti": 48.9
+   "geti": 49.2
   },
   {
    "date": "2026-09-16",
-   "geti": 49.7
+   "geti": 49.8
   },
   {
    "date": "2026-09-17",
-   "geti": 50.9
+   "geti": 50.8
   },
   {
    "date": "2026-09-18",
-   "geti": 47.7
+   "geti": 47.6
   },
   {
    "date": "2026-09-19",
-   "geti": 51.2
+   "geti": 51.1
   },
   {
    "date": "2026-09-20",
-   "geti": 57.0
+   "geti": 56.9
   },
   {
    "date": "2026-09-21",
@@ -845,7 +839,7 @@
   },
   {
    "date": "2026-09-23",
-   "geti": 54.0
+   "geti": 53.9
   },
   {
    "date": "2026-09-24",
@@ -853,95 +847,95 @@
   },
   {
    "date": "2026-09-25",
-   "geti": 49.4
+   "geti": 49.3
   },
   {
    "date": "2026-09-26",
-   "geti": 54.4
+   "geti": 54.2
   },
   {
    "date": "2026-09-27",
-   "geti": 53.8
+   "geti": 53.6
   },
   {
    "date": "2026-09-28",
-   "geti": 49.9
+   "geti": 49.6
   },
   {
    "date": "2026-09-29",
-   "geti": 48.0
+   "geti": 47.7
   },
   {
    "date": "2026-09-30",
-   "geti": 43.9
+   "geti": 43.7
   },
   {
    "date": "2026-10-01",
-   "geti": 39.0
+   "geti": 38.8
   },
   {
    "date": "2026-10-02",
-   "geti": 44.6
+   "geti": 44.4
   },
   {
    "date": "2026-10-03",
-   "geti": 45.2
+   "geti": 45.9
   },
   {
    "date": "2026-10-04",
-   "geti": 45.2
+   "geti": 45.7
   },
   {
    "date": "2026-10-05",
-   "geti": 49.8
+   "geti": 50.1
   },
   {
    "date": "2026-10-06",
-   "geti": 52.5
+   "geti": 52.6
   },
   {
    "date": "2026-10-07",
-   "geti": 51.5
+   "geti": 51.4
   },
   {
    "date": "2026-10-08",
-   "geti": 50.7
+   "geti": 50.6
   },
   {
    "date": "2026-10-09",
-   "geti": 54.0
+   "geti": 53.9
   },
   {
    "date": "2026-10-10",
-   "geti": 59.6
+   "geti": 59.5
   },
   {
    "date": "2026-10-11",
-   "geti": 64.2
+   "geti": 64.0
   },
   {
    "date": "2026-10-12",
-   "geti": 59.4
+   "geti": 59.1
   },
   {
    "date": "2026-10-13",
-   "geti": 58.9
+   "geti": 58.6
   },
   {
    "date": "2026-10-14",
-   "geti": 59.7
+   "geti": 59.2
   },
   {
    "date": "2026-10-15",
-   "geti": 63.2
+   "geti": 62.9
   },
   {
    "date": "2026-10-16",
-   "geti": 63.2
+   "geti": 63.0
   },
   {
    "date": "2026-10-17",
-   "geti": 62.7
+   "geti": 62.6
   },
   {
    "date": "2026-10-18",
@@ -949,95 +943,95 @@
   },
   {
    "date": "2026-10-19",
-   "geti": 64.4
+   "geti": 64.3
   },
   {
    "date": "2026-10-20",
-   "geti": 60.4
+   "geti": 60.1
   },
   {
    "date": "2026-10-21",
-   "geti": 55.7
+   "geti": 55.4
   },
   {
    "date": "2026-10-22",
-   "geti": 54.7
-  },
-  {
-   "date": "2026-10-23",
-   "geti": 58.3
-  },
-  {
-   "date": "2026-10-24",
-   "geti": 61.3
-  },
-  {
-   "date": "2026-10-25",
-   "geti": 66.6
-  },
-  {
-   "date": "2026-10-26",
-   "geti": 48.8
-  },
-  {
-   "date": "2026-10-27",
-   "geti": 52.0
-  },
-  {
-   "date": "2026-10-28",
-   "geti": 52.0
-  },
-  {
-   "date": "2026-10-29",
-   "geti": 56.9
-  },
-  {
-   "date": "2026-10-30",
-   "geti": 42.5
-  },
-  {
-   "date": "2026-10-31",
-   "geti": 52.2
-  },
-  {
-   "date": "2026-11-01",
-   "geti": 39.6
-  },
-  {
-   "date": "2026-11-02",
-   "geti": 39.4
-  },
-  {
-   "date": "2026-11-03",
    "geti": 54.3
   },
   {
+   "date": "2026-10-23",
+   "geti": 58.0
+  },
+  {
+   "date": "2026-10-24",
+   "geti": 61.0
+  },
+  {
+   "date": "2026-10-25",
+   "geti": 66.2
+  },
+  {
+   "date": "2026-10-26",
+   "geti": 48.6
+  },
+  {
+   "date": "2026-10-27",
+   "geti": 51.7
+  },
+  {
+   "date": "2026-10-28",
+   "geti": 51.6
+  },
+  {
+   "date": "2026-10-29",
+   "geti": 56.6
+  },
+  {
+   "date": "2026-10-30",
+   "geti": 42.3
+  },
+  {
+   "date": "2026-10-31",
+   "geti": 52.1
+  },
+  {
+   "date": "2026-11-01",
+   "geti": 39.4
+  },
+  {
+   "date": "2026-11-02",
+   "geti": 39.2
+  },
+  {
+   "date": "2026-11-03",
+   "geti": 54.2
+  },
+  {
    "date": "2026-11-04",
-   "geti": 63.2
+   "geti": 63.1
   },
   {
    "date": "2026-11-05",
-   "geti": 66.7
+   "geti": 66.5
   },
   {
    "date": "2026-11-06",
-   "geti": 70.0
+   "geti": 69.9
   },
   {
    "date": "2026-11-07",
-   "geti": 68.5
+   "geti": 68.3
   },
   {
    "date": "2026-11-08",
-   "geti": 70.9
+   "geti": 70.8
   },
   {
    "date": "2026-11-09",
-   "geti": 71.0
+   "geti": 70.9
   },
   {
    "date": "2026-11-10",
-   "geti": 73.4
+   "geti": 73.3
   },
   {
    "date": "2026-11-11",
@@ -1049,43 +1043,43 @@
   },
   {
    "date": "2026-11-13",
-   "geti": 75.3
+   "geti": 75.4
   },
   {
    "date": "2026-11-14",
-   "geti": 75.5
+   "geti": 75.6
   },
   {
    "date": "2026-11-15",
-   "geti": 75.0
+   "geti": 75.1
   },
   {
    "date": "2026-11-16",
-   "geti": 74.1
+   "geti": 74.2
   },
   {
    "date": "2026-11-17",
-   "geti": 76.1
+   "geti": 76.2
   },
   {
    "date": "2026-11-18",
-   "geti": 76.3
+   "geti": 76.5
   },
   {
    "date": "2026-11-19",
-   "geti": 76.5
+   "geti": 76.6
   },
   {
    "date": "2026-11-20",
-   "geti": 76.5
+   "geti": 76.6
   },
   {
    "date": "2026-11-21",
-   "geti": 76.0
+   "geti": 76.1
   },
   {
    "date": "2026-11-22",
-   "geti": 72.7
+   "geti": 72.9
   },
   {
    "date": "2026-11-23",
@@ -1097,7 +1091,7 @@
   },
   {
    "date": "2026-11-25",
-   "geti": 63.7
+   "geti": 63.6
   },
   {
    "date": "2026-11-26",
@@ -1105,39 +1099,39 @@
   },
   {
    "date": "2026-11-27",
-   "geti": 62.7
+   "geti": 62.6
   },
   {
    "date": "2026-11-28",
-   "geti": 64.6
+   "geti": 64.5
   },
   {
    "date": "2026-11-29",
-   "geti": 67.5
+   "geti": 67.4
   },
   {
    "date": "2026-11-30",
-   "geti": 62.9
+   "geti": 62.8
   },
   {
    "date": "2026-12-01",
-   "geti": 67.6
+   "geti": 67.5
   },
   {
    "date": "2026-12-02",
-   "geti": 70.1
+   "geti": 70.0
   },
   {
    "date": "2026-12-03",
-   "geti": 69.5
+   "geti": 69.6
   },
   {
    "date": "2026-12-04",
-   "geti": 69.1
+   "geti": 69.2
   },
   {
    "date": "2026-12-05",
-   "geti": 65.2
+   "geti": 65.3
   },
   {
    "date": "2026-12-06",
@@ -1157,7 +1151,7 @@
   },
   {
    "date": "2026-12-10",
-   "geti": 57.0
+   "geti": 56.9
   },
   {
    "date": "2026-12-11",
@@ -1222,6 +1216,10 @@
   {
    "date": "2026-12-26",
    "geti": 34.8
+  },
+  {
+   "date": "2026-12-27",
+   "geti": 38.2
   }
  ],
  "policy": {
@@ -1229,10 +1227,10 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "Michigan governor says she would like meet the men who plotted to kidnap her",
-    "url": "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot",
+    "title": "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755717.shtml",
     "country": "",
-    "source": "guardian",
+    "source": "chinanews_cn",
     "when": "2026-12-27"
    },
    {
@@ -1240,14 +1238,6 @@
     "title": "Hasina faces arrest threat from Bangladeshi government",
     "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
     "country": "FR",
-    "source": "france24",
-    "when": "2026-12-27"
-   },
-   {
-    "kind": "judicial",
-    "title": "Ex PM Hasina to return to Bangladesh",
-    "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
-    "country": "IN",
     "source": "france24",
     "when": "2026-12-27"
    },
@@ -1268,12 +1258,12 @@
     "when": "2026-12-27"
    }
   ],
-  "notable_total": 5,
+  "notable_total": 4,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 5
+   "notable": 4
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -1335,31 +1325,31 @@
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 105,
+    "items": 104,
     "error": ""
    },
    {
     "source": "fred:DCOILWTICO",
     "ok": true,
-    "items": 102,
+    "items": 101,
     "error": ""
    },
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 105,
+    "items": 104,
     "error": ""
    },
    {
     "source": "fred:DTWEXBGS",
     "ok": true,
-    "items": 98,
+    "items": 97,
     "error": ""
    },
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 100,
+    "items": 99,
     "error": ""
    }
   ],
@@ -2192,20 +2182,20 @@
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 8.61,
-    "carry": 7.95,
-    "z": -0.5,
-    "score": 34.8,
+    "value": 9.18,
+    "carry": 8.06,
+    "z": -0.46,
+    "score": 36.1,
     "available": true
    },
    {
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 10.0,
-    "carry": 12.31,
-    "z": -0.53,
-    "score": 34.1,
+    "value": 18.0,
+    "carry": 12.83,
+    "z": -0.38,
+    "score": 38.3,
     "available": true
    },
    {
@@ -2213,124 +2203,124 @@
     "label": "灾害事件",
     "weight": 0.2,
     "value": 0.0,
-    "carry": 1.12,
-    "z": -1.24,
-    "score": 17.6,
+    "carry": 1.01,
+    "z": -1.36,
+    "score": 15.4,
     "available": true
    },
    {
     "key": "gdacs_alert",
     "label": "红色预警",
     "weight": 0.16,
-    "value": 1.0,
-    "carry": 0.15,
-    "z": 0.27,
-    "score": 58.3,
+    "value": 0.0,
+    "carry": 0.14,
+    "z": 0.24,
+    "score": 57.4,
     "available": true
    },
    {
     "key": "space_weather",
     "label": "地磁扰动",
     "weight": 0.1,
-    "value": 2.33,
-    "carry": 2.81,
-    "z": 0.23,
-    "score": 57.0,
+    "value": 2.0,
+    "carry": 2.71,
+    "z": 0.09,
+    "score": 52.7,
     "available": true
    }
   ],
-  "history_days": 52,
+  "history_days": 53,
   "components_ok": 5,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 12,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "ongoing": true
   },
   "evidence": {
    "quake": [
     {
-     "t": "190 km SSE of Baubau, Indonesia",
-     "v": 5.5,
-     "ts": "2026-12-26T21:08+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pf"
+     "t": "234 km WSW of Kavieng, Papua New Guinea",
+     "v": 5.8,
+     "ts": "2026-12-27T21:43+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl"
+    },
+    {
+     "t": "211 km SE of Lorengau, Papua New Guinea",
+     "v": 5.8,
+     "ts": "2026-12-27T21:29+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj"
+    },
+    {
+     "t": "124 km WNW of Ambon, Indonesia",
+     "v": 5.4,
+     "ts": "2026-12-27T04:03+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs"
+    },
+    {
+     "t": "43 km NW of Fry, Greece",
+     "v": 5.3,
+     "ts": "2026-12-27T22:04+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr"
+    },
+    {
+     "t": "133 km SW of Merizo Village, Guam",
+     "v": 5.1,
+     "ts": "2026-12-27T21:40+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wk"
+    },
+    {
+     "t": "115 km E of Sarangani, Philippines",
+     "v": 5.1,
+     "ts": "2026-12-27T02:30+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra"
+    },
+    {
+     "t": "31 km SW of Ashkāsham, Afghanistan",
+     "v": 5.0,
+     "ts": "2026-12-27T22:11+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wt"
+    },
+    {
+     "t": "Reykjanes Ridge",
+     "v": 5.0,
+     "ts": "2026-12-27T11:47+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tj"
     },
     {
      "t": "South Sandwich Islands region",
-     "v": 5.3,
-     "ts": "2026-12-26T21:29+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pv"
-    },
-    {
-     "t": "0 km WNW of Yunjin, China",
-     "v": 5.1,
-     "ts": "2026-12-26T08:58+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq"
-    },
-    {
-     "t": "77 km WNW of Diego de Almagro, Chile",
      "v": 5.0,
-     "ts": "2026-12-26T14:57+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl"
+     "ts": "2026-12-27T08:41+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8sg"
     },
     {
-     "t": "Mid-Indian Ridge",
+     "t": "31 km WNW of Fry, Greece",
      "v": 4.9,
-     "ts": "2026-12-26T07:41+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mi"
-    },
-    {
-     "t": "250 km E of Kuril’sk, Russia",
-     "v": 4.6,
-     "ts": "2026-12-26T22:31+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8qf"
-    },
-    {
-     "t": "49 km NNE of Chamba, India",
-     "v": 4.6,
-     "ts": "2026-12-26T08:56+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mn"
-    },
-    {
-     "t": "183 km SE of Gizo, Solomon Islands",
-     "v": 4.6,
-     "ts": "2026-12-26T05:05+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ly"
-    },
-    {
-     "t": "23 km SE of Kushima, Japan",
-     "v": 4.6,
-     "ts": "2026-12-26T01:53+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8l1"
-    },
-    {
-     "t": "105 km WSW of Tuapejat, Indonesia",
-     "v": 4.5,
-     "ts": "2026-12-26T00:25+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8kr"
+     "ts": "2026-12-27T22:30+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ww"
     }
    ],
    "eonet": [],
    "gdacs": [
     {
-     "t": "Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20",
-     "v": "orange",
-     "ts": "2026-12-26 09:18",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449"
+     "t": "Green earthquake (Magnitude 5.8M, Depth:10km) in Papua New Guinea 27/12/2026 21:",
+     "v": "green",
+     "ts": "2026-12-27 22:04",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679"
     },
     {
-     "t": "Green earthquake (Magnitude 5.5M, Depth:639.433km) in Indonesia 26/12/2026 21:08",
+     "t": "Green earthquake (Magnitude 5.8M, Depth:10km) in Bismarck Sea 27/12/2026 21:29 U",
      "v": "green",
-     "ts": "2026-12-26 21:18",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584496"
+     "ts": "2026-12-27 21:48",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584676"
     }
    ],
    "kp": [
     {
-     "t": "Kp 2.33 峰值（当日 8 个时段）",
-     "v": 2.33,
-     "ts": "2026-12-26",
+     "t": "Kp 2.0 峰值（当日 8 个时段）",
+     "v": 2.0,
+     "ts": "2026-12-27",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
     }
    ]
@@ -2347,7 +2337,7 @@
     "value": 0.0,
     "carry": 0.0,
     "z": -0.01,
-    "score": 49.5,
+    "score": 49.6,
     "available": true
    },
    {
@@ -2355,29 +2345,29 @@
     "label": "政策信号",
     "weight": 0.3,
     "value": 0.0,
-    "carry": 0.15,
-    "z": -0.26,
-    "score": 41.9,
+    "carry": 0.13,
+    "z": -0.28,
+    "score": 41.3,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.84,
-    "carry": 0.75,
-    "z": -0.23,
-    "score": 42.9,
+    "value": 0.83,
+    "carry": 0.76,
+    "z": -0.2,
+    "score": 43.7,
     "available": true
    }
   ],
-  "history_days": 52,
+  "history_days": 53,
   "components_ok": 3,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 11,
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "ongoing": true
   },
   "evidence": {
@@ -2385,10 +2375,10 @@
   }
  },
  "doom": {
-  "index": 41.6,
-  "z": -0.2,
+  "index": 42.4,
+  "z": -0.18,
   "parts": {
-   "military": -0.38,
+   "military": -0.29,
    "hazard": -0.34,
    "epidemic": -0.11
   },
@@ -2411,7 +2401,7 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 23351,
+   "items": 23083,
    "error": ""
   },
   {
@@ -2431,7 +2421,7 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 37,
+   "items": 38,
    "error": "",
    "undated": 0
   },
@@ -2487,38 +2477,38 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 7,
+   "items": 10,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 105,
+   "items": 104,
    "error": ""
   },
   {
    "source": "fred:DCOILWTICO",
    "ok": true,
-   "items": 102,
+   "items": 101,
    "error": ""
   },
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 105,
+   "items": 104,
    "error": ""
   },
   {
    "source": "fred:DTWEXBGS",
    "ok": true,
-   "items": 98,
+   "items": 97,
    "error": ""
   },
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 100,
+   "items": 99,
    "error": ""
   },
   {
@@ -2554,7 +2544,7 @@
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 10,
+   "items": 18,
    "error": ""
   },
   {
@@ -2584,7 +2574,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 12149,
+   "items": 8264,
    "error": ""
   },
   {
