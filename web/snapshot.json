@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-28T01:03:06+00:00",
+ "generated_at": "2026-12-28T11:25:06+00:00",
  "date": "2026-12-27",
  "geti": 38.2,
  "delta_z": -0.13,
@@ -245,91 +245,297 @@
  ],
  "events": [
   {
-   "id": "34571da8c6ec",
-   "title": "Hezbollah warns commander’s killing will have ‘dangerous consequences’",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
+   "id": "d483d988de43",
+   "title": "胡塞武装对沙特实施四轮“重大军事行动” 也门塔伊兹及周边地区局势升级",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756098.shtml",
    "component": "military",
    "severity": 5,
-   "confidence": 0.6,
-   "origins": 2,
+   "confidence": 0.64,
+   "origins": 1,
    "sources": [
-    "scmp",
-    "france24"
+    "chinanews"
    ],
-   "published": "2026-12-27T18:26:19+00:00",
-   "note": "Hezbollah warned on Sunday that Israel’s killing of the group’s military commander would have “dangerous consequences”, while also vowing to keep up long-running protests against g",
+   "published": "2026-12-28T10:15:52+00:00",
+   "note": "中新社北京12月28日电 综合消息：也门胡塞武装通报称其27日对沙特阿拉伯实施四轮“重大军事行动”，造成沙特军方人员伤亡。也门政府军27日通报称，胡塞武装向塔伊兹市发射14枚弹道导弹和数架携带爆炸物的无人机，政府军对胡塞武装实施超过1000次打击，冲突局势正在升级。",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "3b2251591294",
-   "title": "At least 21 killed in Cameroon crowd crush before French rapper’s show",
-   "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
+   "id": "9756d9ab5d20",
+   "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+   "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
    "component": "military",
    "severity": 5,
-   "confidence": 0.6,
-   "origins": 2,
+   "confidence": 0.56,
+   "origins": 1,
    "sources": [
-    "scmp",
-    "france24",
-    "france24"
+    "guardian"
    ],
-   "published": "2026-12-27T15:52:04+00:00",
-   "note": "At least 21 people were crushed to death and 31 injured as crowds entered a stadium in Cameroon’s capital where a French rapper was set to perform, the office of the country’s prim",
+   "published": "2026-12-28T11:09:04+00:00",
+   "note": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cu",
    "region": "OTHER"
   },
   {
-   "id": "0e578f6f5823",
-   "title": "Hezbollah commander killed near Beirut",
-   "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.6,
-   "origins": 2,
-   "sources": [
-    "france24",
-    "guardian"
-   ],
-   "published": "2026-12-27T13:36:18+00:00",
-   "note": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief ",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "4c0414fcc334",
-   "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+   "id": "7921f08ba0fe",
+   "title": "China’s military condemns ‘naked imperial ambitions’ after US strikes on Cuba",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3379571/chinas-military-condemns-naked-imperial-ambitions-after-us-strikes-cuba",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "scmp"
    ],
-   "published": "2026-12-28T00:00:00+00:00",
-   "note": "Iran says it shot down a US drone and that two oil tankers have caught fire after hitting mines in the Strait of Hormuz.",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-28T10:47:43+00:00",
+   "note": "China’s military has condemned the latest US military strike against Cuba, calling the move another display of Washington’s “imperial ambitions”. US President Donald Trump announce",
+   "region": "EAST_ASIA"
   },
   {
-   "id": "59d2c5400cc0",
-   "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-27T23:30:10+00:00",
-   "note": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "5974528a5224",
-   "title": "US family killed in crash driving son home from jail after rape charges dropped",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379475/us-family-killed-crash-driving-son-home-jail-after-rape-charges-dropped",
+   "id": "10864829f367",
+   "title": "Worker killed as mud and rocks bury him during Hong Kong retaining wall works",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3379568/worker-killed-mud-and-rocks-bury-him-during-hong-kong-retaining-wall-works",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-28T10:23:08+00:00",
+   "note": "A worker has died after being buried by falling mud and rocks during retaining wall works on Hong Kong’s Kowloon Peak, also known as Fei Ngo Shan. At around 5pm on Monday, emergenc",
+   "region": "OTHER"
+  },
+  {
+   "id": "b6f845843ea7",
+   "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+   "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-28T09:56:40+00:00",
+   "note": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records be",
+   "region": "OTHER"
+  },
+  {
+   "id": "eeeadb41ec7e",
+   "title": "US strikes on Cuba: Will Havana respond militarily?",
+   "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-will-havana-respond-militarily",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-28T09:44:02+00:00",
+   "note": "President Donald Trump said on December 28 that the US had struck military facilities and destroyed offensive drones in Cuba's capital, Havana, after long threatening its communist",
+   "region": "OTHER"
+  },
+  {
+   "id": "e1ce448addb6",
+   "title": "Smoke rises and explosions heard above Cuba after US strikes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-28T08:35:44+00:00",
+   "note": "Smoke rises and explosions heard above Cuba after US strikes",
+   "region": "OTHER"
+  },
+  {
+   "id": "2ff9233a3f97",
+   "title": "'Chance to free Cuba': Trump announces US 'precision' strike on the Port of Havana",
+   "url": "https://www.france24.com/en/americas/20261228-chance-to-free-cuba-trump-announces-us-precision-strike-on-the-port-of-havana",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-28T08:35:39+00:00",
+   "note": "President Donald Trump said Monday the United States launched a \"precision\" strike against Cuba to destroy its offensive weapons, as his administration pushes for the communist gov",
+   "region": "NORTH_AMERICA"
+  },
+  {
+   "id": "349a8582cea3",
+   "title": "Trump says Cuba ‘ready to talk’ after US strikes drone and missile sites",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-28T07:24:35+00:00",
+   "note": "The United States launched and completed a precision strike against Cuba to “eliminate its offensive drone and missile programme”, US President Donald Trump announced on social med",
+   "region": "NORTH_AMERICA"
+  },
+  {
+   "id": "7722c4352bd4",
+   "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-28T07:20:59+00:00",
+   "note": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
+   "region": "OTHER"
+  },
+  {
+   "id": "61605c9b5de0",
+   "title": "Japan executes man who stabbed 19 people in a care home",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-28T07:15:27+00:00",
+   "note": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "6fe18c350325",
+   "title": "Block of flats collapses in Germany, leaving 1 dead and others missing",
+   "url": "https://www.scmp.com/news/world/europe/article/3379526/block-flats-collapses-germany-11-people-missing",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-28T06:58:06+00:00",
+   "note": "One person was killed and four injured after an explosion caused a block of flats to collapse in the western German city of ‌Leverkusen early on Monday, public broadcaster WDR said",
+   "region": "EUROPE"
+  },
+  {
+   "id": "3cf93333c00e",
+   "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+   "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-28T06:40:12+00:00",
+   "note": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. I",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "40da1c1da7a4",
+   "title": "Suicide prevention training could be mandatory for England’s social workers after parent-carer’s death",
+   "url": "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-28T05:00:13+00:00",
+   "note": "Exclusive: Matilda Davis’s family campaign for change after she told professionals she was struggling before killing herself England’s 100,000 social workers will have mandatory su",
+   "region": "OTHER"
+  },
+  {
+   "id": "db2e13bddb0b",
+   "title": "Anger in Laos over rare earth mine pollution: ‘why are the fish dying?’",
+   "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379496/anger-laos-over-rare-earth-mine-pollution-why-are-fish-dying",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-28T03:49:23+00:00",
+   "note": "Few dare to voice dissent in one-party Laos, but residents of a remote province are decrying rare earth mining they say has contaminated drinking water, caused skin conditions and ",
+   "region": "OTHER"
+  },
+  {
+   "id": "fa925135e671",
+   "title": "Japan executes two death-row inmates",
+   "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-28T03:41:31+00:00",
+   "note": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "5a0e7a6481a9",
+   "title": "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
+   "url": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-28T03:33:01+00:00",
+   "note": "A chemical reaction set off multiple explosions in a shoe factory in Beirut on Monday, Hezbollah said, after the blasts sent residents fleeing and sparked reports of Israeli strike",
+   "region": "OTHER"
+  },
+  {
+   "id": "62d3eecc84f9",
+   "title": "Japan executes killer behind care centre mass murder of 19",
+   "url": "https://www.scmp.com/news/asia/east-asia/article/3379483/japan-executes-killer-behind-2016-care-centre-mass-murder-19",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-28T02:31:44+00:00",
+   "note": "Japan on Monday executed two death row inmates, including a man convicted of a 2016 mass murder at a care centre near Tokyo, justice officials said. Satoshi Uematsu was convicted o",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "cc5cdbacad77",
+   "title": "Three explosions in Beirut’s southern suburbs",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-28T02:16:37+00:00",
+   "note": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
+   "region": "OTHER"
+  },
+  {
+   "id": "5974528a5224",
+   "title": "US family of 4 killed driving son home from jail after rape charges dropped",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379475/us-family-killed-crash-driving-son-home-jail-after-rape-charges-dropped",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -344,7 +550,7 @@
    "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -354,27 +560,12 @@
    "region": "OTHER"
   },
   {
-   "id": "9203f0fee481",
-   "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-27T21:55:31+00:00",
-   "note": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-   "region": "OTHER"
-  },
-  {
    "id": "a07ceb324a33",
    "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
    "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24"
@@ -382,66 +573,6 @@
    "published": "2026-12-27T21:11:34+00:00",
    "note": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and ",
    "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "9577bfce398e",
-   "title": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-27T19:29:13+00:00",
-   "note": "Richard Earl Leary faces second-degree murder charge while mother is accused of illicitly helping him avoid police Minnesota police arrested a 32-year-old man on Saturday accused o",
-   "region": "OTHER"
-  },
-  {
-   "id": "336f7a52ccc0",
-   "title": "以军宣布：打死黎巴嫩真主党武装总参谋长阿布·伊萨",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-27T13:58:43+00:00",
-   "note": "中新网12月27日电 据《以色列时报》26日报道，以色列军方26日在黎巴嫩首都贝鲁特以南发动空袭，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。该媒体报道指出，这是本月早些时候以色列新任总理艾森科特领导的政府上台以来“一项重大的军事行动“。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "25fafbe99e16",
-   "title": "沙特拦截胡塞武装巡航导弹 造成2死24伤",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-27T03:35:47+00:00",
-   "note": "中新社北京12月27日电 综合消息：沙特阿拉伯民防部门当地时间26日晚通报称，一枚也门胡塞武装向该国首都利雅得发射的巡航导弹被拦截，该事件造成2人死亡、24人受伤。也门胡塞武装27日称，沙特对该国首都萨那发动空袭。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "9f1c1b9e0c05",
-   "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-27T18:46:12+00:00",
-   "note": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her body Colorado authorities investigating the 1970 killing and sexual as",
-   "region": "OTHER"
   },
   {
    "id": "ca8d77772df6",
@@ -472,178 +603,43 @@
    "published": "2026-12-27T17:51:10+00:00",
    "note": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
    "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "67a9e6f1f335",
-   "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379465/russian-attacks-kill-12-ukraine-european-nations-report-drone-crashes-and-incursions",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-27T16:50:39+00:00",
-   "note": "Russian attacks across Ukraine killed 12 people, officials said on Sunday, as neighbouring countries reported drone incursions and crashes. Four people were killed in Ukraine’s fro",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "19af48022422",
-   "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-   "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-27T16:48:23+00:00",
-   "note": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queu",
-   "region": "OTHER"
-  },
-  {
-   "id": "7e9aa3e4e53c",
-   "title": "Russian attacks kill at least 13 across Ukraine",
-   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-27T16:30:35+00:00",
-   "note": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "aa6abbf726a5",
-   "title": "Voting underway in Serbia",
-   "url": "https://www.france24.com/en/voting-underway-in-serbia",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-27T13:16:36+00:00",
-   "note": "Serbians are heading to the polls this Sunday to elect a new president, two months after a student-backed movement swept to victory in parliamentary elections. Its candidate, chemi",
-   "region": "OTHER"
-  },
-  {
-   "id": "cb52fde4ad00",
-   "title": "China rolls out unified PLA data-sharing system for joint drills to sharpen combat edge",
-   "url": "https://www.scmp.com/news/china/military/article/3379456/china-rolls-out-unified-pla-data-sharing-system-joint-drills-sharpen-combat-edge",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-27T13:00:11+00:00",
-   "note": "China’s military has rolled out a unified data-sharing system for combat training to make joint operations more effective, according to a front-page report in the PLA Daily on Sund",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "aef8f0fbada2",
-   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-27T12:01:12+00:00",
-   "note": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "40fd832a2542",
-   "title": "El Nino to persist well into 2027",
-   "url": "https://www.france24.com/en/el-nino-to-persist-well-into-2027",
-   "component": "physical",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-27T11:17:39+00:00",
-   "note": "A heatwave in southern Bolivia has killed 13 people over the past three days, according to President Rodrigo Paz, who linked the extreme temperatures to the El Niño climate phenome",
-   "region": "OTHER"
-  },
-  {
-   "id": "803a5f3a32fd",
-   "title": "Serbia to choose a president",
-   "url": "https://www.france24.com/en/serbia-to-choose-a-president",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-27T11:16:30+00:00",
-   "note": "Serbians are heading to the polls this Sunday to elect their next president, as a student-led movement seeks to build on its historic victory over the long-ruling nationalist party",
-   "region": "OTHER"
-  },
-  {
-   "id": "fa135b5e27c9",
-   "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-   "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-27T10:53:00+00:00",
-   "note": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah co",
-   "region": "MIDDLE_EAST"
   }
  ],
  "breaking": [
   {
-   "id": "4c0414fcc334",
-   "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+   "id": "9756d9ab5d20",
+   "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+   "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "guardian"
    ],
-   "published": "2026-12-28T00:00:00+00:00",
-   "note": "Iran says it shot down a US drone and that two oil tankers have caught fire after hitting mines in the Strait of Hormuz.",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-28T11:09:04+00:00",
+   "note": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cu",
+   "region": "OTHER"
   },
   {
-   "id": "59d2c5400cc0",
-   "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-   "component": "internal",
+   "id": "7921f08ba0fe",
+   "title": "China’s military condemns ‘naked imperial ambitions’ after US strikes on Cuba",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3379571/chinas-military-condemns-naked-imperial-ambitions-after-us-strikes-cuba",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "scmp"
    ],
-   "published": "2026-12-27T23:30:10+00:00",
-   "note": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
-   "region": "SOUTH_ASIA"
+   "published": "2026-12-28T10:47:43+00:00",
+   "note": "China’s military has condemned the latest US military strike against Cuba, calling the move another display of Washington’s “imperial ambitions”. US President Donald Trump announce",
+   "region": "EAST_ASIA"
   },
   {
-   "id": "5974528a5224",
-   "title": "US family killed in crash driving son home from jail after rape charges dropped",
-   "url": "https://www.scmp.com/news/world/united-states-canada/article/3379475/us-family-killed-crash-driving-son-home-jail-after-rape-charges-dropped",
+   "id": "10864829f367",
+   "title": "Worker killed as mud and rocks bury him during Hong Kong retaining wall works",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3379568/worker-killed-mud-and-rocks-bury-him-during-hong-kong-retaining-wall-works",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -651,35 +647,35 @@
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-27T23:14:36+00:00",
-   "note": "Four members of a New York City family were killed in a car crash while driving their son home from an upstate jail after his rape charges were dropped, according to police and fam",
+   "published": "2026-12-28T10:23:08+00:00",
+   "note": "A worker has died after being buried by falling mud and rocks during retaining wall works on Hong Kong’s Kowloon Peak, also known as Fei Ngo Shan. At around 5pm on Monday, emergenc",
    "region": "OTHER"
   },
   {
-   "id": "5ff35491bdc5",
-   "title": "US family killed in crash while driving wrongfully accused son home from jail",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
-   "component": "narrative",
+   "id": "d483d988de43",
+   "title": "胡塞武装对沙特实施四轮“重大军事行动” 也门塔伊兹及周边地区局势升级",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756098.shtml",
+   "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.64,
    "origins": 1,
    "sources": [
-    "guardian"
+    "chinanews"
    ],
-   "published": "2026-12-27T22:50:23+00:00",
-   "note": "Two parents and two brothers in Lopez family died in New York on Wednesday after a box truck struck their car A community in Brooklyn, New York , is mourning the loss of four famil",
-   "region": "OTHER"
+   "published": "2026-12-28T10:15:52+00:00",
+   "note": "中新社北京12月28日电 综合消息：也门胡塞武装通报称其27日对沙特阿拉伯实施四轮“重大军事行动”，造成沙特军方人员伤亡。也门政府军27日通报称，胡塞武装向塔伊兹市发射14枚弹道导弹和数架携带爆炸物的无人机，政府军对胡塞武装实施超过1000次打击，冲突局势正在升级。",
+   "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
   "sources_ok": 20,
   "sources_failed": 2,
-  "items": 23324,
-  "gdelt_events": 23083,
+  "items": 25964,
+  "gdelt_events": 25726,
   "mode": "live",
   "data_through": "2026-12-27",
-  "clusters": 227,
-  "origins": 235,
+  "clusters": 226,
+  "origins": 230,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1227,43 +1223,83 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755717.shtml",
+    "title": "2026年11月全国查处违反中央八项规定精神问题43332起",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756079.shtml",
     "country": "",
     "source": "chinanews_cn",
-    "when": "2026-12-27"
+    "when": "2026-12-28"
    },
    {
     "kind": "judicial",
-    "title": "Hasina faces arrest threat from Bangladeshi government",
-    "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
-    "country": "FR",
-    "source": "france24",
-    "when": "2026-12-27"
-   },
-   {
-    "kind": "judicial",
-    "title": "江西省委原常委任珠峰接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755664.shtml",
+    "title": "青海检察机关依法对杜海民涉嫌受贿案提起公诉",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756042.shtml",
     "country": "",
     "source": "chinanews_cn",
-    "when": "2026-12-27"
+    "when": "2026-12-28"
    },
    {
     "kind": "judicial",
-    "title": "芬蘭指俄羅斯一周兩度侵犯領空，境內擊落疑似巡航導彈",
-    "url": "https://www.bbc.com/zhongwen/articles/cmree7e004lqo/trad?at_medium=RSS&at_campaign=rss",
+    "title": "贵州检察机关依法对吴道明涉嫌受贿案提起公诉",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756039.shtml",
     "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-28"
+   },
+   {
+    "kind": "judicial",
+    "title": "贵州检察机关依法对彭显华涉嫌受贿案提起公诉",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756037.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-28"
+   },
+   {
+    "kind": "judicial",
+    "title": "湖南省应急管理厅原党委书记、厅长李大剑被“双开”",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756032.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-28"
+   },
+   {
+    "kind": "judicial",
+    "title": "山东检察机关依法对徐景颜涉嫌受贿、滥用职权案提起公诉",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756036.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-28"
+   },
+   {
+    "kind": "judicial",
+    "title": "Political earthquake: Serbia elects student-backed professor as president",
+    "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+    "country": "",
+    "source": "aljazeera",
+    "when": "2026-12-28"
+   },
+   {
+    "kind": "judicial",
+    "title": "Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed",
+    "url": "https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad?at_medium=RSS&at_campaign=rss",
+    "country": "SG",
     "source": "bbc_zh",
-    "when": "2026-12-27"
+    "when": "2026-12-28"
+   },
+   {
+    "kind": "judicial",
+    "title": "Japan executes killer behind care centre mass murder of 19",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3379483/japan-executes-killer-behind-2016-care-centre-mass-murder-19",
+    "country": "JP",
+    "source": "scmp",
+    "when": "2026-12-28"
    }
   ],
-  "notable_total": 4,
+  "notable_total": 9,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 4
+   "notable": 9
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2327,8 +2363,8 @@
   }
  },
  "epidemic": {
-  "index": 45.3,
-  "z": -0.15,
+  "index": 43.8,
+  "z": -0.2,
   "components": [
    {
     "key": "who_don",
@@ -2354,10 +2390,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.83,
-    "carry": 0.76,
-    "z": -0.2,
-    "score": 43.7,
+    "value": 0.0,
+    "carry": 0.68,
+    "z": -0.36,
+    "score": 38.8,
     "available": true
    }
   ],
@@ -2366,8 +2402,8 @@
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 11,
-   "last_seen": "2026-12-27",
+   "active_days": 10,
+   "last_seen": "2026-12-26",
    "ongoing": true
   },
   "evidence": {
@@ -2375,12 +2411,12 @@
   }
  },
  "doom": {
-  "index": 42.4,
-  "z": -0.18,
+  "index": 41.5,
+  "z": -0.21,
   "parts": {
    "military": -0.29,
    "hazard": -0.34,
-   "epidemic": -0.11
+   "epidemic": -0.15
   },
   "resonance": 0,
   "partial": false,
@@ -2392,22 +2428,21 @@
  },
  "manual": {
   "items": [],
-  "unseen": 0,
-  "note": "人工提交 0 条，其中 0 条抓取器没有收录——这类条目也可能是我们的盲区。本层不计分。",
-  "mode": "shadow"
+  "note": "读取人工线索失败：HTTPError: HTTP Error 403: rate limit exceeded（不影响指数）",
+  "mode": "failed"
  },
  "adapters": [
   {
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 23083,
+   "items": 25726,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 23,
+   "items": 20,
    "error": "",
    "undated": 0
   },
@@ -2428,7 +2463,7 @@
   {
    "source": "dw",
    "ok": true,
-   "items": 11,
+   "items": 9,
    "error": "",
    "undated": 0
   },
@@ -2477,7 +2512,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 10,
+   "items": 12,
    "error": "",
    "undated": 0
   },
@@ -2574,13 +2609,14 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 8264,
+   "items": 7289,
    "error": ""
   },
   {
    "source": "manual:intel",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   }
  ]
 }
