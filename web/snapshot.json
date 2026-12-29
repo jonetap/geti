@@ -1,10 +1,10 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-28T22:24:50+00:00",
- "date": "2026-12-27",
- "geti": 38.2,
- "delta_z": -0.13,
- "delta_pts": 3.4,
+ "generated_at": "2026-12-29T07:01:35+00:00",
+ "date": "2026-12-28",
+ "geti": 30.8,
+ "delta_z": -0.95,
+ "delta_pts": -7.4,
  "confidence": 0.98,
  "history_days": 120,
  "driver_region": "MIDDLE_EAST",
@@ -13,170 +13,170 @@
   {
    "code": "MIDDLE_EAST",
    "label": "中东",
-   "score": 66.4,
-   "delta": 24.4,
+   "score": 52.0,
+   "delta": -14.4,
    "excluded": false,
    "drivers": [
     [
      "military",
-     0.97
+     0.53
     ],
-    [
-     "diplomacy",
-     0.63
-    ]
-   ]
-  },
-  {
-   "code": "SOUTH_ASIA",
-   "label": "南亚",
-   "score": 65.4,
-   "delta": 15.4,
-   "excluded": false,
-   "drivers": [
-    [
-     "military",
-     0.82
-    ],
-    [
-     "economy",
-     0.68
-    ]
-   ]
-  },
-  {
-   "code": "EAST_ASIA",
-   "label": "东亚",
-   "score": 63.1,
-   "delta": 20.8,
-   "excluded": false,
-   "drivers": [
     [
      "physical",
-     2.1
-    ],
-    [
-     "internal",
-     -0.15
-    ]
-   ]
-  },
-  {
-   "code": "RUSSIA_CIS",
-   "label": "俄与独联体",
-   "score": 62.0,
-   "delta": 1.9,
-   "excluded": false,
-   "drivers": [
-    [
-     "physical",
-     0.89
-    ],
-    [
-     "military",
-     0.55
+     -0.42
     ]
    ]
   },
   {
    "code": "OTHER",
    "label": "其他",
-   "score": 59.7,
-   "delta": 6.4,
+   "score": 51.0,
+   "delta": -8.6,
    "excluded": true,
    "drivers": [
     [
-     "physical",
-     0.98
+     "economy",
+     -0.47
     ],
     [
+     "diplomacy",
+     0.27
+    ]
+   ]
+  },
+  {
+   "code": "RUSSIA_CIS",
+   "label": "俄与独联体",
+   "score": 49.6,
+   "delta": -12.3,
+   "excluded": false,
+   "drivers": [
+    [
      "military",
-     0.22
+     0.49
+    ],
+    [
+     "physical",
+     -0.42
+    ]
+   ]
+  },
+  {
+   "code": "EAST_ASIA",
+   "label": "东亚",
+   "score": 48.0,
+   "delta": -15.1,
+   "excluded": false,
+   "drivers": [
+    [
+     "internal",
+     -0.4
+    ],
+    [
+     "economy",
+     -0.27
     ]
    ]
   },
   {
    "code": "EUROPE",
    "label": "欧洲",
-   "score": 58.1,
-   "delta": 8.1,
+   "score": 48.0,
+   "delta": -10.1,
    "excluded": false,
    "drivers": [
     [
      "physical",
-     0.87
+     -0.57
     ],
     [
      "military",
-     0.27
+     0.16
     ]
    ]
   },
   {
    "code": "AFRICA",
    "label": "非洲",
-   "score": 57.6,
-   "delta": 2.1,
+   "score": 47.0,
+   "delta": -10.6,
    "excluded": false,
    "drivers": [
     [
      "physical",
-     0.46
+     -0.52
     ],
     [
      "diplomacy",
-     0.39
+     0.26
     ]
    ]
   },
   {
    "code": "NORTH_AMERICA",
    "label": "北美",
-   "score": 49.0,
-   "delta": 3.1,
+   "score": 46.8,
+   "delta": -2.3,
    "excluded": false,
    "drivers": [
     [
-     "diplomacy",
-     -0.11
+     "military",
+     -0.25
     ],
     [
      "economy",
-     -0.11
+     -0.23
     ]
    ]
   },
   {
    "code": "LATAM",
    "label": "拉美",
-   "score": 46.8,
-   "delta": 4.0,
+   "score": 46.6,
+   "delta": -0.1,
    "excluded": false,
    "drivers": [
     [
      "economy",
-     -0.26
+     -0.29
     ],
     [
-     "diplomacy",
-     -0.2
+     "military",
+     -0.27
     ]
    ]
   },
   {
    "code": "OCEANIA",
    "label": "大洋洲",
-   "score": 43.5,
-   "delta": 3.8,
+   "score": 44.8,
+   "delta": 1.3,
    "excluded": false,
    "drivers": [
     [
-     "military",
-     -0.47
+     "economy",
+     -0.51
     ],
     [
-     "diplomacy",
-     -0.21
+     "internal",
+     -0.26
+    ]
+   ]
+  },
+  {
+   "code": "SOUTH_ASIA",
+   "label": "南亚",
+   "score": 43.6,
+   "delta": -21.9,
+   "excluded": false,
+   "drivers": [
+    [
+     "physical",
+     -0.52
+    ],
+    [
+     "internal",
+     -0.39
     ]
    ]
   }
@@ -186,83 +186,68 @@
    "key": "military",
    "label": "军事升级",
    "weight": 0.26,
-   "effective_weight": 0.283,
+   "effective_weight": 0.26,
    "available": true,
-   "z": 0.97,
-   "score": 77.1,
-   "contrib": 0.464
+   "z": 0.53,
+   "score": 65.9,
+   "contrib": 0.48
   },
   {
    "key": "physical",
    "label": "物理征兆",
    "weight": 0.22,
-   "effective_weight": 0.239,
+   "effective_weight": 0.22,
    "available": true,
-   "z": 0.27,
-   "score": 58.3,
-   "contrib": 0.108
+   "z": -0.42,
+   "score": 37.0,
+   "contrib": -0.328
   },
   {
    "key": "diplomacy",
    "label": "外交",
    "weight": 0.18,
-   "effective_weight": 0.196,
+   "effective_weight": 0.18,
    "available": true,
-   "z": 0.63,
-   "score": 68.6,
-   "contrib": 0.207
+   "z": 0.14,
+   "score": 54.3,
+   "contrib": 0.088
   },
   {
    "key": "economy",
    "label": "经济",
    "weight": 0.15,
-   "effective_weight": 0.163,
+   "effective_weight": 0.15,
    "available": true,
-   "z": 0.36,
-   "score": 61.1,
-   "contrib": 0.1
+   "z": -0.11,
+   "score": 46.6,
+   "contrib": -0.057
   },
   {
    "key": "internal",
    "label": "内部动荡",
    "weight": 0.11,
-   "effective_weight": 0.12,
+   "effective_weight": 0.11,
    "available": true,
-   "z": 0.61,
-   "score": 68.1,
-   "contrib": 0.122
+   "z": 0.07,
+   "score": 52.2,
+   "contrib": 0.027
   },
   {
    "key": "narrative",
    "label": "信息/叙事",
    "weight": 0.08,
-   "effective_weight": 0.0,
-   "available": false,
-   "z": null,
-   "score": null,
-   "contrib": 0.0
+   "effective_weight": 0.08,
+   "available": true,
+   "z": 0.07,
+   "score": 52.2,
+   "contrib": 0.02
   }
  ],
  "events": [
   {
-   "id": "f0b9b2e77a62",
-   "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-28T21:59:32+00:00",
-   "note": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "5ff35491bdc5",
-   "title": "US family killed in crash while driving wrongfully accused son home from jail",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+   "id": "c8c2478cc2e0",
+   "title": "Ukraine on track to connect most renewable energy in almost five years",
+   "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -270,74 +255,44 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-28T21:47:30+00:00",
-   "note": "New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case A community in Brooklyn, New York , is mourning after a c",
-   "region": "OTHER"
+   "published": "2026-12-29T06:00:42+00:00",
+   "note": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in ",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "da3be8ce3bc7",
-   "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-   "component": "military",
+   "id": "f26648f5090b",
+   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "bbc"
    ],
-   "published": "2026-12-28T21:19:24+00:00",
-   "note": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has w",
-   "region": "OTHER"
+   "published": "2026-12-29T05:11:42+00:00",
+   "note": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+   "region": "AFRICA"
   },
   {
-   "id": "61e87a941701",
-   "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
-   "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
-   "component": "military",
+   "id": "0d2a06c5cef3",
+   "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+   "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-28T20:23:58+00:00",
-   "note": "Major-General Hamdi Shukri was described as 'leading the battle to break the siege of Taiz' by the Yemeni presidency.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "a6a9d992d490",
-   "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-   "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-28T19:50:09+00:00",
-   "note": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks",
+   "published": "2026-12-29T04:38:17+00:00",
+   "note": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
    "region": "OTHER"
   },
   {
-   "id": "8dd169e4cc17",
-   "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
-   "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-28T19:30:29+00:00",
-   "note": "There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack US attacks Cuba - live updates Why has the US attacked Cuba, and what m",
-   "region": "OTHER"
-  },
-  {
-   "id": "bdbc0c55baf3",
-   "title": "US strike on Cuba brings anxiety to Havana and jubilation to Miami",
-   "url": "https://www.scmp.com/news/us/diplomacy/article/3379599/us-strike-cuba-brings-anxiety-havana-and-jubilation-miami",
+   "id": "fca5046d27fa",
+   "title": "Gaza war death toll hits 75,000, health ministry says",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -345,114 +300,54 @@
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-28T18:30:37+00:00",
-   "note": "In Havana, residents heard explosions. In Miami, Cuban exiles took to the streets to dance. On opposite sides of the Florida Straits, Monday’s US military strike on Cuba unfolded a",
-   "region": "OTHER"
+   "published": "2026-12-29T04:21:57+00:00",
+   "note": "The Palestinian death toll from the war between Israel and Hamas has reached 75,000, Gaza’s health ministry said on Monday, as Israeli military operations continue under the new Is",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "5f87c00c625a",
-   "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-   "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-28T17:07:01+00:00",
-   "note": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukraini",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "896ed04aac83",
-   "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-   "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+   "id": "e2b1f5d2bb8c",
+   "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "guardian"
    ],
-   "published": "2026-12-28T16:53:12+00:00",
-   "note": "Gaza photographer captures wedding joy, but some of her photographs later become tributes to husbands killed during war.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "72e00bbf5bb5",
-   "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-   "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-28T16:45:10+00:00",
-   "note": "The United States launched pre-dawn airstrikes on a naval shipyard in Cuba's capital on Monday. President Donald Trump said the strikes targeted a missile and drone programme that ",
-   "region": "NORTH_AMERICA"
-  },
-  {
-   "id": "a25113c10b22",
-   "title": "Trump’s Cuba strikes trigger global backlash",
-   "url": "https://www.scmp.com/news/us/diplomacy/article/3379596/trumps-cuba-strikes-trigger-global-backlash",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-28T16:43:34+00:00",
-   "note": "Governments across Latin America, Europe and Asia on Monday condemned the US bombing of a naval shipyard in Havana, and some of Washington’s own allies said it broke international ",
-   "region": "EUROPE"
-  },
-  {
-   "id": "db738ee77ada",
-   "title": "Cuba: Trump issues stark warning after US airstrikes",
-   "url": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-28T16:38:37+00:00",
-   "note": "US President Donald Trump warned Cuba on Monday that it would face a \"crippling, devastating and overwhelming\" attack if it retaliated for overnight US airstrikes on Havana. Hailin",
+   "published": "2026-12-29T03:55:55+00:00",
+   "note": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witne",
    "region": "OTHER"
   },
   {
-   "id": "75fd7c8b8502",
-   "title": "Why Cuba's economy is collapsing",
-   "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
+   "id": "c8a60e563949",
+   "title": "At least three killed as powerful storm batters US east coast",
+   "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "dw"
+    "guardian"
    ],
-   "published": "2026-12-28T16:33:00+00:00",
-   "note": "Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by US sanctions and fuel shortag",
+   "published": "2026-12-29T03:38:53+00:00",
+   "note": "Three people died when trees fell amid the storm, which also disrupted travel and knocked out power to hundreds of thousands of homes and businesses At least three people were kill",
    "region": "OTHER"
   },
   {
-   "id": "81ca88a2f5f1",
-   "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
-   "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+   "id": "24ce1b8125f5",
+   "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+   "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "france24"
+    "bbc"
    ],
-   "published": "2026-12-28T16:27:24+00:00",
-   "note": "Russian President Vladimir Putin told his Finnish counterpart Alexander Stubb that a Russian cruise missile shot down last week over central Finland had entered the Nordic country'",
-   "region": "RUSSIA_CIS"
+   "published": "2026-12-29T01:01:47+00:00",
+   "note": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
+   "region": "OTHER"
   },
   {
    "id": "2d4e81c20f92",
@@ -485,24 +380,9 @@
    "region": "OTHER"
   },
   {
-   "id": "e8d8ef2f295d",
-   "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
-   "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-28T16:06:56+00:00",
-   "note": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.",
-   "region": "OTHER"
-  },
-  {
-   "id": "883fee5385aa",
-   "title": "US launches long-threatened attack on Cuban military targets",
-   "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
+   "id": "47135d87d076",
+   "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+   "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
    "component": "military",
    "severity": 5,
    "confidence": 0.34,
@@ -510,9 +390,204 @@
    "sources": [
     "france24"
    ],
-   "published": "2026-12-28T15:02:35+00:00",
-   "note": "US warplanes bombed military facilities in Cuba's capital Havana in the early hours of Monday to ​destroy drones and other weapons, President Donald Trump said, after long threaten",
+   "published": "2026-12-29T00:47:40+00:00",
+   "note": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain miss",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "da3be8ce3bc7",
+   "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-29T00:42:34+00:00",
+   "note": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has w",
    "region": "OTHER"
+  },
+  {
+   "id": "6d07ab2e00e1",
+   "title": "One person killed and others injured in California Sikh temple shooting",
+   "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-29T00:34:30+00:00",
+   "note": "Police say one suspect arrested after shooting at busy temple in French Camp on Sunday A shooting at a Sikh temple in central California has left one man dead and five others in th",
+   "region": "OTHER"
+  },
+  {
+   "id": "ff9a2e8dc602",
+   "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+   "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-28T23:01:08+00:00",
+   "note": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
+   "region": "AFRICA"
+  },
+  {
+   "id": "4ac52469521c",
+   "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
+   "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-28T22:58:25+00:00",
+   "note": "Changes allow medically retired veterans to receive retirement pay and disability pay simultaneously Donald Trump signed a major veterans benefits package into law on Monday that w",
+   "region": "OTHER"
+  },
+  {
+   "id": "227bb1ce04e6",
+   "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-28T22:24:45+00:00",
+   "note": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking ne",
+   "region": "OCEANIA"
+  },
+  {
+   "id": "f0b9b2e77a62",
+   "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-28T21:59:32+00:00",
+   "note": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "5ff35491bdc5",
+   "title": "US family killed in crash while driving wrongfully accused son home from jail",
+   "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-28T21:47:30+00:00",
+   "note": "New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case A community in Brooklyn, New York , is mourning after a c",
+   "region": "OTHER"
+  },
+  {
+   "id": "bdbc0c55baf3",
+   "title": "US strike on Cuba brings anxiety to Havana and jubilation to Miami",
+   "url": "https://www.scmp.com/news/us/diplomacy/article/3379599/us-strike-cuba-brings-anxiety-havana-and-jubilation-miami",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-28T18:30:37+00:00",
+   "note": "In Havana, residents heard explosions. In Miami, Cuban exiles took to the streets to dance. On opposite sides of the Florida Straits, Monday’s US military strike on Cuba unfolded a",
+   "region": "OTHER"
+  },
+  {
+   "id": "5f87c00c625a",
+   "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+   "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-28T17:07:01+00:00",
+   "note": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukraini",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "72e00bbf5bb5",
+   "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+   "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-28T16:45:10+00:00",
+   "note": "The United States launched pre-dawn airstrikes on a naval shipyard in Cuba's capital on Monday. President Donald Trump said the strikes targeted a missile and drone programme that ",
+   "region": "NORTH_AMERICA"
+  },
+  {
+   "id": "a25113c10b22",
+   "title": "Trump’s Cuba strikes trigger global backlash",
+   "url": "https://www.scmp.com/news/us/diplomacy/article/3379596/trumps-cuba-strikes-trigger-global-backlash",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-28T16:43:34+00:00",
+   "note": "Governments across Latin America, Europe and Asia on Monday condemned the US bombing of a naval shipyard in Havana, and some of Washington’s own allies said it broke international ",
+   "region": "EUROPE"
+  },
+  {
+   "id": "db738ee77ada",
+   "title": "Cuba: Trump issues stark warning after US airstrikes",
+   "url": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-28T16:38:37+00:00",
+   "note": "US President Donald Trump warned Cuba on Monday that it would face a \"crippling, devastating and overwhelming\" attack if it retaliated for overnight US airstrikes on Havana. Hailin",
+   "region": "OTHER"
+  },
+  {
+   "id": "81ca88a2f5f1",
+   "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+   "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-28T16:27:24+00:00",
+   "note": "Russian President Vladimir Putin told his Finnish counterpart Alexander Stubb that a Russian cruise missile shot down last week over central Finland had entered the Nordic country'",
+   "region": "RUSSIA_CIS"
   },
   {
    "id": "f03926440781",
@@ -528,103 +603,13 @@
    "published": "2026-12-28T13:08:00+00:00",
    "note": "At least eight people, including four members of Mozambique’s security forces, were killed when gunmen opened fire at a market in the northern province of Cabo Delgado on Christmas",
    "region": "OTHER"
-  },
-  {
-   "id": "5809e566174c",
-   "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-   "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-28T12:07:00+00:00",
-   "note": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-   "region": "OTHER"
-  },
-  {
-   "id": "082128f4899c",
-   "title": "Bakers bemoan impossible cake designs inspired by AI",
-   "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-28T12:00:19+00:00",
-   "note": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist ca",
-   "region": "OTHER"
-  },
-  {
-   "id": "5e4f96352bd8",
-   "title": "Hong Kong man pleads guilty over 2019 bow plot after bomb-trial acquittal",
-   "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379574/hong-kong-man-pleads-guilty-over-2019-bow-plot-after-bomb-trial-acquittal",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-28T11:35:50+00:00",
-   "note": "A Hong Kong man has admitted planning a mass distribution of bows intended for use during the 2019 anti-government protests and inciting others to escalate violence against police ",
-   "region": "OTHER"
-  },
-  {
-   "id": "b6f845843ea7",
-   "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-   "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-28T09:56:40+00:00",
-   "note": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records be",
-   "region": "OTHER"
-  },
-  {
-   "id": "349a8582cea3",
-   "title": "Cuban president vows to ‘repel any aggression’ after US strikes Havana sites",
-   "url": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-28T07:24:35+00:00",
-   "note": "The United States carried out a precision strike against Cuba to “eliminate its offensive drone and missile programme”, US President Donald Trump announced on social media on Monda",
-   "region": "NORTH_AMERICA"
   }
  ],
  "breaking": [
   {
-   "id": "f0b9b2e77a62",
-   "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-28T21:59:32+00:00",
-   "note": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "5ff35491bdc5",
-   "title": "US family killed in crash while driving wrongfully accused son home from jail",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+   "id": "c8c2478cc2e0",
+   "title": "Ukraine on track to connect most renewable energy in almost five years",
+   "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -632,50 +617,65 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-28T21:47:30+00:00",
-   "note": "New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case A community in Brooklyn, New York , is mourning after a c",
-   "region": "OTHER"
+   "published": "2026-12-29T06:00:42+00:00",
+   "note": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in ",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "da3be8ce3bc7",
-   "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-   "component": "military",
+   "id": "f26648f5090b",
+   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "bbc"
    ],
-   "published": "2026-12-28T21:19:24+00:00",
-   "note": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has w",
-   "region": "OTHER"
+   "published": "2026-12-29T05:11:42+00:00",
+   "note": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+   "region": "AFRICA"
   },
   {
-   "id": "61e87a941701",
-   "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
-   "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
-   "component": "military",
+   "id": "0d2a06c5cef3",
+   "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+   "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-28T20:23:58+00:00",
-   "note": "Major-General Hamdi Shukri was described as 'leading the battle to break the siege of Taiz' by the Yemeni presidency.",
+   "published": "2026-12-29T04:38:17+00:00",
+   "note": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
+   "region": "OTHER"
+  },
+  {
+   "id": "fca5046d27fa",
+   "title": "Gaza war death toll hits 75,000, health ministry says",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-29T04:21:57+00:00",
+   "note": "The Palestinian death toll from the war between Israel and Hamas has reached 75,000, Gaza’s health ministry said on Monday, as Israeli military operations continue under the new Is",
    "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 33328,
-  "gdelt_events": 33083,
+  "items": 38192,
+  "gdelt_events": 37948,
   "mode": "live",
-  "data_through": "2026-12-27",
-  "clusters": 238,
-  "origins": 241,
+  "data_through": "2026-12-28",
+  "clusters": 239,
+  "origins": 242,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -684,8 +684,8 @@
   ],
   "components_covered": 58,
   "components_required": 66,
-  "components_saturated": 1,
-  "saturated_ratio": 0.017,
+  "components_saturated": 0,
+  "saturated_ratio": 0.0,
   "note": "覆盖不足时请看置信度，不要看指数"
  },
  "diagnostics": {
@@ -693,54 +693,50 @@
   "history_days": 90,
   "components": {
    "military": {
-    "now": 2.84,
-    "p50": 1.26,
-    "p90": 2.04,
-    "ratio": 2.26,
-    "z": 0.97
+    "now": 2.0,
+    "p50": 1.28,
+    "p90": 2.05,
+    "ratio": 1.56,
+    "z": 0.53
    },
    "physical": {
-    "now": -4.36,
-    "p50": -5.13,
+    "now": -6.36,
+    "p50": -4.94,
     "p90": -3.55,
-    "ratio": 0.85,
-    "z": 0.27
+    "ratio": 1.29,
+    "z": -0.42
    },
    "diplomacy": {
-    "now": 1.45,
-    "p50": 0.78,
-    "p90": 1.23,
-    "ratio": 1.87,
-    "z": 0.63
+    "now": 0.93,
+    "p50": 0.8,
+    "p90": 1.29,
+    "ratio": 1.16,
+    "z": 0.14
    },
    "economy": {
-    "now": 0.76,
-    "p50": 0.46,
+    "now": 0.39,
+    "p50": 0.47,
     "p90": 0.82,
-    "ratio": 1.64,
-    "z": 0.36
+    "ratio": 0.84,
+    "z": -0.11
    },
    "internal": {
-    "now": 0.8,
+    "now": 0.36,
     "p50": 0.32,
     "p90": 1.16,
-    "ratio": 2.52,
-    "z": 0.61
+    "ratio": 1.15,
+    "z": 0.07
    },
    "narrative": {
-    "now": 0.06,
+    "now": 0.1,
     "p50": 0.06,
     "p90": 0.11,
     "ratio": null,
-    "z": null
+    "z": 0.07
    }
   }
  },
  "series": [
-  {
-   "date": "2026-08-30",
-   "geti": 50.0
-  },
   {
    "date": "2026-08-31",
    "geti": 50.0
@@ -795,15 +791,15 @@
   },
   {
    "date": "2026-09-13",
-   "geti": 51.4
+   "geti": 50.0
   },
   {
    "date": "2026-09-14",
-   "geti": 50.5
+   "geti": 50.1
   },
   {
    "date": "2026-09-15",
-   "geti": 49.2
+   "geti": 48.9
   },
   {
    "date": "2026-09-16",
@@ -815,219 +811,219 @@
   },
   {
    "date": "2026-09-18",
-   "geti": 47.6
-  },
-  {
-   "date": "2026-09-19",
-   "geti": 51.1
-  },
-  {
-   "date": "2026-09-20",
-   "geti": 56.9
-  },
-  {
-   "date": "2026-09-21",
-   "geti": 54.0
-  },
-  {
-   "date": "2026-09-22",
-   "geti": 52.0
-  },
-  {
-   "date": "2026-09-23",
-   "geti": 53.9
-  },
-  {
-   "date": "2026-09-24",
-   "geti": 50.7
-  },
-  {
-   "date": "2026-09-25",
-   "geti": 49.3
-  },
-  {
-   "date": "2026-09-26",
-   "geti": 54.2
-  },
-  {
-   "date": "2026-09-27",
-   "geti": 53.6
-  },
-  {
-   "date": "2026-09-28",
-   "geti": 49.6
-  },
-  {
-   "date": "2026-09-29",
    "geti": 47.7
   },
   {
+   "date": "2026-09-19",
+   "geti": 51.5
+  },
+  {
+   "date": "2026-09-20",
+   "geti": 57.5
+  },
+  {
+   "date": "2026-09-21",
+   "geti": 54.7
+  },
+  {
+   "date": "2026-09-22",
+   "geti": 52.9
+  },
+  {
+   "date": "2026-09-23",
+   "geti": 54.9
+  },
+  {
+   "date": "2026-09-24",
+   "geti": 51.5
+  },
+  {
+   "date": "2026-09-25",
+   "geti": 50.2
+  },
+  {
+   "date": "2026-09-26",
+   "geti": 55.2
+  },
+  {
+   "date": "2026-09-27",
+   "geti": 54.6
+  },
+  {
+   "date": "2026-09-28",
+   "geti": 50.7
+  },
+  {
+   "date": "2026-09-29",
+   "geti": 48.8
+  },
+  {
    "date": "2026-09-30",
-   "geti": 43.7
+   "geti": 44.6
   },
   {
    "date": "2026-10-01",
-   "geti": 38.8
+   "geti": 39.5
   },
   {
    "date": "2026-10-02",
-   "geti": 44.4
+   "geti": 45.0
   },
   {
    "date": "2026-10-03",
-   "geti": 45.9
+   "geti": 45.6
   },
   {
    "date": "2026-10-04",
-   "geti": 45.7
+   "geti": 45.6
   },
   {
    "date": "2026-10-05",
-   "geti": 50.1
+   "geti": 49.9
   },
   {
    "date": "2026-10-06",
-   "geti": 52.6
+   "geti": 52.5
   },
   {
    "date": "2026-10-07",
-   "geti": 51.4
+   "geti": 51.5
   },
   {
    "date": "2026-10-08",
-   "geti": 50.6
+   "geti": 50.8
   },
   {
    "date": "2026-10-09",
-   "geti": 53.9
+   "geti": 54.1
   },
   {
    "date": "2026-10-10",
-   "geti": 59.5
+   "geti": 59.6
   },
   {
    "date": "2026-10-11",
-   "geti": 64.0
+   "geti": 64.2
   },
   {
    "date": "2026-10-12",
-   "geti": 59.1
+   "geti": 59.6
   },
   {
    "date": "2026-10-13",
-   "geti": 58.6
-  },
-  {
-   "date": "2026-10-14",
    "geti": 59.2
   },
   {
+   "date": "2026-10-14",
+   "geti": 59.5
+  },
+  {
    "date": "2026-10-15",
-   "geti": 62.9
+   "geti": 63.5
   },
   {
    "date": "2026-10-16",
-   "geti": 63.0
+   "geti": 63.7
   },
   {
    "date": "2026-10-17",
-   "geti": 62.6
+   "geti": 63.2
   },
   {
    "date": "2026-10-18",
-   "geti": 63.8
-  },
-  {
-   "date": "2026-10-19",
    "geti": 64.3
   },
   {
+   "date": "2026-10-19",
+   "geti": 65.2
+  },
+  {
    "date": "2026-10-20",
-   "geti": 60.1
+   "geti": 61.3
   },
   {
    "date": "2026-10-21",
-   "geti": 55.4
+   "geti": 56.5
   },
   {
    "date": "2026-10-22",
-   "geti": 54.3
+   "geti": 55.5
   },
   {
    "date": "2026-10-23",
-   "geti": 58.0
+   "geti": 59.0
   },
   {
    "date": "2026-10-24",
-   "geti": 61.0
+   "geti": 62.0
   },
   {
    "date": "2026-10-25",
-   "geti": 66.2
+   "geti": 67.3
   },
   {
    "date": "2026-10-26",
-   "geti": 48.6
+   "geti": 49.4
   },
   {
    "date": "2026-10-27",
-   "geti": 51.7
+   "geti": 52.7
   },
   {
    "date": "2026-10-28",
-   "geti": 51.6
+   "geti": 52.7
   },
   {
    "date": "2026-10-29",
-   "geti": 56.6
+   "geti": 57.6
   },
   {
    "date": "2026-10-30",
-   "geti": 42.3
+   "geti": 43.0
   },
   {
    "date": "2026-10-31",
-   "geti": 52.1
+   "geti": 52.8
   },
   {
    "date": "2026-11-01",
-   "geti": 39.4
+   "geti": 39.9
   },
   {
    "date": "2026-11-02",
-   "geti": 39.2
+   "geti": 39.9
   },
   {
    "date": "2026-11-03",
-   "geti": 54.2
+   "geti": 54.8
   },
   {
    "date": "2026-11-04",
-   "geti": 63.1
+   "geti": 63.7
   },
   {
    "date": "2026-11-05",
-   "geti": 66.5
+   "geti": 67.1
   },
   {
    "date": "2026-11-06",
-   "geti": 69.9
+   "geti": 70.2
   },
   {
    "date": "2026-11-07",
-   "geti": 68.3
+   "geti": 68.5
   },
   {
    "date": "2026-11-08",
-   "geti": 70.8
-  },
-  {
-   "date": "2026-11-09",
    "geti": 70.9
   },
   {
+   "date": "2026-11-09",
+   "geti": 71.0
+  },
+  {
    "date": "2026-11-10",
-   "geti": 73.3
+   "geti": 73.4
   },
   {
    "date": "2026-11-11",
@@ -1035,71 +1031,71 @@
   },
   {
    "date": "2026-11-12",
-   "geti": 75.4
+   "geti": 75.5
   },
   {
    "date": "2026-11-13",
-   "geti": 75.4
+   "geti": 75.5
   },
   {
    "date": "2026-11-14",
-   "geti": 75.6
+   "geti": 75.7
   },
   {
    "date": "2026-11-15",
-   "geti": 75.1
+   "geti": 75.2
   },
   {
    "date": "2026-11-16",
-   "geti": 74.2
+   "geti": 74.3
   },
   {
    "date": "2026-11-17",
-   "geti": 76.2
+   "geti": 76.3
   },
   {
    "date": "2026-11-18",
-   "geti": 76.5
+   "geti": 76.7
   },
   {
    "date": "2026-11-19",
-   "geti": 76.6
+   "geti": 76.9
   },
   {
    "date": "2026-11-20",
-   "geti": 76.6
+   "geti": 76.8
   },
   {
    "date": "2026-11-21",
-   "geti": 76.1
+   "geti": 76.3
   },
   {
    "date": "2026-11-22",
-   "geti": 72.9
+   "geti": 73.1
   },
   {
    "date": "2026-11-23",
-   "geti": 68.3
+   "geti": 68.7
   },
   {
    "date": "2026-11-24",
-   "geti": 66.4
+   "geti": 66.9
   },
   {
    "date": "2026-11-25",
-   "geti": 63.6
+   "geti": 64.1
   },
   {
    "date": "2026-11-26",
-   "geti": 64.4
+   "geti": 64.6
   },
   {
    "date": "2026-11-27",
-   "geti": 62.6
+   "geti": 62.7
   },
   {
    "date": "2026-11-28",
-   "geti": 64.5
+   "geti": 64.6
   },
   {
    "date": "2026-11-29",
@@ -1115,19 +1111,19 @@
   },
   {
    "date": "2026-12-02",
-   "geti": 70.0
+   "geti": 70.1
   },
   {
    "date": "2026-12-03",
-   "geti": 69.6
+   "geti": 69.8
   },
   {
    "date": "2026-12-04",
-   "geti": 69.2
+   "geti": 69.3
   },
   {
    "date": "2026-12-05",
-   "geti": 65.3
+   "geti": 65.4
   },
   {
    "date": "2026-12-06",
@@ -1139,27 +1135,27 @@
   },
   {
    "date": "2026-12-08",
-   "geti": 55.6
+   "geti": 55.5
   },
   {
    "date": "2026-12-09",
-   "geti": 56.7
+   "geti": 56.6
   },
   {
    "date": "2026-12-10",
-   "geti": 56.9
+   "geti": 57.0
   },
   {
    "date": "2026-12-11",
-   "geti": 58.3
+   "geti": 58.4
   },
   {
    "date": "2026-12-12",
-   "geti": 56.3
+   "geti": 56.4
   },
   {
    "date": "2026-12-13",
-   "geti": 55.3
+   "geti": 55.4
   },
   {
    "date": "2026-12-14",
@@ -1199,7 +1195,7 @@
   },
   {
    "date": "2026-12-23",
-   "geti": 43.9
+   "geti": 43.8
   },
   {
    "date": "2026-12-24",
@@ -1211,28 +1207,44 @@
   },
   {
    "date": "2026-12-26",
-   "geti": 34.8
+   "geti": 34.7
   },
   {
    "date": "2026-12-27",
    "geti": 38.2
+  },
+  {
+   "date": "2026-12-28",
+   "geti": 30.8
   }
  ],
  "policy": {
-  "items": [
-   {
-    "type": "control",
-    "country": "PE",
-    "source": "chinanews",
-    "score": 0.3,
-    "signed": 0.3,
-    "title": "秘鲁宣布国家电力系统将进入紧急状态",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756311.shtml",
-    "origins": 1,
-    "when": "2026-12-28"
-   }
-  ],
+  "items": [],
   "notable": [
+   {
+    "kind": "judicial",
+    "title": "中国电信集团云网运营部原副总经理许洪接受审查调查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756451.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-29"
+   },
+   {
+    "kind": "judicial",
+    "title": "河南省南阳市委原副书记、市政府原市长路红卫被“双开”",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756423.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-29"
+   },
+   {
+    "kind": "judicial",
+    "title": "中国科学院科技创新发展中心原主任伍浩被提起公诉",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756414.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-29"
+   },
    {
     "kind": "judicial",
     "title": "Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed",
@@ -1242,16 +1254,14 @@
     "when": "2026-12-28"
    }
   ],
-  "notable_total": 1,
+  "notable_total": 4,
   "counts": {
    "extractive": 0,
-   "control": 1,
+   "control": 0,
    "redistributive": 0,
-   "notable": 1
+   "notable": 4
   },
-  "pressure": {
-   "PE": 0.3
-  },
+  "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
@@ -1311,31 +1321,31 @@
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 105,
+    "items": 104,
     "error": ""
    },
    {
     "source": "fred:DCOILWTICO",
     "ok": true,
-    "items": 101,
+    "items": 100,
     "error": ""
    },
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 105,
+    "items": 104,
     "error": ""
    },
    {
     "source": "fred:DTWEXBGS",
     "ok": true,
-    "items": 101,
+    "items": 100,
     "error": ""
    },
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 101,
+    "items": 100,
     "error": ""
    }
   ],
@@ -2161,27 +2171,27 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 36.2,
-  "z": -0.45,
+  "index": 35.8,
+  "z": -0.47,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 9.14,
-    "carry": 8.05,
-    "z": -0.46,
-    "score": 36.1,
+    "value": 8.71,
+    "carry": 8.12,
+    "z": -0.43,
+    "score": 36.9,
     "available": true
    },
    {
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 19.0,
-    "carry": 12.93,
-    "z": -0.36,
-    "score": 39.1,
+    "value": 12.0,
+    "carry": 12.83,
+    "z": -0.37,
+    "score": 38.5,
     "available": true
    },
    {
@@ -2189,9 +2199,9 @@
     "label": "灾害事件",
     "weight": 0.2,
     "value": 0.0,
-    "carry": 1.01,
-    "z": -1.36,
-    "score": 15.4,
+    "carry": 0.92,
+    "z": -1.43,
+    "score": 14.3,
     "available": true
    },
    {
@@ -2199,122 +2209,158 @@
     "label": "红色预警",
     "weight": 0.16,
     "value": 0.0,
-    "carry": 0.14,
-    "z": 0.24,
-    "score": 57.4,
+    "carry": 0.12,
+    "z": 0.21,
+    "score": 56.6,
     "available": true
    },
    {
     "key": "space_weather",
     "label": "地磁扰动",
     "weight": 0.1,
-    "value": 2.0,
-    "carry": 2.71,
-    "z": 0.09,
-    "score": 52.7,
+    "value": 2.67,
+    "carry": 2.7,
+    "z": 0.07,
+    "score": 52.1,
     "available": true
    }
   ],
-  "history_days": 53,
+  "history_days": 54,
   "components_ok": 5,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 12,
-   "last_seen": "2026-12-27",
+   "active_days": 13,
+   "last_seen": "2026-12-28",
    "ongoing": true
   },
   "evidence": {
    "quake": [
     {
-     "t": "216 km SE of Lorengau, Papua New Guinea",
-     "v": 5.8,
-     "ts": "2026-12-27T21:29+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj"
+     "t": "295 km E of Levuka, Fiji",
+     "v": 5.6,
+     "ts": "2026-12-28T07:08+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z1"
     },
     {
-     "t": "234 km WSW of Kavieng, Papua New Guinea",
-     "v": 5.7,
-     "ts": "2026-12-27T21:43+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl"
-    },
-    {
-     "t": "124 km WNW of Ambon, Indonesia",
-     "v": 5.4,
-     "ts": "2026-12-27T04:03+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs"
-    },
-    {
-     "t": "43 km NW of Fry, Greece",
+     "t": "86 km SSW of Acajutla, El Salvador",
      "v": 5.3,
-     "ts": "2026-12-27T22:04+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr"
+     "ts": "2026-12-28T19:48+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928"
     },
     {
-     "t": "133 km SW of Merizo Village, Guam",
+     "t": "61 km WSW of Ternate, Indonesia",
      "v": 5.1,
-     "ts": "2026-12-27T21:40+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wk"
+     "ts": "2026-12-28T18:45+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t"
     },
     {
-     "t": "115 km E of Sarangani, Philippines",
-     "v": 5.1,
-     "ts": "2026-12-27T02:30+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra"
-    },
-    {
-     "t": "31 km SW of Ashkāsham, Afghanistan",
+     "t": "29 km W of Fry, Greece",
      "v": 5.0,
-     "ts": "2026-12-27T22:11+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wt"
+     "ts": "2026-12-28T11:26+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zz"
     },
     {
-     "t": "Reykjanes Ridge",
+     "t": "37 km WNW of Fry, Greece",
      "v": 5.0,
-     "ts": "2026-12-27T11:47+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tj"
+     "ts": "2026-12-28T10:27+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zv"
     },
     {
-     "t": "South Sandwich Islands region",
-     "v": 5.0,
-     "ts": "2026-12-27T08:41+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8sg"
-    },
-    {
-     "t": "31 km WNW of Fry, Greece",
+     "t": "Fiji region",
      "v": 4.9,
-     "ts": "2026-12-27T22:30+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ww"
+     "ts": "2026-12-28T14:25+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u90m"
+    },
+    {
+     "t": "153 km NNW of Caluula, Somalia",
+     "v": 4.7,
+     "ts": "2026-12-28T19:28+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u921"
+    },
+    {
+     "t": "24 km WSW of Apongo, Peru",
+     "v": 4.6,
+     "ts": "2026-12-28T02:10+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y8"
+    },
+    {
+     "t": "Chagos Archipelago region",
+     "v": 4.6,
+     "ts": "2026-12-28T01:37+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y2"
+    },
+    {
+     "t": "18 km ESE of Jurm, Afghanistan",
+     "v": 4.5,
+     "ts": "2026-12-28T17:47+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91j"
     }
    ],
    "eonet": [],
    "gdacs": [
     {
-     "t": "Green earthquake (Magnitude 5.7M, Depth:10km) in Papua New Guinea 27/12/2026 21:",
+     "t": "Green earthquake (Magnitude 5.6M, Depth:618.708km) in Fiji 28/12/2026 07:08 UTC,",
      "v": "green",
-     "ts": "2026-12-27 22:04",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584679"
+     "ts": "2026-12-28 07:25",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584752"
     },
     {
-     "t": "Green earthquake (Magnitude 5.8M, Depth:10km) in Bismarck Sea 27/12/2026 21:29 U",
+     "t": "Green flood alert in Chile",
      "v": "green",
-     "ts": "2026-12-27 21:48",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584676"
+     "ts": "2026-12-28 13:06",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104333"
+    },
+    {
+     "t": "Green flood alert in Uruguay",
+     "v": "green",
+     "ts": "2026-12-28 13:36",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104334"
+    },
+    {
+     "t": "Green flood alert in Honduras",
+     "v": "green",
+     "ts": "2026-12-28 13:37",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104336"
+    },
+    {
+     "t": "Green flood alert in Canada",
+     "v": "green",
+     "ts": "2026-12-28 13:37",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104335"
+    },
+    {
+     "t": "Green flood alert in Malaysia",
+     "v": "green",
+     "ts": "2026-12-28 12:38",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104331"
+    },
+    {
+     "t": "Green forest fire notification in Côte d'Ivoire, Burkina Faso",
+     "v": "green",
+     "ts": "2026-12-28 16:01",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034767"
+    },
+    {
+     "t": "Green flood alert in Bolivia",
+     "v": "green",
+     "ts": "2026-12-28 23:24",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
     }
    ],
    "kp": [
     {
-     "t": "Kp 2.0 峰值（当日 8 个时段）",
-     "v": 2.0,
-     "ts": "2026-12-27",
+     "t": "Kp 2.67 峰值（当日 8 个时段）",
+     "v": 2.67,
+     "ts": "2026-12-28",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
     }
    ]
   }
  },
  "epidemic": {
-  "index": 43.8,
-  "z": -0.2,
+  "index": 44.4,
+  "z": -0.18,
   "components": [
    {
     "key": "who_don",
@@ -2330,10 +2376,10 @@
     "key": "policy",
     "label": "政策信号",
     "weight": 0.3,
-    "value": 0.0,
-    "carry": 0.13,
-    "z": -0.28,
-    "score": 41.3,
+    "value": 1.0,
+    "carry": 0.22,
+    "z": -0.09,
+    "score": 47.2,
     "available": true
    },
    {
@@ -2341,32 +2387,39 @@
     "label": "报道密度",
     "weight": 0.3,
     "value": 0.0,
-    "carry": 0.68,
-    "z": -0.36,
-    "score": 38.8,
+    "carry": 0.61,
+    "z": -0.49,
+    "score": 35.0,
     "available": true
    }
   ],
-  "history_days": 53,
+  "history_days": 54,
   "components_ok": 3,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 10,
-   "last_seen": "2026-12-26",
+   "active_days": 11,
+   "last_seen": "2026-12-28",
    "ongoing": true
   },
   "evidence": {
-   "who": []
+   "who": [
+    {
+     "t": "一图梳理：对其封锁超过半世纪，美国“闪电袭击”古巴有何图谋？",
+     "v": "政策",
+     "ts": "",
+     "u": ""
+    }
+   ]
   }
  },
  "doom": {
-  "index": 41.5,
-  "z": -0.21,
+  "index": 40.0,
+  "z": -0.24,
   "parts": {
-   "military": -0.29,
-   "hazard": -0.34,
-   "epidemic": -0.15
+   "military": -0.49,
+   "hazard": -0.35,
+   "epidemic": -0.13
   },
   "resonance": 0,
   "partial": false,
@@ -2387,7 +2440,7 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 33083,
+   "items": 37948,
    "error": ""
   },
   {
@@ -2407,14 +2460,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 40,
+   "items": 39,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 9,
+   "items": 8,
    "error": "",
    "undated": 0
   },
@@ -2442,7 +2495,7 @@
   {
    "source": "un_news_zh",
    "ok": true,
-   "items": 4,
+   "items": 5,
    "error": "",
    "undated": 0
   },
@@ -2470,31 +2523,31 @@
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 105,
+   "items": 104,
    "error": ""
   },
   {
    "source": "fred:DCOILWTICO",
    "ok": true,
-   "items": 101,
+   "items": 100,
    "error": ""
   },
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 105,
+   "items": 104,
    "error": ""
   },
   {
    "source": "fred:DTWEXBGS",
    "ok": true,
-   "items": 101,
+   "items": 100,
    "error": ""
   },
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 101,
+   "items": 100,
    "error": ""
   },
   {
@@ -2530,7 +2583,7 @@
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 19,
+   "items": 12,
    "error": ""
   },
   {
@@ -2542,7 +2595,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 2,
+   "items": 8,
    "error": ""
   },
   {
@@ -2560,7 +2613,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 9717,
+   "items": 6233,
    "error": ""
   },
   {
