@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-29T07:01:35+00:00",
+ "generated_at": "2026-12-29T17:14:16+00:00",
  "date": "2026-12-28",
  "geti": 30.8,
  "delta_z": -0.95,
@@ -245,371 +245,39 @@
  ],
  "events": [
   {
-   "id": "c8c2478cc2e0",
-   "title": "Ukraine on track to connect most renewable energy in almost five years",
-   "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+   "id": "e0ffdfe2b436",
+   "title": "外媒：古巴革命领袖已指示家人“若美军入侵古巴，就杀死他”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756875.shtml",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-29T06:00:42+00:00",
-   "note": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in ",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "f26648f5090b",
-   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-29T05:11:42+00:00",
-   "note": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
-   "region": "AFRICA"
-  },
-  {
-   "id": "0d2a06c5cef3",
-   "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-   "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-29T04:38:17+00:00",
-   "note": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
-   "region": "OTHER"
-  },
-  {
-   "id": "fca5046d27fa",
-   "title": "Gaza war death toll hits 75,000, health ministry says",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-29T04:21:57+00:00",
-   "note": "The Palestinian death toll from the war between Israel and Hamas has reached 75,000, Gaza’s health ministry said on Monday, as Israeli military operations continue under the new Is",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "e2b1f5d2bb8c",
-   "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-29T03:55:55+00:00",
-   "note": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witne",
-   "region": "OTHER"
-  },
-  {
-   "id": "c8a60e563949",
-   "title": "At least three killed as powerful storm batters US east coast",
-   "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-29T03:38:53+00:00",
-   "note": "Three people died when trees fell amid the storm, which also disrupted travel and knocked out power to hundreds of thousands of homes and businesses At least three people were kill",
-   "region": "OTHER"
-  },
-  {
-   "id": "24ce1b8125f5",
-   "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-   "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-29T01:01:47+00:00",
-   "note": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-   "region": "OTHER"
-  },
-  {
-   "id": "2d4e81c20f92",
-   "title": "古特雷斯对苏丹与埃塞俄比亚边境紧张局势升级表示关切",
-   "url": "https://news.un.org/feed/view/zh/story/2026/12/1143420",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.43,
-   "origins": 1,
-   "sources": [
-    "un_news_zh"
-   ],
-   "published": "2026-12-28T12:00:00+00:00",
-   "note": "联合国秘书长古特雷斯周一对有关苏丹准军事组织快速支援部队从埃塞俄比亚对苏丹盖达雷夫州境内目标发动跨境地面进攻和无人机袭击的报道表示严重关切，并对交火对边境两侧社区造成的影响深感忧虑。",
-   "region": "AFRICA"
-  },
-  {
-   "id": "fc710d59aff0",
-   "title": "古巴可能对美做出哪些军事回应？",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756328.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.38,
+   "confidence": 0.64,
    "origins": 1,
    "sources": [
     "chinanews"
    ],
-   "published": "2026-12-28T15:51:51+00:00",
-   "note": "中新网12月28日电(记者 刁炜)据报道，在遭到美军空袭后，古巴武装力量进入全面战备状态，古方还宣布将予以军事回应。",
-   "region": "OTHER"
-  },
-  {
-   "id": "47135d87d076",
-   "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-   "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-29T00:47:40+00:00",
-   "note": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain miss",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "da3be8ce3bc7",
-   "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-29T00:42:34+00:00",
-   "note": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has w",
-   "region": "OTHER"
-  },
-  {
-   "id": "6d07ab2e00e1",
-   "title": "One person killed and others injured in California Sikh temple shooting",
-   "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-29T00:34:30+00:00",
-   "note": "Police say one suspect arrested after shooting at busy temple in French Camp on Sunday A shooting at a Sikh temple in central California has left one man dead and five others in th",
-   "region": "OTHER"
-  },
-  {
-   "id": "ff9a2e8dc602",
-   "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-   "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-28T23:01:08+00:00",
-   "note": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
-   "region": "AFRICA"
-  },
-  {
-   "id": "4ac52469521c",
-   "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
-   "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-28T22:58:25+00:00",
-   "note": "Changes allow medically retired veterans to receive retirement pay and disability pay simultaneously Donald Trump signed a major veterans benefits package into law on Monday that w",
-   "region": "OTHER"
-  },
-  {
-   "id": "227bb1ce04e6",
-   "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-28T22:24:45+00:00",
-   "note": "PM refuses to ‘condemn’ US military attack on Havana shipyard but says ‘we don’t want to see the consequences of war that have an impact right around the world’ Get our breaking ne",
-   "region": "OCEANIA"
-  },
-  {
-   "id": "f0b9b2e77a62",
-   "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-28T21:59:32+00:00",
-   "note": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "5ff35491bdc5",
-   "title": "US family killed in crash while driving wrongfully accused son home from jail",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-28T21:47:30+00:00",
-   "note": "New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case A community in Brooklyn, New York , is mourning after a c",
-   "region": "OTHER"
-  },
-  {
-   "id": "bdbc0c55baf3",
-   "title": "US strike on Cuba brings anxiety to Havana and jubilation to Miami",
-   "url": "https://www.scmp.com/news/us/diplomacy/article/3379599/us-strike-cuba-brings-anxiety-havana-and-jubilation-miami",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-28T18:30:37+00:00",
-   "note": "In Havana, residents heard explosions. In Miami, Cuban exiles took to the streets to dance. On opposite sides of the Florida Straits, Monday’s US military strike on Cuba unfolded a",
-   "region": "OTHER"
-  },
-  {
-   "id": "5f87c00c625a",
-   "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-   "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-28T17:07:01+00:00",
-   "note": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukraini",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "72e00bbf5bb5",
-   "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-   "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-28T16:45:10+00:00",
-   "note": "The United States launched pre-dawn airstrikes on a naval shipyard in Cuba's capital on Monday. President Donald Trump said the strikes targeted a missile and drone programme that ",
-   "region": "NORTH_AMERICA"
-  },
-  {
-   "id": "a25113c10b22",
-   "title": "Trump’s Cuba strikes trigger global backlash",
-   "url": "https://www.scmp.com/news/us/diplomacy/article/3379596/trumps-cuba-strikes-trigger-global-backlash",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-28T16:43:34+00:00",
-   "note": "Governments across Latin America, Europe and Asia on Monday condemned the US bombing of a naval shipyard in Havana, and some of Washington’s own allies said it broke international ",
+   "published": "2026-12-29T13:01:33+00:00",
+   "note": "中新网12月29日电 据英国《每日电讯报》29日报道，古巴革命领袖劳尔·卡斯特罗已指示家人：若美军入侵古巴，就将他杀死，以免被活捉。",
    "region": "EUROPE"
   },
   {
-   "id": "db738ee77ada",
-   "title": "Cuba: Trump issues stark warning after US airstrikes",
-   "url": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes",
+   "id": "befff4a5043a",
+   "title": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
+   "url": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era",
    "component": "military",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
     "france24"
    ],
-   "published": "2026-12-28T16:38:37+00:00",
-   "note": "US President Donald Trump warned Cuba on Monday that it would face a \"crippling, devastating and overwhelming\" attack if it retaliated for overnight US airstrikes on Havana. Hailin",
-   "region": "OTHER"
+   "published": "2026-12-29T17:04:09+00:00",
+   "note": "The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — wit",
+   "region": "NORTH_AMERICA"
   },
   {
-   "id": "81ca88a2f5f1",
-   "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
-   "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-28T16:27:24+00:00",
-   "note": "Russian President Vladimir Putin told his Finnish counterpart Alexander Stubb that a Russian cruise missile shot down last week over central Finland had entered the Nordic country'",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "f03926440781",
-   "title": "Gunmen in Mozambique kill at least 8 in Christmas Day attack on market",
-   "url": "https://www.scmp.com/news/world/africa/article/3379585/gunmen-mozambique-kill-least-8-christmas-day-attack-market",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-28T13:08:00+00:00",
-   "note": "At least eight people, including four members of Mozambique’s security forces, were killed when gunmen opened fire at a market in the northern province of Cabo Delgado on Christmas",
-   "region": "OTHER"
-  }
- ],
- "breaking": [
-  {
-   "id": "c8c2478cc2e0",
-   "title": "Ukraine on track to connect most renewable energy in almost five years",
-   "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+   "id": "a1c51346404c",
+   "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -617,9 +285,309 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-29T06:00:42+00:00",
-   "note": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in ",
+   "published": "2026-12-29T16:59:41+00:00",
+   "note": "Lower court had earlier denied housing department’s push to reassign funds within the ‘Continuum of Care’ program The Trump administration is asking the supreme court for permissio",
+   "region": "OTHER"
+  },
+  {
+   "id": "14f695cdc96f",
+   "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
+   "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-29T16:58:14+00:00",
+   "note": "About 85 people have been killed in airstrikes, bombardments and shootings since Gadi Eisenkot took power More than 75,000 Palestinians have been killed in Gaza since 2023, with ab",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "976989d62763",
+   "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-29T16:53:44+00:00",
+   "note": "US envoy to the UN claims Cuba presented ‘growing offensive military threat’ as UN chief says Trump’s use of military force violates international law Explainer: what next for Cuba",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "8b4b9edf404c",
+   "title": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
+   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-29T16:51:25+00:00",
+   "note": "Russia and Ukraine are poised to swap hundreds more prisoners of war this week, officials said on Tuesday, while Kyiv warned that Moscow is preparing a major missile attack before ",
    "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "8e9e0e23b79c",
+   "title": "Russian attack on Ukraine kills three people",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-29T16:44:59+00:00",
+   "note": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "a86287bb6bdf",
+   "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-29T16:39:01+00:00",
+   "note": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "4f8199cea8bb",
+   "title": "Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-29T14:51:06+00:00",
+   "note": "The ⁠death toll from violence around ousted Bangladeshi prime minister Sheikh Hasina’s failed return from India has risen to at least 17 people, authorities said on Tuesday, with a",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "c2e17bb94ef9",
+   "title": "Russian strikes kill three in battered southern Ukrainian city",
+   "url": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-29T14:47:37+00:00",
+   "note": "Russian strikes on the Ukrainian city of Zaporizhzhia on Tuesday killed three people and left at least eight wounded, Ukraine's police said. A 48-hour Christmas truce between Russi",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "9dc532c4dfc2",
+   "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
+   "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-29T14:43:12+00:00",
+   "note": "Russian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed three people and wounded eight, police said on Tuesday, ahead of the second of three planned holiday t",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "f77720e0a53d",
+   "title": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-29T14:19:13+00:00",
+   "note": "Katie Timmerman, 26, was traveling to see her family when she was killed in a store parking lot by a police officer A woman who was shot and killed by a police officer outside a ru",
+   "region": "OTHER"
+  },
+  {
+   "id": "cf4bfad57347",
+   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+   "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-29T13:52:30+00:00",
+   "note": "One survivor was recovered after the plane came down on Monday, authorities say.",
+   "region": "AFRICA"
+  },
+  {
+   "id": "94cb8b2dea93",
+   "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
+   "url": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-29T13:01:13+00:00",
+   "note": "India's army says the soldiers were killed while on operational duty in Kupwara district on Monday.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "5fe364a36e11",
+   "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+   "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-29T13:00:54+00:00",
+   "note": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the ",
+   "region": "OTHER"
+  },
+  {
+   "id": "662de435ed19",
+   "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+   "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-29T13:00:54+00:00",
+   "note": "Trump declared US airstrikes on Havana a success but it’s unclear what Washington plans to do and what the goal is Donald Trump has declared the US airstrikes on Cuba a success. Bu",
+   "region": "NORTH_AMERICA"
+  },
+  {
+   "id": "f1a1df5e215c",
+   "title": "Washington bombs Cuba as allies run for diplomatic cover",
+   "url": "https://www.scmp.com/opinion/world-opinion/article/3379617/washington-bombs-cuba-allies-run-diplomatic-cover",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-29T12:30:07+00:00",
+   "note": "I won’t write another column condemning US treatment of Cuba. Washington’s strikes on Cuba are so obviously criminal that condemning them would be like shooting fish in a barrel. T",
+   "region": "NORTH_AMERICA"
+  },
+  {
+   "id": "66ced9021731",
+   "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
+   "url": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-29T12:18:02+00:00",
+   "note": "Monday’s US airstrikes on a naval shipyard in Havana marked the most dramatic rupture in US-Cuba relations in decades. The strikes, the most significant known US military action ag",
+   "region": "OTHER"
+  },
+  {
+   "id": "216a89b36743",
+   "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+   "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-29T12:08:45+00:00",
+   "note": "US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable o",
+   "region": "OTHER"
+  },
+  {
+   "id": "6bfa36b3775e",
+   "title": "How US strikes on Cuban port highlight defence supply chain risks for China",
+   "url": "https://www.scmp.com/news/china/military/article/3379697/how-us-strikes-cuban-port-highlight-defence-supply-chain-risks-china",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-29T12:00:13+00:00",
+   "note": "China should learn from the US attacks on Cuba by strengthening its national defence supply chains and finding ways to mobilise civilian industries to boost production capacity in ",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "0af631eb1478",
+   "title": "Fact check: Old videos falsely linked to US attack on Cuba",
+   "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-29T11:51:00+00:00",
+   "note": "Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.",
+   "region": "OTHER"
+  },
+  {
+   "id": "cc76361e0acf",
+   "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
+   "url": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-29T11:37:49+00:00",
+   "note": "The White House faces renewed pressure on Tuesday to provide evidence that Cuba posed a threat to the United ​States serious enough to justify Monday's airstrikes, as Democrats cha",
+   "region": "OTHER"
+  },
+  {
+   "id": "2379f40ddfa6",
+   "title": "Cuban diaspora in Miami celebrates US strikes on Havana",
+   "url": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-29T11:37:02+00:00",
+   "note": "Hundreds of people flooded Miami's Little Havana neighborhood, the center of the Cuban expatriate community, before dawn Monday to celebrate the news of US military airstrikes on C",
+   "region": "OTHER"
   },
   {
    "id": "f26648f5090b",
@@ -632,49 +600,81 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-29T05:11:42+00:00",
-   "note": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+   "published": "2026-12-29T11:22:35+00:00",
+   "note": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
    "region": "AFRICA"
-  },
+  }
+ ],
+ "breaking": [
   {
-   "id": "0d2a06c5cef3",
-   "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-   "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-29T04:38:17+00:00",
-   "note": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
-   "region": "OTHER"
-  },
-  {
-   "id": "fca5046d27fa",
-   "title": "Gaza war death toll hits 75,000, health ministry says",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3379628/gaza-war-death-toll-hits-75000-health-ministry-says",
+   "id": "befff4a5043a",
+   "title": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
+   "url": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "scmp"
+    "france24"
    ],
-   "published": "2026-12-29T04:21:57+00:00",
-   "note": "The Palestinian death toll from the war between Israel and Hamas has reached 75,000, Gaza’s health ministry said on Monday, as Israeli military operations continue under the new Is",
+   "published": "2026-12-29T17:04:09+00:00",
+   "note": "The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — wit",
+   "region": "NORTH_AMERICA"
+  },
+  {
+   "id": "a1c51346404c",
+   "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-29T16:59:41+00:00",
+   "note": "Lower court had earlier denied housing department’s push to reassign funds within the ‘Continuum of Care’ program The Trump administration is asking the supreme court for permissio",
+   "region": "OTHER"
+  },
+  {
+   "id": "14f695cdc96f",
+   "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
+   "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-29T16:58:14+00:00",
+   "note": "About 85 people have been killed in airstrikes, bombardments and shootings since Gadi Eisenkot took power More than 75,000 Palestinians have been killed in Gaza since 2023, with ab",
    "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "976989d62763",
+   "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-29T16:53:44+00:00",
+   "note": "US envoy to the UN claims Cuba presented ‘growing offensive military threat’ as UN chief says Trump’s use of military force violates international law Explainer: what next for Cuba",
+   "region": "EAST_ASIA"
   }
  ],
  "coverage": {
-  "sources_ok": 21,
-  "sources_failed": 1,
-  "items": 38192,
-  "gdelt_events": 37948,
+  "sources_ok": 20,
+  "sources_failed": 2,
+  "items": 43420,
+  "gdelt_events": 43178,
   "mode": "live",
   "data_through": "2026-12-28",
-  "clusters": 239,
+  "clusters": 241,
   "origins": 242,
   "failed_days": 3,
   "failed_days_last": [
@@ -1223,60 +1223,76 @@
   "notable": [
    {
     "kind": "judicial",
-    "title": "中国电信集团云网运营部原副总经理许洪接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756451.shtml",
+    "title": "马来西亚警方查获逾300公斤疑似冰毒",
+    "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756936.shtml",
+    "country": "MY",
+    "source": "chinanews",
+    "when": "2026-12-29"
+   },
+   {
+    "kind": "judicial",
+    "title": "海南省委原秘书长倪强一审被判死缓",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756765.shtml",
     "country": "CN",
     "source": "chinanews_cn",
     "when": "2026-12-29"
    },
    {
     "kind": "judicial",
-    "title": "河南省南阳市委原副书记、市政府原市长路红卫被“双开”",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756423.shtml",
+    "title": "Repeat offender jailed 10 weeks over HK$10,000 Wang Fuk Court fire relief scam",
+    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379669/repeat-offender-jailed-10-weeks-over-hk10000-wang-fuk-court-fire-relief-scam",
+    "country": "GB",
+    "source": "scmp",
+    "when": "2026-12-29"
+   },
+   {
+    "kind": "judicial",
+    "title": "海南省委原常委、秘书长倪强受贿案一审宣判",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756721.shtml",
     "country": "",
     "source": "chinanews_cn",
     "when": "2026-12-29"
    },
    {
     "kind": "judicial",
-    "title": "中国科学院科技创新发展中心原主任伍浩被提起公诉",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756414.shtml",
-    "country": "CN",
+    "title": "河南省郑州市政协原党组副书记陈西川被开除党籍",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756707.shtml",
+    "country": "",
     "source": "chinanews_cn",
     "when": "2026-12-29"
    },
    {
     "kind": "judicial",
-    "title": "Nvidia 晶片醜聞：新加坡率先起訴 Megaspeed",
-    "url": "https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad?at_medium=RSS&at_campaign=rss",
-    "country": "SG",
-    "source": "bbc_zh",
-    "when": "2026-12-28"
+    "title": "湖南省港航水利集团有限公司原党委委员周新章被“双开”",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756705.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-29"
    }
   ],
-  "notable_total": 4,
+  "notable_total": 6,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 4
+   "notable": 6
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
  "market": {
-  "index": 43.5,
-  "z": -0.157,
+  "index": 44.9,
+  "z": -0.123,
   "rows": [
    {
     "id": "vix",
     "label": "VIX 波动率",
-    "last": 14.82,
-    "chg5": -27.28,
-    "z": -0.552,
+    "last": 15.43,
+    "chg5": -11.27,
+    "z": -0.418,
     "ok": true,
-    "asof": "2026-12-24"
+    "asof": "2026-12-28"
    },
    {
     "id": "oil",
@@ -1290,11 +1306,11 @@
    {
     "id": "hy",
     "label": "高收益债利差",
-    "last": 3.53,
-    "chg5": -4.85,
-    "z": 0.322,
+    "last": 3.52,
+    "chg5": -3.56,
+    "z": 0.291,
     "ok": true,
-    "asof": "2026-12-24"
+    "asof": "2026-12-28"
    },
    {
     "id": "usd",
@@ -1315,13 +1331,13 @@
     "asof": "2026-12-24"
    }
   ],
-  "asof": "2026-12-24",
+  "asof": "2026-12-28",
   "source": "FRED (fredgraph.csv, 无需 key)",
   "health": [
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 104,
+    "items": 105,
     "error": ""
    },
    {
@@ -1333,7 +1349,7 @@
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 104,
+    "items": 105,
     "error": ""
    },
    {
@@ -2340,12 +2356,6 @@
      "v": "green",
      "ts": "2026-12-28 16:01",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034767"
-    },
-    {
-     "t": "Green flood alert in Bolivia",
-     "v": "green",
-     "ts": "2026-12-28 23:24",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
     }
    ],
    "kp": [
@@ -2359,8 +2369,8 @@
   }
  },
  "epidemic": {
-  "index": 44.4,
-  "z": -0.18,
+  "index": 42.6,
+  "z": -0.24,
   "components": [
    {
     "key": "who_don",
@@ -2376,10 +2386,10 @@
     "key": "policy",
     "label": "政策信号",
     "weight": 0.3,
-    "value": 1.0,
-    "carry": 0.22,
-    "z": -0.09,
-    "score": 47.2,
+    "value": 0.0,
+    "carry": 0.12,
+    "z": -0.29,
+    "score": 41.1,
     "available": true
    },
    {
@@ -2398,28 +2408,21 @@
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 11,
-   "last_seen": "2026-12-28",
+   "active_days": 10,
+   "last_seen": "2026-12-26",
    "ongoing": true
   },
   "evidence": {
-   "who": [
-    {
-     "t": "一图梳理：对其封锁超过半世纪，美国“闪电袭击”古巴有何图谋？",
-     "v": "政策",
-     "ts": "",
-     "u": ""
-    }
-   ]
+   "who": []
   }
  },
  "doom": {
-  "index": 40.0,
-  "z": -0.24,
+  "index": 38.9,
+  "z": -0.27,
   "parts": {
    "military": -0.49,
    "hazard": -0.35,
-   "epidemic": -0.13
+   "epidemic": -0.18
   },
   "resonance": 0,
   "partial": false,
@@ -2440,7 +2443,7 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 37948,
+   "items": 43178,
    "error": ""
   },
   {
@@ -2460,14 +2463,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 39,
+   "items": 35,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 8,
+   "items": 11,
    "error": "",
    "undated": 0
   },
@@ -2494,9 +2497,9 @@
   },
   {
    "source": "un_news_zh",
-   "ok": true,
-   "items": 5,
-   "error": "",
+   "ok": false,
+   "items": 0,
+   "error": "解析到 0 条（可能改版）",
    "undated": 0
   },
   {
@@ -2516,14 +2519,14 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 12,
+   "items": 16,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 104,
+   "items": 105,
    "error": ""
   },
   {
@@ -2535,7 +2538,7 @@
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 104,
+   "items": 105,
    "error": ""
   },
   {
@@ -2595,7 +2598,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "error": ""
   },
   {
@@ -2613,7 +2616,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6233,
+   "items": 11893,
    "error": ""
   },
   {
