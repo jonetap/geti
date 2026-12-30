@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-30T06:19:35+00:00",
+ "generated_at": "2026-12-30T16:58:46+00:00",
  "date": "2026-12-29",
  "geti": 27.8,
  "delta_z": -0.75,
@@ -245,12 +245,222 @@
  ],
  "events": [
   {
+   "id": "9b61f83c27c5",
+   "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed officials in Cuba",
+   "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-30T16:48:18+00:00",
+   "note": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that his secretary of stat",
+   "region": "OTHER"
+  },
+  {
+   "id": "589f76a7d49e",
+   "title": "Russia and Ukraine swap 350 prisoners from each side despite mutual attacks",
+   "url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-30T15:53:31+00:00",
+   "note": "Russia and Ukraine exchanged 350 prisoners of war from each side on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched l",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "f06650b50e17",
+   "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+   "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-30T14:12:25+00:00",
+   "note": "Russia and Ukraine exchanged 350 prisoners of war each on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range ",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "276191c2c222",
+   "title": "Israel joining UNICEF board despite killing more than 20,000 children",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-30T13:56:46+00:00",
+   "note": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "ace50cdcf7b6",
+   "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
+   "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-30T12:49:36+00:00",
+   "note": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
+   "region": "OTHER"
+  },
+  {
+   "id": "b0d4c1808a7c",
+   "title": "Cuba attack lays bare the unravelling of the American empire",
+   "url": "https://www.scmp.com/opinion/world-opinion/article/3379661/cuba-attack-lays-bare-unravelling-american-empire",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-30T12:30:11+00:00",
+   "note": "In the early hours of December 28, the US bombed a military facility and a naval shipyard in Havana, Cuba. US President Donald Trump declared the operation a “complete success”, cl",
+   "region": "OTHER"
+  },
+  {
+   "id": "b8c8201b2b27",
+   "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+   "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-30T12:23:20+00:00",
+   "note": "Israel joins executive board of UN children's division, sparking outrage over grave violations against children in Gaza.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "84d588132e33",
+   "title": "Cubans 'on alert' as fear of US attacks clouds New Year's Eve preparations",
+   "url": "https://www.france24.com/en/video/20261230-cubans-on-alert-as-fear-of-us-attacks-clouds-new-year-s-eve-preparations",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-30T12:08:41+00:00",
+   "note": "In the Havana neighbourhood where the US bombed a military facility on December 28, residents are struggling to get back to their lives and prepare for upcoming New Year's Eve cele",
+   "region": "OTHER"
+  },
+  {
+   "id": "dc3126c83dab",
+   "title": "El Nino batters Latin America",
+   "url": "https://www.france24.com/en/el-nino-batters-latin-america",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-30T11:39:13+00:00",
+   "note": "The El Niño weather phenomenon is intensifying extreme weather across South America. In southern Paraguay, authorities have ordered some residents to evacuate as storms and floodin",
+   "region": "OTHER"
+  },
+  {
+   "id": "cf3805f2bf03",
+   "title": "Trump’s Cuba strike: Growing doubts over weapons claims",
+   "url": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-30T11:38:11+00:00",
+   "note": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. His remarks come amid widespread international con",
+   "region": "OTHER"
+  },
+  {
+   "id": "983b4593ff0e",
+   "title": "Russian barrage hits Ukraine hours before New Year truce",
+   "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-30T11:37:23+00:00",
+   "note": "A Russian barrage has knocked out electricity supplies across multiple regions of Ukraine this Wednesday, while strikes on the capital, Kyiv, have killed at least one person and in",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "ea57624db160",
+   "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
+   "url": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-30T11:35:36+00:00",
+   "note": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. The remarks come after Monday’s attack on a Cuban ",
+   "region": "OTHER"
+  },
+  {
+   "id": "bb32e923ebb8",
+   "title": "US president hails \"extremely good\" talks, vows \"free Cuba\"",
+   "url": "https://www.france24.com/en/us-president-hails-extremely-good-talks-vows-free-cuba",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-30T11:34:03+00:00",
+   "note": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. The remarks come after Monday’s attack on a Cuban ",
+   "region": "OTHER"
+  },
+  {
+   "id": "fc24489dd213",
+   "title": "Resident investigated after eight killed in German building collapse",
+   "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-30T11:30:30+00:00",
+   "note": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
+   "region": "OTHER"
+  },
+  {
    "id": "fa8a35c37da5",
    "title": "比利时警方新年前夕挫败枪击及爆炸图谋 逮捕未成年人等嫌犯",
    "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757169.shtml",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -265,7 +475,7 @@
    "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757168.shtml",
    "component": "military",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -275,108 +485,48 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "0ef229456984",
-   "title": "US isolated as UN security council members condemn attack on Cuba",
-   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-30T06:05:02+00:00",
-   "note": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joine",
-   "region": "OTHER"
-  },
-  {
-   "id": "8a1ed2ab4a72",
-   "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-30T05:30:00+00:00",
-   "note": "Cuba denies holding talks with the US and rejects Trump's claims that it has been developing offensive weapons.",
-   "region": "OTHER"
-  },
-  {
-   "id": "7f5460668263",
-   "title": "Kowloon Tong station reopens after bomb squad finds only power banks in luggage",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3379767/kowloon-tong-station-partly-closed-over-suspicious-luggage-bomb-squad-called",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-30T04:35:38+00:00",
-   "note": "Hong Kong’s Kowloon Tong MTR station has fully reopened after bomb disposal officers confirmed that a suspicious piece of luggage found in the concourse contained only two power ba",
-   "region": "OTHER"
-  },
-  {
-   "id": "81e5d606dacf",
-   "title": "At least 41 killed in truck crash in central Nigeria",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-30T04:05:12+00:00",
-   "note": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
-   "region": "AFRICA"
-  },
-  {
-   "id": "533a7722a262",
-   "title": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
-   "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-30T03:20:20+00:00",
-   "note": "President Donald Trump on Tuesday hailed \"extremely good talks\" with Cuba following US airstrikes on the island, and said that Secretary of State Marco Rubio was speaking on an “ho",
-   "region": "NORTH_AMERICA"
-  },
-  {
-   "id": "e0ffdfe2b436",
-   "title": "外媒：古巴革命领袖已指示家人“若美军入侵古巴，就杀死他”",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756875.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-29T13:01:33+00:00",
-   "note": "中新网12月29日电 据英国《每日电讯报》29日报道，古巴革命领袖劳尔·卡斯特罗已指示家人：若美军入侵古巴，就将他杀死，以免被活捉。",
-   "region": "EUROPE"
-  },
-  {
-   "id": "e804fbf4723b",
-   "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+   "id": "b693532c5ede",
+   "title": "Hong Kong, Myanmar vow closer law enforcement ties to fight cross-border scams",
+   "url": "https://www.scmp.com/news/hong-kong/politics/article/3379838/hong-kong-myanmar-vow-closer-law-enforcement-ties-fight-cross-border-scams",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "guardian"
+    "scmp"
    ],
-   "published": "2026-12-29T23:41:23+00:00",
-   "note": "Fallen trees cause deaths in storm-hit Virginia and New York, as California braces for ‘significant’ flooding States along both coasts of the US are dealing with more severe weathe",
+   "published": "2026-12-30T10:53:13+00:00",
+   "note": "Leaders of Myanmar and Hong Kong have exchanged views on issues of mutual concern, with the city’s leader saying the two sides could step up law enforcement cooperation to combat c",
+   "region": "OTHER"
+  },
+  {
+   "id": "84c5264cd0ba",
+   "title": "Donald Trump defends Cuba strikes at Summit",
+   "url": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-30T09:29:33+00:00",
+   "note": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. His comments come after Monday’s attack on a Cuban",
+   "region": "OTHER"
+  },
+  {
+   "id": "7f5460668263",
+   "title": "University student, 28, arrested over Kowloon Tong MTR bomb hoax",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3379767/kowloon-tong-station-partly-closed-over-suspicious-luggage-bomb-squad-called",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-30T04:35:38+00:00",
+   "note": "A university student has been arrested on suspicion of making a bomb hoax in Hong Kong, after a suitcase containing two large lithium batteries shut parts of Kowloon Tong MTR stati",
    "region": "OTHER"
   },
   {
@@ -395,177 +545,12 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "d2033e554eae",
-   "title": "Several Cuban dissidents detained after US strike on Havana, rights groups say",
-   "url": "https://www.scmp.com/news/world/americas/article/3379730/several-cuban-dissidents-detained-after-us-strike-havana-rights-groups-say",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-29T20:20:15+00:00",
-   "note": "Cuban authorities have detained at least seven opposition figures since the United States bombed a naval shipyard in Havana, human rights organisations reported on Tuesday. The Mia",
-   "region": "NORTH_AMERICA"
-  },
-  {
-   "id": "7d8d79d53d74",
-   "title": "San Francisco officials release autopsy of educator fatally shot by off-duty CBP officer",
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-29T19:33:41+00:00",
-   "note": "Autopsy reveals the officer fired a single deadly shot that hit Olivia Kim Quinn, 50, in the shoulder and chest San Francisco officials have released the autopsy of Olivia Kim Quin",
-   "region": "OTHER"
-  },
-  {
-   "id": "442df93bbcfc",
-   "title": "Cuba warns UN Security Council that US strikes threaten regional security",
-   "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-29T18:50:03+00:00",
-   "note": "Cuba warned the UN Security Council on Tuesday that US military action against the island threatens regional and international security, as Washington defended its strikes and accu",
-   "region": "OTHER"
-  },
-  {
-   "id": "69ed754efe59",
-   "title": "German building collapse death toll rises as police identify suspect",
-   "url": "https://www.scmp.com/news/world/europe/article/3379726/german-police-identify-suspect-building-collapse-killed-2",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-29T18:21:34+00:00",
-   "note": "Another body has been found in the rubble of a collapsed residential building in Leverkusen in the early hours of Wednesday, raising the death toll to five. The fire brigade confir",
-   "region": "OTHER"
-  },
-  {
-   "id": "befff4a5043a",
-   "title": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
-   "url": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-29T17:04:09+00:00",
-   "note": "The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — wit",
-   "region": "NORTH_AMERICA"
-  },
-  {
-   "id": "8b4b9edf404c",
-   "title": "Russia fires missiles on Ukrainian capital hours before New Year truce",
-   "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-29T16:51:25+00:00",
-   "note": "Blasts rang out over the Ukrainian capital on Wednesday morning from a Russian missile attack, hours after President Volodymyr Zelensky warned Russia was planning a massive strike ",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "4f8199cea8bb",
-   "title": "Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-29T14:51:06+00:00",
-   "note": "The ⁠death toll from violence around ousted Bangladeshi prime minister Sheikh Hasina’s failed return from India has risen to at least 17 people, authorities said on Tuesday, with a",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "c2e17bb94ef9",
-   "title": "Russian strikes kill three in battered southern Ukrainian city",
-   "url": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-29T14:47:37+00:00",
-   "note": "Russian strikes on the Ukrainian city of Zaporizhzhia on Tuesday killed three people and left at least eight wounded, Ukraine's police said. A 48-hour Christmas truce between Russi",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "9dc532c4dfc2",
-   "title": "Russian strikes on Ukraine's Zaporizhzhia kill several ahead of second holiday ceasefire",
-   "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-29T14:43:12+00:00",
-   "note": "Russian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed at least five people, ‌regional Governor Mykhailo Semikin said Tuesday, ahead of the second of three p",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "cf4bfad57347",
-   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-   "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-29T13:52:30+00:00",
-   "note": "One survivor was recovered after the plane came down on Monday, authorities say.",
-   "region": "AFRICA"
-  },
-  {
-   "id": "66ced9021731",
-   "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
-   "url": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-29T12:18:02+00:00",
-   "note": "Monday’s US airstrikes on a naval shipyard in Havana marked the most dramatic rupture in US-Cuba relations in decades. The strikes, the most significant known US military action ag",
-   "region": "OTHER"
-  },
-  {
    "id": "0af631eb1478",
    "title": "Fact check: Old videos falsely linked to US attack on Cuba",
    "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf",
    "component": "military",
    "severity": 5,
-   "confidence": 0.34,
+   "confidence": 0.17,
    "origins": 1,
    "sources": [
     "dw"
@@ -575,41 +560,56 @@
    "region": "OTHER"
   },
   {
-   "id": "f26648f5090b",
-   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
+   "id": "2eb2c1089f48",
+   "title": "Trump overturns Obama's openings to Iran and Cuba",
+   "url": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-30T16:35:02+00:00",
+   "note": "The Trump administration has cited allegations of Tehran delivering drones to Havana as a justification for US strikes on Cuba. FRANCE 24’s Leela Jacinto explains the rationals and",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "2859356617aa",
+   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-29T11:22:35+00:00",
-   "note": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-   "region": "AFRICA"
+   "published": "2026-12-30T16:25:19+00:00",
+   "note": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "e2b1f5d2bb8c",
-   "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
+   "id": "20c6e0fd37ed",
+   "title": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
+   "url": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "france24"
    ],
-   "published": "2026-12-29T08:56:50+00:00",
-   "note": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witne",
-   "region": "OTHER"
+   "published": "2026-12-30T16:15:27+00:00",
+   "note": "Meanwhile, a Reuters investigation has revealed that Donald Trump was briefed by Israeli intelligence in 2025 about an alleged Iranian drone supply to Cuba, which could potentially",
+   "region": "MIDDLE_EAST"
   }
  ],
  "breaking": [
   {
-   "id": "0ef229456984",
-   "title": "US isolated as UN security council members condemn attack on Cuba",
-   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "id": "9b61f83c27c5",
+   "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed officials in Cuba",
+   "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -617,65 +617,65 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-30T06:05:02+00:00",
-   "note": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joine",
+   "published": "2026-12-30T16:48:18+00:00",
+   "note": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that his secretary of stat",
    "region": "OTHER"
   },
   {
-   "id": "8a1ed2ab4a72",
-   "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+   "id": "2eb2c1089f48",
+   "title": "Trump overturns Obama's openings to Iran and Cuba",
+   "url": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
    "component": "military",
-   "severity": 5,
+   "severity": 4,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "france24"
    ],
-   "published": "2026-12-30T05:30:00+00:00",
-   "note": "Cuba denies holding talks with the US and rejects Trump's claims that it has been developing offensive weapons.",
-   "region": "OTHER"
+   "published": "2026-12-30T16:35:02+00:00",
+   "note": "The Trump administration has cited allegations of Tehran delivering drones to Havana as a justification for US strikes on Cuba. FRANCE 24’s Leela Jacinto explains the rationals and",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "fa8a35c37da5",
-   "title": "比利时警方新年前夕挫败枪击及爆炸图谋 逮捕未成年人等嫌犯",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757169.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-30T04:52:39+00:00",
-   "note": "中新网布鲁塞尔12月30日电 (记者 德永健)在新年即将到来之际，比利时警方通报挫败枪击及爆炸图谋，逮捕6名荷兰籍嫌犯，包括3名14岁男孩。",
-   "region": "OTHER"
-  },
-  {
-   "id": "3d7257fe3d2d",
-   "title": "也门胡塞武装称沙特袭击红海港口城市穆哈已致37人死亡",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757168.shtml",
+   "id": "2859356617aa",
+   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
    "component": "military",
-   "severity": 5,
-   "confidence": 0.64,
+   "severity": 4,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "bbc"
    ],
-   "published": "2026-12-30T04:52:23+00:00",
-   "note": "中新网北京12月30日电 综合消息：也门胡塞武装卫生部门发言人阿尼斯·阿斯巴希(Anis al-Asbahi)当地时间29日称，沙特阿拉伯此前一天空袭也门西南部塔伊兹省的红海港口城市穆哈，造成的死亡人数已升至37人。",
+   "published": "2026-12-30T16:25:19+00:00",
+   "note": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "20c6e0fd37ed",
+   "title": "Israeli intelligence links Iran to alleged Cuban drone threat to US",
+   "url": "https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us",
+   "component": "military",
+   "severity": 4,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-30T16:15:27+00:00",
+   "note": "Meanwhile, a Reuters investigation has revealed that Donald Trump was briefed by Israeli intelligence in 2025 about an alleged Iranian drone supply to Cuba, which could potentially",
    "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
   "sources_ok": 20,
   "sources_failed": 2,
-  "items": 42634,
-  "gdelt_events": 42385,
+  "items": 41522,
+  "gdelt_events": 41269,
   "mode": "live",
   "data_through": "2026-12-29",
-  "clusters": 246,
-  "origins": 247,
+  "clusters": 250,
+  "origins": 251,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1219,102 +1219,104 @@
   }
  ],
  "policy": {
-  "items": [
-   {
-    "type": "redistributive",
-    "country": "CN",
-    "source": "scmp",
-    "score": 0.2,
-    "signed": -0.2,
-    "title": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
-    "url": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
-    "origins": 1,
-    "when": "2026-12-30"
-   }
-  ],
+  "items": [],
   "notable": [
    {
     "kind": "judicial",
-    "title": "青海省委统战部原副部长高静宇被“双开”",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757155.shtml",
+    "title": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’",
+    "url": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
     "country": "",
-    "source": "chinanews_cn",
+    "source": "guardian",
     "when": "2026-12-30"
    },
    {
     "kind": "judicial",
-    "title": "海南通报6起违反中央八项规定精神问题",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757075.shtml",
+    "title": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
+    "url": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism?traffic_source=rss",
     "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-30"
-   },
-   {
-    "kind": "judicial",
-    "title": "贵州大数据产业集团有限公司副总经理邓龙江接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757042.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-30"
-   },
-   {
-    "kind": "judicial",
-    "title": "Opponents of Congo President released from 20 year prison sentence",
-    "url": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
-    "country": "",
-    "source": "france24",
-    "when": "2026-12-30"
-   },
-   {
-    "kind": "judicial",
-    "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-    "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
-    "country": "VE",
     "source": "aljazeera",
     "when": "2026-12-30"
    },
    {
     "kind": "judicial",
-    "title": "Young Chinese officials warned to put party and country ahead of career ambitions",
-    "url": "https://www.scmp.com/news/china/politics/article/3379667/young-chinese-officials-warned-put-party-and-country-ahead-career-ambitions",
+    "title": "青海省青海湖景区保护利用管理局党组书记、局长尕玛朋措被查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757531.shtml",
     "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "广西壮族自治区政务服务监督管理办公室原副巡视员徐建光被开除党籍",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757530.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "甘肃省住房和城乡建设厅原党组成员、副厅长蔡林峥被查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757525.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "福建省委原常委、省纪委原书记魏晓奎被查",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757440.shtml",
+    "country": "CN",
+    "source": "chinanews_cn",
+    "when": "2026-12-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "Cross-dresser who took selfies in women’s changing room gets 4 weeks for loitering",
+    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379837/cross-dresser-who-took-selfies-womens-changing-room-gets-4-weeks-loitering",
+    "country": "HK",
     "source": "scmp",
     "when": "2026-12-30"
    },
    {
     "kind": "judicial",
-    "title": "马来西亚警方查获逾300公斤疑似冰毒",
-    "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756936.shtml",
-    "country": "MY",
-    "source": "chinanews",
-    "when": "2026-12-29"
+    "title": "广东省能源集团原纪委书记李辉被开除党籍和公职",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757409.shtml",
+    "country": "",
+    "source": "chinanews_cn",
+    "when": "2026-12-30"
+   },
+   {
+    "kind": "judicial",
+    "title": "Ex-kindergarten head charged over HK$50,000 in orders from cousin’s company",
+    "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379814/ex-kindergarten-head-charged-over-hk50000-orders-cousins-company",
+    "country": "GB",
+    "source": "scmp",
+    "when": "2026-12-30"
    }
   ],
-  "notable_total": 7,
+  "notable_total": 9,
   "counts": {
    "extractive": 0,
    "control": 0,
-   "redistributive": 1,
-   "notable": 7
+   "redistributive": 0,
+   "notable": 9
   },
-  "pressure": {
-   "CN": -0.2
-  },
+  "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
   "mode": "shadow"
  },
  "market": {
-  "index": 44.9,
-  "z": -0.123,
+  "index": 44.8,
+  "z": -0.124,
   "rows": [
    {
     "id": "vix",
     "label": "VIX 波动率",
-    "last": 15.43,
-    "chg5": -11.27,
-    "z": -0.418,
+    "last": 15.55,
+    "chg5": -8.53,
+    "z": -0.391,
     "ok": true,
-    "asof": "2026-12-28"
+    "asof": "2026-12-29"
    },
    {
     "id": "oil",
@@ -1328,11 +1330,11 @@
    {
     "id": "hy",
     "label": "高收益债利差",
-    "last": 3.52,
-    "chg5": -3.56,
-    "z": 0.291,
+    "last": 3.51,
+    "chg5": -1.68,
+    "z": 0.26,
     "ok": true,
-    "asof": "2026-12-28"
+    "asof": "2026-12-29"
    },
    {
     "id": "usd",
@@ -1353,13 +1355,13 @@
     "asof": "2026-12-28"
    }
   ],
-  "asof": "2026-12-28",
+  "asof": "2026-12-29",
   "source": "FRED (fredgraph.csv, 无需 key)",
   "health": [
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 105,
+    "items": 106,
     "error": ""
    },
    {
@@ -1371,7 +1373,7 @@
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 105,
+    "items": 106,
     "error": ""
    },
    {
@@ -2209,16 +2211,16 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 35.0,
-  "z": -0.5,
+  "index": 35.3,
+  "z": -0.48,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 8.32,
+    "value": 8.34,
     "carry": 8.12,
-    "z": -0.43,
+    "z": -0.42,
     "score": 37.0,
     "available": true
    },
@@ -2226,10 +2228,10 @@
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 8.0,
-    "carry": 12.21,
-    "z": -0.53,
-    "score": 33.9,
+    "value": 10.0,
+    "carry": 12.41,
+    "z": -0.48,
+    "score": 35.4,
     "available": true
    },
    {
@@ -2319,8 +2321,20 @@
     {
      "t": "Bonin Islands, Japan region",
      "v": 4.5,
+     "ts": "2026-12-29T16:59+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u984"
+    },
+    {
+     "t": "Bonin Islands, Japan region",
+     "v": 4.5,
      "ts": "2026-12-29T16:03+00:00",
      "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97x"
+    },
+    {
+     "t": "93 km WNW of Aksu, China",
+     "v": 4.5,
+     "ts": "2026-12-29T05:54+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u95d"
     }
    ],
    "eonet": [],
@@ -2336,12 +2350,6 @@
      "v": "green",
      "ts": "2026-12-29 00:03",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034783"
-    },
-    {
-     "t": "Green flood alert in Bolivia",
-     "v": "green",
-     "ts": "2026-12-29 23:28",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
     }
    ],
    "kp": [
@@ -2355,8 +2363,8 @@
   }
  },
  "epidemic": {
-  "index": 43.4,
-  "z": -0.21,
+  "index": 41.6,
+  "z": -0.27,
   "components": [
    {
     "key": "who_don",
@@ -2372,10 +2380,10 @@
     "key": "policy",
     "label": "政策信号",
     "weight": 0.3,
-    "value": 1.0,
-    "carry": 0.21,
-    "z": -0.09,
-    "score": 47.1,
+    "value": 0.0,
+    "carry": 0.11,
+    "z": -0.29,
+    "score": 41.0,
     "available": true
    },
    {
@@ -2394,28 +2402,21 @@
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 10,
-   "last_seen": "2026-12-29",
+   "active_days": 9,
+   "last_seen": "2026-12-26",
    "ongoing": true
   },
   "evidence": {
-   "who": [
-    {
-     "t": "国台办回应武汉台南航线停飞10年后复航",
-     "v": "政策",
-     "ts": "",
-     "u": ""
-    }
-   ]
+   "who": []
   }
  },
  "doom": {
-  "index": 38.5,
-  "z": -0.28,
+  "index": 37.4,
+  "z": -0.31,
   "parts": {
    "military": -0.57,
-   "hazard": -0.37,
-   "epidemic": -0.16
+   "hazard": -0.36,
+   "epidemic": -0.2
   },
   "resonance": 0,
   "partial": false,
@@ -2436,13 +2437,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 42385,
+   "items": 41269,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 26,
+   "items": 31,
    "error": "",
    "undated": 0
   },
@@ -2456,14 +2457,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 35,
+   "items": 31,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 12,
+   "items": 13,
    "error": "",
    "undated": 0
   },
@@ -2512,14 +2513,14 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 17,
+   "items": 19,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 105,
+   "items": 106,
    "error": ""
   },
   {
@@ -2531,7 +2532,7 @@
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 105,
+   "items": 106,
    "error": ""
   },
   {
@@ -2579,7 +2580,7 @@
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 8,
+   "items": 10,
    "error": ""
   },
   {
@@ -2591,7 +2592,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "error": ""
   },
   {
@@ -2609,7 +2610,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6282,
+   "items": 12203,
    "error": ""
   },
   {
