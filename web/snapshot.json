@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-31T06:15:57+00:00",
+ "generated_at": "2026-12-31T14:37:47+00:00",
  "date": "2026-12-30",
  "geti": 30.4,
  "delta_z": -0.36,
@@ -245,54 +245,115 @@
  ],
  "events": [
   {
-   "id": "e5e2a65dbccc",
-   "title": "俄国防部：新年期间特别军事行动全线临时停火",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757654.shtml",
+   "id": "38fd49d6d64b",
+   "title": "Russia-Ukraine New Year's truce appears to hold",
+   "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold",
    "component": "military",
    "severity": 5,
-   "confidence": 0.64,
-   "origins": 1,
+   "confidence": 0.82,
+   "origins": 2,
    "sources": [
-    "chinanews"
+    "france24",
+    "bbc"
    ],
-   "published": "2026-12-31T00:25:45+00:00",
-   "note": "中新网12月31日电 据塔斯社报道，当地时间12月31日，俄罗斯国防部通报说，自当天零时1分至2027年1月2日零时1分，俄军在特别军事行动的整条交火线上实施临时停火。",
+   "published": "2026-12-31T11:51:23+00:00",
+   "note": "A US-brokered, 48-hour New Year ceasefire between Russia and Ukraine began late Wednesday, after Moscow and Kyiv accused each other of deadly strikes that killed more than 20 peopl",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "753be92d1f86",
-   "title": "外媒：特朗普召开内阁级会议 讨论是否重启对伊朗空袭",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757652.shtml",
+   "id": "30c1d203a85c",
+   "title": "What do the US military’s 2026 advances mean for its arms race with China?",
+   "url": "https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china",
    "component": "military",
-   "severity": 5,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-31T00:24:13+00:00",
-   "note": "中新网12月31日电 据美国阿克西奥斯新闻网站、《今日美国》等外媒援引美国官员报道，当地时间12月30日，美国总统特朗普将召开内阁级会议，讨论是否重启针对伊朗的大规模军事行动。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "037502d542a6",
-   "title": "3 Hongkongers, including girl, 4, killed in 3-vehicle crash in Japan’s Niigata",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3379908/3-hongkongers-including-girl-4-killed-3-vehicle-crash-japans-niigata",
-   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-31T06:04:46+00:00",
-   "note": "Three Hongkongers, including a four-year-old girl, have died and another has been seriously injured after a car crash in Japan. State news agency Xinhua on Thursday, citing the Chi",
+   "published": "2026-12-31T14:30:07+00:00",
+   "note": "From its first long-range hypersonic missile battery to a live-fire uncrewed combat aircraft test, the US advanced several marquee conventional military programmes in 2026 that cou",
    "region": "EAST_ASIA"
   },
   {
-   "id": "ac3c32b88702",
-   "title": "Fire breaks out at Fanling village warehouse, over 20 residents nearby evacuated",
-   "url": "https://www.scmp.com/news/hong-kong/article/3379896/fire-breaks-out-fanling-village-warehouse-over-20-residents-nearby-evacuated",
+   "id": "63c20ee2a8fd",
+   "title": "Bus crash on highway in northeast Turkey kills 23 people",
+   "url": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-31T13:54:58+00:00",
+   "note": "A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy mountainous highway early on Thursday, killing 23 people and injuring 25 others.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "1e8078bbb487",
+   "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-31T13:48:53+00:00",
+   "note": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "b52d7bc4bd3a",
+   "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+   "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-31T13:41:41+00:00",
+   "note": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been ",
+   "region": "OTHER"
+  },
+  {
+   "id": "26cf2853bb16",
+   "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
+   "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-31T13:19:06+00:00",
+   "note": "Residents in Havana's Casablanca neighbourhood say they were terrified by Monday's US bombing campaign at a nearby site.",
+   "region": "OTHER"
+  },
+  {
+   "id": "d4eb515452bf",
+   "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-31T12:59:41+00:00",
+   "note": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "1735c563ed0e",
+   "title": "Man shoots dead girl, 9, in Hungary, shocking nation",
+   "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -300,14 +361,44 @@
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-31T04:50:42+00:00",
-   "note": "A fire has broken out at a village warehouse in Hong Kong’s Fanling, reportedly triggering explosions as more than 20 residents were evacuated from the surrounding area. The Fire S",
+   "published": "2026-12-31T12:34:45+00:00",
+   "note": "A man suspected of posting racist threats on social media shot dead a nine-year-old Roma girl in a village in western Hungary, Prime Minister Peter Magyar said on Thursday, describ",
    "region": "OTHER"
   },
   {
-   "id": "bfbedb4b3b46",
-   "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-   "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+   "id": "7f9f98bfcc9b",
+   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-31T12:33:17+00:00",
+   "note": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "d8e4021700c6",
+   "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+   "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-31T12:12:55+00:00",
+   "note": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "eab37cca3f9b",
+   "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
@@ -315,9 +406,39 @@
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-31T04:49:39+00:00",
-   "note": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have",
+   "published": "2026-12-31T11:56:18+00:00",
+   "note": "US embassy in Cuba advises Americans to consider leaving amid ongoing tensions after strike on Havana. Plus: The dumb AI moments of 2026 Don’t already get First Thing in your inbox",
    "region": "OTHER"
+  },
+  {
+   "id": "065b68434118",
+   "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
+   "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2026-12-31T11:12:01+00:00",
+   "note": "Rescue teams working in Indian Kashmiri village of Gund Gul Sheikh have so far recovered 28 bodies At least 60 people are feared to have been killed in a massive avalanche that eng",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "716e72d8b9f9",
+   "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+   "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-31T11:08:35+00:00",
+   "note": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "4faa950715ca",
@@ -330,44 +451,44 @@
    "sources": [
     "bbc"
    ],
-   "published": "2026-12-31T04:03:45+00:00",
+   "published": "2026-12-31T10:52:37+00:00",
    "note": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
    "region": "AFRICA"
   },
   {
-   "id": "ea11ab466203",
-   "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+   "id": "224e8893b1e8",
+   "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "aljazeera"
    ],
-   "published": "2026-12-31T03:56:28+00:00",
-   "note": "Brodie Trembath, 24, did not apply for bail during brief court appearance after crash in Greta, with police alleging ‘there was premeditation’ Get our breaking news email , free ap",
-   "region": "OTHER"
+   "published": "2026-12-31T10:37:01+00:00",
+   "note": "Al Jazeera has lost 25 colleagues, killed in the line of duty since we started broadcasting in 1996.",
+   "region": "AFRICA"
   },
   {
-   "id": "ae297dbd1492",
-   "title": "Trump reportedly mulling new attacks on Iran",
-   "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+   "id": "b9c3cd23a9c6",
+   "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+   "url": "https://www.france24.com/en/video/20261231-cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "guardian"
+    "france24"
    ],
-   "published": "2026-12-31T02:29:02+00:00",
-   "note": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control of Congress next week Donald Trump is considering new military strikes ag",
-   "region": "MIDDLE_EAST"
+   "published": "2026-12-31T10:25:17+00:00",
+   "note": "A defiant Cuban President Miguel Diaz-Canel vowed Wednesday that his country will never \"kneel\" before the US \"empire,\" as Washington pressed for an end to the communist government",
+   "region": "OTHER"
   },
   {
-   "id": "791d10667c18",
-   "title": "Chinese mum who funded daughters’ university degrees via sex work killed by client over US$15 fee",
-   "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379853/chinese-mum-who-funded-daughters-university-degrees-sex-work-killed-client-over-us15-fee",
+   "id": "c354349f1b70",
+   "title": "Avalanche in Indian Kashmir kills 28, 60 missing",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -375,307 +496,187 @@
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-31T02:00:36+00:00",
-   "note": "A 53-year-old woman who supported her three daughters’ higher education through sex work was strangled to death by a client during a dispute over a 100-yuan (US$15) fee. The case a",
+   "published": "2026-12-31T10:23:12+00:00",
+   "note": "A massive avalanche buried a village in Indian-administered Kashmir killing 28 people and leaving 60 others missing, the region’s deputy chief minister said on Thursday. The pictur",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "23a9d3a5dcaa",
+   "title": "Updates: Avalanche in Indian-administered Kashmir kills at least 65 people",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-31T09:03:59+00:00",
+   "note": "At least 65 people killed after avalanche buries Gund Gul Sheikh village in Gurez area of the disputed Himalayan region.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "d36745aaf153",
+   "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-31T08:39:21+00:00",
+   "note": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "a1032e681f9a",
+   "title": "沙特拦截一枚弹道导弹 也门政府军对胡塞武装发动48次空袭",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757996.shtml",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.38,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2026-12-31T08:37:18+00:00",
+   "note": "中新社北京12月31日电 综合消息：也门胡塞武装31日称，继续对沙特阿拉伯发动打击，对红海沿岸港口发出威胁警告。沙特主导的多国联军当天通报称，拦截并摧毁一枚胡塞武装向利雅得发射的弹道导弹。",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "ca8831a7de8d",
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-31T08:35:33+00:00",
+   "note": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
    "region": "OTHER"
   },
   {
-   "id": "516b60224c94",
-   "title": "Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-   "component": "military",
+   "id": "10b1703882c6",
+   "title": "Dozens killed after tour bus plunges down slope in Turkiye",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-31T00:00:00+00:00",
-   "note": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "fb50a333d1aa",
-   "title": "South Africans voice solidarity after US strikes on Cuba",
-   "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-30T21:57:56+00:00",
-   "note": "First, South Africans have turned out again in support of Cuba to voice their anger over the Trump administration's airstrikes on the Caribbean country. A top figure from the ANC s",
-   "region": "AFRICA"
-  },
-  {
-   "id": "d153daae2aaf",
-   "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-   "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-30T19:58:33+00:00",
-   "note": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack Full report: Cuban president vows never to surrender In the ho",
+   "published": "2026-12-31T08:30:17+00:00",
+   "note": "23 people were killed and 25 more injured after a tour bus veered off an icy mountain road and plunged down a slope.",
    "region": "OTHER"
   },
   {
-   "id": "34083449fcb2",
-   "title": "German police charge man with murder after fire triggers apartment collapse",
-   "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
+   "id": "6e82842eff2f",
+   "title": "Tour bus plunges off icy highway in Turkey, killing 23",
+   "url": "https://www.scmp.com/news/world/europe/article/3379923/tour-bus-plunges-icy-highway-turkey-killing-23",
    "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-30T17:56:06+00:00",
-   "note": "German authorities are investigating a 56-year-old resident on suspicion of deliberately causing an explosion that flattened a four-storey apartment building in the western city of",
-   "region": "OTHER"
-  },
-  {
-   "id": "d684186d852f",
-   "title": "Malagasy police combat seasonal crime wave",
-   "url": "https://www.france24.com/en/malagasy-police-combat-seasonal-crime-wave",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-30T17:20:15+00:00",
-   "note": "In Madagascar, police have stepped up security in the capital, Antananarivo, ahead of the end-of-year holidays, when urban crime traditionally rises as people seek quick cash to fi",
-   "region": "OTHER"
-  },
-  {
-   "id": "9b61f83c27c5",
-   "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
-   "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-30T16:48:18+00:00",
-   "note": "However, US president said his patience with Cuba is ‘not unlimited’ as secretary of state refused to divulge details of discussions Donald Trump boasted that Marco Rubio , his sec",
-   "region": "OTHER"
-  },
-  {
-   "id": "f06650b50e17",
-   "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
-   "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-30T14:12:25+00:00",
-   "note": "Russia and Ukraine exchanged 350 prisoners of war each on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range ",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "b0d4c1808a7c",
-   "title": "Cuba attack lays bare the unravelling of the American empire",
-   "url": "https://www.scmp.com/opinion/world-opinion/article/3379661/cuba-attack-lays-bare-unravelling-american-empire",
-   "component": "military",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-30T12:30:11+00:00",
-   "note": "In the early hours of December 28, the US bombed a military facility and a naval shipyard in Havana, Cuba. US President Donald Trump declared the operation a “complete success”, cl",
-   "region": "OTHER"
+   "published": "2026-12-31T07:21:10+00:00",
+   "note": "A coach carrying tourists from northeastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and injuring 25 others, officia",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "84d588132e33",
-   "title": "Cubans 'on alert' as fear of US attacks clouds New Year's Eve preparations",
-   "url": "https://www.france24.com/en/video/20261230-cubans-on-alert-as-fear-of-us-attacks-clouds-new-year-s-eve-preparations",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-30T12:08:41+00:00",
-   "note": "In the Havana neighbourhood where the US bombed a military facility on December 28, residents are struggling to get back to their lives and prepare for upcoming New Year's Eve cele",
-   "region": "OTHER"
-  },
-  {
-   "id": "dc3126c83dab",
-   "title": "El Nino batters Latin America",
-   "url": "https://www.france24.com/en/el-nino-batters-latin-america",
+   "id": "a01f8ee6ad0a",
+   "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+   "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "france24"
+    "guardian"
    ],
-   "published": "2026-12-30T11:39:13+00:00",
-   "note": "The El Niño weather phenomenon is intensifying extreme weather across South America. In southern Paraguay, authorities have ordered some residents to evacuate as storms and floodin",
-   "region": "OTHER"
-  },
-  {
-   "id": "cf3805f2bf03",
-   "title": "Trump’s Cuba strike: Growing doubts over weapons claims",
-   "url": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-30T11:38:11+00:00",
-   "note": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. His remarks come amid widespread international con",
-   "region": "OTHER"
-  },
-  {
-   "id": "983b4593ff0e",
-   "title": "Russian barrage hits Ukraine hours before New Year truce",
-   "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-30T11:37:23+00:00",
-   "note": "A Russian barrage has knocked out electricity supplies across multiple regions of Ukraine this Wednesday, while strikes on the capital, Kyiv, have killed at least one person and in",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "ea57624db160",
-   "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
-   "url": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-30T11:35:36+00:00",
-   "note": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. The remarks come after Monday’s attack on a Cuban ",
-   "region": "OTHER"
-  },
-  {
-   "id": "fc24489dd213",
-   "title": "Resident investigated after eight killed in German building collapse",
-   "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-30T11:30:30+00:00",
-   "note": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-   "region": "OTHER"
-  },
-  {
-   "id": "0af631eb1478",
-   "title": "Fact check: Old videos falsely linked to US attack on Cuba",
-   "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.17,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-29T11:51:00+00:00",
-   "note": "Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.",
-   "region": "OTHER"
+   "published": "2026-12-31T06:57:46+00:00",
+   "note": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Ge",
+   "region": "MIDDLE_EAST"
   }
  ],
  "breaking": [
   {
-   "id": "037502d542a6",
-   "title": "3 Hongkongers, including girl, 4, killed in 3-vehicle crash in Japan’s Niigata",
-   "url": "https://www.scmp.com/news/hong-kong/society/article/3379908/3-hongkongers-including-girl-4-killed-3-vehicle-crash-japans-niigata",
-   "component": "narrative",
+   "id": "30c1d203a85c",
+   "title": "What do the US military’s 2026 advances mean for its arms race with China?",
+   "url": "https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-31T06:04:46+00:00",
-   "note": "Three Hongkongers, including a four-year-old girl, have died and another has been seriously injured after a car crash in Japan. State news agency Xinhua on Thursday, citing the Chi",
+   "published": "2026-12-31T14:30:07+00:00",
+   "note": "From its first long-range hypersonic missile battery to a live-fire uncrewed combat aircraft test, the US advanced several marquee conventional military programmes in 2026 that cou",
    "region": "EAST_ASIA"
   },
   {
-   "id": "ac3c32b88702",
-   "title": "Fire breaks out at Fanling village warehouse, over 20 residents nearby evacuated",
-   "url": "https://www.scmp.com/news/hong-kong/article/3379896/fire-breaks-out-fanling-village-warehouse-over-20-residents-nearby-evacuated",
+   "id": "63c20ee2a8fd",
+   "title": "Bus crash on highway in northeast Turkey kills 23 people",
+   "url": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "scmp"
+    "france24"
    ],
-   "published": "2026-12-31T04:50:42+00:00",
-   "note": "A fire has broken out at a village warehouse in Hong Kong’s Fanling, reportedly triggering explosions as more than 20 residents were evacuated from the surrounding area. The Fire S",
-   "region": "OTHER"
+   "published": "2026-12-31T13:54:58+00:00",
+   "note": "A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy mountainous highway early on Thursday, killing 23 people and injuring 25 others.",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "bfbedb4b3b46",
-   "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-   "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-   "component": "military",
+   "id": "1e8078bbb487",
+   "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-31T13:48:53+00:00",
+   "note": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "b52d7bc4bd3a",
+   "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+   "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "guardian"
    ],
-   "published": "2026-12-31T04:49:39+00:00",
-   "note": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US The Castros who could be key to how Cuba crisis plays out Cuba’s leaders have",
+   "published": "2026-12-31T13:41:41+00:00",
+   "note": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been ",
    "region": "OTHER"
-  },
-  {
-   "id": "4faa950715ca",
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-31T04:03:45+00:00",
-   "note": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-   "region": "AFRICA"
   }
  ],
  "coverage": {
   "sources_ok": 20,
   "sources_failed": 2,
-  "items": 40159,
-  "gdelt_events": 39902,
+  "items": 37124,
+  "gdelt_events": 36864,
   "mode": "live",
   "data_through": "2026-12-30",
-  "clusters": 255,
-  "origins": 255,
+  "clusters": 251,
+  "origins": 254,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1223,6 +1224,14 @@
   "notable": [
    {
     "kind": "judicial",
+    "title": "Iron fist against corruption and countdown to 21st party congress: 2026 in China politics",
+    "url": "https://www.scmp.com/news/china/article/3379916/iron-fist-against-corruption-and-countdown-21st-party-congress-2026-china-politics",
+    "country": "CN",
+    "source": "scmp",
+    "when": "2026-12-31"
+   },
+   {
+    "kind": "judicial",
     "title": "Philippines’ Sara Duterte urged to ‘accept the reality’ she’s no longer VP",
     "url": "https://www.scmp.com/week-asia/politics/article/3379909/philippines-sara-duterte-urged-accept-reality-shes-no-longer-vp",
     "country": "PH",
@@ -1244,54 +1253,14 @@
     "country": "BR",
     "source": "scmp",
     "when": "2026-12-31"
-   },
-   {
-    "kind": "judicial",
-    "title": "黑龙江省鹤岗市政府原副市长周长友被“双开”",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757738.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-31"
-   },
-   {
-    "kind": "judicial",
-    "title": "广西壮族自治区桂林市政协副主席谢立品接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757719.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-31"
-   },
-   {
-    "kind": "judicial",
-    "title": "重庆市荣昌区委原常委李皓接受审查调查",
-    "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757640.shtml",
-    "country": "",
-    "source": "chinanews_cn",
-    "when": "2026-12-31"
-   },
-   {
-    "kind": "judicial",
-    "title": "Brazil top court justice rejects sentence reduction for Bolsonaro over coup plot",
-    "url": "https://www.scmp.com/news/world/americas/article/3379871/top-brazil-court-rejects-sentence-reduction-bolsonaro-over-coup-plot",
-    "country": "FR",
-    "source": "scmp",
-    "when": "2026-12-30"
-   },
-   {
-    "kind": "judicial",
-    "title": "UK family sentenced over 84 dogs kept in ‘filth and squalor’",
-    "url": "https://www.scmp.com/news/world/europe/article/3379864/uk-family-sentenced-over-84-dogs-kept-filth-and-squalor",
-    "country": "GB",
-    "source": "scmp",
-    "when": "2026-12-30"
    }
   ],
-  "notable_total": 8,
+  "notable_total": 4,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 8
+   "notable": 4
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2360,12 +2329,6 @@
      "v": "green",
      "ts": "2026-12-30 16:06",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034802"
-    },
-    {
-     "t": "Green flood alert in Bolivia",
-     "v": "green",
-     "ts": "2026-12-30 23:28",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
     }
    ],
    "kp": [
@@ -2379,8 +2342,8 @@
   }
  },
  "epidemic": {
-  "index": 40.4,
-  "z": -0.31,
+  "index": 41.0,
+  "z": -0.29,
   "components": [
    {
     "key": "who_don",
@@ -2406,10 +2369,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.0,
-    "carry": 0.48,
-    "z": -0.72,
-    "score": 29.0,
+    "value": 0.38,
+    "carry": 0.52,
+    "z": -0.65,
+    "score": 30.8,
     "available": true
    }
   ],
@@ -2418,8 +2381,8 @@
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
-   "active_days": 8,
-   "last_seen": "2026-12-26",
+   "active_days": 9,
+   "last_seen": "2026-12-30",
    "ongoing": true
   },
   "evidence": {
@@ -2427,12 +2390,12 @@
   }
  },
  "doom": {
-  "index": 37.4,
-  "z": -0.31,
+  "index": 37.8,
+  "z": -0.3,
   "parts": {
    "military": -0.5,
    "hazard": -0.36,
-   "epidemic": -0.23
+   "epidemic": -0.22
   },
   "resonance": 0,
   "partial": false,
@@ -2453,13 +2416,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 39902,
+   "items": 36864,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 28,
+   "items": 33,
    "error": "",
    "undated": 0
   },
@@ -2473,14 +2436,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 35,
+   "items": 38,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 13,
+   "items": 11,
    "error": "",
    "undated": 0
   },
@@ -2529,7 +2492,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 22,
+   "items": 19,
    "error": "",
    "undated": 0
   },
@@ -2608,7 +2571,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "error": ""
   },
   {
@@ -2626,7 +2589,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 6308,
+   "items": 9818,
    "error": ""
   },
   {
