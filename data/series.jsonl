@@ -1,4 +1,3 @@
-{"r":"AFRICA","c":"diplomacy","d":"2026-07-22","v":0.5439}
 {"r":"AFRICA","c":"diplomacy","d":"2026-07-23","v":4.1}
 {"r":"AFRICA","c":"diplomacy","d":"2026-07-24","v":0.6989}
 {"r":"AFRICA","c":"diplomacy","d":"2026-07-25","v":236.7619}
@@ -160,7 +159,7 @@
 {"r":"AFRICA","c":"diplomacy","d":"2026-12-28","v":23.6594}
 {"r":"AFRICA","c":"diplomacy","d":"2026-12-29","v":114.848}
 {"r":"AFRICA","c":"diplomacy","d":"2026-12-30","v":97.8095}
-{"r":"AFRICA","c":"economy","d":"2026-07-22","v":3.829}
+{"r":"AFRICA","c":"diplomacy","d":"2026-12-31","v":69.7981}
 {"r":"AFRICA","c":"economy","d":"2026-07-23","v":1.0335}
 {"r":"AFRICA","c":"economy","d":"2026-07-24","v":2.0718}
 {"r":"AFRICA","c":"economy","d":"2026-07-25","v":1.0495}
@@ -322,7 +321,7 @@
 {"r":"AFRICA","c":"economy","d":"2026-12-28","v":9.5713}
 {"r":"AFRICA","c":"economy","d":"2026-12-29","v":38.2406}
 {"r":"AFRICA","c":"economy","d":"2026-12-30","v":29.5728}
-{"r":"AFRICA","c":"internal","d":"2026-07-22","v":98.9139}
+{"r":"AFRICA","c":"economy","d":"2026-12-31","v":33.3595}
 {"r":"AFRICA","c":"internal","d":"2026-07-23","v":0.9797}
 {"r":"AFRICA","c":"internal","d":"2026-07-24","v":0.4659}
 {"r":"AFRICA","c":"internal","d":"2026-07-25","v":0.5318}
@@ -484,7 +483,7 @@
 {"r":"AFRICA","c":"internal","d":"2026-12-28","v":5.5157}
 {"r":"AFRICA","c":"internal","d":"2026-12-29","v":22.2845}
 {"r":"AFRICA","c":"internal","d":"2026-12-30","v":10.2987}
-{"r":"AFRICA","c":"military","d":"2026-07-22","v":1.0877}
+{"r":"AFRICA","c":"internal","d":"2026-12-31","v":15.7925}
 {"r":"AFRICA","c":"military","d":"2026-07-23","v":3.7324}
 {"r":"AFRICA","c":"military","d":"2026-07-24","v":4.422}
 {"r":"AFRICA","c":"military","d":"2026-07-25","v":5.0666}
@@ -646,6 +645,7 @@
 {"r":"AFRICA","c":"military","d":"2026-12-28","v":20.7851}
 {"r":"AFRICA","c":"military","d":"2026-12-29","v":205.0197}
 {"r":"AFRICA","c":"military","d":"2026-12-30","v":91.187}
+{"r":"AFRICA","c":"military","d":"2026-12-31","v":172.7525}
 {"r":"AFRICA","c":"narrative","d":"2026-10-06","v":1.381}
 {"r":"AFRICA","c":"narrative","d":"2026-10-07","v":1.3399}
 {"r":"AFRICA","c":"narrative","d":"2026-10-12","v":1.3297}
@@ -717,6 +717,7 @@
 {"r":"AFRICA","c":"narrative","d":"2026-12-28","v":1.167}
 {"r":"AFRICA","c":"narrative","d":"2026-12-29","v":1.4743}
 {"r":"AFRICA","c":"narrative","d":"2026-12-30","v":1.2877}
+{"r":"AFRICA","c":"narrative","d":"2026-12-31","v":1.4604}
 {"r":"AFRICA","c":"physical","d":"2026-11-03","v":-4.9139}
 {"r":"AFRICA","c":"physical","d":"2026-11-04","v":-1.8475}
 {"r":"AFRICA","c":"physical","d":"2026-11-05","v":-1.2242}
@@ -772,6 +773,7 @@
 {"r":"AFRICA","c":"physical","d":"2026-12-27","v":-2.0585}
 {"r":"AFRICA","c":"physical","d":"2026-12-28","v":-4.0324}
 {"r":"AFRICA","c":"physical","d":"2026-12-29","v":-3.2771}
+{"r":"AFRICA","c":"physical","d":"2026-12-30","v":-4.0307}
 {"r":"AMERICAS","c":"physical","d":"2026-11-03","v":-28.1954}
 {"r":"AMERICAS","c":"physical","d":"2026-11-04","v":-69.803}
 {"r":"AMERICAS","c":"physical","d":"2026-11-05","v":-71.2074}
@@ -827,7 +829,7 @@
 {"r":"AMERICAS","c":"physical","d":"2026-12-27","v":-70.0}
 {"r":"AMERICAS","c":"physical","d":"2026-12-28","v":-26.3806}
 {"r":"AMERICAS","c":"physical","d":"2026-12-29","v":-31.4378}
-{"r":"EAST_ASIA","c":"diplomacy","d":"2026-07-22","v":0.4659}
+{"r":"AMERICAS","c":"physical","d":"2026-12-30","v":-33.6372}
 {"r":"EAST_ASIA","c":"diplomacy","d":"2026-07-23","v":2.3909}
 {"r":"EAST_ASIA","c":"diplomacy","d":"2026-07-24","v":0.5075}
 {"r":"EAST_ASIA","c":"diplomacy","d":"2026-07-25","v":0.5075}
@@ -989,7 +991,7 @@
 {"r":"EAST_ASIA","c":"diplomacy","d":"2026-12-28","v":15.3008}
 {"r":"EAST_ASIA","c":"diplomacy","d":"2026-12-29","v":104.0208}
 {"r":"EAST_ASIA","c":"diplomacy","d":"2026-12-30","v":114.8028}
-{"r":"EAST_ASIA","c":"economy","d":"2026-07-22","v":1.9863}
+{"r":"EAST_ASIA","c":"diplomacy","d":"2026-12-31","v":50.4392}
 {"r":"EAST_ASIA","c":"economy","d":"2026-07-23","v":1.0877}
 {"r":"EAST_ASIA","c":"economy","d":"2026-07-24","v":1.8637}
 {"r":"EAST_ASIA","c":"economy","d":"2026-07-25","v":3.8903}
@@ -1151,7 +1153,7 @@
 {"r":"EAST_ASIA","c":"economy","d":"2026-12-28","v":5.3701}
 {"r":"EAST_ASIA","c":"economy","d":"2026-12-29","v":35.0556}
 {"r":"EAST_ASIA","c":"economy","d":"2026-12-30","v":21.1308}
-{"r":"EAST_ASIA","c":"internal","d":"2026-07-22","v":0.9318}
+{"r":"EAST_ASIA","c":"economy","d":"2026-12-31","v":43.7285}
 {"r":"EAST_ASIA","c":"internal","d":"2026-07-23","v":60.9896}
 {"r":"EAST_ASIA","c":"internal","d":"2026-07-24","v":0.5318}
 {"r":"EAST_ASIA","c":"internal","d":"2026-07-25","v":0.4832}
@@ -1313,7 +1315,7 @@
 {"r":"EAST_ASIA","c":"internal","d":"2026-12-28","v":1.5895}
 {"r":"EAST_ASIA","c":"internal","d":"2026-12-29","v":19.4975}
 {"r":"EAST_ASIA","c":"internal","d":"2026-12-30","v":18.249}
-{"r":"EAST_ASIA","c":"military","d":"2026-07-22","v":1.2414}
+{"r":"EAST_ASIA","c":"internal","d":"2026-12-31","v":17.3239}
 {"r":"EAST_ASIA","c":"military","d":"2026-07-23","v":1.6316}
 {"r":"EAST_ASIA","c":"military","d":"2026-07-24","v":361.5878}
 {"r":"EAST_ASIA","c":"military","d":"2026-07-25","v":1.3296}
@@ -1475,6 +1477,7 @@
 {"r":"EAST_ASIA","c":"military","d":"2026-12-28","v":22.4916}
 {"r":"EAST_ASIA","c":"military","d":"2026-12-29","v":93.8838}
 {"r":"EAST_ASIA","c":"military","d":"2026-12-30","v":118.5438}
+{"r":"EAST_ASIA","c":"military","d":"2026-12-31","v":95.5507}
 {"r":"EAST_ASIA","c":"narrative","d":"2026-08-08","v":0.1394}
 {"r":"EAST_ASIA","c":"narrative","d":"2026-10-03","v":1.1781}
 {"r":"EAST_ASIA","c":"narrative","d":"2026-10-04","v":1.6029}
@@ -1550,6 +1553,7 @@
 {"r":"EAST_ASIA","c":"narrative","d":"2026-12-28","v":1.3656}
 {"r":"EAST_ASIA","c":"narrative","d":"2026-12-29","v":1.2896}
 {"r":"EAST_ASIA","c":"narrative","d":"2026-12-30","v":1.3652}
+{"r":"EAST_ASIA","c":"narrative","d":"2026-12-31","v":1.4865}
 {"r":"EAST_ASIA","c":"physical","d":"2026-11-03","v":-11.7318}
 {"r":"EAST_ASIA","c":"physical","d":"2026-11-04","v":-11.0975}
 {"r":"EAST_ASIA","c":"physical","d":"2026-11-05","v":-10.5142}
@@ -1606,7 +1610,6 @@
 {"r":"EAST_ASIA","c":"physical","d":"2026-12-28","v":-15.3684}
 {"r":"EAST_ASIA","c":"physical","d":"2026-12-29","v":-15.9518}
 {"r":"EAST_ASIA","c":"physical","d":"2026-12-30","v":0.1384}
-{"r":"EUROPE","c":"diplomacy","d":"2026-07-22","v":7.3886}
 {"r":"EUROPE","c":"diplomacy","d":"2026-07-23","v":2.3712}
 {"r":"EUROPE","c":"diplomacy","d":"2026-07-24","v":1.5265}
 {"r":"EUROPE","c":"diplomacy","d":"2026-07-25","v":4.1057}
@@ -1768,7 +1771,7 @@
 {"r":"EUROPE","c":"diplomacy","d":"2026-12-28","v":23.0173}
 {"r":"EUROPE","c":"diplomacy","d":"2026-12-29","v":180.2142}
 {"r":"EUROPE","c":"diplomacy","d":"2026-12-30","v":148.5562}
-{"r":"EUROPE","c":"economy","d":"2026-07-22","v":11.938}
+{"r":"EUROPE","c":"diplomacy","d":"2026-12-31","v":75.276}
 {"r":"EUROPE","c":"economy","d":"2026-07-23","v":1.0637}
 {"r":"EUROPE","c":"economy","d":"2026-07-24","v":3.9791}
 {"r":"EUROPE","c":"economy","d":"2026-07-25","v":5.0542}
@@ -1930,7 +1933,7 @@
 {"r":"EUROPE","c":"economy","d":"2026-12-28","v":21.9653}
 {"r":"EUROPE","c":"economy","d":"2026-12-29","v":64.8368}
 {"r":"EUROPE","c":"economy","d":"2026-12-30","v":64.2541}
-{"r":"EUROPE","c":"internal","d":"2026-07-22","v":0.5439}
+{"r":"EUROPE","c":"economy","d":"2026-12-31","v":66.9078}
 {"r":"EUROPE","c":"internal","d":"2026-07-23","v":0.9491}
 {"r":"EUROPE","c":"internal","d":"2026-07-24","v":174.219}
 {"r":"EUROPE","c":"internal","d":"2026-07-25","v":0.4659}
@@ -2092,7 +2095,7 @@
 {"r":"EUROPE","c":"internal","d":"2026-12-28","v":4.4105}
 {"r":"EUROPE","c":"internal","d":"2026-12-29","v":53.4263}
 {"r":"EUROPE","c":"internal","d":"2026-12-30","v":33.4394}
-{"r":"EUROPE","c":"military","d":"2026-07-22","v":1.2919}
+{"r":"EUROPE","c":"internal","d":"2026-12-31","v":36.6037}
 {"r":"EUROPE","c":"military","d":"2026-07-23","v":9.7954}
 {"r":"EUROPE","c":"military","d":"2026-07-24","v":3.3827}
 {"r":"EUROPE","c":"military","d":"2026-07-25","v":3.1934}
@@ -2254,6 +2257,7 @@
 {"r":"EUROPE","c":"military","d":"2026-12-28","v":44.36}
 {"r":"EUROPE","c":"military","d":"2026-12-29","v":197.8987}
 {"r":"EUROPE","c":"military","d":"2026-12-30","v":132.7993}
+{"r":"EUROPE","c":"military","d":"2026-12-31","v":143.7658}
 {"r":"EUROPE","c":"narrative","d":"2026-10-02","v":1.4221}
 {"r":"EUROPE","c":"narrative","d":"2026-10-03","v":2.0431}
 {"r":"EUROPE","c":"narrative","d":"2026-10-04","v":1.3866}
@@ -2343,6 +2347,7 @@
 {"r":"EUROPE","c":"narrative","d":"2026-12-28","v":1.355}
 {"r":"EUROPE","c":"narrative","d":"2026-12-29","v":1.3418}
 {"r":"EUROPE","c":"narrative","d":"2026-12-30","v":1.3843}
+{"r":"EUROPE","c":"narrative","d":"2026-12-31","v":1.4896}
 {"r":"EUROPE","c":"physical","d":"2026-11-03","v":-46.3111}
 {"r":"EUROPE","c":"physical","d":"2026-11-04","v":-3.7685}
 {"r":"EUROPE","c":"physical","d":"2026-11-05","v":-3.8128}
@@ -2398,7 +2403,7 @@
 {"r":"EUROPE","c":"physical","d":"2026-12-27","v":-4.7016}
 {"r":"EUROPE","c":"physical","d":"2026-12-28","v":-39.1579}
 {"r":"EUROPE","c":"physical","d":"2026-12-29","v":-33.012}
-{"r":"LATAM","c":"diplomacy","d":"2026-07-22","v":1.6868}
+{"r":"EUROPE","c":"physical","d":"2026-12-30","v":-31.7179}
 {"r":"LATAM","c":"diplomacy","d":"2026-07-23","v":102.9082}
 {"r":"LATAM","c":"diplomacy","d":"2026-07-24","v":107.3952}
 {"r":"LATAM","c":"diplomacy","d":"2026-07-25","v":58.4713}
@@ -2560,7 +2565,7 @@
 {"r":"LATAM","c":"diplomacy","d":"2026-12-28","v":9.3391}
 {"r":"LATAM","c":"diplomacy","d":"2026-12-29","v":85.2665}
 {"r":"LATAM","c":"diplomacy","d":"2026-12-30","v":56.0782}
-{"r":"LATAM","c":"economy","d":"2026-07-22","v":0.9664}
+{"r":"LATAM","c":"diplomacy","d":"2026-12-31","v":46.6769}
 {"r":"LATAM","c":"economy","d":"2026-07-23","v":117.6083}
 {"r":"LATAM","c":"economy","d":"2026-07-24","v":97.0692}
 {"r":"LATAM","c":"economy","d":"2026-07-25","v":2.83}
@@ -2722,7 +2727,7 @@
 {"r":"LATAM","c":"economy","d":"2026-12-28","v":3.7964}
 {"r":"LATAM","c":"economy","d":"2026-12-29","v":25.4114}
 {"r":"LATAM","c":"economy","d":"2026-12-30","v":35.3262}
-{"r":"LATAM","c":"internal","d":"2026-07-22","v":1.0284}
+{"r":"LATAM","c":"economy","d":"2026-12-31","v":43.729}
 {"r":"LATAM","c":"internal","d":"2026-07-23","v":0.57}
 {"r":"LATAM","c":"internal","d":"2026-07-24","v":1.0133}
 {"r":"LATAM","c":"internal","d":"2026-07-25","v":22.1896}
@@ -2884,7 +2889,7 @@
 {"r":"LATAM","c":"internal","d":"2026-12-28","v":1.0393}
 {"r":"LATAM","c":"internal","d":"2026-12-29","v":15.5132}
 {"r":"LATAM","c":"internal","d":"2026-12-30","v":10.9905}
-{"r":"LATAM","c":"military","d":"2026-07-22","v":276.0033}
+{"r":"LATAM","c":"internal","d":"2026-12-31","v":12.3782}
 {"r":"LATAM","c":"military","d":"2026-07-23","v":250.8957}
 {"r":"LATAM","c":"military","d":"2026-07-24","v":237.6489}
 {"r":"LATAM","c":"military","d":"2026-07-25","v":111.7432}
@@ -3046,6 +3051,7 @@
 {"r":"LATAM","c":"military","d":"2026-12-28","v":5.8364}
 {"r":"LATAM","c":"military","d":"2026-12-29","v":76.7767}
 {"r":"LATAM","c":"military","d":"2026-12-30","v":50.5422}
+{"r":"LATAM","c":"military","d":"2026-12-31","v":43.9092}
 {"r":"LATAM","c":"narrative","d":"2026-10-28","v":1.5764}
 {"r":"LATAM","c":"narrative","d":"2026-10-29","v":0.1072}
 {"r":"LATAM","c":"narrative","d":"2026-10-30","v":1.3674}
@@ -3110,7 +3116,7 @@
 {"r":"LATAM","c":"narrative","d":"2026-12-28","v":1.0936}
 {"r":"LATAM","c":"narrative","d":"2026-12-29","v":1.2738}
 {"r":"LATAM","c":"narrative","d":"2026-12-30","v":1.2776}
-{"r":"MIDDLE_EAST","c":"diplomacy","d":"2026-07-22","v":3.4925}
+{"r":"LATAM","c":"narrative","d":"2026-12-31","v":1.4216}
 {"r":"MIDDLE_EAST","c":"diplomacy","d":"2026-07-23","v":1.4486}
 {"r":"MIDDLE_EAST","c":"diplomacy","d":"2026-07-24","v":2.1625}
 {"r":"MIDDLE_EAST","c":"diplomacy","d":"2026-07-25","v":0.5318}
@@ -3272,7 +3278,7 @@
 {"r":"MIDDLE_EAST","c":"diplomacy","d":"2026-12-28","v":33.2408}
 {"r":"MIDDLE_EAST","c":"diplomacy","d":"2026-12-29","v":110.9548}
 {"r":"MIDDLE_EAST","c":"diplomacy","d":"2026-12-30","v":103.3187}
-{"r":"MIDDLE_EAST","c":"economy","d":"2026-07-22","v":1.9468}
+{"r":"MIDDLE_EAST","c":"diplomacy","d":"2026-12-31","v":115.3125}
 {"r":"MIDDLE_EAST","c":"economy","d":"2026-07-23","v":1.8982}
 {"r":"MIDDLE_EAST","c":"economy","d":"2026-07-24","v":5.0464}
 {"r":"MIDDLE_EAST","c":"economy","d":"2026-07-25","v":0.9318}
@@ -3434,7 +3440,7 @@
 {"r":"MIDDLE_EAST","c":"economy","d":"2026-12-28","v":9.1108}
 {"r":"MIDDLE_EAST","c":"economy","d":"2026-12-29","v":30.7403}
 {"r":"MIDDLE_EAST","c":"economy","d":"2026-12-30","v":37.2057}
-{"r":"MIDDLE_EAST","c":"internal","d":"2026-07-22","v":138.3962}
+{"r":"MIDDLE_EAST","c":"economy","d":"2026-12-31","v":59.2853}
 {"r":"MIDDLE_EAST","c":"internal","d":"2026-07-23","v":112.2525}
 {"r":"MIDDLE_EAST","c":"internal","d":"2026-07-24","v":0.5439}
 {"r":"MIDDLE_EAST","c":"internal","d":"2026-07-25","v":71.6247}
@@ -3596,7 +3602,7 @@
 {"r":"MIDDLE_EAST","c":"internal","d":"2026-12-28","v":8.1226}
 {"r":"MIDDLE_EAST","c":"internal","d":"2026-12-29","v":31.2502}
 {"r":"MIDDLE_EAST","c":"internal","d":"2026-12-30","v":25.087}
-{"r":"MIDDLE_EAST","c":"military","d":"2026-07-22","v":1.0877}
+{"r":"MIDDLE_EAST","c":"internal","d":"2026-12-31","v":17.7964}
 {"r":"MIDDLE_EAST","c":"military","d":"2026-07-23","v":33.6198}
 {"r":"MIDDLE_EAST","c":"military","d":"2026-07-24","v":5.0086}
 {"r":"MIDDLE_EAST","c":"military","d":"2026-07-25","v":0.855}
@@ -3758,6 +3764,7 @@
 {"r":"MIDDLE_EAST","c":"military","d":"2026-12-28","v":114.8465}
 {"r":"MIDDLE_EAST","c":"military","d":"2026-12-29","v":322.8125}
 {"r":"MIDDLE_EAST","c":"military","d":"2026-12-30","v":243.7887}
+{"r":"MIDDLE_EAST","c":"military","d":"2026-12-31","v":360.1599}
 {"r":"MIDDLE_EAST","c":"narrative","d":"2026-10-02","v":1.3665}
 {"r":"MIDDLE_EAST","c":"narrative","d":"2026-10-03","v":1.8574}
 {"r":"MIDDLE_EAST","c":"narrative","d":"2026-10-04","v":1.5908}
@@ -3847,6 +3854,7 @@
 {"r":"MIDDLE_EAST","c":"narrative","d":"2026-12-28","v":1.4207}
 {"r":"MIDDLE_EAST","c":"narrative","d":"2026-12-29","v":1.355}
 {"r":"MIDDLE_EAST","c":"narrative","d":"2026-12-30","v":1.3994}
+{"r":"MIDDLE_EAST","c":"narrative","d":"2026-12-31","v":1.3739}
 {"r":"MIDDLE_EAST","c":"physical","d":"2026-11-03","v":-6.1599}
 {"r":"MIDDLE_EAST","c":"physical","d":"2026-11-04","v":-3.5533}
 {"r":"MIDDLE_EAST","c":"physical","d":"2026-11-05","v":-3.859}
@@ -3902,7 +3910,7 @@
 {"r":"MIDDLE_EAST","c":"physical","d":"2026-12-27","v":-4.3605}
 {"r":"MIDDLE_EAST","c":"physical","d":"2026-12-28","v":-6.3644}
 {"r":"MIDDLE_EAST","c":"physical","d":"2026-12-29","v":-6.0884}
-{"r":"NORTH_AMERICA","c":"diplomacy","d":"2026-07-22","v":6.8232}
+{"r":"MIDDLE_EAST","c":"physical","d":"2026-12-30","v":-6.4459}
 {"r":"NORTH_AMERICA","c":"diplomacy","d":"2026-07-23","v":2.1041}
 {"r":"NORTH_AMERICA","c":"diplomacy","d":"2026-07-24","v":3.1054}
 {"r":"NORTH_AMERICA","c":"diplomacy","d":"2026-07-25","v":12.1169}
@@ -4064,7 +4072,7 @@
 {"r":"NORTH_AMERICA","c":"diplomacy","d":"2026-12-28","v":76.4722}
 {"r":"NORTH_AMERICA","c":"diplomacy","d":"2026-12-29","v":598.5228}
 {"r":"NORTH_AMERICA","c":"diplomacy","d":"2026-12-30","v":493.8877}
-{"r":"NORTH_AMERICA","c":"economy","d":"2026-07-22","v":10.9587}
+{"r":"NORTH_AMERICA","c":"diplomacy","d":"2026-12-31","v":482.0941}
 {"r":"NORTH_AMERICA","c":"economy","d":"2026-07-23","v":6.8997}
 {"r":"NORTH_AMERICA","c":"economy","d":"2026-07-24","v":1.0877}
 {"r":"NORTH_AMERICA","c":"economy","d":"2026-07-25","v":3.1849}
@@ -4226,7 +4234,7 @@
 {"r":"NORTH_AMERICA","c":"economy","d":"2026-12-28","v":51.0862}
 {"r":"NORTH_AMERICA","c":"economy","d":"2026-12-29","v":350.9373}
 {"r":"NORTH_AMERICA","c":"economy","d":"2026-12-30","v":407.3613}
-{"r":"NORTH_AMERICA","c":"internal","d":"2026-07-22","v":1.6005}
+{"r":"NORTH_AMERICA","c":"economy","d":"2026-12-31","v":418.351}
 {"r":"NORTH_AMERICA","c":"internal","d":"2026-07-23","v":0.5439}
 {"r":"NORTH_AMERICA","c":"internal","d":"2026-07-24","v":0.4966}
 {"r":"NORTH_AMERICA","c":"internal","d":"2026-07-25","v":3.113}
@@ -4388,7 +4396,7 @@
 {"r":"NORTH_AMERICA","c":"internal","d":"2026-12-28","v":23.145}
 {"r":"NORTH_AMERICA","c":"internal","d":"2026-12-29","v":168.2802}
 {"r":"NORTH_AMERICA","c":"internal","d":"2026-12-30","v":156.9051}
-{"r":"NORTH_AMERICA","c":"military","d":"2026-07-22","v":5.3536}
+{"r":"NORTH_AMERICA","c":"internal","d":"2026-12-31","v":150.7982}
 {"r":"NORTH_AMERICA","c":"military","d":"2026-07-23","v":7.3188}
 {"r":"NORTH_AMERICA","c":"military","d":"2026-07-24","v":3.1332}
 {"r":"NORTH_AMERICA","c":"military","d":"2026-07-25","v":0.9931}
@@ -4550,6 +4558,7 @@
 {"r":"NORTH_AMERICA","c":"military","d":"2026-12-28","v":102.0212}
 {"r":"NORTH_AMERICA","c":"military","d":"2026-12-29","v":1250.1961}
 {"r":"NORTH_AMERICA","c":"military","d":"2026-12-30","v":979.402}
+{"r":"NORTH_AMERICA","c":"military","d":"2026-12-31","v":955.1309}
 {"r":"NORTH_AMERICA","c":"narrative","d":"2026-10-02","v":2.1526}
 {"r":"NORTH_AMERICA","c":"narrative","d":"2026-10-03","v":1.5604}
 {"r":"NORTH_AMERICA","c":"narrative","d":"2026-10-04","v":1.3054}
@@ -4639,7 +4648,7 @@
 {"r":"NORTH_AMERICA","c":"narrative","d":"2026-12-28","v":1.3176}
 {"r":"NORTH_AMERICA","c":"narrative","d":"2026-12-29","v":1.3669}
 {"r":"NORTH_AMERICA","c":"narrative","d":"2026-12-30","v":1.3675}
-{"r":"OCEANIA","c":"diplomacy","d":"2026-07-22","v":1.9697}
+{"r":"NORTH_AMERICA","c":"narrative","d":"2026-12-31","v":1.4214}
 {"r":"OCEANIA","c":"diplomacy","d":"2026-07-23","v":1.9804}
 {"r":"OCEANIA","c":"diplomacy","d":"2026-07-24","v":0.5439}
 {"r":"OCEANIA","c":"diplomacy","d":"2026-07-25","v":0.5075}
@@ -4801,7 +4810,7 @@
 {"r":"OCEANIA","c":"diplomacy","d":"2026-12-28","v":6.1979}
 {"r":"OCEANIA","c":"diplomacy","d":"2026-12-29","v":27.2305}
 {"r":"OCEANIA","c":"diplomacy","d":"2026-12-30","v":20.2254}
-{"r":"OCEANIA","c":"economy","d":"2026-07-22","v":5.917}
+{"r":"OCEANIA","c":"diplomacy","d":"2026-12-31","v":27.9283}
 {"r":"OCEANIA","c":"economy","d":"2026-07-23","v":0.9318}
 {"r":"OCEANIA","c":"economy","d":"2026-07-24","v":0.9664}
 {"r":"OCEANIA","c":"economy","d":"2026-07-25","v":0.9664}
@@ -4963,7 +4972,7 @@
 {"r":"OCEANIA","c":"economy","d":"2026-12-28","v":1.0877}
 {"r":"OCEANIA","c":"economy","d":"2026-12-29","v":32.8865}
 {"r":"OCEANIA","c":"economy","d":"2026-12-30","v":13.3913}
-{"r":"OCEANIA","c":"internal","d":"2026-07-22","v":0.4966}
+{"r":"OCEANIA","c":"economy","d":"2026-12-31","v":22.0443}
 {"r":"OCEANIA","c":"internal","d":"2026-07-23","v":0.57}
 {"r":"OCEANIA","c":"internal","d":"2026-07-24","v":29.0517}
 {"r":"OCEANIA","c":"internal","d":"2026-07-25","v":16.5736}
@@ -5125,7 +5134,7 @@
 {"r":"OCEANIA","c":"internal","d":"2026-12-28","v":1.0629}
 {"r":"OCEANIA","c":"internal","d":"2026-12-29","v":16.2143}
 {"r":"OCEANIA","c":"internal","d":"2026-12-30","v":9.8269}
-{"r":"OCEANIA","c":"military","d":"2026-07-22","v":2.229}
+{"r":"OCEANIA","c":"internal","d":"2026-12-31","v":11.1267}
 {"r":"OCEANIA","c":"military","d":"2026-07-23","v":174.578}
 {"r":"OCEANIA","c":"military","d":"2026-07-24","v":2.6014}
 {"r":"OCEANIA","c":"military","d":"2026-07-25","v":104.119}
@@ -5287,6 +5296,7 @@
 {"r":"OCEANIA","c":"military","d":"2026-12-28","v":13.2253}
 {"r":"OCEANIA","c":"military","d":"2026-12-29","v":77.9182}
 {"r":"OCEANIA","c":"military","d":"2026-12-30","v":38.7145}
+{"r":"OCEANIA","c":"military","d":"2026-12-31","v":58.7275}
 {"r":"OCEANIA","c":"narrative","d":"2026-10-04","v":1.0254}
 {"r":"OCEANIA","c":"narrative","d":"2026-10-14","v":1.5183}
 {"r":"OCEANIA","c":"narrative","d":"2026-10-17","v":1.021}
@@ -5354,7 +5364,7 @@
 {"r":"OCEANIA","c":"narrative","d":"2026-12-28","v":1.1967}
 {"r":"OCEANIA","c":"narrative","d":"2026-12-29","v":1.5796}
 {"r":"OCEANIA","c":"narrative","d":"2026-12-30","v":1.6209}
-{"r":"OTHER","c":"diplomacy","d":"2026-07-22","v":1.0514}
+{"r":"OCEANIA","c":"narrative","d":"2026-12-31","v":1.6926}
 {"r":"OTHER","c":"diplomacy","d":"2026-07-23","v":1.0514}
 {"r":"OTHER","c":"diplomacy","d":"2026-07-24","v":0.9907}
 {"r":"OTHER","c":"diplomacy","d":"2026-07-25","v":1.2524}
@@ -5516,7 +5526,7 @@
 {"r":"OTHER","c":"diplomacy","d":"2026-12-28","v":51.8049}
 {"r":"OTHER","c":"diplomacy","d":"2026-12-29","v":623.0233}
 {"r":"OTHER","c":"diplomacy","d":"2026-12-30","v":424.7605}
-{"r":"OTHER","c":"economy","d":"2026-07-22","v":4.2595}
+{"r":"OTHER","c":"diplomacy","d":"2026-12-31","v":286.5667}
 {"r":"OTHER","c":"economy","d":"2026-07-23","v":4.0392}
 {"r":"OTHER","c":"economy","d":"2026-07-24","v":2.1755}
 {"r":"OTHER","c":"economy","d":"2026-07-25","v":2.1514}
@@ -5678,7 +5688,7 @@
 {"r":"OTHER","c":"economy","d":"2026-12-28","v":10.3791}
 {"r":"OTHER","c":"economy","d":"2026-12-29","v":170.5947}
 {"r":"OTHER","c":"economy","d":"2026-12-30","v":162.8033}
-{"r":"OTHER","c":"internal","d":"2026-07-22","v":1.5681}
+{"r":"OTHER","c":"economy","d":"2026-12-31","v":143.4107}
 {"r":"OTHER","c":"internal","d":"2026-07-23","v":1.5064}
 {"r":"OTHER","c":"internal","d":"2026-07-24","v":1.4637}
 {"r":"OTHER","c":"internal","d":"2026-07-25","v":1.5953}
@@ -5840,7 +5850,7 @@
 {"r":"OTHER","c":"internal","d":"2026-12-28","v":11.295}
 {"r":"OTHER","c":"internal","d":"2026-12-29","v":162.5769}
 {"r":"OTHER","c":"internal","d":"2026-12-30","v":89.4776}
-{"r":"OTHER","c":"military","d":"2026-07-22","v":7.9255}
+{"r":"OTHER","c":"internal","d":"2026-12-31","v":70.2483}
 {"r":"OTHER","c":"military","d":"2026-07-23","v":4.1394}
 {"r":"OTHER","c":"military","d":"2026-07-24","v":2.4924}
 {"r":"OTHER","c":"military","d":"2026-07-25","v":2.6011}
@@ -6002,6 +6012,7 @@
 {"r":"OTHER","c":"military","d":"2026-12-28","v":78.7206}
 {"r":"OTHER","c":"military","d":"2026-12-29","v":831.1202}
 {"r":"OTHER","c":"military","d":"2026-12-30","v":548.8188}
+{"r":"OTHER","c":"military","d":"2026-12-31","v":532.3525}
 {"r":"OTHER","c":"narrative","d":"2026-08-08","v":0.3668}
 {"r":"OTHER","c":"narrative","d":"2026-10-03","v":1.1048}
 {"r":"OTHER","c":"narrative","d":"2026-10-04","v":1.1048}
@@ -6086,6 +6097,7 @@
 {"r":"OTHER","c":"narrative","d":"2026-12-28","v":1.481}
 {"r":"OTHER","c":"narrative","d":"2026-12-29","v":1.4151}
 {"r":"OTHER","c":"narrative","d":"2026-12-30","v":1.4564}
+{"r":"OTHER","c":"narrative","d":"2026-12-31","v":1.5056}
 {"r":"OTHER","c":"physical","d":"2026-11-05","v":0.5089}
 {"r":"OTHER","c":"physical","d":"2026-11-15","v":0.1272}
 {"r":"OTHER","c":"physical","d":"2026-11-16","v":0.5089}
@@ -6098,7 +6110,6 @@
 {"r":"OTHER","c":"physical","d":"2026-12-26","v":0.5089}
 {"r":"OTHER","c":"physical","d":"2026-12-27","v":0.6922}
 {"r":"OTHER","c":"physical","d":"2026-12-29","v":0.5538}
-{"r":"RUSSIA_CIS","c":"diplomacy","d":"2026-07-22","v":2.0376}
 {"r":"RUSSIA_CIS","c":"diplomacy","d":"2026-07-23","v":1.4966}
 {"r":"RUSSIA_CIS","c":"diplomacy","d":"2026-07-24","v":0.57}
 {"r":"RUSSIA_CIS","c":"diplomacy","d":"2026-07-25","v":6.5141}
@@ -6260,7 +6271,7 @@
 {"r":"RUSSIA_CIS","c":"diplomacy","d":"2026-12-28","v":10.2517}
 {"r":"RUSSIA_CIS","c":"diplomacy","d":"2026-12-29","v":56.0967}
 {"r":"RUSSIA_CIS","c":"diplomacy","d":"2026-12-30","v":54.4356}
-{"r":"RUSSIA_CIS","c":"economy","d":"2026-07-22","v":1.0637}
+{"r":"RUSSIA_CIS","c":"diplomacy","d":"2026-12-31","v":26.603}
 {"r":"RUSSIA_CIS","c":"economy","d":"2026-07-23","v":109.0736}
 {"r":"RUSSIA_CIS","c":"economy","d":"2026-07-24","v":3.9248}
 {"r":"RUSSIA_CIS","c":"economy","d":"2026-07-25","v":6.1101}
@@ -6422,7 +6433,7 @@
 {"r":"RUSSIA_CIS","c":"economy","d":"2026-12-28","v":2.0196}
 {"r":"RUSSIA_CIS","c":"economy","d":"2026-12-29","v":25.2033}
 {"r":"RUSSIA_CIS","c":"economy","d":"2026-12-30","v":7.0185}
-{"r":"RUSSIA_CIS","c":"internal","d":"2026-07-22","v":1.6855}
+{"r":"RUSSIA_CIS","c":"economy","d":"2026-12-31","v":12.1099}
 {"r":"RUSSIA_CIS","c":"internal","d":"2026-07-23","v":1.1099}
 {"r":"RUSSIA_CIS","c":"internal","d":"2026-07-24","v":54.7004}
 {"r":"RUSSIA_CIS","c":"internal","d":"2026-07-25","v":0.4659}
@@ -6584,7 +6595,7 @@
 {"r":"RUSSIA_CIS","c":"internal","d":"2026-12-28","v":0.9907}
 {"r":"RUSSIA_CIS","c":"internal","d":"2026-12-29","v":6.5188}
 {"r":"RUSSIA_CIS","c":"internal","d":"2026-12-30","v":1.9296}
-{"r":"RUSSIA_CIS","c":"military","d":"2026-07-22","v":2.7194}
+{"r":"RUSSIA_CIS","c":"internal","d":"2026-12-31","v":6.1407}
 {"r":"RUSSIA_CIS","c":"military","d":"2026-07-23","v":3.5305}
 {"r":"RUSSIA_CIS","c":"military","d":"2026-07-24","v":2.3296}
 {"r":"RUSSIA_CIS","c":"military","d":"2026-07-25","v":9.7298}
@@ -6746,6 +6757,7 @@
 {"r":"RUSSIA_CIS","c":"military","d":"2026-12-28","v":51.0744}
 {"r":"RUSSIA_CIS","c":"military","d":"2026-12-29","v":112.3192}
 {"r":"RUSSIA_CIS","c":"military","d":"2026-12-30","v":155.3806}
+{"r":"RUSSIA_CIS","c":"military","d":"2026-12-31","v":123.9042}
 {"r":"RUSSIA_CIS","c":"narrative","d":"2026-10-03","v":1.6782}
 {"r":"RUSSIA_CIS","c":"narrative","d":"2026-10-04","v":1.3183}
 {"r":"RUSSIA_CIS","c":"narrative","d":"2026-10-05","v":1.116}
@@ -6827,6 +6839,7 @@
 {"r":"RUSSIA_CIS","c":"narrative","d":"2026-12-28","v":1.3685}
 {"r":"RUSSIA_CIS","c":"narrative","d":"2026-12-29","v":1.5141}
 {"r":"RUSSIA_CIS","c":"narrative","d":"2026-12-30","v":1.3947}
+{"r":"RUSSIA_CIS","c":"narrative","d":"2026-12-31","v":1.5818}
 {"r":"RUSSIA_CIS","c":"physical","d":"2026-11-03","v":-2.5339}
 {"r":"RUSSIA_CIS","c":"physical","d":"2026-11-04","v":-0.1763}
 {"r":"RUSSIA_CIS","c":"physical","d":"2026-11-05","v":0.5089}
@@ -6882,7 +6895,7 @@
 {"r":"RUSSIA_CIS","c":"physical","d":"2026-12-27","v":-0.6456}
 {"r":"RUSSIA_CIS","c":"physical","d":"2026-12-28","v":-2.3806}
 {"r":"RUSSIA_CIS","c":"physical","d":"2026-12-29","v":-2.2972}
-{"r":"SOUTH_ASIA","c":"diplomacy","d":"2026-07-22","v":2.5052}
+{"r":"RUSSIA_CIS","c":"physical","d":"2026-12-30","v":-2.0313}
 {"r":"SOUTH_ASIA","c":"diplomacy","d":"2026-07-23","v":3.5595}
 {"r":"SOUTH_ASIA","c":"diplomacy","d":"2026-07-24","v":1.5053}
 {"r":"SOUTH_ASIA","c":"diplomacy","d":"2026-07-25","v":1.8809}
@@ -7044,7 +7057,7 @@
 {"r":"SOUTH_ASIA","c":"diplomacy","d":"2026-12-28","v":7.9319}
 {"r":"SOUTH_ASIA","c":"diplomacy","d":"2026-12-29","v":110.5949}
 {"r":"SOUTH_ASIA","c":"diplomacy","d":"2026-12-30","v":78.1696}
-{"r":"SOUTH_ASIA","c":"economy","d":"2026-07-22","v":1.925}
+{"r":"SOUTH_ASIA","c":"diplomacy","d":"2026-12-31","v":72.8942}
 {"r":"SOUTH_ASIA","c":"economy","d":"2026-07-23","v":319.5469}
 {"r":"SOUTH_ASIA","c":"economy","d":"2026-07-24","v":306.4355}
 {"r":"SOUTH_ASIA","c":"economy","d":"2026-07-25","v":4.0136}
@@ -7206,7 +7219,7 @@
 {"r":"SOUTH_ASIA","c":"economy","d":"2026-12-28","v":8.9691}
 {"r":"SOUTH_ASIA","c":"economy","d":"2026-12-29","v":118.1317}
 {"r":"SOUTH_ASIA","c":"economy","d":"2026-12-30","v":55.803}
-{"r":"SOUTH_ASIA","c":"internal","d":"2026-07-22","v":4.1654}
+{"r":"SOUTH_ASIA","c":"economy","d":"2026-12-31","v":62.8206}
 {"r":"SOUTH_ASIA","c":"internal","d":"2026-07-23","v":1.5572}
 {"r":"SOUTH_ASIA","c":"internal","d":"2026-07-24","v":2.4486}
 {"r":"SOUTH_ASIA","c":"internal","d":"2026-07-25","v":0.5767}
@@ -7368,7 +7381,7 @@
 {"r":"SOUTH_ASIA","c":"internal","d":"2026-12-28","v":3.0023}
 {"r":"SOUTH_ASIA","c":"internal","d":"2026-12-29","v":31.3419}
 {"r":"SOUTH_ASIA","c":"internal","d":"2026-12-30","v":30.4365}
-{"r":"SOUTH_ASIA","c":"military","d":"2026-07-22","v":1.8637}
+{"r":"SOUTH_ASIA","c":"internal","d":"2026-12-31","v":32.6426}
 {"r":"SOUTH_ASIA","c":"military","d":"2026-07-23","v":1117.6963}
 {"r":"SOUTH_ASIA","c":"military","d":"2026-07-24","v":2.5607}
 {"r":"SOUTH_ASIA","c":"military","d":"2026-07-25","v":1.2919}
@@ -7530,6 +7543,7 @@
 {"r":"SOUTH_ASIA","c":"military","d":"2026-12-28","v":23.1863}
 {"r":"SOUTH_ASIA","c":"military","d":"2026-12-29","v":269.2004}
 {"r":"SOUTH_ASIA","c":"military","d":"2026-12-30","v":107.1534}
+{"r":"SOUTH_ASIA","c":"military","d":"2026-12-31","v":105.4803}
 {"r":"SOUTH_ASIA","c":"narrative","d":"2026-10-04","v":1.418}
 {"r":"SOUTH_ASIA","c":"narrative","d":"2026-10-10","v":0.8968}
 {"r":"SOUTH_ASIA","c":"narrative","d":"2026-10-11","v":1.5886}
@@ -7605,6 +7619,7 @@
 {"r":"SOUTH_ASIA","c":"narrative","d":"2026-12-28","v":1.3679}
 {"r":"SOUTH_ASIA","c":"narrative","d":"2026-12-29","v":1.3797}
 {"r":"SOUTH_ASIA","c":"narrative","d":"2026-12-30","v":1.5025}
+{"r":"SOUTH_ASIA","c":"narrative","d":"2026-12-31","v":1.3995}
 {"r":"SOUTH_ASIA","c":"physical","d":"2026-11-03","v":-3.7659}
 {"r":"SOUTH_ASIA","c":"physical","d":"2026-11-04","v":-2.9977}
 {"r":"SOUTH_ASIA","c":"physical","d":"2026-11-05","v":-2.5997}
@@ -7660,7 +7675,7 @@
 {"r":"SOUTH_ASIA","c":"physical","d":"2026-12-27","v":-3.179}
 {"r":"SOUTH_ASIA","c":"physical","d":"2026-12-28","v":-6.17}
 {"r":"SOUTH_ASIA","c":"physical","d":"2026-12-29","v":-6.6506}
-{"r":"__vol__","c":"n","d":"2026-07-22","v":109.0}
+{"r":"SOUTH_ASIA","c":"physical","d":"2026-12-30","v":-5.6782}
 {"r":"__vol__","c":"n","d":"2026-07-23","v":42.0}
 {"r":"__vol__","c":"n","d":"2026-07-24","v":50.0}
 {"r":"__vol__","c":"n","d":"2026-07-25","v":93.0}
@@ -7822,3 +7837,4 @@
 {"r":"__vol__","c":"n","d":"2026-12-28","v":1183.0}
 {"r":"__vol__","c":"n","d":"2026-12-29","v":8981.0}
 {"r":"__vol__","c":"n","d":"2026-12-30","v":6977.0}
+{"r":"__vol__","c":"n","d":"2026-12-31","v":6375.0}
