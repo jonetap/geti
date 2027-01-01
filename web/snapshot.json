@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2027-01-01T06:49:47+00:00",
+ "generated_at": "2027-01-01T17:22:03+00:00",
  "date": "2026-12-31",
  "geti": 27.4,
  "delta_z": -0.77,
@@ -245,9 +245,24 @@
  ],
  "events": [
   {
-   "id": "942c675eccbd",
-   "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "id": "492a825d3477",
+   "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+   "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-01T15:56:35+00:00",
+   "note": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials i",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "48875a70a899",
+   "title": "Kashmiri man mourns 28 family members killed in avalanche",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -255,9 +270,250 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2027-01-01T05:54:42+00:00",
-   "note": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
+   "published": "2027-01-01T15:42:13+00:00",
+   "note": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "2d0cb891fb85",
+   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2027-01-01T15:21:46+00:00",
+   "note": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+   "region": "OTHER"
+  },
+  {
+   "id": "65dc6629030e",
+   "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+   "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24",
+    "france24"
+   ],
+   "published": "2027-01-01T15:08:50+00:00",
+   "note": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebr",
+   "region": "OTHER"
+  },
+  {
+   "id": "0d3b085fdac6",
+   "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-01T14:11:33+00:00",
+   "note": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI syste",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "9c83d60bb1f2",
+   "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+   "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-01T13:49:01+00:00",
+   "note": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they ha",
+   "region": "OTHER"
+  },
+  {
+   "id": "49644d838196",
+   "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+   "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2027-01-01T13:34:34+00:00",
+   "note": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest da",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "fdd03ccfef8c",
+   "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+   "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-01T13:26:36+00:00",
+   "note": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six peopl",
    "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "8fb6df230ba5",
+   "title": "Ukraine to get first Swedish combat jets in February",
+   "url": "https://www.scmp.com/news/world/europe/article/3380090/ukraine-get-first-swedish-combat-jets-february",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2027-01-01T13:01:00+00:00",
+   "note": "Ukrainian President Volodymyr Zelensky said his country is set to receive its first Gripen fighter jets from Sweden in February, in his New Year’s address. The aircraft are capable",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "1c090745bebb",
+   "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2027-01-01T12:54:02+00:00",
+   "note": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "1d73f318482f",
+   "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+   "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2027-01-01T12:16:53+00:00",
+   "note": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+   "region": "OTHER"
+  },
+  {
+   "id": "86a3cd595fff",
+   "title": "Indian-administered Kashmir mourns avalanche victims",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2027-01-01T12:01:22+00:00",
+   "note": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "09e2740eddc2",
+   "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+   "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-01T11:52:54+00:00",
+   "note": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trapped Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote a",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "6be70353e078",
+   "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+   "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2027-01-01T11:50:58+00:00",
+   "note": "Search and rescue teams continue looking for 13 missing residents, official says.",
+   "region": "OTHER"
+  },
+  {
+   "id": "3fb720b17859",
+   "title": "Six civilians killed in Ukraine truce",
+   "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2027-01-01T11:44:04+00:00",
+   "note": "Russians and Ukrainians marked the New Year on Friday amid a temporary pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, ",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "b3b625f6532e",
+   "title": "14 killed in Israeli strikes on Gaza",
+   "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2027-01-01T11:43:12+00:00",
+   "note": "Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reporte",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "6dfa831941c6",
+   "title": "Crans Montana: Swiss bar fire remembered one year on",
+   "url": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2027-01-01T09:30:32+00:00",
+   "note": "One year after a devastating fire killed 41 people at a ski bar in Switzerland, victims' families are gathering today for a ceremony to remember their loved ones. Most of those who",
+   "region": "OTHER"
+  },
+  {
+   "id": "b3e362d762ba",
+   "title": "Unifil begins final year in Lebanon",
+   "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2027-01-01T09:28:48+00:00",
+   "note": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL. The force, made up of around 7,500 peacekeepers from 45 ",
+   "region": "MIDDLE_EAST"
   },
   {
    "id": "b0e179f26120",
@@ -265,7 +521,7 @@
    "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -275,27 +531,12 @@
    "region": "OTHER"
   },
   {
-   "id": "643fdf3f0beb",
-   "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-   "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2027-01-01T03:16:07+00:00",
-   "note": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one year anniversary of a deadly fire that broke out in a bar killing 41 people gathered to celebra",
-   "region": "OTHER"
-  },
-  {
    "id": "aee03eae6123",
    "title": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
    "url": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -310,7 +551,7 @@
    "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379847/how-hong-kong-must-combat-rising-sea-levels-and-threat-inundation",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -318,36 +559,6 @@
    "published": "2027-01-01T01:30:08+00:00",
    "note": "The past year is set to be one of the warmest four on record, the others being the previous three years, as World Meteorological Organisation (WMO) secretary general Celeste Saulo ",
    "region": "OTHER"
-  },
-  {
-   "id": "a1032e681f9a",
-   "title": "沙特拦截一枚弹道导弹 也门政府军对胡塞武装发动48次空袭",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757996.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2026-12-31T08:37:18+00:00",
-   "note": "中新社北京12月31日电 综合消息：也门胡塞武装31日称，继续对沙特阿拉伯发动打击，对红海沿岸港口发出威胁警告。沙特主导的多国联军当天通报称，拦截并摧毁一枚胡塞武装向利雅得发射的弹道导弹。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "8f7a5c9ed170",
-   "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-31T21:17:56+00:00",
-   "note": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
-   "region": "AFRICA"
   },
   {
    "id": "ca8831a7de8d",
@@ -380,21 +591,6 @@
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "4cf3377dd852",
-   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-   "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-31T20:46:16+00:00",
-   "note": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-   "region": "SOUTH_ASIA"
-  },
-  {
    "id": "c1c10888aae2",
    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
@@ -408,208 +604,28 @@
    "published": "2026-12-31T20:15:31+00:00",
    "note": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
    "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "446c2d847a5d",
-   "title": "5 years on, Chinese graduate’s killing in Chicago still unresolved: ‘I often dream of him’",
-   "url": "https://www.scmp.com/news/us/article/3379999/i-often-dream-him-5-years-chinese-graduates-killing-chicago-still-unresolved",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-31T20:03:41+00:00",
-   "note": "Li Rong still pictures her son’s smiling, youthful face as it was when she last saw him before he left China to study in the United States. Nowadays, when she hears about his class",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "d4abd6c6b9de",
-   "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
-   "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-31T16:41:17+00:00",
-   "note": "Residents of the remote Gurez Valley staged a protest in Srinagar on Thursday, urging authorities to speed up rescue efforts after an avalanche buried a village in the mountainous ",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "f4091bdc5416",
-   "title": "After US airstrikes, an uneasy calm in Havana",
-   "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-31T15:46:00+00:00",
-   "note": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further es",
-   "region": "OTHER"
-  },
-  {
-   "id": "edf4838f9cf0",
-   "title": "‘No war, no peace’? Iran braces for status quo even as renewed fighting looms",
-   "url": "https://www.scmp.com/week-asia/politics/article/3379989/no-war-no-peace-iran-braces-status-quo-even-renewed-fighting-looms",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-31T14:45:56+00:00",
-   "note": "Iran is preparing for two more years of “no war, no peace” during the remainder of President Donald Trump’s term as it seeks to weaken the US capacity to resume large-scale hostili",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "30c1d203a85c",
-   "title": "What do the US military’s 2026 advances mean for its arms race with China?",
-   "url": "https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-31T14:30:07+00:00",
-   "note": "From its first long-range hypersonic missile battery to a live-fire uncrewed combat aircraft test, the US advanced several marquee conventional military programmes in 2026 that cou",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "63c20ee2a8fd",
-   "title": "Bus crash on highway in northeast Turkey kills 23 people",
-   "url": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-31T13:54:58+00:00",
-   "note": "A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy mountainous highway early on Thursday, killing 23 people and injuring 25 others.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "b52d7bc4bd3a",
-   "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-   "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-31T13:41:41+00:00",
-   "note": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been ",
-   "region": "OTHER"
-  },
-  {
-   "id": "1735c563ed0e",
-   "title": "Man shoots dead girl, 9, in Hungary, shocking nation",
-   "url": "https://www.scmp.com/news/world/europe/article/3379980/man-shoots-dead-girl-9-hungary-shocking-nation",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-31T12:34:45+00:00",
-   "note": "A man suspected of posting racist threats on social media shot dead a nine-year-old Roma girl in a village in western Hungary, Prime Minister Peter Magyar said on Thursday, describ",
-   "region": "OTHER"
-  },
-  {
-   "id": "7f9f98bfcc9b",
-   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-31T12:33:17+00:00",
-   "note": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "eab37cca3f9b",
-   "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2026-12-31T11:56:18+00:00",
-   "note": "US embassy in Cuba advises Americans to consider leaving amid ongoing tensions after strike on Havana. Plus: The dumb AI moments of 2026 Don’t already get First Thing in your inbox",
-   "region": "OTHER"
-  },
-  {
-   "id": "716e72d8b9f9",
-   "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-   "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-31T11:08:35+00:00",
-   "note": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "4faa950715ca",
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-31T10:52:37+00:00",
-   "note": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-   "region": "AFRICA"
-  },
-  {
-   "id": "c354349f1b70",
-   "title": "Avalanche in Indian Kashmir kills 28, 60 missing",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-31T10:23:12+00:00",
-   "note": "A massive avalanche buried a village in Indian-administered Kashmir killing 28 people and leaving 60 others missing, the region’s deputy chief minister said on Thursday. The pictur",
-   "region": "SOUTH_ASIA"
   }
  ],
  "breaking": [
   {
-   "id": "942c675eccbd",
-   "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "id": "492a825d3477",
+   "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+   "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-01T15:56:35+00:00",
+   "note": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials i",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "48875a70a899",
+   "title": "Kashmiri man mourns 28 family members killed in avalanche",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -617,65 +633,51 @@
    "sources": [
     "aljazeera"
    ],
-   "published": "2027-01-01T05:54:42+00:00",
-   "note": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
-   "region": "RUSSIA_CIS"
+   "published": "2027-01-01T15:42:13+00:00",
+   "note": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
+   "region": "SOUTH_ASIA"
   },
   {
-   "id": "b0e179f26120",
-   "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2027-01-01T05:27:42+00:00",
-   "note": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The m",
-   "region": "OTHER"
-  },
-  {
-   "id": "643fdf3f0beb",
-   "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-   "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+   "id": "2d0cb891fb85",
+   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "france24"
+    "bbc"
    ],
-   "published": "2027-01-01T03:16:07+00:00",
-   "note": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one year anniversary of a deadly fire that broke out in a bar killing 41 people gathered to celebra",
+   "published": "2027-01-01T15:21:46+00:00",
+   "note": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
    "region": "OTHER"
   },
   {
-   "id": "aee03eae6123",
-   "title": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province",
-   "component": "military",
+   "id": "65dc6629030e",
+   "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+   "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "scmp"
+    "france24",
+    "france24"
    ],
-   "published": "2027-01-01T02:01:57+00:00",
-   "note": "Eighteen Pakistani soldiers and 23 militants were killed in fighting in the country’s southwestern Balochistan province near the border with Afghanistan, the military said in a sta",
-   "region": "SOUTH_ASIA"
+   "published": "2027-01-01T15:08:50+00:00",
+   "note": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebr",
+   "region": "OTHER"
   }
  ],
  "coverage": {
-  "sources_ok": 20,
-  "sources_failed": 2,
-  "items": 32909,
-  "gdelt_events": 32649,
+  "sources_ok": 21,
+  "sources_failed": 1,
+  "items": 29326,
+  "gdelt_events": 29062,
   "mode": "live",
   "data_through": "2026-12-31",
-  "clusters": 247,
-  "origins": 254,
+  "clusters": 262,
+  "origins": 262,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1223,6 +1225,22 @@
   "notable": [
    {
     "kind": "judicial",
+    "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+    "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+    "country": "GB",
+    "source": "guardian",
+    "when": "2027-01-01"
+   },
+   {
+    "kind": "judicial",
+    "title": "Corruption could ‘lead to the downfall of the party’, Chinese leader Xi Jinping warns",
+    "url": "https://www.scmp.com/news/china/politics/article/3380086/corruption-could-lead-downfall-party-chinese-leader-xi-jinping-warns",
+    "country": "",
+    "source": "scmp",
+    "when": "2027-01-01"
+   },
+   {
+    "kind": "judicial",
     "title": "After 30 years, is the ANC’s domination of South African politics fading?",
     "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
     "country": "ZA",
@@ -1230,12 +1248,12 @@
     "when": "2026-12-31"
    }
   ],
-  "notable_total": 1,
+  "notable_total": 3,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 1
+   "notable": 3
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2274,12 +2292,6 @@
      "v": "green",
      "ts": "2026-12-31 20:03",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810"
-    },
-    {
-     "t": "Green flood alert in Bolivia",
-     "v": "green",
-     "ts": "2026-12-31 23:27",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
     }
    ],
    "kp": [
@@ -2293,8 +2305,8 @@
   }
  },
  "epidemic": {
-  "index": 40.8,
-  "z": -0.3,
+  "index": 41.4,
+  "z": -0.28,
   "components": [
    {
     "key": "who_don",
@@ -2320,10 +2332,10 @@
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.38,
-    "carry": 0.51,
-    "z": -0.67,
-    "score": 30.3,
+    "value": 0.76,
+    "carry": 0.55,
+    "z": -0.6,
+    "score": 32.2,
     "available": true
    }
   ],
@@ -2341,12 +2353,12 @@
   }
  },
  "doom": {
-  "index": 36.8,
-  "z": -0.32,
+  "index": 37.2,
+  "z": -0.31,
   "parts": {
    "military": -0.58,
    "hazard": -0.37,
-   "epidemic": -0.22
+   "epidemic": -0.21
   },
   "resonance": 0,
   "partial": false,
@@ -2367,13 +2379,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 32649,
+   "items": 29062,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 36,
+   "items": 34,
    "error": "",
    "undated": 0
   },
@@ -2387,14 +2399,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 38,
+   "items": 41,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 10,
+   "items": 7,
    "error": "",
    "undated": 0
   },
@@ -2421,9 +2433,9 @@
   },
   {
    "source": "un_news_zh",
-   "ok": false,
-   "items": 0,
-   "error": "解析到 0 条（可能改版）",
+   "ok": true,
+   "items": 7,
+   "error": "",
    "undated": 0
   },
   {
@@ -2443,7 +2455,7 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 17,
+   "items": 16,
    "error": "",
    "undated": 0
   },
@@ -2522,7 +2534,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "error": ""
   },
   {
@@ -2540,7 +2552,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 5101,
+   "items": 10006,
    "error": ""
   },
   {
