@@ -1,182 +1,182 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2026-12-31T21:23:09+00:00",
- "date": "2026-12-30",
- "geti": 30.4,
- "delta_z": -0.36,
- "delta_pts": 2.6,
+ "generated_at": "2027-01-01T06:49:47+00:00",
+ "date": "2026-12-31",
+ "geti": 27.4,
+ "delta_z": -0.77,
+ "delta_pts": -3.1,
  "confidence": 0.98,
  "history_days": 120,
- "driver_region": "EAST_ASIA",
- "driver_label": "东亚",
+ "driver_region": "NORTH_AMERICA",
+ "driver_label": "北美",
  "regions": [
-  {
-   "code": "EAST_ASIA",
-   "label": "东亚",
-   "score": 67.9,
-   "delta": 16.8,
-   "excluded": false,
-   "drivers": [
-    [
-     "physical",
-     2.1
-    ],
-    [
-     "diplomacy",
-     0.42
-    ]
-   ]
-  },
   {
    "code": "OTHER",
    "label": "其他",
-   "score": 62.2,
-   "delta": -7.1,
+   "score": 64.9,
+   "delta": 2.7,
    "excluded": true,
    "drivers": [
     [
-     "diplomacy",
-     0.81
+     "physical",
+     0.79
     ],
     [
      "military",
-     0.62
+     0.6
     ]
    ]
   },
   {
    "code": "NORTH_AMERICA",
    "label": "北美",
-   "score": 56.0,
-   "delta": 0.6,
+   "score": 55.7,
+   "delta": -0.3,
    "excluded": false,
    "drivers": [
     [
      "internal",
-     0.35
+     0.31
     ],
     [
-     "diplomacy",
-     0.28
+     "military",
+     0.27
     ]
    ]
   },
   {
    "code": "LATAM",
    "label": "拉美",
-   "score": 53.5,
-   "delta": -0.9,
-   "excluded": false,
-   "drivers": [
-    [
-     "diplomacy",
-     0.35
-    ],
-    [
-     "internal",
-     0.11
-    ]
-   ]
-  },
-  {
-   "code": "EUROPE",
-   "label": "欧洲",
-   "score": 51.6,
+   "score": 53.1,
    "delta": -0.4,
    "excluded": false,
    "drivers": [
     [
      "diplomacy",
-     0.42
+     0.28
     ],
     [
-     "physical",
-     -0.26
-    ]
-   ]
-  },
-  {
-   "code": "RUSSIA_CIS",
-   "label": "俄与独联体",
-   "score": 51.4,
-   "delta": 2.1,
-   "excluded": false,
-   "drivers": [
-    [
-     "military",
-     0.39
-    ],
-    [
-     "diplomacy",
-     0.23
-    ]
-   ]
-  },
-  {
-   "code": "SOUTH_ASIA",
-   "label": "南亚",
-   "score": 50.9,
-   "delta": -3.3,
-   "excluded": false,
-   "drivers": [
-    [
-     "physical",
-     -0.32
-    ],
-    [
-     "military",
-     0.18
+     "economy",
+     0.17
     ]
    ]
   },
   {
    "code": "MIDDLE_EAST",
    "label": "中东",
-   "score": 49.5,
-   "delta": 0.3,
+   "score": 52.8,
+   "delta": 3.4,
    "excluded": false,
    "drivers": [
     [
-     "physical",
-     -0.32
+     "military",
+     0.41
     ],
     [
-     "military",
-     0.14
+     "physical",
+     -0.3
     ]
    ]
   },
   {
-   "code": "AFRICA",
-   "label": "非洲",
-   "score": 47.9,
-   "delta": -6.0,
+   "code": "EAST_ASIA",
+   "label": "东亚",
+   "score": 49.5,
+   "delta": -18.4,
    "excluded": false,
    "drivers": [
     [
      "physical",
-     -0.52
+     -0.36
     ],
     [
-     "diplomacy",
-     0.34
+     "military",
+     0.23
     ]
    ]
   },
   {
    "code": "OCEANIA",
    "label": "大洋洲",
-   "score": 46.5,
-   "delta": -3.4,
+   "score": 49.5,
+   "delta": 3.0,
    "excluded": false,
    "drivers": [
     [
      "economy",
-     -0.22
+     -0.07
+    ],
+    [
+     "diplomacy",
+     -0.02
+    ]
+   ]
+  },
+  {
+   "code": "AFRICA",
+   "label": "非洲",
+   "score": 49.4,
+   "delta": 1.5,
+   "excluded": false,
+   "drivers": [
+    [
+     "physical",
+     -0.69
     ],
     [
      "military",
-     -0.19
+     0.43
+    ]
+   ]
+  },
+  {
+   "code": "RUSSIA_CIS",
+   "label": "俄与独联体",
+   "score": 49.3,
+   "delta": -2.1,
+   "excluded": false,
+   "drivers": [
+    [
+     "physical",
+     -0.28
+    ],
+    [
+     "military",
+     0.26
+    ]
+   ]
+  },
+  {
+   "code": "EUROPE",
+   "label": "欧洲",
+   "score": 49.1,
+   "delta": -2.5,
+   "excluded": false,
+   "drivers": [
+    [
+     "physical",
+     -0.41
+    ],
+    [
+     "internal",
+     0.19
+    ]
+   ]
+  },
+  {
+   "code": "SOUTH_ASIA",
+   "label": "南亚",
+   "score": 48.5,
+   "delta": -2.4,
+   "excluded": false,
+   "drivers": [
+    [
+     "physical",
+     -0.66
+    ],
+    [
+     "economy",
+     0.22
     ]
    ]
   }
@@ -186,158 +186,128 @@
    "key": "military",
    "label": "军事升级",
    "weight": 0.26,
-   "effective_weight": 0.26,
+   "effective_weight": 0.333,
    "available": true,
-   "z": 0.37,
-   "score": 61.4,
-   "contrib": 0.143
+   "z": 0.27,
+   "score": 58.3,
+   "contrib": 0.368
   },
   {
    "key": "physical",
    "label": "物理征兆",
    "weight": 0.22,
-   "effective_weight": 0.22,
-   "available": true,
-   "z": 2.1,
-   "score": 93.3,
-   "contrib": 0.69
+   "effective_weight": 0.0,
+   "available": false,
+   "z": null,
+   "score": null,
+   "contrib": 0.0
   },
   {
    "key": "diplomacy",
    "label": "外交",
    "weight": 0.18,
-   "effective_weight": 0.18,
+   "effective_weight": 0.231,
    "available": true,
-   "z": 0.42,
-   "score": 62.8,
-   "contrib": 0.113
+   "z": 0.25,
+   "score": 57.6,
+   "contrib": 0.234
   },
   {
    "key": "economy",
    "label": "经济",
    "weight": 0.15,
-   "effective_weight": 0.15,
+   "effective_weight": 0.192,
    "available": true,
-   "z": -0.17,
-   "score": 44.6,
-   "contrib": -0.039
+   "z": 0.26,
+   "score": 58.1,
+   "contrib": 0.207
   },
   {
    "key": "internal",
    "label": "内部动荡",
    "weight": 0.11,
-   "effective_weight": 0.11,
+   "effective_weight": 0.141,
    "available": true,
-   "z": -0.09,
-   "score": 47.3,
-   "contrib": -0.014
+   "z": 0.31,
+   "score": 59.4,
+   "contrib": 0.178
   },
   {
    "key": "narrative",
    "label": "信息/叙事",
    "weight": 0.08,
-   "effective_weight": 0.08,
+   "effective_weight": 0.103,
    "available": true,
-   "z": -0.01,
-   "score": 49.6,
-   "contrib": -0.001
+   "z": -0.03,
+   "score": 49.1,
+   "contrib": -0.012
   }
  ],
  "events": [
   {
-   "id": "8f7a5c9ed170",
-   "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-   "component": "military",
+   "id": "942c675eccbd",
+   "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-31T21:17:56+00:00",
-   "note": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
-   "region": "AFRICA"
-  },
-  {
-   "id": "ca8831a7de8d",
-   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-31T21:12:28+00:00",
-   "note": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-   "region": "OTHER"
-  },
-  {
-   "id": "bda9a9d2c0a6",
-   "title": "Pakistan: Dozens killed as Baloch rebels target army post",
-   "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-31T21:01:00+00:00",
-   "note": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "4cf3377dd852",
-   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-   "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-31T20:46:16+00:00",
-   "note": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "67b2c4c61830",
-   "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-   "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-31T20:34:16+00:00",
-   "note": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
-   "region": "LATAM"
-  },
-  {
-   "id": "c1c10888aae2",
-   "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-31T20:15:31+00:00",
-   "note": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Khar",
+   "published": "2027-01-01T05:54:42+00:00",
+   "note": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "446c2d847a5d",
-   "title": "5 years on, Chinese graduate’s killing in Chicago still unresolved: ‘I often dream of him’",
-   "url": "https://www.scmp.com/news/us/article/3379999/i-often-dream-him-5-years-chinese-graduates-killing-chicago-still-unresolved",
+   "id": "b0e179f26120",
+   "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-01T05:27:42+00:00",
+   "note": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The m",
+   "region": "OTHER"
+  },
+  {
+   "id": "643fdf3f0beb",
+   "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+   "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2027-01-01T03:16:07+00:00",
+   "note": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one year anniversary of a deadly fire that broke out in a bar killing 41 people gathered to celebra",
+   "region": "OTHER"
+  },
+  {
+   "id": "aee03eae6123",
+   "title": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2027-01-01T02:01:57+00:00",
+   "note": "Eighteen Pakistani soldiers and 23 militants were killed in fighting in the country’s southwestern Balochistan province near the border with Afghanistan, the military said in a sta",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "97818ca24847",
+   "title": "How Hong Kong must combat rising sea levels and threat of inundation",
+   "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379847/how-hong-kong-must-combat-rising-sea-levels-and-threat-inundation",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -345,83 +315,8 @@
    "sources": [
     "scmp"
    ],
-   "published": "2026-12-31T20:03:41+00:00",
-   "note": "Li Rong still pictures her son’s smiling, youthful face as it was when she last saw him before he left China to study in the United States. Nowadays, when she hears about his class",
-   "region": "EAST_ASIA"
-  },
-  {
-   "id": "301ee0c62b58",
-   "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-   "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-31T19:25:01+00:00",
-   "note": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "d4abd6c6b9de",
-   "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
-   "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
-   "component": "internal",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2026-12-31T16:41:17+00:00",
-   "note": "Residents of the remote Gurez Valley staged a protest in Srinagar on Thursday, urging authorities to speed up rescue efforts after an avalanche buried a village in the mountainous ",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "0f2d98f5082f",
-   "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-31T16:12:15+00:00",
-   "note": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
-   "region": "AFRICA"
-  },
-  {
-   "id": "465160a97f62",
-   "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2026-12-31T16:05:31+00:00",
-   "note": "Ukraine's military says three people killed while Russia reports a reduction in fighting along the front line.",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "f4091bdc5416",
-   "title": "After US airstrikes, an uneasy calm in Havana",
-   "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-31T15:46:00+00:00",
-   "note": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further es",
+   "published": "2027-01-01T01:30:08+00:00",
+   "note": "The past year is set to be one of the warmest four on record, the others being the previous three years, as World Meteorological Organisation (WMO) secretary general Celeste Saulo ",
    "region": "OTHER"
   },
   {
@@ -438,6 +333,126 @@
    "published": "2026-12-31T08:37:18+00:00",
    "note": "中新社北京12月31日电 综合消息：也门胡塞武装31日称，继续对沙特阿拉伯发动打击，对红海沿岸港口发出威胁警告。沙特主导的多国联军当天通报称，拦截并摧毁一枚胡塞武装向利雅得发射的弹道导弹。",
    "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "8f7a5c9ed170",
+   "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-31T21:17:56+00:00",
+   "note": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+   "region": "AFRICA"
+  },
+  {
+   "id": "ca8831a7de8d",
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-31T21:12:28+00:00",
+   "note": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "region": "OTHER"
+  },
+  {
+   "id": "bda9a9d2c0a6",
+   "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+   "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-31T21:01:00+00:00",
+   "note": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "4cf3377dd852",
+   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+   "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2026-12-31T20:46:16+00:00",
+   "note": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "c1c10888aae2",
+   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2026-12-31T20:15:31+00:00",
+   "note": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "446c2d847a5d",
+   "title": "5 years on, Chinese graduate’s killing in Chicago still unresolved: ‘I often dream of him’",
+   "url": "https://www.scmp.com/news/us/article/3379999/i-often-dream-him-5-years-chinese-graduates-killing-chicago-still-unresolved",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2026-12-31T20:03:41+00:00",
+   "note": "Li Rong still pictures her son’s smiling, youthful face as it was when she last saw him before he left China to study in the United States. Nowadays, when she hears about his class",
+   "region": "EAST_ASIA"
+  },
+  {
+   "id": "d4abd6c6b9de",
+   "title": "Indian Kashmir: Protesters demand evacuation after avalanche kills 65",
+   "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2026-12-31T16:41:17+00:00",
+   "note": "Residents of the remote Gurez Valley staged a protest in Srinagar on Thursday, urging authorities to speed up rescue efforts after an avalanche buried a village in the mountainous ",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "f4091bdc5416",
+   "title": "After US airstrikes, an uneasy calm in Havana",
+   "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2026-12-31T15:46:00+00:00",
+   "note": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further es",
+   "region": "OTHER"
   },
   {
    "id": "edf4838f9cf0",
@@ -588,94 +603,79 @@
    "published": "2026-12-31T10:23:12+00:00",
    "note": "A massive avalanche buried a village in Indian-administered Kashmir killing 28 people and leaving 60 others missing, the region’s deputy chief minister said on Thursday. The pictur",
    "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "6e82842eff2f",
-   "title": "Tour bus plunges off icy highway in Turkey, killing 23",
-   "url": "https://www.scmp.com/news/world/europe/article/3379923/tour-bus-plunges-icy-highway-turkey-killing-23",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2026-12-31T07:21:10+00:00",
-   "note": "A coach carrying tourists from northeastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and injuring 25 others, officia",
-   "region": "MIDDLE_EAST"
   }
  ],
  "breaking": [
   {
-   "id": "8f7a5c9ed170",
-   "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-   "component": "military",
+   "id": "942c675eccbd",
+   "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "aljazeera"
    ],
-   "published": "2026-12-31T21:17:56+00:00",
-   "note": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
-   "region": "AFRICA"
+   "published": "2027-01-01T05:54:42+00:00",
+   "note": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "ca8831a7de8d",
-   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "id": "b0e179f26120",
+   "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "bbc"
+    "guardian"
    ],
-   "published": "2026-12-31T21:12:28+00:00",
-   "note": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "published": "2027-01-01T05:27:42+00:00",
+   "note": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The m",
    "region": "OTHER"
   },
   {
-   "id": "bda9a9d2c0a6",
-   "title": "Pakistan: Dozens killed as Baloch rebels target army post",
-   "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
+   "id": "643fdf3f0beb",
+   "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+   "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "dw"
+    "france24"
    ],
-   "published": "2026-12-31T21:01:00+00:00",
-   "note": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
-   "region": "SOUTH_ASIA"
+   "published": "2027-01-01T03:16:07+00:00",
+   "note": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one year anniversary of a deadly fire that broke out in a bar killing 41 people gathered to celebra",
+   "region": "OTHER"
   },
   {
-   "id": "4cf3377dd852",
-   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-   "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+   "id": "aee03eae6123",
+   "title": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "aljazeera"
+    "scmp"
    ],
-   "published": "2026-12-31T20:46:16+00:00",
-   "note": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+   "published": "2027-01-01T02:01:57+00:00",
+   "note": "Eighteen Pakistani soldiers and 23 militants were killed in fighting in the country’s southwestern Balochistan province near the border with Afghanistan, the military said in a sta",
    "region": "SOUTH_ASIA"
   }
  ],
  "coverage": {
   "sources_ok": 20,
   "sources_failed": 2,
-  "items": 37756,
-  "gdelt_events": 37494,
+  "items": 32909,
+  "gdelt_events": 32649,
   "mode": "live",
-  "data_through": "2026-12-30",
-  "clusters": 250,
-  "origins": 253,
+  "data_through": "2026-12-31",
+  "clusters": 247,
+  "origins": 254,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -684,63 +684,59 @@
   ],
   "components_covered": 58,
   "components_required": 66,
-  "components_saturated": 1,
-  "saturated_ratio": 0.017,
+  "components_saturated": 0,
+  "saturated_ratio": 0.0,
   "note": "覆盖不足时请看置信度，不要看指数"
  },
  "diagnostics": {
-  "region": "EAST_ASIA",
+  "region": "NORTH_AMERICA",
   "history_days": 90,
   "components": {
    "military": {
-    "now": 0.96,
-    "p50": 0.62,
-    "p90": 1.12,
-    "ratio": 1.53,
-    "z": 0.37
+    "now": 3.3,
+    "p50": 2.51,
+    "p90": 3.44,
+    "ratio": 1.32,
+    "z": 0.27
    },
    "physical": {
-    "now": 0.14,
-    "p50": -14.55,
-    "p90": -2.9,
-    "ratio": -0.01,
-    "z": 2.1
+    "now": 0.0,
+    "p50": null,
+    "p90": null,
+    "ratio": null,
+    "z": null
    },
    "diplomacy": {
-    "now": 0.94,
-    "p50": 0.57,
-    "p90": 0.81,
-    "ratio": 1.65,
-    "z": 0.42
+    "now": 2.23,
+    "p50": 1.76,
+    "p90": 2.58,
+    "ratio": 1.26,
+    "z": 0.25
    },
    "economy": {
-    "now": 0.33,
-    "p50": 0.45,
-    "p90": 1.16,
-    "ratio": 0.73,
-    "z": -0.17
+    "now": 2.05,
+    "p50": 1.61,
+    "p90": 2.53,
+    "ratio": 1.27,
+    "z": 0.26
    },
    "internal": {
-    "now": 0.3,
-    "p50": 0.35,
-    "p90": 0.86,
-    "ratio": 0.84,
-    "z": -0.09
+    "now": 1.12,
+    "p50": 0.82,
+    "p90": 1.24,
+    "ratio": 1.37,
+    "z": 0.31
    },
    "narrative": {
-    "now": 0.04,
-    "p50": 0.05,
-    "p90": 0.1,
+    "now": 0.05,
+    "p50": 0.06,
+    "p90": 0.11,
     "ratio": null,
-    "z": -0.01
+    "z": -0.03
    }
   }
  },
  "series": [
-  {
-   "date": "2026-09-02",
-   "geti": 50.0
-  },
   {
    "date": "2026-09-03",
    "geti": 50.0
@@ -799,295 +795,295 @@
   },
   {
    "date": "2026-09-17",
-   "geti": 50.9
+   "geti": 50.4
   },
   {
    "date": "2026-09-18",
-   "geti": 47.4
+   "geti": 47.2
   },
   {
    "date": "2026-09-19",
-   "geti": 51.6
+   "geti": 50.9
   },
   {
    "date": "2026-09-20",
-   "geti": 57.8
+   "geti": 56.9
   },
   {
    "date": "2026-09-21",
-   "geti": 55.1
+   "geti": 54.2
   },
   {
    "date": "2026-09-22",
-   "geti": 53.3
+   "geti": 52.4
   },
   {
    "date": "2026-09-23",
-   "geti": 55.1
-  },
-  {
-   "date": "2026-09-24",
-   "geti": 51.9
-  },
-  {
-   "date": "2026-09-25",
-   "geti": 50.5
-  },
-  {
-   "date": "2026-09-26",
-   "geti": 55.4
-  },
-  {
-   "date": "2026-09-27",
-   "geti": 54.8
-  },
-  {
-   "date": "2026-09-28",
-   "geti": 50.7
-  },
-  {
-   "date": "2026-09-29",
-   "geti": 48.8
-  },
-  {
-   "date": "2026-09-30",
-   "geti": 44.6
-  },
-  {
-   "date": "2026-10-01",
-   "geti": 39.4
-  },
-  {
-   "date": "2026-10-02",
-   "geti": 45.1
-  },
-  {
-   "date": "2026-10-03",
-   "geti": 45.8
-  },
-  {
-   "date": "2026-10-04",
-   "geti": 45.9
-  },
-  {
-   "date": "2026-10-05",
-   "geti": 50.1
-  },
-  {
-   "date": "2026-10-06",
-   "geti": 52.8
-  },
-  {
-   "date": "2026-10-07",
-   "geti": 51.7
-  },
-  {
-   "date": "2026-10-08",
-   "geti": 51.0
-  },
-  {
-   "date": "2026-10-09",
    "geti": 54.3
   },
   {
-   "date": "2026-10-10",
-   "geti": 59.9
+   "date": "2026-09-24",
+   "geti": 51.0
   },
   {
-   "date": "2026-10-11",
-   "geti": 64.4
-  },
-  {
-   "date": "2026-10-12",
-   "geti": 59.8
-  },
-  {
-   "date": "2026-10-13",
-   "geti": 59.4
-  },
-  {
-   "date": "2026-10-14",
-   "geti": 59.8
-  },
-  {
-   "date": "2026-10-15",
-   "geti": 63.7
-  },
-  {
-   "date": "2026-10-16",
-   "geti": 64.0
-  },
-  {
-   "date": "2026-10-17",
-   "geti": 63.7
-  },
-  {
-   "date": "2026-10-18",
-   "geti": 64.7
-  },
-  {
-   "date": "2026-10-19",
-   "geti": 65.4
-  },
-  {
-   "date": "2026-10-20",
-   "geti": 61.6
-  },
-  {
-   "date": "2026-10-21",
-   "geti": 57.0
-  },
-  {
-   "date": "2026-10-22",
-   "geti": 56.1
-  },
-  {
-   "date": "2026-10-23",
-   "geti": 59.7
-  },
-  {
-   "date": "2026-10-24",
-   "geti": 62.6
-  },
-  {
-   "date": "2026-10-25",
-   "geti": 67.7
-  },
-  {
-   "date": "2026-10-26",
+   "date": "2026-09-25",
    "geti": 49.7
   },
   {
-   "date": "2026-10-27",
-   "geti": 52.9
+   "date": "2026-09-26",
+   "geti": 54.6
   },
   {
-   "date": "2026-10-28",
-   "geti": 52.9
+   "date": "2026-09-27",
+   "geti": 54.0
   },
   {
-   "date": "2026-10-29",
-   "geti": 57.8
+   "date": "2026-09-28",
+   "geti": 50.0
   },
   {
-   "date": "2026-10-30",
-   "geti": 43.2
+   "date": "2026-09-29",
+   "geti": 48.1
   },
   {
-   "date": "2026-10-31",
-   "geti": 53.0
+   "date": "2026-09-30",
+   "geti": 44.0
   },
   {
-   "date": "2026-11-01",
-   "geti": 40.1
+   "date": "2026-10-01",
+   "geti": 39.1
   },
   {
-   "date": "2026-11-02",
-   "geti": 40.0
+   "date": "2026-10-02",
+   "geti": 44.8
   },
   {
-   "date": "2026-11-03",
-   "geti": 55.0
+   "date": "2026-10-03",
+   "geti": 46.8
   },
   {
-   "date": "2026-11-04",
+   "date": "2026-10-04",
+   "geti": 46.2
+  },
+  {
+   "date": "2026-10-05",
+   "geti": 50.4
+  },
+  {
+   "date": "2026-10-06",
+   "geti": 52.6
+  },
+  {
+   "date": "2026-10-07",
+   "geti": 51.3
+  },
+  {
+   "date": "2026-10-08",
+   "geti": 50.5
+  },
+  {
+   "date": "2026-10-09",
+   "geti": 53.8
+  },
+  {
+   "date": "2026-10-10",
+   "geti": 59.3
+  },
+  {
+   "date": "2026-10-11",
    "geti": 63.9
   },
   {
-   "date": "2026-11-05",
-   "geti": 67.3
+   "date": "2026-10-12",
+   "geti": 59.2
   },
   {
-   "date": "2026-11-06",
-   "geti": 70.5
+   "date": "2026-10-13",
+   "geti": 58.7
   },
   {
-   "date": "2026-11-07",
-   "geti": 68.8
+   "date": "2026-10-14",
+   "geti": 59.1
   },
   {
-   "date": "2026-11-08",
-   "geti": 71.1
+   "date": "2026-10-15",
+   "geti": 62.9
   },
   {
-   "date": "2026-11-09",
-   "geti": 71.2
+   "date": "2026-10-16",
+   "geti": 63.2
   },
   {
-   "date": "2026-11-10",
-   "geti": 73.5
+   "date": "2026-10-17",
+   "geti": 62.9
   },
   {
-   "date": "2026-11-11",
-   "geti": 75.1
+   "date": "2026-10-18",
+   "geti": 64.0
   },
   {
-   "date": "2026-11-12",
-   "geti": 75.5
-  },
-  {
-   "date": "2026-11-13",
-   "geti": 75.5
-  },
-  {
-   "date": "2026-11-14",
-   "geti": 75.7
-  },
-  {
-   "date": "2026-11-15",
-   "geti": 75.2
-  },
-  {
-   "date": "2026-11-16",
-   "geti": 74.3
-  },
-  {
-   "date": "2026-11-17",
-   "geti": 76.3
-  },
-  {
-   "date": "2026-11-18",
-   "geti": 76.7
-  },
-  {
-   "date": "2026-11-19",
-   "geti": 77.0
-  },
-  {
-   "date": "2026-11-20",
-   "geti": 76.9
-  },
-  {
-   "date": "2026-11-21",
-   "geti": 76.4
-  },
-  {
-   "date": "2026-11-22",
-   "geti": 73.3
-  },
-  {
-   "date": "2026-11-23",
-   "geti": 69.0
-  },
-  {
-   "date": "2026-11-24",
-   "geti": 67.2
-  },
-  {
-   "date": "2026-11-25",
-   "geti": 64.4
-  },
-  {
-   "date": "2026-11-26",
+   "date": "2026-10-19",
    "geti": 64.9
   },
   {
-   "date": "2026-11-27",
+   "date": "2026-10-20",
+   "geti": 61.1
+  },
+  {
+   "date": "2026-10-21",
+   "geti": 56.4
+  },
+  {
+   "date": "2026-10-22",
+   "geti": 55.5
+  },
+  {
+   "date": "2026-10-23",
+   "geti": 59.1
+  },
+  {
+   "date": "2026-10-24",
+   "geti": 61.9
+  },
+  {
+   "date": "2026-10-25",
+   "geti": 66.8
+  },
+  {
+   "date": "2026-10-26",
+   "geti": 49.0
+  },
+  {
+   "date": "2026-10-27",
+   "geti": 52.0
+  },
+  {
+   "date": "2026-10-28",
+   "geti": 51.8
+  },
+  {
+   "date": "2026-10-29",
+   "geti": 56.7
+  },
+  {
+   "date": "2026-10-30",
+   "geti": 42.4
+  },
+  {
+   "date": "2026-10-31",
+   "geti": 52.0
+  },
+  {
+   "date": "2026-11-01",
+   "geti": 39.4
+  },
+  {
+   "date": "2026-11-02",
+   "geti": 39.2
+  },
+  {
+   "date": "2026-11-03",
+   "geti": 54.1
+  },
+  {
+   "date": "2026-11-04",
    "geti": 63.0
   },
   {
+   "date": "2026-11-05",
+   "geti": 66.4
+  },
+  {
+   "date": "2026-11-06",
+   "geti": 69.7
+  },
+  {
+   "date": "2026-11-07",
+   "geti": 68.2
+  },
+  {
+   "date": "2026-11-08",
+   "geti": 70.6
+  },
+  {
+   "date": "2026-11-09",
+   "geti": 70.8
+  },
+  {
+   "date": "2026-11-10",
+   "geti": 73.2
+  },
+  {
+   "date": "2026-11-11",
+   "geti": 74.9
+  },
+  {
+   "date": "2026-11-12",
+   "geti": 75.3
+  },
+  {
+   "date": "2026-11-13",
+   "geti": 75.3
+  },
+  {
+   "date": "2026-11-14",
+   "geti": 75.5
+  },
+  {
+   "date": "2026-11-15",
+   "geti": 75.1
+  },
+  {
+   "date": "2026-11-16",
+   "geti": 74.2
+  },
+  {
+   "date": "2026-11-17",
+   "geti": 76.2
+  },
+  {
+   "date": "2026-11-18",
+   "geti": 76.5
+  },
+  {
+   "date": "2026-11-19",
+   "geti": 76.7
+  },
+  {
+   "date": "2026-11-20",
+   "geti": 76.7
+  },
+  {
+   "date": "2026-11-21",
+   "geti": 76.2
+  },
+  {
+   "date": "2026-11-22",
+   "geti": 73.0
+  },
+  {
+   "date": "2026-11-23",
+   "geti": 68.5
+  },
+  {
+   "date": "2026-11-24",
+   "geti": 66.6
+  },
+  {
+   "date": "2026-11-25",
+   "geti": 63.8
+  },
+  {
+   "date": "2026-11-26",
+   "geti": 64.6
+  },
+  {
+   "date": "2026-11-27",
+   "geti": 62.8
+  },
+  {
    "date": "2026-11-28",
-   "geti": 64.8
+   "geti": 64.7
   },
   {
    "date": "2026-11-29",
@@ -1095,27 +1091,27 @@
   },
   {
    "date": "2026-11-30",
-   "geti": 62.9
+   "geti": 62.7
   },
   {
    "date": "2026-12-01",
-   "geti": 67.6
+   "geti": 67.3
   },
   {
    "date": "2026-12-02",
-   "geti": 70.2
+   "geti": 70.0
   },
   {
    "date": "2026-12-03",
-   "geti": 69.8
+   "geti": 69.7
   },
   {
    "date": "2026-12-04",
-   "geti": 69.4
+   "geti": 69.3
   },
   {
    "date": "2026-12-05",
-   "geti": 65.4
+   "geti": 65.3
   },
   {
    "date": "2026-12-06",
@@ -1187,7 +1183,7 @@
   },
   {
    "date": "2026-12-23",
-   "geti": 43.8
+   "geti": 43.9
   },
   {
    "date": "2026-12-24",
@@ -1199,7 +1195,7 @@
   },
   {
    "date": "2026-12-26",
-   "geti": 34.7
+   "geti": 34.8
   },
   {
    "date": "2026-12-27",
@@ -1215,36 +1211,16 @@
   },
   {
    "date": "2026-12-30",
-   "geti": 30.4
+   "geti": 30.5
+  },
+  {
+   "date": "2026-12-31",
+   "geti": 27.4
   }
  ],
  "policy": {
   "items": [],
   "notable": [
-   {
-    "kind": "judicial",
-    "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-    "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-    "country": "BR",
-    "source": "aljazeera",
-    "when": "2026-12-31"
-   },
-   {
-    "kind": "judicial",
-    "title": "Iron fist against corruption and countdown to 21st party congress: 2026 in China politics",
-    "url": "https://www.scmp.com/news/china/article/3379916/iron-fist-against-corruption-and-countdown-21st-party-congress-2026-china-politics",
-    "country": "CN",
-    "source": "scmp",
-    "when": "2026-12-31"
-   },
-   {
-    "kind": "judicial",
-    "title": "Philippines’ Sara Duterte urged to ‘accept the reality’ she’s no longer VP",
-    "url": "https://www.scmp.com/week-asia/politics/article/3379909/philippines-sara-duterte-urged-accept-reality-shes-no-longer-vp",
-    "country": "PH",
-    "source": "scmp",
-    "when": "2026-12-31"
-   },
    {
     "kind": "judicial",
     "title": "After 30 years, is the ANC’s domination of South African politics fading?",
@@ -1254,12 +1230,12 @@
     "when": "2026-12-31"
    }
   ],
-  "notable_total": 4,
+  "notable_total": 1,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 0,
-   "notable": 4
+   "notable": 1
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -1321,31 +1297,31 @@
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 107,
+    "items": 106,
     "error": ""
    },
    {
     "source": "fred:DCOILWTICO",
     "ok": true,
-    "items": 104,
+    "items": 103,
     "error": ""
    },
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 107,
+    "items": 106,
     "error": ""
    },
    {
     "source": "fred:DTWEXBGS",
     "ok": true,
-    "items": 100,
+    "items": 99,
     "error": ""
    },
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 103,
+    "items": 102,
     "error": ""
    }
   ],
@@ -2134,7 +2110,7 @@
    ]
   },
   "asof": "2026-11-01",
-  "lag_months": 1,
+  "lag_months": 2,
   "source": "FRED / IMF 商品价格（月度）",
   "health": [
    {
@@ -2171,27 +2147,27 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 35.6,
-  "z": -0.47,
+  "index": 35.1,
+  "z": -0.49,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 9.13,
-    "carry": 8.22,
-    "z": -0.38,
-    "score": 38.4,
+    "value": 9.04,
+    "carry": 8.3,
+    "z": -0.34,
+    "score": 39.5,
     "available": true
    },
    {
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 11.0,
-    "carry": 12.29,
-    "z": -0.51,
-    "score": 34.7,
+    "value": 8.0,
+    "carry": 11.79,
+    "z": -0.63,
+    "score": 31.2,
     "available": true
    },
    {
@@ -2199,9 +2175,9 @@
     "label": "灾害事件",
     "weight": 0.2,
     "value": 0.0,
-    "carry": 0.75,
-    "z": -1.58,
-    "score": 12.2,
+    "carry": 0.68,
+    "z": -1.64,
+    "score": 11.5,
     "available": true
    },
    {
@@ -2209,128 +2185,116 @@
     "label": "红色预警",
     "weight": 0.16,
     "value": 0.0,
-    "carry": 0.1,
-    "z": 0.17,
-    "score": 55.2,
+    "carry": 0.09,
+    "z": 0.15,
+    "score": 54.5,
     "available": true
    },
    {
     "key": "space_weather",
     "label": "地磁扰动",
     "weight": 0.1,
-    "value": 4.33,
-    "carry": 2.99,
-    "z": 0.46,
-    "score": 64.0,
+    "value": 3.67,
+    "carry": 3.07,
+    "z": 0.54,
+    "score": 66.2,
     "available": true
    }
   ],
-  "history_days": 56,
+  "history_days": 57,
   "components_ok": 5,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 13,
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "ongoing": true
   },
   "evidence": {
    "quake": [
     {
-     "t": "50 km WNW of San Antonio de los Cobres, Argentina",
+     "t": "144 km S of Boyolangu, Indonesia",
      "v": 6.0,
-     "ts": "2026-12-30T13:08+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2"
+     "ts": "2026-12-31T02:17+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv"
     },
     {
-     "t": "62 km NNE of Hihifo, Tonga",
-     "v": 5.4,
-     "ts": "2026-12-30T20:25+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6"
-    },
-    {
-     "t": "South Indian Ocean",
+     "t": "248 km ESE of Biak, Indonesia",
      "v": 5.1,
-     "ts": "2026-12-30T19:56+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey"
+     "ts": "2026-12-31T11:37+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz"
     },
     {
-     "t": "88 km S of Lata, Solomon Islands",
-     "v": 5.1,
-     "ts": "2026-12-30T04:22+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay"
-    },
-    {
-     "t": "13 km SSE of Aomori, Japan",
-     "v": 5.1,
-     "ts": "2026-12-30T02:14+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah"
-    },
-    {
-     "t": "West Chile Rise",
-     "v": 5.0,
-     "ts": "2026-12-30T03:48+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9an"
-    },
-    {
-     "t": "232 km ENE of Neiafu, Tonga",
+     "t": "92 km SSE of Lakatoro, Vanuatu",
      "v": 4.8,
-     "ts": "2026-12-30T18:23+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ec"
+     "ts": "2026-12-31T22:47+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8"
     },
     {
-     "t": "central Mid-Atlantic Ridge",
-     "v": 4.6,
-     "ts": "2026-12-30T21:24+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fv"
+     "t": "73 km SW of Lixoúri, Greece",
+     "v": 4.7,
+     "ts": "2026-12-31T13:02+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8"
     },
     {
-     "t": "28 km S of Palaióchora, Greece",
-     "v": 4.6,
-     "ts": "2026-12-30T15:26+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9df"
+     "t": "23 km ESE of Flor de Cacao, Mexico",
+     "v": 4.7,
+     "ts": "2026-12-31T06:44+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0"
     },
     {
-     "t": "11 km N of Cortes, Philippines",
+     "t": "15 km SSW of Methóni, Greece",
      "v": 4.6,
-     "ts": "2026-12-30T14:11+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d9"
+     "ts": "2026-12-31T04:49+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jb"
+    },
+    {
+     "t": "273 km E of Levuka, Fiji",
+     "v": 4.6,
+     "ts": "2026-12-31T00:36+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hn"
+    },
+    {
+     "t": "Southwest Indian Ridge",
+     "v": 4.5,
+     "ts": "2026-12-31T02:06+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hu"
     }
    ],
    "eonet": [],
    "gdacs": [
     {
-     "t": "Green earthquake (Magnitude 6M, Depth:186.875km) in Argentina 30/12/2026 13:08 U",
+     "t": "Green earthquake (Magnitude 6M, Depth:67km) in South Of Java, Indonesia 31/12/20",
      "v": "green",
-     "ts": "2026-12-30 13:27",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585181"
+     "ts": "2026-12-31 02:32",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585305"
     },
     {
-     "t": "Green flood alert in Seychelles",
+     "t": "Green forest fire notification in Argentina",
      "v": "green",
-     "ts": "2026-12-30 07:39",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104341"
+     "ts": "2026-12-31 20:03",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810"
     },
     {
-     "t": "Green flood alert in Australia",
+     "t": "Green flood alert in Bolivia",
      "v": "green",
-     "ts": "2026-12-30 08:28",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104343"
+     "ts": "2026-12-31 23:27",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=FL&eventid=1104324"
     }
    ],
    "kp": [
     {
-     "t": "Kp 4.33 峰值（当日 8 个时段）",
-     "v": 4.33,
-     "ts": "2026-12-30",
+     "t": "Kp 3.67 峰值（当日 8 个时段）",
+     "v": 3.67,
+     "ts": "2026-12-31",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
     }
    ]
   }
  },
  "epidemic": {
-  "index": 41.0,
-  "z": -0.29,
+  "index": 40.8,
+  "z": -0.3,
   "components": [
    {
     "key": "who_don",
@@ -2338,8 +2302,8 @@
     "weight": 0.4,
     "value": 0.0,
     "carry": 0.0,
-    "z": -0.01,
-    "score": 49.8,
+    "z": 0.0,
+    "score": 50.0,
     "available": true
    },
    {
@@ -2347,9 +2311,9 @@
     "label": "政策信号",
     "weight": 0.3,
     "value": 0.0,
-    "carry": 0.1,
-    "z": -0.31,
-    "score": 40.4,
+    "carry": 0.09,
+    "z": -0.33,
+    "score": 39.9,
     "available": true
    },
    {
@@ -2357,19 +2321,19 @@
     "label": "报道密度",
     "weight": 0.3,
     "value": 0.38,
-    "carry": 0.52,
-    "z": -0.65,
-    "score": 30.8,
+    "carry": 0.51,
+    "z": -0.67,
+    "score": 30.3,
     "available": true
    }
   ],
-  "history_days": 56,
+  "history_days": 57,
   "components_ok": 3,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 9,
-   "last_seen": "2026-12-30",
+   "last_seen": "2026-12-31",
    "ongoing": true
   },
   "evidence": {
@@ -2377,11 +2341,11 @@
   }
  },
  "doom": {
-  "index": 37.8,
-  "z": -0.3,
+  "index": 36.8,
+  "z": -0.32,
   "parts": {
-   "military": -0.5,
-   "hazard": -0.36,
+   "military": -0.58,
+   "hazard": -0.37,
    "epidemic": -0.22
   },
   "resonance": 0,
@@ -2403,13 +2367,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 37494,
+   "items": 32649,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 35,
+   "items": 36,
    "error": "",
    "undated": 0
   },
@@ -2423,14 +2387,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 39,
+   "items": 38,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 9,
+   "items": 10,
    "error": "",
    "undated": 0
   },
@@ -2479,38 +2443,38 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 20,
+   "items": 17,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 107,
+   "items": 106,
    "error": ""
   },
   {
    "source": "fred:DCOILWTICO",
    "ok": true,
-   "items": 104,
+   "items": 103,
    "error": ""
   },
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 107,
+   "items": 106,
    "error": ""
   },
   {
    "source": "fred:DTWEXBGS",
    "ok": true,
-   "items": 100,
+   "items": 99,
    "error": ""
   },
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 103,
+   "items": 102,
    "error": ""
   },
   {
@@ -2546,7 +2510,7 @@
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 11,
+   "items": 8,
    "error": ""
   },
   {
@@ -2576,7 +2540,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 9420,
+   "items": 5101,
    "error": ""
   },
   {
