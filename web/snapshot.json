@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2027-01-01T17:22:03+00:00",
+ "generated_at": "2027-01-01T23:34:28+00:00",
  "date": "2026-12-31",
  "geti": 27.4,
  "delta_z": -0.77,
@@ -245,18 +245,229 @@
  ],
  "events": [
   {
-   "id": "492a825d3477",
-   "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
-   "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "id": "5244f0ca5a89",
+   "title": "美国纽约曼哈顿一货车爆炸致8人受伤",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758797.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2027-01-01T23:01:04+00:00",
+   "note": "中新社纽约1月1日电 美国纽约曼哈顿当地时间1月1日发生一起货车爆炸事件，造成8人受伤。警方在现场发现一台便携式丙烷炉具，并已拘留使用该炉具的人员。",
+   "region": "NORTH_AMERICA"
+  },
+  {
+   "id": "f8c5581f6916",
+   "title": "伊朗首都德黑兰传出爆炸声",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758802.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2027-01-01T22:55:04+00:00",
+   "note": "新华社快讯：新华社记者2日凌晨在伊朗首都德黑兰听见爆炸声。",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "85c747337cab",
+   "title": "消息人士称特朗普下令对伊朗发动新一轮大规模空袭",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758801.shtml",
    "component": "military",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2027-01-01T22:50:42+00:00",
+   "note": "央视记者当地时间1月1日获悉，美国总统特朗普已下令对伊朗发动新一轮大规模空袭。一名了解此次军事行动的消息人士透露，美国国会议员已接到相关通知，军事打击已经展开。(央视记者 许弢)",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "a86ecf7495ff",
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2027-01-01T23:06:33+00:00",
+   "note": "The move came before reports in Iran of explosions in cities across the country on Friday night.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "112495fb3582",
+   "title": "Explosions reported in Iranian cities after Trump meets with security aides",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "guardian"
    ],
+   "published": "2027-01-01T22:58:36+00:00",
+   "note": "Extent of explosions in Tehran and Mashhad not immediately clear Iranian state media reported explosions in Tehran and the city of Mashhad on Friday. The extent of the explosions w",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "e544f2522db1",
+   "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+   "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24",
+    "france24"
+   ],
+   "published": "2027-01-01T21:59:01+00:00",
+   "note": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrik",
+   "region": "RUSSIA_CIS"
+  },
+  {
+   "id": "f52e3a1ba8b1",
+   "title": "French police investigate new year explosion that injured dozens",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2027-01-01T21:27:54+00:00",
+   "note": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+   "region": "EUROPE"
+  },
+  {
+   "id": "d25aa4022a28",
+   "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-01T21:20:29+00:00",
+   "note": "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New York Five people were rushed to the hospital after a box truck exploded due to an",
+   "region": "OTHER"
+  },
+  {
+   "id": "93f242d7f197",
+   "title": "Truck explosion in New York City injures eight people",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2027-01-01T20:38:39+00:00",
+   "note": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+   "region": "OTHER"
+  },
+  {
+   "id": "09e2740eddc2",
+   "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+   "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-01T18:28:40+00:00",
+   "note": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue effort",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "c6a17a738466",
+   "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+   "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2027-01-01T18:19:04+00:00",
+   "note": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "e5d54f50161f",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2027-01-01T18:18:02+00:00",
+   "note": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "region": "OTHER"
+  },
+  {
+   "id": "727e80dcbef4",
+   "title": "Virginia governor declares state of emergency to tackle cyber threats",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-01T17:41:06+00:00",
+   "note": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emerge",
+   "region": "OTHER"
+  },
+  {
+   "id": "35ff83e47386",
+   "title": "New Year floods and landslides hit Indonesia",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2027-01-01T17:11:11+00:00",
+   "note": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
+   "region": "OTHER"
+  },
+  {
+   "id": "492a825d3477",
+   "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
+   "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
    "published": "2027-01-01T15:56:35+00:00",
-   "note": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials i",
+   "note": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians, officials ",
    "region": "MIDDLE_EAST"
   },
   {
@@ -265,7 +476,7 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "aljazeera"
@@ -280,7 +491,7 @@
    "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "bbc"
@@ -295,10 +506,9 @@
    "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "france24",
     "france24"
    ],
    "published": "2027-01-01T15:08:50+00:00",
@@ -306,27 +516,12 @@
    "region": "OTHER"
   },
   {
-   "id": "0d3b085fdac6",
-   "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-   "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2027-01-01T14:11:33+00:00",
-   "note": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI syste",
-   "region": "EAST_ASIA"
-  },
-  {
    "id": "9c83d60bb1f2",
    "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
    "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -337,17 +532,18 @@
   },
   {
    "id": "49644d838196",
-   "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+   "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
    "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
+    "france24",
     "france24"
    ],
    "published": "2027-01-01T13:34:34+00:00",
-   "note": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest da",
+   "note": "Health officials in Gaza said Israeli forces killed at least 18 people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of",
    "region": "MIDDLE_EAST"
   },
   {
@@ -356,7 +552,7 @@
    "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -371,7 +567,7 @@
    "url": "https://www.scmp.com/news/world/europe/article/3380090/ukraine-get-first-swedish-combat-jets-february",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "scmp"
@@ -381,27 +577,12 @@
    "region": "RUSSIA_CIS"
   },
   {
-   "id": "1c090745bebb",
-   "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2027-01-01T12:54:02+00:00",
-   "note": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
-   "region": "MIDDLE_EAST"
-  },
-  {
    "id": "1d73f318482f",
    "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
    "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "bbc"
@@ -411,57 +592,12 @@
    "region": "OTHER"
   },
   {
-   "id": "86a3cd595fff",
-   "title": "Indian-administered Kashmir mourns avalanche victims",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2027-01-01T12:01:22+00:00",
-   "note": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "09e2740eddc2",
-   "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
-   "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2027-01-01T11:52:54+00:00",
-   "note": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trapped Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote a",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "6be70353e078",
-   "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-   "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2027-01-01T11:50:58+00:00",
-   "note": "Search and rescue teams continue looking for 13 missing residents, official says.",
-   "region": "OTHER"
-  },
-  {
    "id": "3fb720b17859",
    "title": "Six civilians killed in Ukraine truce",
    "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24"
@@ -469,178 +605,13 @@
    "published": "2027-01-01T11:44:04+00:00",
    "note": "Russians and Ukrainians marked the New Year on Friday amid a temporary pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, ",
    "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "b3b625f6532e",
-   "title": "14 killed in Israeli strikes on Gaza",
-   "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2027-01-01T11:43:12+00:00",
-   "note": "Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reporte",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "6dfa831941c6",
-   "title": "Crans Montana: Swiss bar fire remembered one year on",
-   "url": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2027-01-01T09:30:32+00:00",
-   "note": "One year after a devastating fire killed 41 people at a ski bar in Switzerland, victims' families are gathering today for a ceremony to remember their loved ones. Most of those who",
-   "region": "OTHER"
-  },
-  {
-   "id": "b3e362d762ba",
-   "title": "Unifil begins final year in Lebanon",
-   "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2027-01-01T09:28:48+00:00",
-   "note": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL. The force, made up of around 7,500 peacekeepers from 45 ",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "b0e179f26120",
-   "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2027-01-01T05:27:42+00:00",
-   "note": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The m",
-   "region": "OTHER"
-  },
-  {
-   "id": "aee03eae6123",
-   "title": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
-   "url": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2027-01-01T02:01:57+00:00",
-   "note": "Eighteen Pakistani soldiers and 23 militants were killed in fighting in the country’s southwestern Balochistan province near the border with Afghanistan, the military said in a sta",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "97818ca24847",
-   "title": "How Hong Kong must combat rising sea levels and threat of inundation",
-   "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379847/how-hong-kong-must-combat-rising-sea-levels-and-threat-inundation",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2027-01-01T01:30:08+00:00",
-   "note": "The past year is set to be one of the warmest four on record, the others being the previous three years, as World Meteorological Organisation (WMO) secretary general Celeste Saulo ",
-   "region": "OTHER"
-  },
-  {
-   "id": "ca8831a7de8d",
-   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-31T21:12:28+00:00",
-   "note": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-   "region": "OTHER"
-  },
-  {
-   "id": "bda9a9d2c0a6",
-   "title": "Pakistan: Dozens killed as Baloch rebels target army post",
-   "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "dw"
-   ],
-   "published": "2026-12-31T21:01:00+00:00",
-   "note": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "c1c10888aae2",
-   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2026-12-31T20:15:31+00:00",
-   "note": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-   "region": "RUSSIA_CIS"
   }
  ],
  "breaking": [
   {
-   "id": "492a825d3477",
-   "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
-   "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2027-01-01T15:56:35+00:00",
-   "note": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 18 Palestinians officials i",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "48875a70a899",
-   "title": "Kashmiri man mourns 28 family members killed in avalanche",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2027-01-01T15:42:13+00:00",
-   "note": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
-   "region": "SOUTH_ASIA"
-  },
-  {
-   "id": "2d0cb891fb85",
-   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+   "id": "a86ecf7495ff",
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
@@ -648,36 +619,65 @@
    "sources": [
     "bbc"
    ],
-   "published": "2027-01-01T15:21:46+00:00",
-   "note": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-   "region": "OTHER"
+   "published": "2027-01-01T23:06:33+00:00",
+   "note": "The move came before reports in Iran of explosions in cities across the country on Friday night.",
+   "region": "MIDDLE_EAST"
   },
   {
-   "id": "65dc6629030e",
-   "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-   "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+   "id": "5244f0ca5a89",
+   "title": "美国纽约曼哈顿一货车爆炸致8人受伤",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758797.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2027-01-01T23:01:04+00:00",
+   "note": "中新社纽约1月1日电 美国纽约曼哈顿当地时间1月1日发生一起货车爆炸事件，造成8人受伤。警方在现场发现一台便携式丙烷炉具，并已拘留使用该炉具的人员。",
+   "region": "NORTH_AMERICA"
+  },
+  {
+   "id": "112495fb3582",
+   "title": "Explosions reported in Iranian cities after Trump meets with security aides",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
    "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "france24",
-    "france24"
+    "guardian"
    ],
-   "published": "2027-01-01T15:08:50+00:00",
-   "note": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebr",
-   "region": "OTHER"
+   "published": "2027-01-01T22:58:36+00:00",
+   "note": "Extent of explosions in Tehran and Mashhad not immediately clear Iranian state media reported explosions in Tehran and the city of Mashhad on Friday. The extent of the explosions w",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "f8c5581f6916",
+   "title": "伊朗首都德黑兰传出爆炸声",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758802.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2027-01-01T22:55:04+00:00",
+   "note": "新华社快讯：新华社记者2日凌晨在伊朗首都德黑兰听见爆炸声。",
+   "region": "MIDDLE_EAST"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 29326,
-  "gdelt_events": 29062,
+  "items": 28058,
+  "gdelt_events": 27796,
   "mode": "live",
   "data_through": "2026-12-31",
-  "clusters": 262,
-  "origins": 262,
+  "clusters": 257,
+  "origins": 258,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1221,8 +1221,28 @@
   }
  ],
  "policy": {
-  "items": [],
+  "items": [
+   {
+    "type": "control",
+    "country": "",
+    "source": "guardian",
+    "score": 0.3,
+    "signed": 0.3,
+    "title": "Virginia governor declares state of emergency to tackle cyber threats",
+    "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+    "origins": 1,
+    "when": "2027-01-01"
+   }
+  ],
   "notable": [
+   {
+    "kind": "judicial",
+    "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
+    "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+    "country": "",
+    "source": "guardian",
+    "when": "2027-01-01"
+   },
    {
     "kind": "judicial",
     "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
@@ -1248,12 +1268,12 @@
     "when": "2026-12-31"
    }
   ],
-  "notable_total": 3,
+  "notable_total": 4,
   "counts": {
    "extractive": 0,
-   "control": 0,
+   "control": 1,
    "redistributive": 0,
-   "notable": 3
+   "notable": 4
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -2305,8 +2325,8 @@
   }
  },
  "epidemic": {
-  "index": 41.4,
-  "z": -0.28,
+  "index": 42.6,
+  "z": -0.24,
   "components": [
    {
     "key": "who_don",
@@ -2322,20 +2342,20 @@
     "key": "policy",
     "label": "政策信号",
     "weight": 0.3,
-    "value": 0.0,
-    "carry": 0.09,
-    "z": -0.33,
-    "score": 39.9,
+    "value": 1.0,
+    "carry": 0.19,
+    "z": -0.13,
+    "score": 46.0,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.76,
-    "carry": 0.55,
-    "z": -0.6,
-    "score": 32.2,
+    "value": 0.38,
+    "carry": 0.51,
+    "z": -0.67,
+    "score": 30.3,
     "available": true
    }
   ],
@@ -2349,16 +2369,23 @@
    "ongoing": true
   },
   "evidence": {
-   "who": []
+   "who": [
+    {
+     "t": "Virginia governor declares state of emergency to tackle cyber threats",
+     "v": "政策",
+     "ts": "",
+     "u": ""
+    }
+   ]
   }
  },
  "doom": {
-  "index": 37.2,
-  "z": -0.31,
+  "index": 37.9,
+  "z": -0.3,
   "parts": {
    "military": -0.58,
    "hazard": -0.37,
-   "epidemic": -0.21
+   "epidemic": -0.18
   },
   "resonance": 0,
   "partial": false,
@@ -2379,13 +2406,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 29062,
+   "items": 27796,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 34,
+   "items": 32,
    "error": "",
    "undated": 0
   },
@@ -2399,14 +2426,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 41,
+   "items": 40,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "error": "",
    "undated": 0
   },
@@ -2552,7 +2579,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 10006,
+   "items": 7921,
    "error": ""
   },
   {
