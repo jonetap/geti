@@ -1,10 +1,10 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2027-01-01T23:34:28+00:00",
- "date": "2026-12-31",
- "geti": 27.4,
- "delta_z": -0.77,
- "delta_pts": -3.1,
+ "generated_at": "2027-01-02T06:06:24+00:00",
+ "date": "2027-01-01",
+ "geti": 25.8,
+ "delta_z": -0.73,
+ "delta_pts": -1.6,
  "confidence": 0.98,
  "history_days": 120,
  "driver_region": "NORTH_AMERICA",
@@ -13,8 +13,8 @@
   {
    "code": "OTHER",
    "label": "其他",
-   "score": 64.9,
-   "delta": 2.7,
+   "score": 62.1,
+   "delta": -2.8,
    "excluded": true,
    "drivers": [
     [
@@ -22,72 +22,38 @@
      0.79
     ],
     [
-     "military",
-     0.6
+     "diplomacy",
+     0.45
     ]
    ]
   },
   {
    "code": "NORTH_AMERICA",
    "label": "北美",
-   "score": 55.7,
-   "delta": -0.3,
+   "score": 55.8,
+   "delta": 0.0,
    "excluded": false,
    "drivers": [
-    [
-     "internal",
-     0.31
-    ],
-    [
-     "military",
-     0.27
-    ]
-   ]
-  },
-  {
-   "code": "LATAM",
-   "label": "拉美",
-   "score": 53.1,
-   "delta": -0.4,
-   "excluded": false,
-   "drivers": [
-    [
-     "diplomacy",
-     0.28
-    ],
     [
      "economy",
-     0.17
+     0.37
+    ],
+    [
+     "diplomacy",
+     0.3
     ]
    ]
   },
   {
    "code": "MIDDLE_EAST",
    "label": "中东",
-   "score": 52.8,
-   "delta": 3.4,
+   "score": 54.5,
+   "delta": 1.7,
    "excluded": false,
    "drivers": [
     [
-     "military",
-     0.41
-    ],
-    [
-     "physical",
-     -0.3
-    ]
-   ]
-  },
-  {
-   "code": "EAST_ASIA",
-   "label": "东亚",
-   "score": 49.5,
-   "delta": -18.4,
-   "excluded": false,
-   "drivers": [
-    [
-     "physical",
-     -0.36
+     "economy",
+     0.24
     ],
     [
      "military",
@@ -96,44 +62,78 @@
    ]
   },
   {
-   "code": "OCEANIA",
-   "label": "大洋洲",
-   "score": 49.5,
-   "delta": 3.0,
+   "code": "EUROPE",
+   "label": "欧洲",
+   "score": 52.9,
+   "delta": 3.8,
    "excluded": false,
    "drivers": [
     [
      "economy",
-     -0.07
+     0.41
     ],
     [
-     "diplomacy",
-     -0.02
+     "physical",
+     -0.33
     ]
    ]
   },
   {
    "code": "AFRICA",
    "label": "非洲",
-   "score": 49.4,
-   "delta": 1.5,
+   "score": 52.8,
+   "delta": 3.4,
    "excluded": false,
    "drivers": [
     [
-     "physical",
-     -0.69
+     "military",
+     0.19
     ],
     [
-     "military",
-     0.43
+     "physical",
+     0.13
     ]
    ]
   },
   {
-   "code": "RUSSIA_CIS",
-   "label": "俄与独联体",
-   "score": 49.3,
-   "delta": -2.1,
+   "code": "LATAM",
+   "label": "拉美",
+   "score": 48.5,
+   "delta": -4.7,
+   "excluded": false,
+   "drivers": [
+    [
+     "economy",
+     -0.28
+    ],
+    [
+     "internal",
+     -0.05
+    ]
+   ]
+  },
+  {
+   "code": "SOUTH_ASIA",
+   "label": "南亚",
+   "score": 48.1,
+   "delta": -0.4,
+   "excluded": false,
+   "drivers": [
+    [
+     "physical",
+     -0.67
+    ],
+    [
+     "military",
+     0.22
+    ]
+   ]
+  },
+  {
+   "code": "EAST_ASIA",
+   "label": "东亚",
+   "score": 48.1,
+   "delta": -1.4,
    "excluded": false,
    "drivers": [
     [
@@ -141,42 +141,42 @@
      -0.28
     ],
     [
-     "military",
-     0.26
+     "economy",
+     0.12
     ]
    ]
   },
   {
-   "code": "EUROPE",
-   "label": "欧洲",
-   "score": 49.1,
+   "code": "OCEANIA",
+   "label": "大洋洲",
+   "score": 47.6,
+   "delta": -1.9,
+   "excluded": false,
+   "drivers": [
+    [
+     "military",
+     -0.17
+    ],
+    [
+     "diplomacy",
+     -0.1
+    ]
+   ]
+  },
+  {
+   "code": "RUSSIA_CIS",
+   "label": "俄与独联体",
+   "score": 46.8,
    "delta": -2.5,
    "excluded": false,
    "drivers": [
     [
      "physical",
-     -0.41
-    ],
-    [
-     "internal",
-     0.19
-    ]
-   ]
-  },
-  {
-   "code": "SOUTH_ASIA",
-   "label": "南亚",
-   "score": 48.5,
-   "delta": -2.4,
-   "excluded": false,
-   "drivers": [
-    [
-     "physical",
-     -0.66
+     -0.42
     ],
     [
      "economy",
-     0.22
+     -0.28
     ]
    ]
   }
@@ -188,9 +188,9 @@
    "weight": 0.26,
    "effective_weight": 0.333,
    "available": true,
-   "z": 0.27,
-   "score": 58.3,
-   "contrib": 0.368
+   "z": 0.23,
+   "score": 57.2,
+   "contrib": 0.319
   },
   {
    "key": "physical",
@@ -208,9 +208,9 @@
    "weight": 0.18,
    "effective_weight": 0.231,
    "available": true,
-   "z": 0.25,
-   "score": 57.6,
-   "contrib": 0.234
+   "z": 0.3,
+   "score": 59.2,
+   "contrib": 0.284
   },
   {
    "key": "economy",
@@ -218,9 +218,9 @@
    "weight": 0.15,
    "effective_weight": 0.192,
    "available": true,
-   "z": 0.26,
-   "score": 58.1,
-   "contrib": 0.207
+   "z": 0.37,
+   "score": 61.4,
+   "contrib": 0.295
   },
   {
    "key": "internal",
@@ -228,9 +228,9 @@
    "weight": 0.11,
    "effective_weight": 0.141,
    "available": true,
-   "z": 0.31,
-   "score": 59.4,
-   "contrib": 0.178
+   "z": 0.16,
+   "score": 55.0,
+   "contrib": 0.094
   },
   {
    "key": "narrative",
@@ -238,46 +238,47 @@
    "weight": 0.08,
    "effective_weight": 0.103,
    "available": true,
-   "z": -0.03,
-   "score": 49.1,
-   "contrib": -0.012
+   "z": -0.02,
+   "score": 49.4,
+   "contrib": -0.009
   }
  ],
  "events": [
   {
-   "id": "5244f0ca5a89",
-   "title": "美国纽约曼哈顿一货车爆炸致8人受伤",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758797.shtml",
-   "component": "narrative",
+   "id": "5a3a2db3ec03",
+   "title": "外媒：伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758899.shtml",
+   "component": "military",
    "severity": 5,
    "confidence": 0.64,
    "origins": 1,
    "sources": [
+    "chinanews",
     "chinanews"
    ],
-   "published": "2027-01-01T23:01:04+00:00",
-   "note": "中新社纽约1月1日电 美国纽约曼哈顿当地时间1月1日发生一起货车爆炸事件，造成8人受伤。警方在现场发现一台便携式丙烷炉具，并已拘留使用该炉具的人员。",
-   "region": "NORTH_AMERICA"
-  },
-  {
-   "id": "f8c5581f6916",
-   "title": "伊朗首都德黑兰传出爆炸声",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758802.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2027-01-01T22:55:04+00:00",
-   "note": "新华社快讯：新华社记者2日凌晨在伊朗首都德黑兰听见爆炸声。",
+   "published": "2027-01-02T04:11:56+00:00",
+   "note": "中新网1月2日电 综合伊朗媒体2日报道，伊朗最高国家安全委员会副秘书阿里·巴盖里在美以对伊朗的新一轮空袭中丧生。",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "85c747337cab",
-   "title": "消息人士称特朗普下令对伊朗发动新一轮大规模空袭",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758801.shtml",
+   "id": "b3983ebf415d",
+   "title": "法国北部跨年夜篝火活动发生爆炸致30余人受伤",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758868.shtml",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2027-01-02T03:49:28+00:00",
+   "note": "中新网巴黎1月2日电 法国北部瓦兹省在跨年夜举行的一场篝火活动发生爆炸，目前造成30余人受伤，其中6人伤势严重。",
+   "region": "EUROPE"
+  },
+  {
+   "id": "d45ce9598a9d",
+   "title": "伊朗前最高国家安全委员会秘书赛义德·贾利利在美以空袭中死亡",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758861.shtml",
    "component": "military",
    "severity": 5,
    "confidence": 0.64,
@@ -285,38 +286,203 @@
    "sources": [
     "chinanews"
    ],
-   "published": "2027-01-01T22:50:42+00:00",
-   "note": "央视记者当地时间1月1日获悉，美国总统特朗普已下令对伊朗发动新一轮大规模空袭。一名了解此次军事行动的消息人士透露，美国国会议员已接到相关通知，军事打击已经展开。(央视记者 许弢)",
+   "published": "2027-01-02T02:04:46+00:00",
+   "note": "当地时间2日凌晨，伊朗塔司尼姆通讯社报道称，伊朗前最高国家安全委员会秘书赛义德·贾利利在稍早前的美以对伊朗的空袭中死亡。",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "a86ecf7495ff",
-   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
+   "id": "839fa5cded1b",
+   "title": "Ukraine-Russia New Year truce ends amid fears of renewed missile strikes",
+   "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "bbc"
+    "scmp"
    ],
-   "published": "2027-01-01T23:06:33+00:00",
-   "note": "The move came before reports in Iran of explosions in cities across the country on Friday night.",
-   "region": "MIDDLE_EAST"
+   "published": "2027-01-02T05:53:52+00:00",
+   "note": "Russia and Ukraine traded accusations of ceasefire violations after a New Year truce came to an end, with Kyiv saying on Saturday that Russian strikes killed 16 people, including a",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "112495fb3582",
-   "title": "Explosions reported in Iranian cities after Trump meets with security aides",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-   "component": "narrative",
+   "id": "4a47665e896f",
+   "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "guardian"
    ],
-   "published": "2027-01-01T22:58:36+00:00",
-   "note": "Extent of explosions in Tehran and Mashhad not immediately clear Iranian state media reported explosions in Tehran and the city of Mashhad on Friday. The extent of the explosions w",
+   "published": "2027-01-02T05:35:38+00:00",
+   "note": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "f2f0549e5314",
+   "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+   "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2027-01-02T04:41:36+00:00",
+   "note": "The United States and Israel launched a series of bombings against Iran early Saturday, an attack \"the likes of which has rarely been seen in the Modern Day Military Era\", accordin",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "17fe8a0b8936",
+   "title": "6 killed in Bangladesh clashes after Hasina’s failed bid to return",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3380105/6-killed-bangladesh-clashes-after-hasinas-failed-bid-return",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2027-01-02T04:19:59+00:00",
+   "note": "Security officials in central Bangladesh opened fire on the supporters of deposed prime minister Sheikh Hasina, leaving at least six people dead and 20 others injured, officials an",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "e14dcdd496d6",
+   "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2027-01-02T03:55:26+00:00",
+   "note": "Cuba’s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted the devices were purely ",
+   "region": "OTHER"
+  },
+  {
+   "id": "bdada70cc64d",
+   "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2027-01-02T03:52:07+00:00",
+   "note": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "1606a211525c",
+   "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-02T03:52:06+00:00",
+   "note": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Austr",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "b4f5a6d377db",
+   "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2027-01-02T02:47:19+00:00",
+   "note": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "9ef5394504b1",
+   "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-02T02:24:40+00:00",
+   "note": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "74c3aa600fbd",
+   "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2027-01-02T01:41:38+00:00",
+   "note": "Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle ex",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "87d0008a5a8e",
+   "title": "Explosions reported in Tel Aviv and Jerusalem",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2027-01-02T00:24:43+00:00",
+   "note": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "f4baf292b1c4",
+   "title": "US and Israel strike Iran, targeting nuclear site and supreme leader",
+   "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2027-01-01T23:20:58+00:00",
+   "note": "The United States and Israel launched a new round of strikes on Iran on Saturday, targeting the Fordow nuclear facility, the country’s supreme leader and other top officials as exp",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "0de909e416e6",
+   "title": "Iran fires missiles after new joint US-Israeli attack",
+   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.34,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2027-01-01T23:14:56+00:00",
+   "note": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
    "region": "MIDDLE_EAST"
   },
   {
@@ -325,7 +491,7 @@
    "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24",
@@ -341,7 +507,7 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "aljazeera"
@@ -356,7 +522,7 @@
    "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -371,7 +537,7 @@
    "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "bbc"
@@ -386,7 +552,7 @@
    "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "guardian"
@@ -396,63 +562,18 @@
    "region": "SOUTH_ASIA"
   },
   {
-   "id": "c6a17a738466",
-   "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-   "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2027-01-01T18:19:04+00:00",
-   "note": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
-   "region": "MIDDLE_EAST"
-  },
-  {
    "id": "e5d54f50161f",
    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
    "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "bbc"
    ],
    "published": "2027-01-01T18:18:02+00:00",
    "note": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-   "region": "OTHER"
-  },
-  {
-   "id": "727e80dcbef4",
-   "title": "Virginia governor declares state of emergency to tackle cyber threats",
-   "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2027-01-01T17:41:06+00:00",
-   "note": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emerge",
-   "region": "OTHER"
-  },
-  {
-   "id": "35ff83e47386",
-   "title": "New Year floods and landslides hit Indonesia",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2027-01-01T17:11:11+00:00",
-   "note": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
    "region": "OTHER"
   },
   {
@@ -471,21 +592,6 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "48875a70a899",
-   "title": "Kashmiri man mourns 28 family members killed in avalanche",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2027-01-01T15:42:13+00:00",
-   "note": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
-   "region": "SOUTH_ASIA"
-  },
-  {
    "id": "2d0cb891fb85",
    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
    "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
@@ -499,185 +605,79 @@
    "published": "2027-01-01T15:21:46+00:00",
    "note": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
    "region": "OTHER"
-  },
-  {
-   "id": "65dc6629030e",
-   "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-   "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2027-01-01T15:08:50+00:00",
-   "note": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebr",
-   "region": "OTHER"
-  },
-  {
-   "id": "9c83d60bb1f2",
-   "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
-   "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2027-01-01T13:49:01+00:00",
-   "note": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they ha",
-   "region": "OTHER"
-  },
-  {
-   "id": "49644d838196",
-   "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
-   "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24",
-    "france24"
-   ],
-   "published": "2027-01-01T13:34:34+00:00",
-   "note": "Health officials in Gaza said Israeli forces killed at least 18 people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "fdd03ccfef8c",
-   "title": "Russia violated new year ceasefire killing six people, says Ukraine",
-   "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2027-01-01T13:26:36+00:00",
-   "note": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six peopl",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "8fb6df230ba5",
-   "title": "Ukraine to get first Swedish combat jets in February",
-   "url": "https://www.scmp.com/news/world/europe/article/3380090/ukraine-get-first-swedish-combat-jets-february",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2027-01-01T13:01:00+00:00",
-   "note": "Ukrainian President Volodymyr Zelensky said his country is set to receive its first Gripen fighter jets from Sweden in February, in his New Year’s address. The aircraft are capable",
-   "region": "RUSSIA_CIS"
-  },
-  {
-   "id": "1d73f318482f",
-   "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-   "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2027-01-01T12:16:53+00:00",
-   "note": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
-   "region": "OTHER"
-  },
-  {
-   "id": "3fb720b17859",
-   "title": "Six civilians killed in Ukraine truce",
-   "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2027-01-01T11:44:04+00:00",
-   "note": "Russians and Ukrainians marked the New Year on Friday amid a temporary pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, ",
-   "region": "RUSSIA_CIS"
   }
  ],
  "breaking": [
   {
-   "id": "a86ecf7495ff",
-   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "component": "narrative",
+   "id": "839fa5cded1b",
+   "title": "Ukraine-Russia New Year truce ends amid fears of renewed missile strikes",
+   "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "bbc"
+    "scmp"
    ],
-   "published": "2027-01-01T23:06:33+00:00",
-   "note": "The move came before reports in Iran of explosions in cities across the country on Friday night.",
-   "region": "MIDDLE_EAST"
+   "published": "2027-01-02T05:53:52+00:00",
+   "note": "Russia and Ukraine traded accusations of ceasefire violations after a New Year truce came to an end, with Kyiv saying on Saturday that Russian strikes killed 16 people, including a",
+   "region": "RUSSIA_CIS"
   },
   {
-   "id": "5244f0ca5a89",
-   "title": "美国纽约曼哈顿一货车爆炸致8人受伤",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758797.shtml",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.64,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2027-01-01T23:01:04+00:00",
-   "note": "中新社纽约1月1日电 美国纽约曼哈顿当地时间1月1日发生一起货车爆炸事件，造成8人受伤。警方在现场发现一台便携式丙烷炉具，并已拘留使用该炉具的人员。",
-   "region": "NORTH_AMERICA"
-  },
-  {
-   "id": "112495fb3582",
-   "title": "Explosions reported in Iranian cities after Trump meets with security aides",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-   "component": "narrative",
+   "id": "4a47665e896f",
+   "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
     "guardian"
    ],
-   "published": "2027-01-01T22:58:36+00:00",
-   "note": "Extent of explosions in Tehran and Mashhad not immediately clear Iranian state media reported explosions in Tehran and the city of Mashhad on Friday. The extent of the explosions w",
+   "published": "2027-01-02T05:35:38+00:00",
+   "note": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "f8c5581f6916",
-   "title": "伊朗首都德黑兰传出爆炸声",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758802.shtml",
-   "component": "narrative",
+   "id": "f2f0549e5314",
+   "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+   "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+   "component": "military",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "chinanews"
+    "france24"
    ],
-   "published": "2027-01-01T22:55:04+00:00",
-   "note": "新华社快讯：新华社记者2日凌晨在伊朗首都德黑兰听见爆炸声。",
+   "published": "2027-01-02T04:41:36+00:00",
+   "note": "The United States and Israel launched a series of bombings against Iran early Saturday, an attack \"the likes of which has rarely been seen in the Modern Day Military Era\", accordin",
    "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "17fe8a0b8936",
+   "title": "6 killed in Bangladesh clashes after Hasina’s failed bid to return",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3380105/6-killed-bangladesh-clashes-after-hasinas-failed-bid-return",
+   "component": "internal",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2027-01-02T04:19:59+00:00",
+   "note": "Security officials in central Bangladesh opened fire on the supporters of deposed prime minister Sheikh Hasina, leaving at least six people dead and 20 others injured, officials an",
+   "region": "SOUTH_ASIA"
   }
  ],
  "coverage": {
   "sources_ok": 21,
   "sources_failed": 1,
-  "items": 28058,
-  "gdelt_events": 27796,
+  "items": 27581,
+  "gdelt_events": 27324,
   "mode": "live",
-  "data_through": "2026-12-31",
-  "clusters": 257,
-  "origins": 258,
+  "data_through": "2027-01-01",
+  "clusters": 249,
+  "origins": 251,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -695,11 +695,11 @@
   "history_days": 90,
   "components": {
    "military": {
-    "now": 3.3,
-    "p50": 2.51,
+    "now": 3.25,
+    "p50": 2.57,
     "p90": 3.44,
-    "ratio": 1.32,
-    "z": 0.27
+    "ratio": 1.26,
+    "z": 0.23
    },
    "physical": {
     "now": 0.0,
@@ -709,40 +709,36 @@
     "z": null
    },
    "diplomacy": {
-    "now": 2.23,
-    "p50": 1.76,
+    "now": 2.32,
+    "p50": 1.77,
     "p90": 2.58,
-    "ratio": 1.26,
-    "z": 0.25
+    "ratio": 1.31,
+    "z": 0.3
    },
    "economy": {
-    "now": 2.05,
-    "p50": 1.61,
+    "now": 2.26,
+    "p50": 1.62,
     "p90": 2.53,
-    "ratio": 1.27,
-    "z": 0.26
+    "ratio": 1.39,
+    "z": 0.37
    },
    "internal": {
-    "now": 1.12,
-    "p50": 0.82,
+    "now": 0.99,
+    "p50": 0.83,
     "p90": 1.24,
-    "ratio": 1.37,
-    "z": 0.31
+    "ratio": 1.19,
+    "z": 0.16
    },
    "narrative": {
     "now": 0.05,
     "p50": 0.06,
-    "p90": 0.11,
+    "p90": 0.1,
     "ratio": null,
-    "z": -0.03
+    "z": -0.02
    }
   }
  },
  "series": [
-  {
-   "date": "2026-09-03",
-   "geti": 50.0
-  },
   {
    "date": "2026-09-04",
    "geti": 50.0
@@ -797,179 +793,179 @@
   },
   {
    "date": "2026-09-17",
-   "geti": 50.4
-  },
-  {
-   "date": "2026-09-18",
-   "geti": 47.2
-  },
-  {
-   "date": "2026-09-19",
-   "geti": 50.9
-  },
-  {
-   "date": "2026-09-20",
-   "geti": 56.9
-  },
-  {
-   "date": "2026-09-21",
-   "geti": 54.2
-  },
-  {
-   "date": "2026-09-22",
-   "geti": 52.4
-  },
-  {
-   "date": "2026-09-23",
-   "geti": 54.3
-  },
-  {
-   "date": "2026-09-24",
-   "geti": 51.0
-  },
-  {
-   "date": "2026-09-25",
-   "geti": 49.7
-  },
-  {
-   "date": "2026-09-26",
-   "geti": 54.6
-  },
-  {
-   "date": "2026-09-27",
-   "geti": 54.0
-  },
-  {
-   "date": "2026-09-28",
    "geti": 50.0
   },
   {
-   "date": "2026-09-29",
-   "geti": 48.1
+   "date": "2026-09-18",
+   "geti": 47.0
   },
   {
-   "date": "2026-09-30",
-   "geti": 44.0
-  },
-  {
-   "date": "2026-10-01",
-   "geti": 39.1
-  },
-  {
-   "date": "2026-10-02",
-   "geti": 44.8
-  },
-  {
-   "date": "2026-10-03",
-   "geti": 46.8
-  },
-  {
-   "date": "2026-10-04",
-   "geti": 46.2
-  },
-  {
-   "date": "2026-10-05",
+   "date": "2026-09-19",
    "geti": 50.4
   },
   {
+   "date": "2026-09-20",
+   "geti": 56.1
+  },
+  {
+   "date": "2026-09-21",
+   "geti": 53.0
+  },
+  {
+   "date": "2026-09-22",
+   "geti": 51.1
+  },
+  {
+   "date": "2026-09-23",
+   "geti": 53.0
+  },
+  {
+   "date": "2026-09-24",
+   "geti": 49.7
+  },
+  {
+   "date": "2026-09-25",
+   "geti": 48.5
+  },
+  {
+   "date": "2026-09-26",
+   "geti": 53.4
+  },
+  {
+   "date": "2026-09-27",
+   "geti": 52.8
+  },
+  {
+   "date": "2026-09-28",
+   "geti": 48.7
+  },
+  {
+   "date": "2026-09-29",
+   "geti": 46.9
+  },
+  {
+   "date": "2026-09-30",
+   "geti": 42.9
+  },
+  {
+   "date": "2026-10-01",
+   "geti": 38.7
+  },
+  {
+   "date": "2026-10-02",
+   "geti": 44.3
+  },
+  {
+   "date": "2026-10-03",
+   "geti": 46.1
+  },
+  {
+   "date": "2026-10-04",
+   "geti": 45.4
+  },
+  {
+   "date": "2026-10-05",
+   "geti": 49.6
+  },
+  {
    "date": "2026-10-06",
-   "geti": 52.6
-  },
-  {
-   "date": "2026-10-07",
-   "geti": 51.3
-  },
-  {
-   "date": "2026-10-08",
-   "geti": 50.5
-  },
-  {
-   "date": "2026-10-09",
-   "geti": 53.8
-  },
-  {
-   "date": "2026-10-10",
-   "geti": 59.3
-  },
-  {
-   "date": "2026-10-11",
-   "geti": 63.9
-  },
-  {
-   "date": "2026-10-12",
-   "geti": 59.2
-  },
-  {
-   "date": "2026-10-13",
-   "geti": 58.7
-  },
-  {
-   "date": "2026-10-14",
-   "geti": 59.1
-  },
-  {
-   "date": "2026-10-15",
-   "geti": 62.9
-  },
-  {
-   "date": "2026-10-16",
-   "geti": 63.2
-  },
-  {
-   "date": "2026-10-17",
-   "geti": 62.9
-  },
-  {
-   "date": "2026-10-18",
-   "geti": 64.0
-  },
-  {
-   "date": "2026-10-19",
-   "geti": 64.9
-  },
-  {
-   "date": "2026-10-20",
-   "geti": 61.1
-  },
-  {
-   "date": "2026-10-21",
-   "geti": 56.4
-  },
-  {
-   "date": "2026-10-22",
-   "geti": 55.5
-  },
-  {
-   "date": "2026-10-23",
-   "geti": 59.1
-  },
-  {
-   "date": "2026-10-24",
-   "geti": 61.9
-  },
-  {
-   "date": "2026-10-25",
-   "geti": 66.8
-  },
-  {
-   "date": "2026-10-26",
-   "geti": 49.0
-  },
-  {
-   "date": "2026-10-27",
-   "geti": 52.0
-  },
-  {
-   "date": "2026-10-28",
    "geti": 51.8
   },
   {
+   "date": "2026-10-07",
+   "geti": 50.4
+  },
+  {
+   "date": "2026-10-08",
+   "geti": 49.6
+  },
+  {
+   "date": "2026-10-09",
+   "geti": 52.8
+  },
+  {
+   "date": "2026-10-10",
+   "geti": 58.4
+  },
+  {
+   "date": "2026-10-11",
+   "geti": 62.9
+  },
+  {
+   "date": "2026-10-12",
+   "geti": 58.1
+  },
+  {
+   "date": "2026-10-13",
+   "geti": 57.7
+  },
+  {
+   "date": "2026-10-14",
+   "geti": 58.1
+  },
+  {
+   "date": "2026-10-15",
+   "geti": 62.0
+  },
+  {
+   "date": "2026-10-16",
+   "geti": 62.2
+  },
+  {
+   "date": "2026-10-17",
+   "geti": 61.6
+  },
+  {
+   "date": "2026-10-18",
+   "geti": 62.6
+  },
+  {
+   "date": "2026-10-19",
+   "geti": 63.5
+  },
+  {
+   "date": "2026-10-20",
+   "geti": 59.8
+  },
+  {
+   "date": "2026-10-21",
+   "geti": 55.2
+  },
+  {
+   "date": "2026-10-22",
+   "geti": 54.2
+  },
+  {
+   "date": "2026-10-23",
+   "geti": 58.0
+  },
+  {
+   "date": "2026-10-24",
+   "geti": 60.9
+  },
+  {
+   "date": "2026-10-25",
+   "geti": 66.1
+  },
+  {
+   "date": "2026-10-26",
+   "geti": 48.5
+  },
+  {
+   "date": "2026-10-27",
+   "geti": 51.5
+  },
+  {
+   "date": "2026-10-28",
+   "geti": 51.5
+  },
+  {
    "date": "2026-10-29",
-   "geti": 56.7
+   "geti": 56.5
   },
   {
    "date": "2026-10-30",
-   "geti": 42.4
+   "geti": 42.2
   },
   {
    "date": "2026-10-31",
@@ -993,123 +989,123 @@
   },
   {
    "date": "2026-11-05",
-   "geti": 66.4
+   "geti": 66.5
   },
   {
    "date": "2026-11-06",
-   "geti": 69.7
+   "geti": 69.8
   },
   {
    "date": "2026-11-07",
-   "geti": 68.2
+   "geti": 68.1
   },
   {
    "date": "2026-11-08",
-   "geti": 70.6
+   "geti": 70.5
   },
   {
    "date": "2026-11-09",
-   "geti": 70.8
+   "geti": 70.6
   },
   {
    "date": "2026-11-10",
-   "geti": 73.2
-  },
-  {
-   "date": "2026-11-11",
-   "geti": 74.9
-  },
-  {
-   "date": "2026-11-12",
-   "geti": 75.3
-  },
-  {
-   "date": "2026-11-13",
-   "geti": 75.3
-  },
-  {
-   "date": "2026-11-14",
-   "geti": 75.5
-  },
-  {
-   "date": "2026-11-15",
-   "geti": 75.1
-  },
-  {
-   "date": "2026-11-16",
-   "geti": 74.2
-  },
-  {
-   "date": "2026-11-17",
-   "geti": 76.2
-  },
-  {
-   "date": "2026-11-18",
-   "geti": 76.5
-  },
-  {
-   "date": "2026-11-19",
-   "geti": 76.7
-  },
-  {
-   "date": "2026-11-20",
-   "geti": 76.7
-  },
-  {
-   "date": "2026-11-21",
-   "geti": 76.2
-  },
-  {
-   "date": "2026-11-22",
    "geti": 73.0
   },
   {
+   "date": "2026-11-11",
+   "geti": 74.7
+  },
+  {
+   "date": "2026-11-12",
+   "geti": 75.1
+  },
+  {
+   "date": "2026-11-13",
+   "geti": 75.1
+  },
+  {
+   "date": "2026-11-14",
+   "geti": 75.3
+  },
+  {
+   "date": "2026-11-15",
+   "geti": 74.7
+  },
+  {
+   "date": "2026-11-16",
+   "geti": 73.7
+  },
+  {
+   "date": "2026-11-17",
+   "geti": 75.6
+  },
+  {
+   "date": "2026-11-18",
+   "geti": 75.9
+  },
+  {
+   "date": "2026-11-19",
+   "geti": 76.2
+  },
+  {
+   "date": "2026-11-20",
+   "geti": 76.2
+  },
+  {
+   "date": "2026-11-21",
+   "geti": 75.7
+  },
+  {
+   "date": "2026-11-22",
+   "geti": 72.5
+  },
+  {
    "date": "2026-11-23",
-   "geti": 68.5
+   "geti": 68.0
   },
   {
    "date": "2026-11-24",
-   "geti": 66.6
+   "geti": 66.3
   },
   {
    "date": "2026-11-25",
-   "geti": 63.8
+   "geti": 63.6
   },
   {
    "date": "2026-11-26",
-   "geti": 64.6
+   "geti": 64.4
   },
   {
    "date": "2026-11-27",
-   "geti": 62.8
+   "geti": 62.6
   },
   {
    "date": "2026-11-28",
-   "geti": 64.7
+   "geti": 64.6
   },
   {
    "date": "2026-11-29",
-   "geti": 67.6
-  },
-  {
-   "date": "2026-11-30",
-   "geti": 62.7
-  },
-  {
-   "date": "2026-12-01",
    "geti": 67.3
   },
   {
-   "date": "2026-12-02",
-   "geti": 70.0
+   "date": "2026-11-30",
+   "geti": 62.2
   },
   {
-   "date": "2026-12-03",
+   "date": "2026-12-01",
+   "geti": 66.9
+  },
+  {
+   "date": "2026-12-02",
    "geti": 69.7
   },
   {
+   "date": "2026-12-03",
+   "geti": 69.5
+  },
+  {
    "date": "2026-12-04",
-   "geti": 69.3
+   "geti": 69.2
   },
   {
    "date": "2026-12-05",
@@ -1117,11 +1113,11 @@
   },
   {
    "date": "2026-12-06",
-   "geti": 61.4
+   "geti": 61.3
   },
   {
    "date": "2026-12-07",
-   "geti": 59.3
+   "geti": 59.2
   },
   {
    "date": "2026-12-08",
@@ -1218,23 +1214,23 @@
   {
    "date": "2026-12-31",
    "geti": 27.4
+  },
+  {
+   "date": "2027-01-01",
+   "geti": 25.8
   }
  ],
  "policy": {
-  "items": [
-   {
-    "type": "control",
-    "country": "",
-    "source": "guardian",
-    "score": 0.3,
-    "signed": 0.3,
-    "title": "Virginia governor declares state of emergency to tackle cyber threats",
-    "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
-    "origins": 1,
-    "when": "2027-01-01"
-   }
-  ],
+  "items": [],
   "notable": [
+   {
+    "kind": "judicial",
+    "title": "尼泊尔国有乳业公司涉腐案50人被起诉",
+    "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758866.shtml",
+    "country": "NP",
+    "source": "chinanews",
+    "when": "2027-01-02"
+   },
    {
     "kind": "judicial",
     "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
@@ -1258,20 +1254,12 @@
     "country": "",
     "source": "scmp",
     "when": "2027-01-01"
-   },
-   {
-    "kind": "judicial",
-    "title": "After 30 years, is the ANC’s domination of South African politics fading?",
-    "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
-    "country": "ZA",
-    "source": "guardian",
-    "when": "2026-12-31"
    }
   ],
   "notable_total": 4,
   "counts": {
    "extractive": 0,
-   "control": 1,
+   "control": 0,
    "redistributive": 0,
    "notable": 4
   },
@@ -1335,31 +1323,31 @@
    {
     "source": "fred:VIXCLS",
     "ok": true,
-    "items": 106,
+    "items": 105,
     "error": ""
    },
    {
     "source": "fred:DCOILWTICO",
     "ok": true,
-    "items": 103,
+    "items": 102,
     "error": ""
    },
    {
     "source": "fred:BAMLH0A0HYM2",
     "ok": true,
-    "items": 106,
+    "items": 105,
     "error": ""
    },
    {
     "source": "fred:DTWEXBGS",
     "ok": true,
-    "items": 99,
+    "items": 98,
     "error": ""
    },
    {
     "source": "fred:DGS10",
     "ok": true,
-    "items": 102,
+    "items": 101,
     "error": ""
    }
   ],
@@ -2185,27 +2173,27 @@
   "mode": "live"
  },
  "hazard": {
-  "index": 35.1,
-  "z": -0.49,
+  "index": 35.4,
+  "z": -0.48,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 9.04,
-    "carry": 8.3,
-    "z": -0.34,
-    "score": 39.5,
+    "value": 8.54,
+    "carry": 8.32,
+    "z": -0.33,
+    "score": 39.8,
     "available": true
    },
    {
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 8.0,
-    "carry": 11.79,
-    "z": -0.63,
-    "score": 31.2,
+    "value": 12.0,
+    "carry": 11.81,
+    "z": -0.62,
+    "score": 31.5,
     "available": true
    },
    {
@@ -2213,9 +2201,9 @@
     "label": "灾害事件",
     "weight": 0.2,
     "value": 0.0,
-    "carry": 0.68,
-    "z": -1.64,
-    "score": 11.5,
+    "carry": 0.61,
+    "z": -1.65,
+    "score": 11.2,
     "available": true
    },
    {
@@ -2223,110 +2211,164 @@
     "label": "红色预警",
     "weight": 0.16,
     "value": 0.0,
-    "carry": 0.09,
-    "z": 0.15,
-    "score": 54.5,
+    "carry": 0.08,
+    "z": 0.13,
+    "score": 53.9,
     "available": true
    },
    {
     "key": "space_weather",
     "label": "地磁扰动",
     "weight": 0.1,
-    "value": 3.67,
-    "carry": 3.07,
-    "z": 0.54,
-    "score": 66.2,
+    "value": 4.0,
+    "carry": 3.16,
+    "z": 0.67,
+    "score": 69.7,
     "available": true
    }
   ],
-  "history_days": 57,
+  "history_days": 58,
   "components_ok": 5,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 13,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "ongoing": true
   },
   "evidence": {
    "quake": [
     {
-     "t": "144 km S of Boyolangu, Indonesia",
-     "v": 6.0,
-     "ts": "2026-12-31T02:17+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv"
+     "t": "80 km WNW of Kirakira, Solomon Islands",
+     "v": 5.4,
+     "ts": "2027-01-01T22:43+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn"
     },
     {
-     "t": "248 km ESE of Biak, Indonesia",
+     "t": "117 km SSE of Pangai, Tonga",
+     "v": 5.2,
+     "ts": "2027-01-01T20:35+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0"
+    },
+    {
+     "t": "Macquarie Island region",
      "v": 5.1,
-     "ts": "2026-12-31T11:37+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz"
+     "ts": "2027-01-01T06:44+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qg"
     },
     {
-     "t": "92 km SSE of Lakatoro, Vanuatu",
-     "v": 4.8,
-     "ts": "2026-12-31T22:47+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8"
+     "t": "southeast of the Loyalty Islands",
+     "v": 5.0,
+     "ts": "2027-01-01T06:54+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qi"
     },
     {
-     "t": "73 km SW of Lixoúri, Greece",
-     "v": 4.7,
-     "ts": "2026-12-31T13:02+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8"
+     "t": "19 km NNE of Nanxi, China",
+     "v": 4.9,
+     "ts": "2027-01-01T23:45+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tz"
     },
     {
-     "t": "23 km ESE of Flor de Cacao, Mexico",
-     "v": 4.7,
-     "ts": "2026-12-31T06:44+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0"
+     "t": "202 km NW of Oula Xiuma, China",
+     "v": 4.9,
+     "ts": "2027-01-01T21:47+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td"
     },
     {
-     "t": "15 km SSW of Methóni, Greece",
+     "t": "257 km WNW of Houma, Tonga",
      "v": 4.6,
-     "ts": "2026-12-31T04:49+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jb"
+     "ts": "2027-01-01T08:21+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy"
     },
     {
-     "t": "273 km E of Levuka, Fiji",
-     "v": 4.6,
-     "ts": "2026-12-31T00:36+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hn"
-    },
-    {
-     "t": "Southwest Indian Ridge",
+     "t": "8 km SSE of Piedecuesta, Colombia",
      "v": 4.5,
-     "ts": "2026-12-31T02:06+00:00",
-     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hu"
+     "ts": "2027-01-01T21:16+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t8"
+    },
+    {
+     "t": "9 km N of Coihueco, Chile",
+     "v": 4.5,
+     "ts": "2027-01-01T19:55+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sy"
+    },
+    {
+     "t": "92 km SE of Vilyuchinsk, Russia",
+     "v": 4.5,
+     "ts": "2027-01-01T19:43+00:00",
+     "u": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sx"
     }
    ],
    "eonet": [],
    "gdacs": [
     {
-     "t": "Green earthquake (Magnitude 6M, Depth:67km) in South Of Java, Indonesia 31/12/20",
+     "t": "Green forest fire notification in Ethiopia, South Sudan",
      "v": "green",
-     "ts": "2026-12-31 02:32",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585305"
+     "ts": "2027-01-01 12:12",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034773"
     },
     {
-     "t": "Green forest fire notification in Argentina",
+     "t": "Green forest fire notification in Ghana, Burkina Faso",
      "v": "green",
-     "ts": "2026-12-31 20:03",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034810"
+     "ts": "2027-01-01 00:09",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034825"
+    },
+    {
+     "t": "Green forest fire notification in Ethiopia, South Sudan",
+     "v": "green",
+     "ts": "2027-01-01 12:12",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034802"
+    },
+    {
+     "t": "Green forest fire notification in Brazil",
+     "v": "green",
+     "ts": "2027-01-01 20:17",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034816"
+    },
+    {
+     "t": "Green forest fire notification in Ethiopia, South Sudan",
+     "v": "green",
+     "ts": "2027-01-01 12:12",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034834"
+    },
+    {
+     "t": "Green forest fire notification in Brazil",
+     "v": "green",
+     "ts": "2027-01-01 20:17",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034783"
+    },
+    {
+     "t": "Green forest fire notification in Ethiopia, South Sudan",
+     "v": "green",
+     "ts": "2027-01-01 12:12",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034820"
+    },
+    {
+     "t": "Green forest fire notification in Central African Republic, Chad",
+     "v": "green",
+     "ts": "2027-01-01 20:18",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034809"
+    },
+    {
+     "t": "Green forest fire notification in Brazil",
+     "v": "green",
+     "ts": "2027-01-01 20:17",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034826"
     }
    ],
    "kp": [
     {
-     "t": "Kp 3.67 峰值（当日 8 个时段）",
-     "v": 3.67,
-     "ts": "2026-12-31",
+     "t": "Kp 4.0 峰值（当日 8 个时段）",
+     "v": 4.0,
+     "ts": "2027-01-01",
      "u": "https://www.swpc.noaa.gov/products/planetary-k-index"
     }
    ]
   }
  },
  "epidemic": {
-  "index": 42.6,
-  "z": -0.24,
+  "index": 42.1,
+  "z": -0.25,
   "components": [
    {
     "key": "who_don",
@@ -2342,50 +2384,43 @@
     "key": "policy",
     "label": "政策信号",
     "weight": 0.3,
-    "value": 1.0,
-    "carry": 0.19,
-    "z": -0.13,
-    "score": 46.0,
+    "value": 0.0,
+    "carry": 0.17,
+    "z": -0.16,
+    "score": 44.9,
     "available": true
    },
    {
     "key": "coverage",
     "label": "报道密度",
     "weight": 0.3,
-    "value": 0.38,
-    "carry": 0.51,
-    "z": -0.67,
-    "score": 30.3,
+    "value": 0.39,
+    "carry": 0.5,
+    "z": -0.68,
+    "score": 29.8,
     "available": true
    }
   ],
-  "history_days": 57,
+  "history_days": 58,
   "components_ok": 3,
   "decay_days": 7.0,
   "persistence": {
    "span": 14,
    "active_days": 9,
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "ongoing": true
   },
   "evidence": {
-   "who": [
-    {
-     "t": "Virginia governor declares state of emergency to tackle cyber threats",
-     "v": "政策",
-     "ts": "",
-     "u": ""
-    }
-   ]
+   "who": []
   }
  },
  "doom": {
-  "index": 37.9,
-  "z": -0.3,
+  "index": 37.2,
+  "z": -0.31,
   "parts": {
-   "military": -0.58,
-   "hazard": -0.37,
-   "epidemic": -0.18
+   "military": -0.63,
+   "hazard": -0.36,
+   "epidemic": -0.19
   },
   "resonance": 0,
   "partial": false,
@@ -2397,22 +2432,21 @@
  },
  "manual": {
   "items": [],
-  "unseen": 0,
-  "note": "人工提交 0 条，其中 0 条抓取器没有收录——这类条目也可能是我们的盲区。本层不计分。",
-  "mode": "shadow"
+  "note": "读取人工线索失败：HTTPError: HTTP Error 403: rate limit exceeded（不影响指数）",
+  "mode": "failed"
  },
  "adapters": [
   {
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 27796,
+   "items": 27324,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 32,
+   "items": 30,
    "error": "",
    "undated": 0
   },
@@ -2426,14 +2460,14 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 40,
+   "items": 37,
    "error": "",
    "undated": 0
   },
   {
    "source": "dw",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "error": "",
    "undated": 0
   },
@@ -2482,38 +2516,38 @@
   {
    "source": "bbc_zh",
    "ok": true,
-   "items": 16,
+   "items": 15,
    "error": "",
    "undated": 0
   },
   {
    "source": "fred:VIXCLS",
    "ok": true,
-   "items": 106,
+   "items": 105,
    "error": ""
   },
   {
    "source": "fred:DCOILWTICO",
    "ok": true,
-   "items": 103,
+   "items": 102,
    "error": ""
   },
   {
    "source": "fred:BAMLH0A0HYM2",
    "ok": true,
-   "items": 106,
+   "items": 105,
    "error": ""
   },
   {
    "source": "fred:DTWEXBGS",
    "ok": true,
-   "items": 99,
+   "items": 98,
    "error": ""
   },
   {
    "source": "fred:DGS10",
    "ok": true,
-   "items": 102,
+   "items": 101,
    "error": ""
   },
   {
@@ -2549,7 +2583,7 @@
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 8,
+   "items": 12,
    "error": ""
   },
   {
@@ -2561,7 +2595,7 @@
   {
    "source": "gdacs:rss",
    "ok": true,
-   "items": 2,
+   "items": 9,
    "error": ""
   },
   {
@@ -2579,13 +2613,14 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 7921,
+   "items": 5340,
    "error": ""
   },
   {
    "source": "manual:intel",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: rate limit exceeded"
   }
  ]
 }
