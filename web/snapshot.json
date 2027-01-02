@@ -1,6 +1,6 @@
 {
  "index_version": "geti-0.4.3",
- "generated_at": "2027-01-02T13:39:31+00:00",
+ "generated_at": "2027-01-02T19:58:43+00:00",
  "date": "2027-01-01",
  "geti": 25.8,
  "delta_z": -0.73,
@@ -245,20 +245,278 @@
  ],
  "events": [
   {
-   "id": "0c9b7bbb9d03",
-   "title": "What we know about US and Israel's latest strikes on Iran",
-   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "id": "a386ec45da10",
+   "title": "Trump says Iran’s supreme leader Mojtaba Khamenei killed in airstrike",
+   "url": "https://www.theguardian.com/world/2027/jan/02/trump-says-irans-supreme-leader-mojtaba-khamenei-killed-in-airstrikes",
    "component": "military",
+   "severity": 5,
+   "confidence": 0.82,
+   "origins": 2,
+   "sources": [
+    "guardian",
+    "aljazeera"
+   ],
+   "published": "2027-01-02T18:52:06+00:00",
+   "note": "US president claims ayatollah died ‘along with numerous of his highest ranking Generals’ after renewed campaign Iran’s supreme leader, Ayatollah Mojtaba Khamenei, was killed on the",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "afbedd7b1a6d",
+   "title": "Nine killed in Bangladesh clashes after ousted PM Hasina’s failed return",
+   "url": "https://www.aljazeera.com/news/2027/1/2/nine-killed-in-bangladesh-clashes-after-ousted-pm-hasinas-failed-return?traffic_source=rss",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.74,
    "origins": 2,
    "sources": [
-    "bbc",
+    "aljazeera",
     "scmp"
    ],
-   "published": "2027-01-02T13:36:05+00:00",
-   "note": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "published": "2027-01-02T17:11:44+00:00",
+   "note": "Security forces blamed for civilian deaths as Hasina's Awami League supporters clash with authorities in Gopalganj.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "a08bcd096ec0",
+   "title": "美以袭击造成伊朗161人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759113.shtml",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.64,
+   "origins": 1,
+   "sources": [
+    "chinanews"
+   ],
+   "published": "2027-01-02T14:20:46+00:00",
+   "note": "新华社快讯：伊朗媒体2日报道说，美国和以色列当天对伊朗多地发动空袭，造成至少161人死亡。",
    "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "4a47665e896f",
+   "title": "Trump says Iran’s supreme leader is dead and that US military action will continue – live",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-02T19:45:06+00:00",
+   "note": "US president says Mojtaba Khamenei and ‘numerous of his high-ranking generals’ were killed as he adds US is ‘not leaving’ Iran Full report: Trump says Iran’s supreme leader Mojtaba",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "e9376e72f981",
+   "title": "Why have the US and Israel launched fresh airstrikes on Iran?",
+   "url": "https://www.theguardian.com/world/2027/jan/02/why-us-israel-launched-fresh-airstrikes-iran",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-02T19:25:17+00:00",
+   "note": "Targeting of Iran’s supreme leader and head of military signals that goal is to bring about regime change The US and Israel have launched a fresh campaign of airstrikes against Ira",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "a8cedbf32b47",
+   "title": "Who is Mojtaba Khamenei and what role did he play in Iran?",
+   "url": "https://www.dw.com/en/who-is-mojtaba-khamenei-and-what-role-did-he-play-in-iran/a-80336259?maca=en-rss-en-world-4025-rdf",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "dw"
+   ],
+   "published": "2027-01-02T19:01:00+00:00",
+   "note": "Mojtaba Khamenei vowed revenge for his family and his country. Now he, too, has reportedly been killed — like his father and predecessor, Ali Khamenei — by US-Israeli attacks in Ir",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "980e9821694a",
+   "title": "Queensland authorised shooting of 600 flying foxes in 2026 as scientist says injured bats ‘left to suffer’",
+   "url": "https://www.theguardian.com/environment/2027/jan/03/queensland-authorised-shooting-of-600-flying-foxes-in-2026",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-02T19:00:05+00:00",
+   "note": "Ecologist says there is ‘no justification’ for killing of flying foxes, which are ‘critically important’ for ecosystems Get our breaking news email , free app or daily news podcast",
+   "region": "OTHER"
+  },
+  {
+   "id": "ea7d5e610453",
+   "title": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
+   "url": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2027-01-02T18:05:07+00:00",
+   "note": "Iran has yet to confirm the death of Iran's supreme leader after US President Donald Trump said he was killed in strike.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "f2f0549e5314",
+   "title": "🔴 Live: Trump says Iranian Supreme Leader Ayatollah Mojtaba Khamenei has been killed",
+   "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24",
+    "france24",
+    "france24"
+   ],
+   "published": "2027-01-02T17:35:19+00:00",
+   "note": "",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "4d0fbd81e0b6",
+   "title": "Six killed as Bangladesh forces accused of firing on Hasina supporters",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-bangladesh-six-killed-hasina-gopalganj-clashes?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2027-01-02T17:21:20+00:00",
+   "note": "At least six people were killed and dozens injured after security forces allegedly opened fire.",
+   "region": "SOUTH_ASIA"
+  },
+  {
+   "id": "d91761efa3a1",
+   "title": "Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes",
+   "url": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2027-01-02T16:28:14+00:00",
+   "note": "Civilians and security personnel were among the casualties of attacks in 10 provinces, Iraqi army said.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "84bf6c4248fe",
+   "title": "Press Secretary Mike Waltz says US suffered no casualties in Iran attacks",
+   "url": "https://www.france24.com/en/press-secretary-mike-waltz-says-us-suffered-no-casualties-in-iran-attacks",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2027-01-02T16:11:16+00:00",
+   "note": "US forces have experienced no casualties in the latest wave of fighting with Iran, new White House Press Secretary Mike Waltz told a press briefing on Saturday.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "b2fe33a498f9",
+   "title": "Deadly strikes hit Iraq amid renewed US-Israeli attacks on Iran",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/deadly-strikes-hit-iraq-amid-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2027-01-02T15:40:39+00:00",
+   "note": "Strikes hit PMF positions and civilian areas across 10 Iraqi provinces, killing at least 42 people and wounding 165.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "a361e1b3b899",
+   "title": "Trump says massive US strikes on Iran aim to ‘demolish’ its threat",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "aljazeera"
+   ],
+   "published": "2027-01-02T15:32:11+00:00",
+   "note": "Trump has announced an expanded US offensive against Iran, involving an unprecedented concentration of military assets",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "17799e40a365",
+   "title": "Hegseth says US will ‘negotiate with bombs’ as it seeks to end Iran war",
+   "url": "https://www.france24.com/en/hegseth-says-us-will-negotiate-with-bombs-as-it-seeks-to-end-iran-war",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "france24"
+   ],
+   "published": "2027-01-02T15:26:03+00:00",
+   "note": "Pentagon chief Pete Hegseth said the U.S. military will now \"negotiate with bombs\" as the Trump administration looks to bring finality to the 10-month war with Iran.",
+   "region": "NORTH_AMERICA"
+  },
+  {
+   "id": "68e21eb5ed8c",
+   "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+   "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "bbc"
+   ],
+   "published": "2027-01-02T15:20:32+00:00",
+   "note": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "9284722017d6",
+   "title": "Trump says Iran’s supreme leader is dead after latest US-Israel strikes",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3380134/trump-defends-iran-strikes-boasts-about-greenland-venezuela",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2027-01-02T14:51:11+00:00",
+   "note": "US President Donald Trump said on Saturday that Iran’s supreme leader Mojtaba Khamenei had been killed, along with numerous of the country’s highest-ranking generals, in the latest",
+   "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "c777ea07541c",
+   "title": "Fury over Cuba attack, G20 rejection, China currency swap: 7 Latin America relations reads",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3379997/fury-over-cuba-attack-g20-rejection-china-currency-swap-7-latin-america-relations-reads",
+   "component": "military",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "scmp"
+   ],
+   "published": "2027-01-02T14:00:12+00:00",
+   "note": "We have selected seven of the most interesting and important news stories covering Latin American relations from the past few weeks. If you would like to see more of our reporting,",
+   "region": "EAST_ASIA"
   },
   {
    "id": "61cddc2effef",
@@ -266,7 +524,7 @@
    "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759060.shtml",
    "component": "military",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -281,7 +539,7 @@
    "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759056.shtml",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -296,7 +554,7 @@
    "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759039.shtml",
    "component": "military",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews",
@@ -312,7 +570,7 @@
    "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758995.shtml",
    "component": "narrative",
    "severity": 5,
-   "confidence": 0.64,
+   "confidence": 0.38,
    "origins": 1,
    "sources": [
     "chinanews"
@@ -322,27 +580,12 @@
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "4a47665e896f",
-   "title": "Fate of Iran’s supreme leader remains unclear as Tehran retaliates for US-Israeli attacks – live",
-   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2027-01-02T13:16:00+00:00",
-   "note": "Iran claims Mojtaba Khamenei not dead after Donald Trump says 50-70% chance assassination attempt was successful Full report: US-Israeli airstrikes provoke retaliation by Iran Anal",
-   "region": "MIDDLE_EAST"
-  },
-  {
    "id": "14774908db7d",
    "title": "Iran: US and Israel escalate war with major new strikes",
    "url": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
     "france24"
@@ -357,279 +600,20 @@
    "url": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
    "component": "military",
    "severity": 5,
-   "confidence": 0.56,
+   "confidence": 0.34,
    "origins": 1,
    "sources": [
-    "france24",
-    "france24",
-    "france24",
     "france24"
    ],
    "published": "2027-01-02T12:34:56+00:00",
    "note": "Iran's health ministry said on Saturday that renewed US-Israeli strikes had so far killed 97 people and wounded hundreds of others. In a post on X, ministry spokesman Hossein Kerma",
    "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "f848707c9742",
-   "title": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
-   "url": "https://www.france24.com/en/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2027-01-02T12:32:21+00:00",
-   "note": "Dr. H.A Hellyer, geopolitical analyst and scholar specializing in security studies, political economy, history, and belief, is live from Cairo, Egypt.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "3b6daee288eb",
-   "title": "What is the ‘mother of all bombs’? US unleashes massive weapon over Iranian island",
-   "url": "https://www.scmp.com/news/china/military/article/3380128/what-mother-all-bombs-us-unleashes-massive-weapon-over-iranian-island",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2027-01-02T12:08:19+00:00",
-   "note": "The US dropped the most powerful non-nuclear bomb in its arsenal – a nearly 10-tonne bomb nicknamed the “mother of all bombs”, or Moab – on an Iranian island in a fresh wave of str",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "c5a6d38ca090",
-   "title": "Photos: Aftermath of US-Israeli strikes on Iran",
-   "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2027-01-02T12:08:01+00:00",
-   "note": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "95c0d6dad9ae",
-   "title": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
-   "url": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2027-01-02T12:00:49+00:00",
-   "note": "The US leader has targeted an Iranian military only strengthened by previous attacks, and put Gulf states at risk again US-Israel attacks on Iran – latest updates Full report: US a",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "0d5792fd6a4c",
-   "title": "Democrat who treated wounded children in Gaza seeks answers on US weapons to Israel",
-   "url": "https://www.theguardian.com/us-news/2027/jan/02/adam-hamawy-democrat-congress",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2027-01-02T12:00:48+00:00",
-   "note": "Adam Hamawy, who hopes to lead delegation to Gaza, to use oversight powers to test whether US transfers are legal Adam Hamawy, the army combat surgeon who treated wounded children ",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "12405bfc76bb",
-   "title": "How fresh attacks on Iran by US and Israel have unfolded",
-   "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2027-01-02T11:15:04+00:00",
-   "note": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are res",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "89890b93a935",
-   "title": "GBU-43: What is the 'mother of all bombs' used in Iran?",
-   "url": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "france24"
-   ],
-   "published": "2027-01-02T11:05:05+00:00",
-   "note": "Weighing nearly 10 tonnes and capable of causing widespread destruction within a 150-metre radius, the GBU-43 is the largest non-nuclear bomb in the US arsenal. Developed in the ea",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "970c909594cb",
-   "title": "Chinese man jailed for killing debt collector to protect mum now owns stores, has family",
-   "url": "https://www.scmp.com/news/people-culture/trending-china/article/3380092/chinese-man-jailed-killing-debt-collector-protect-mum-now-owns-stores-has-family",
-   "component": "narrative",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2027-01-02T10:00:11+00:00",
-   "note": "A decade after the incident in which he killed a gangster who had humiliated his mother, Yu Huan is living an ordinary, peaceful life as a father of two and the owner of five groce",
-   "region": "OTHER"
-  },
-  {
-   "id": "1410a746d671",
-   "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
-   "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "guardian"
-   ],
-   "published": "2027-01-02T09:01:35+00:00",
-   "note": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were a",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "b3416c94e208",
-   "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2027-01-02T08:48:47+00:00",
-   "note": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "f56a7aea5390",
-   "title": "US-Israeli strikes hit cities across Iran as casualties mount",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.56,
-   "origins": 1,
-   "sources": [
-    "aljazeera"
-   ],
-   "published": "2027-01-02T08:13:06+00:00",
-   "note": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "a0b886f434e9",
-   "title": "美军向伊朗一座岛屿投下一枚“炸弹之母”",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758916.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2027-01-02T07:05:55+00:00",
-   "note": "中新社华盛顿1月1日电 美军中央司令部1月1日发布消息称，在重启对伊军事打击的最初一小时内，美军向伊朗一座岛屿投下一枚有着“炸弹之母”之称的GBU-43大型空爆炸弹。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "5a3a2db3ec03",
-   "title": "外媒：伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758899.shtml",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.38,
-   "origins": 1,
-   "sources": [
-    "chinanews"
-   ],
-   "published": "2027-01-02T04:11:56+00:00",
-   "note": "中新网1月2日电 综合伊朗媒体2日报道，伊朗最高国家安全委员会副秘书阿里·巴盖里在美以对伊朗的新一轮空袭中丧生。",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "675a6ab0cd46",
-   "title": "33 dead in Colombia as military air strike hits traffickers, rebels bomb base",
-   "url": "https://www.scmp.com/news/world/americas/article/3380115/33-dead-colombia-military-air-strike-hits-traffickers-rebels-bomb-base",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2027-01-02T06:45:36+00:00",
-   "note": "A military air strike on a drug trafficking group in northern Colombia on Friday killed at least 31 people, President Abelardo de la Espriella said, while an attack blamed on ELN g",
-   "region": "LATAM"
-  },
-  {
-   "id": "d9019296d0b2",
-   "title": "Gaza deaths under Israel’s new government pass 100 after deadly strikes",
-   "url": "https://www.scmp.com/news/world/middle-east/article/3380114/gaza-deaths-under-israels-new-government-pass-100-after-deadly-strikes",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "scmp"
-   ],
-   "published": "2027-01-02T06:33:19+00:00",
-   "note": "Israeli strikes killed at least 18 people across Gaza on Friday, including seven members of the same family, health officials said. It was a stark beginning to the new year for Pal",
-   "region": "MIDDLE_EAST"
-  },
-  {
-   "id": "b1f5170913b6",
-   "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
-   "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.34,
-   "origins": 1,
-   "sources": [
-    "bbc"
-   ],
-   "published": "2027-01-02T06:01:22+00:00",
-   "note": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
-   "region": "OTHER"
   }
  ],
  "breaking": [
   {
-   "id": "0c9b7bbb9d03",
-   "title": "What we know about US and Israel's latest strikes on Iran",
-   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-   "component": "military",
-   "severity": 5,
-   "confidence": 0.74,
-   "origins": 2,
-   "sources": [
-    "bbc",
-    "scmp"
-   ],
-   "published": "2027-01-02T13:36:05+00:00",
-   "note": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-   "region": "MIDDLE_EAST"
-  },
-  {
    "id": "4a47665e896f",
-   "title": "Fate of Iran’s supreme leader remains unclear as Tehran retaliates for US-Israeli attacks – live",
+   "title": "Trump says Iran’s supreme leader is dead and that US military action will continue – live",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
    "component": "military",
    "severity": 5,
@@ -638,53 +622,65 @@
    "sources": [
     "guardian"
    ],
-   "published": "2027-01-02T13:16:00+00:00",
-   "note": "Iran claims Mojtaba Khamenei not dead after Donald Trump says 50-70% chance assassination attempt was successful Full report: US-Israeli airstrikes provoke retaliation by Iran Anal",
+   "published": "2027-01-02T19:45:06+00:00",
+   "note": "US president says Mojtaba Khamenei and ‘numerous of his high-ranking generals’ were killed as he adds US is ‘not leaving’ Iran Full report: Trump says Iran’s supreme leader Mojtaba",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "14774908db7d",
-   "title": "Iran: US and Israel escalate war with major new strikes",
-   "url": "https://www.france24.com/en/video/20270102-iran-us-and-israel-escalate-war-with-major-new-strikes",
+   "id": "e9376e72f981",
+   "title": "Why have the US and Israel launched fresh airstrikes on Iran?",
+   "url": "https://www.theguardian.com/world/2027/jan/02/why-us-israel-launched-fresh-airstrikes-iran",
    "component": "military",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "france24"
+    "guardian"
    ],
-   "published": "2027-01-02T12:57:10+00:00",
-   "note": "At around 1.30am on Saturday, January 2, the United States and Israel launched a new wave of strikes against Iran, marking a major escalation after months of relative calm. The att",
+   "published": "2027-01-02T19:25:17+00:00",
+   "note": "Targeting of Iran’s supreme leader and head of military signals that goal is to bring about regime change The US and Israel have launched a fresh campaign of airstrikes against Ira",
    "region": "MIDDLE_EAST"
   },
   {
-   "id": "69ec3304bd2e",
-   "title": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
-   "url": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
-   "component": "military",
+   "id": "a8cedbf32b47",
+   "title": "Who is Mojtaba Khamenei and what role did he play in Iran?",
+   "url": "https://www.dw.com/en/who-is-mojtaba-khamenei-and-what-role-did-he-play-in-iran/a-80336259?maca=en-rss-en-world-4025-rdf",
+   "component": "narrative",
    "severity": 5,
    "confidence": 0.56,
    "origins": 1,
    "sources": [
-    "france24",
-    "france24",
-    "france24",
-    "france24"
+    "dw"
    ],
-   "published": "2027-01-02T12:34:56+00:00",
-   "note": "Iran's health ministry said on Saturday that renewed US-Israeli strikes had so far killed 97 people and wounded hundreds of others. In a post on X, ministry spokesman Hossein Kerma",
+   "published": "2027-01-02T19:01:00+00:00",
+   "note": "Mojtaba Khamenei vowed revenge for his family and his country. Now he, too, has reportedly been killed — like his father and predecessor, Ali Khamenei — by US-Israeli attacks in Ir",
    "region": "MIDDLE_EAST"
+  },
+  {
+   "id": "980e9821694a",
+   "title": "Queensland authorised shooting of 600 flying foxes in 2026 as scientist says injured bats ‘left to suffer’",
+   "url": "https://www.theguardian.com/environment/2027/jan/03/queensland-authorised-shooting-of-600-flying-foxes-in-2026",
+   "component": "narrative",
+   "severity": 5,
+   "confidence": 0.56,
+   "origins": 1,
+   "sources": [
+    "guardian"
+   ],
+   "published": "2027-01-02T19:00:05+00:00",
+   "note": "Ecologist says there is ‘no justification’ for killing of flying foxes, which are ‘critically important’ for ecosystems Get our breaking news email , free app or daily news podcast",
+   "region": "OTHER"
   }
  ],
  "coverage": {
-  "sources_ok": 19,
-  "sources_failed": 3,
-  "items": 27991,
-  "gdelt_events": 27747,
+  "sources_ok": 21,
+  "sources_failed": 1,
+  "items": 30746,
+  "gdelt_events": 30506,
   "mode": "live",
   "data_through": "2027-01-01",
-  "clusters": 231,
-  "origins": 232,
+  "clusters": 226,
+  "origins": 229,
   "failed_days": 3,
   "failed_days_last": [
    "2026-10-26",
@@ -1241,30 +1237,13 @@
     "when": "2027-01-02"
    }
   ],
-  "notable": [
-   {
-    "kind": "judicial",
-    "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
-    "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
-    "country": "",
-    "source": "guardian",
-    "when": "2027-01-01"
-   },
-   {
-    "kind": "judicial",
-    "title": "Corruption could ‘lead to the downfall of the party’, Chinese leader Xi Jinping warns",
-    "url": "https://www.scmp.com/news/china/politics/article/3380086/corruption-could-lead-downfall-party-chinese-leader-xi-jinping-warns",
-    "country": "",
-    "source": "scmp",
-    "when": "2027-01-01"
-   }
-  ],
-  "notable_total": 2,
+  "notable": [],
+  "notable_total": 0,
   "counts": {
    "extractive": 0,
    "control": 0,
    "redistributive": 1,
-   "notable": 2
+   "notable": 0
   },
   "pressure": {},
   "note": "政策是原因、抗议是结果，这一层只做背景，不参与 GETI 计算。个案列为客观参考，不归类也不计分。",
@@ -1399,10 +1378,11 @@
    {
     "id": "food",
     "label": "食品价格指数",
-    "last": null,
-    "mom": null,
-    "z": 0.0,
-    "ok": false
+    "last": 130.04,
+    "mom": -3.51,
+    "z": -0.0,
+    "ok": true,
+    "asof": "2026-11"
    }
   ],
   "series": {
@@ -1989,6 +1969,152 @@
      "2026-11",
      18.189
     ]
+   ],
+   "food": [
+    [
+     "2023-12",
+     133.879
+    ],
+    [
+     "2024-01",
+     135.599
+    ],
+    [
+     "2024-02",
+     134.39
+    ],
+    [
+     "2024-03",
+     135.651
+    ],
+    [
+     "2024-04",
+     137.86
+    ],
+    [
+     "2024-05",
+     137.781
+    ],
+    [
+     "2024-06",
+     130.299
+    ],
+    [
+     "2024-07",
+     128.76
+    ],
+    [
+     "2024-08",
+     128.27
+    ],
+    [
+     "2024-09",
+     130.695
+    ],
+    [
+     "2024-10",
+     132.735
+    ],
+    [
+     "2024-11",
+     133.402
+    ],
+    [
+     "2024-12",
+     132.204
+    ],
+    [
+     "2025-01",
+     135.631
+    ],
+    [
+     "2025-02",
+     132.019
+    ],
+    [
+     "2025-03",
+     128.975
+    ],
+    [
+     "2025-04",
+     129.213
+    ],
+    [
+     "2025-05",
+     126.197
+    ],
+    [
+     "2025-06",
+     124.839
+    ],
+    [
+     "2025-07",
+     125.771
+    ],
+    [
+     "2025-08",
+     124.078
+    ],
+    [
+     "2025-09",
+     126.657
+    ],
+    [
+     "2025-10",
+     122.681
+    ],
+    [
+     "2025-11",
+     122.376
+    ],
+    [
+     "2025-12",
+     126.474
+    ],
+    [
+     "2026-01",
+     129.957
+    ],
+    [
+     "2026-02",
+     132.035
+    ],
+    [
+     "2026-03",
+     136.54
+    ],
+    [
+     "2026-04",
+     139.287
+    ],
+    [
+     "2026-05",
+     136.154
+    ],
+    [
+     "2026-06",
+     130.308
+    ],
+    [
+     "2026-07",
+     132.7
+    ],
+    [
+     "2026-08",
+     136.019
+    ],
+    [
+     "2026-09",
+     140.835
+    ],
+    [
+     "2026-10",
+     134.774
+    ],
+    [
+     "2026-11",
+     130.039
+    ]
    ]
   },
   "asof": "2026-11-01",
@@ -2021,22 +2147,22 @@
    },
    {
     "source": "fred:PFOODINDEXM",
-    "ok": false,
-    "items": 0,
-    "error": "HTTPError: HTTP Error 502: Bad Gateway"
+    "ok": true,
+    "items": 36,
+    "error": ""
    }
   ],
   "mode": "live"
  },
  "hazard": {
-  "index": 35.4,
-  "z": -0.48,
+  "index": 35.6,
+  "z": -0.47,
   "components": [
    {
     "key": "quake_energy",
     "label": "地震能量",
     "weight": 0.34,
-    "value": 8.54,
+    "value": 8.55,
     "carry": 8.32,
     "z": -0.33,
     "score": 39.8,
@@ -2046,10 +2172,10 @@
     "key": "quake_count",
     "label": "强震次数",
     "weight": 0.2,
-    "value": 12.0,
-    "carry": 11.81,
-    "z": -0.62,
-    "score": 31.5,
+    "value": 13.0,
+    "carry": 11.91,
+    "z": -0.6,
+    "score": 32.2,
     "available": true
    },
    {
@@ -2176,12 +2302,6 @@
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034802"
     },
     {
-     "t": "Green forest fire notification in Ethiopia, South Sudan",
-     "v": "green",
-     "ts": "2027-01-01 12:12",
-     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034834"
-    },
-    {
      "t": "Green forest fire notification in Brazil",
      "v": "green",
      "ts": "2027-01-01 20:17",
@@ -2192,6 +2312,12 @@
      "v": "green",
      "ts": "2027-01-01 20:17",
      "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034783"
+    },
+    {
+     "t": "Green forest fire notification in Ethiopia, South Sudan",
+     "v": "green",
+     "ts": "2027-01-01 12:12",
+     "u": "http://www.gdacs.org/report.aspx?eventtype=WF&eventid=1034834"
     },
     {
      "t": "Green forest fire notification in Ethiopia, South Sudan",
@@ -2297,13 +2423,13 @@
    "source": "gdelt_recent",
    "ok": true,
    "files": 144,
-   "items": 27747,
+   "items": 30506,
    "error": ""
   },
   {
    "source": "bbc",
    "ok": true,
-   "items": 27,
+   "items": 24,
    "error": "",
    "undated": 0
   },
@@ -2317,7 +2443,7 @@
   {
    "source": "guardian",
    "ok": true,
-   "items": 35,
+   "items": 31,
    "error": "",
    "undated": 0
   },
@@ -2351,9 +2477,9 @@
   },
   {
    "source": "un_news_zh",
-   "ok": false,
-   "items": 0,
-   "error": "解析到 30 条，全部超过 48 小时",
+   "ok": true,
+   "items": 3,
+   "error": "",
    "undated": 0
   },
   {
@@ -2433,14 +2559,14 @@
   },
   {
    "source": "fred:PFOODINDEXM",
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 502: Bad Gateway"
+   "ok": true,
+   "items": 36,
+   "error": ""
   },
   {
    "source": "usgs:quake",
    "ok": true,
-   "items": 12,
+   "items": 13,
    "error": ""
   },
   {
@@ -2470,7 +2596,7 @@
   {
    "source": "opensky",
    "ok": true,
-   "items": 9181,
+   "items": 11266,
    "error": ""
   },
   {
